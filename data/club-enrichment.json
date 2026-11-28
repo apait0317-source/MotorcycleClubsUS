@@ -1628,7 +1628,16 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "Razorback Riders is an off-road motorcycling group whose website dates its riding history to 1968. It promotes trail rides, races, and other events for members and the community, with a stated emphasis on family riding. Protecting public riding areas is part of its purpose. The club identifies a campground at White Rock, Arkansas, and provides separate information pages for the White Rock Mountain Enduro and Rally at the Rock.",
-      "website": "https://razorbackriders.org/"
+      "website": "https://razorbackriders.org/",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "trail-offroad",
+          "racing"
+        ],
+        "membershipEligibility": "Joining requires attendance at a club meeting. The club meets monthly on the first Tuesday. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "https://razorbackriders.org/contact.html"
+      }
     },
     "evidence": [
       {
@@ -1645,10 +1654,50 @@
           "Purpose includes preserving public riding areas and family-oriented riding.",
           "Club campground identified at White Rock, Arkansas; website links WRM Enduro and Rally at the Rock."
         ]
+      },
+      {
+        "url": "https://razorbackriders.org/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "kind: page text reads \"A team of off road enthusiasts committed to perpetuating the off road motorcycling lifestyle\""
+        ]
+      },
+      {
+        "url": "https://razorbackriders.org/clubbackground.html",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "activities: page text reads \"Our club is a family club with our main interest in trail riding and dirt racing.\""
+        ]
+      },
+      {
+        "url": "https://razorbackriders.org/monthlymeetings.html",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "membershipEligibility: page text reads \"You must attend a meeting to join the club.\""
+        ]
+      },
+      {
+        "url": "https://razorbackriders.org/contact.html",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "contactUrl: page text reads \"Or would you like to become a member of our club? Please get in touch!\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "placeId": "ChIJKSAvPK41hIARr9QEIH20IVg",
@@ -2058,6 +2107,9 @@
       "location": {
         "city": "Kirkwood",
         "state": "mo"
+      },
+      "discovery": {
+        "membershipEligibility": "The club describes itself as a private club of men who ride motorcycles."
       }
     },
     "evidence": [
@@ -2096,10 +2148,20 @@
         "factNotes": [
           "Identifies Kirkwood in St. Louis County and advertises a 2027 annual celebration, though displayed weekday/date labels conflict."
         ]
+      },
+      {
+        "url": "https://www.crownroyalsmc.org/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "membershipEligibility: page text reads \"We are a private club of men who ride motorcycles.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Original summary reviewed against live official source capture 15. Identity follows the supplied record; no location correction or unsupported chapter contact substitution.",
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Original summary reviewed against live official source capture 15. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "crown-royals-motorcycle-club-st-louis-mo",
     "expectedState": "mo"
@@ -2109,7 +2171,10 @@
     "expectedName": "Dayton Buffalo Soldiers MC",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Dayton Buffalo Soldiers MC documents a local Adopt a Highway commitment on US Route 42 in Xenia, Ohio. The adopted section is near the Charles Young Buffalo Soldiers National Monument. Its official site provides a Dayton riding schedule and a scholarship section, alongside chapter information and event photographs. The chapter publishes a Clayton, Ohio, postal address and a phone contact."
+      "description": "Dayton Buffalo Soldiers MC documents a local Adopt a Highway commitment on US Route 42 in Xenia, Ohio. The adopted section is near the Charles Young Buffalo Soldiers National Monument. Its official site provides a Dayton riding schedule and a scholarship section, alongside chapter information and event photographs. The chapter publishes a Clayton, Ohio, postal address and a phone contact.",
+      "discovery": {
+        "contactUrl": "https://daytonbuffalosoldiers.com/contact-us"
+      }
     },
     "evidence": [
       {
@@ -2134,10 +2199,20 @@
         "factNotes": [
           "Publishes Clayton postal address and9374786830."
         ]
+      },
+      {
+        "url": "https://daytonbuffalosoldiers.com/contact-us",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "contactUrl: page text reads \"Send us a message with any questions or suggestions on events, shows, and more.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Original summary reviewed against live official source capture m17. Identity follows the supplied record; no location correction or unsupported chapter contact substitution."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Original summary reviewed against live official source capture m17. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "placeId": "ChIJobVNquGC11IRuKa2M-__NwM",
@@ -2247,7 +2322,14 @@
     "expectedName": "Kentucky Vulcan Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Kentucky Vulcan Riders is a Lexington based riding club serving the Bluegrass region. Chapter 1-12 formed in October 2009 within the Vulcan Riders Association. Despite its Vulcan name, the chapter states that riders of all motorcycle makes and models can participate. Its family oriented program includes chapter rides, with scheduled rides and meetings published through its Facebook events."
+      "description": "Kentucky Vulcan Riders is a Lexington based riding club serving the Bluegrass region. Chapter 1-12 formed in October 2009 within the Vulcan Riders Association. Despite its Vulcan name, the chapter states that riders of all motorcycle makes and models can participate. Its family oriented program includes chapter rides, with scheduled rides and meetings published through its Facebook events.",
+      "discovery": {
+        "kind": "riding-club",
+        "membershipEligibility": "Members need a legally insured motorcycle and a valid motorcycle license or permit. The bylaws require attending a chapter ride or meeting before membership is granted.",
+        "bikeRequirements": "Riders of all makes and models are welcome, on two wheels or three.",
+        "guestParticipation": "Visitors do not need to attend a meeting to ride with the chapter. Rides are posted in the Events section of its Facebook page. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "http://kentuckyvulcanriders.us/Membership.htm"
+      }
     },
     "evidence": [
       {
@@ -2263,10 +2345,36 @@
           "All makes models and experience levels welcome.",
           "Family oriented rides and meeting information posted on Facebook."
         ]
+      },
+      {
+        "url": "http://kentuckyvulcanriders.us/?i=1",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.kind",
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "kind: page text reads \"is classified as a Riding Club (RC)\"",
+          "bikeRequirements: page text reads \"Regardless of 2 wheels or 3, experienced or not, we openly welcome riders of all makes, models and experience levels.\"",
+          "guestParticipation: page text reads \"You do not have to attend a meeting to ride with us, but that's where all the ride discussion and planning happens\""
+        ]
+      },
+      {
+        "url": "http://kentuckyvulcanriders.us/Membership.htm",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "membershipEligibility: page text reads \"Ownership of a legally insured motorcycle and possess a valid motorcycle license or permit. KVRA Bylaws require attendance of a chapter ride, or chapter meeting before new membership is granted.\"",
+          "contactUrl: page text reads \"Become a member of the KVRA Riding Club or renew your current membership.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Original summary reviewed against live official source capture 26. Identity follows the supplied record; no location correction or unsupported chapter contact substitution."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Original summary reviewed against live official source capture 26. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "placeId": "ChIJuWpkf6ECxokRqk5PiUZEs5o",
@@ -3019,7 +3127,10 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "Mid-West Motorcycle Club was founded in Indianapolis in 1923 and holds AMA charter 81. It describes itself as a club for multiple motorcycle brands. Its history includes hill climbs, flat track racing and motocross. The club's New Year's Day Hangover Rally benefits Damar Services, while its swap meet, established in 1983, moved to Hendricks County Fairgrounds in 2021.",
-      "name": "Mid-West Motorcycle Club of Indiana"
+      "name": "Mid-West Motorcycle Club of Indiana",
+      "discovery": {
+        "contactUrl": "https://www.midwestmc.com/contact"
+      }
     },
     "evidence": [
       {
@@ -3058,10 +3169,20 @@
         "factNotes": [
           "Names Midwest Motorcycle Club as host and matches the imported venue; event announcement alone does not prove completion."
         ]
+      },
+      {
+        "url": "https://www.midwestmc.com/contact",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "contactUrl: page markup carries a contact form and an email link"
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city.",
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "midwest-mc-indianapolis-in",
     "expectedState": "in"
@@ -3375,7 +3496,16 @@
     "expectedName": "Universal Riders Club of Pittsburgh, Inc.",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Universal Riders Club of Pittsburgh began in 2014 as a riding club for people with varied motorcycles and trikes. It welcomes men and women from the Greater Pittsburgh area and accepts all makes and models. The club publishes a weekend ride schedule for its April-to-October riding season, along with separate event and meeting information. Its website identifies the organization as an American Motorcyclist Association chartered club."
+      "description": "Universal Riders Club of Pittsburgh began in 2014 as a riding club for people with varied motorcycles and trikes. It welcomes men and women from the Greater Pittsburgh area and accepts all makes and models. The club publishes a weekend ride schedule for its April-to-October riding season, along with separate event and meeting information. Its website identifies the organization as an American Motorcyclist Association chartered club.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "road-social"
+        ],
+        "membershipEligibility": "Responsible riders of all makes and models are welcome to join the club.",
+        "bikeRequirements": "Responsible motorcycle and trike riders of all makes and models are welcome.",
+        "contactUrl": "https://urcpghinc.com/contact"
+      }
     },
     "evidence": [
       {
@@ -3392,10 +3522,44 @@
           "The site describes weekend riding from April through October and publishes ride/event information.",
           "The site identifies the club as AMA chartered club number 3042799."
         ]
+      },
+      {
+        "url": "https://urcpghinc.com/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.kind",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "kind: page text reads \"the goal of being a riding club for all riders and their varied bikes and trikes\"",
+          "membershipEligibility: page text reads \"We welcome responsible motorcycle riders of all makes and models to join\""
+        ]
+      },
+      {
+        "url": "https://urcpghinc.com/faq",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "activities: page text reads \"We meet at a designated meeting location (gas station) and ride to a predetermined restaurant for lunch.\"",
+          "bikeRequirements: page text reads \"We welcome responsible motorcycle & trike riders of all makes and models.\""
+        ]
+      },
+      {
+        "url": "https://urcpghinc.com/contact",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "contactUrl: page text reads \"For a Quicker Response please email at: info@urcpghinc.com\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Exact incorporated name, supplied official domain and Greater Pittsburgh locality match. Summary omits volatile membership totals and personal founder details."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Exact incorporated name, supplied official domain and Greater Pittsburgh locality match. Summary omits volatile membership totals and personal founder details. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "placeId": "ChIJL26k3HLZ54kRbT92tTMAIgo",
@@ -4296,7 +4460,16 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "Missoula Chapter HOG brings together Harley-Davidson riders through Young Grizzly Harley-Davidson. Its site explains that chapter number 3195 changed to 5590 after dealership ownership changed. Chapter members also belong to the national Harley Owners Group. The riding program includes day trips and overnight outings, while community work includes highway cleanup and support for nonprofits in the Missoula and Bitterroot areas. The chapter lists Round Up meetings in the dealership's upstairs clubroom.",
-      "website": "https://missoulahogchapter.com/"
+      "website": "https://missoulahogchapter.com/",
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "road-social",
+          "touring"
+        ],
+        "membershipEligibility": "Chapter members also belong to the national Harley Owners Group. Membership forms are posted in the chapter's download section.",
+        "contactUrl": "https://missoulahogchapter.com/"
+      }
     },
     "evidence": [
       {
@@ -4315,10 +4488,26 @@
           "Community involvement includes highway cleanup and nonprofit support in Missoula and Bitterroot.",
           "The retrieved page is the chapter's replacement official website; the older listed domain redirects to unrelated gambling content."
         ]
+      },
+      {
+        "url": "https://missoulahogchapter.com/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.membershipEligibility",
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "kind: page text reads \"was sanctioned by the National Harley Owners Group\"",
+          "activities: page text reads \"have planned day trips and overnight trips throughout the riding season\"",
+          "membershipEligibility: page text reads \"All Missoula Chapter members are also active members of the National Harley Owners Group.\"",
+          "contactUrl: page text reads \"You can reach out us via email in contact section and we'll get back to you as soon as possible.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Official source retrieved and manually reviewed on 2026-11-01. Name and exact local address matched; original prose omits private member contacts and avoids inferring current activity beyond the published program."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Official source retrieved and manually reviewed on 2026-11-01. Name and exact local address matched; original prose omits private member contacts and avoids inferring current activity beyond the published program. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "placeId": "ChIJWbAVbABJ2YARxjKAHkSJWjA",
@@ -4458,7 +4647,10 @@
     "expectedName": "Bikers Who Care",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Bikers Who Care connects motorcycling with children's charities in Clarksville. Its 2019 event flyer documents the Leslie W. Watson Memorial Toy Run and support for Camp Rainbow, described there as a summer camp for seriously ill children run by the Clarksville Dream Factory. A 2026 Montgomery County announcement also names the group as a partner in a separate mini toy run with YAIPak, county parks staff and a local motorcycle dealership."
+      "description": "Bikers Who Care connects motorcycling with children's charities in Clarksville. Its 2019 event flyer documents the Leslie W. Watson Memorial Toy Run and support for Camp Rainbow, described there as a summer camp for seriously ill children run by the Clarksville Dream Factory. A 2026 Montgomery County announcement also names the group as a partner in a separate mini toy run with YAIPak, county parks staff and a local motorcycle dealership.",
+      "discovery": {
+        "contactUrl": "https://bikerswhocare.org/"
+      }
     },
     "evidence": [
       {
@@ -4485,10 +4677,20 @@
           "County-government announcement dated July 9, 2026 links Bikers Who Care to bikerswhocare.org and names it as a partner in a July 17, 2026 Mini Toy Run in Clarksville.",
           "Named partners include Montgomery County Parks and Recreation, YAIPak and Appleton Harley-Davidson. Donated toys go to YAIPak for local children."
         ]
+      },
+      {
+        "url": "https://bikerswhocare.org/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "contactUrl: page text reads \"Contact Us: 931.551.9878\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "The 2019 flyer was retrievable although home/About returned 503. Historical Camp Rainbow and memorial-event facts are scoped to published materials; the separately dated 2026 partnership is a published announcement, not an assertion of verified event completion. No personal contacts, prices or current schedule added."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "The 2019 flyer was retrievable although home/About returned 503. Historical Camp Rainbow and memorial-event facts are scoped to published materials; the separately dated 2026 partnership is a published announcement, not an assertion of verified event completion. No personal contacts, prices or current schedule added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "placeId": "ChIJYfuwP0y_cEgR032v9uQ6Lbs",
@@ -6250,7 +6452,14 @@
     "expectedName": "Trail Riders of Southern Arizona",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Trail Riders of Southern Arizona promotes responsible off-highway motorcycling. The nonprofit motorcycle club supports rider education and works with land managers on trail access."
+      "description": "Trail Riders of Southern Arizona promotes responsible off-highway motorcycling. The nonprofit motorcycle club supports rider education and works with land managers on trail access.",
+      "discovery": {
+        "activities": [
+          "racing",
+          "adventure-dual-sport"
+        ],
+        "membershipEligibility": "Motorcycle riders of every skill level can join."
+      }
     },
     "evidence": [
       {
@@ -6265,10 +6474,30 @@
           "Describes rider education as part of its purpose.",
           "Describes work on trail access with land managers."
         ]
+      },
+      {
+        "url": "https://trsaz.org/about-us/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "activities: page text reads \"Members participate in the AMRA State Championship racing series.\""
+        ]
+      },
+      {
+        "url": "https://trsaz.org/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "membershipEligibility: page text reads \"TRS is open to all motorcycle riders regardless of skill level.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
@@ -15356,7 +15585,12 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://monson.monster/",
-      "description": "Quaboag Riders is a motorcycle hillclimb club with grounds in Monson, Massachusetts. Its website traces the club to 1944. The New England Hill Climbers Association publishes results for multiple Quaboag events in Monson during 2025."
+      "description": "Quaboag Riders is a motorcycle hillclimb club with grounds in Monson, Massachusetts. Its website traces the club to 1944. The New England Hill Climbers Association publishes results for multiple Quaboag events in Monson during 2025.",
+      "discovery": {
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -15393,10 +15627,20 @@
         "factNotes": [
           "The regional association publishes results for Quaboag Riders events in Monson during 2025."
         ]
+      },
+      {
+        "url": "https://monson.monster/history",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "activities: page text reads \"We have run motorcycle scrambles, motocross, and motorcycle hillclimbs.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21153,7 +21397,12 @@
     "expectedName": "Motorcycle Competition Incorporated",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Motorcycle Competition Inc. is a New Jersey off-road motorcycling club and East Coast Enduro Association member. The club describes group rides, enduros and hare scrambles. Its 2026 Pine Hill Enduro was listed as a joint event with Central Jersey Competition Riders, and the regional timing service publishes results under both clubs. MCI explains the timed-checkpoint format on its website, which also links event information."
+      "description": "Motorcycle Competition Inc. is a New Jersey off-road motorcycling club and East Coast Enduro Association member. The club describes group rides, enduros and hare scrambles. Its 2026 Pine Hill Enduro was listed as a joint event with Central Jersey Competition Riders, and the regional timing service publishes results under both clubs. MCI explains the timed-checkpoint format on its website, which also links event information.",
+      "discovery": {
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -21190,10 +21439,20 @@
         "factNotes": [
           "Regional timing service lists Pine Hill results at New Lisbon under CJCR/MCI."
         ]
+      },
+      {
+        "url": "https://ride-mci.com/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "activities: page text reads \"This race consists of scored laps on a course of woods and open paths on private land.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21651,7 +21910,12 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://prairiedawgsmc.com/",
-      "description": "Prairie Dawgs MC is a New Mexico off-road motorcycle club associated with the Tarantula 100. Its website also describes trail stewardship at Red Sands. The New Mexico Race Collective results page lists Prairie Dawgs MC for the February 2026 Tarantula 100 near Alamogordo and links to the race results."
+      "description": "Prairie Dawgs MC is a New Mexico off-road motorcycle club associated with the Tarantula 100. Its website also describes trail stewardship at Red Sands. The New Mexico Race Collective results page lists Prairie Dawgs MC for the February 2026 Tarantula 100 near Alamogordo and links to the race results.",
+      "discovery": {
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -21688,10 +21952,20 @@
         "factNotes": [
           "Regional timing service lists Prairie Dawgs MC for the February 15, 2026 Tarantula 100 near Alamogordo with results."
         ]
+      },
+      {
+        "url": "https://prairiedawgsmc.com/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "activities: page text reads \"Welcome to the Prairie Dawgs MC TARANTULA 100 1974-2026\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21702,7 +21976,12 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://prairiedawgsmc.com/",
-      "description": "Prairie Dawgs MC is a New Mexico off-road motorcycle club associated with the Tarantula 100. Its website also describes trail stewardship at Red Sands. The New Mexico Race Collective results page lists Prairie Dawgs MC for the February 2026 Tarantula 100 near Alamogordo and links to the race results."
+      "description": "Prairie Dawgs MC is a New Mexico off-road motorcycle club associated with the Tarantula 100. Its website also describes trail stewardship at Red Sands. The New Mexico Race Collective results page lists Prairie Dawgs MC for the February 2026 Tarantula 100 near Alamogordo and links to the race results.",
+      "discovery": {
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -21739,10 +22018,20 @@
         "factNotes": [
           "Regional timing service lists Prairie Dawgs MC for the February 15, 2026 Tarantula 100 near Alamogordo with results."
         ]
+      },
+      {
+        "url": "https://prairiedawgsmc.com/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "activities: page text reads \"Welcome to the Prairie Dawgs MC TARANTULA 100 1974-2026\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21900,7 +22189,14 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://highbeemers.org/",
-      "description": "High Beemers Motorcycle Club of Northern Nevada welcomes riders of all motorcycle brands. The club uses an online calendar and forum to coordinate rides and holds social functions. The BMW Riders Association lists it as a chartered club with a Reno mailing locality."
+      "description": "High Beemers Motorcycle Club of Northern Nevada welcomes riders of all motorcycle brands. The club uses an online calendar and forum to coordinate rides and holds social functions. The BMW Riders Association lists it as a chartered club with a Reno mailing locality.",
+      "discovery": {
+        "activities": [
+          "road-social",
+          "touring"
+        ],
+        "membershipEligibility": "The club is open to motorcyclists who ride all brands. Prospective members join through an online new member signup link."
+      }
     },
     "evidence": [
       {
@@ -21937,10 +22233,30 @@
         "factNotes": [
           "BMW RA lists High Beemers with Reno mailing locality and charter number 75."
         ]
+      },
+      {
+        "url": "https://HighBeemers.clubexpress.com/content.aspx?page_id=22&club_id=447654&module_id=504058",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "activities: page text reads \"We have two monthly street rides April thru October; usually 200-300 miles for the day\""
+        ]
+      },
+      {
+        "url": "https://HighBeemers.clubexpress.com/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "membershipEligibility: page text reads \"We are a motorcycle club open to motorcyclists who ride all brands.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
@@ -23012,7 +23328,10 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://www.fifthchaptermc.com/about-history.html",
-      "description": "Fifth Chapter Motorcycle Club lists an Akron, Ohio, charter among its locations. The club describes itself as a clean and sober motorcycle organization for people in recovery, with roots in Manhattan Beach, California, in 1978. Its charter history describes riding and charitable activities across the organization. A public event listing named the Akron charter as organizer of a breakfast in August 2020."
+      "description": "Fifth Chapter Motorcycle Club lists an Akron, Ohio, charter among its locations. The club describes itself as a clean and sober motorcycle organization for people in recovery, with roots in Manhattan Beach, California, in 1978. Its charter history describes riding and charitable activities across the organization. A public event listing named the Akron charter as organizer of a breakfast in August 2020.",
+      "discovery": {
+        "membershipEligibility": "The organization's website says members are recovering alcoholics and addicts, and that every member must abstain from alcohol and drugs."
+      }
     },
     "evidence": [
       {
@@ -23050,10 +23369,20 @@
         "factNotes": [
           "A public listing advertised an Akron-charter breakfast in August 2020; completion unverified."
         ]
+      },
+      {
+        "url": "http://www.fifthchaptermc.com/about-history.html",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "membershipEligibility: page text reads \"Members of the Fifth Chapter Motorcycle Club are comprised of recovering alcoholics, and addicts. All members must practice abstinence from alcohol and drugs.\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
@@ -28047,7 +28376,16 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://driftersriding.club/",
-      "description": "Drifters Riding Club is an AMA-chartered club in Monroe, Washington. It describes an overland motorcycling focus, with on-road and off-road group riding, and welcomes riders who prefer cruisers. Its website listed a 2020 Washington Backcountry Discovery Route motorcycle camping trip and publishes a 2026 calendar."
+      "description": "Drifters Riding Club is an AMA-chartered club in Monroe, Washington. It describes an overland motorcycling focus, with on-road and off-road group riding, and welcomes riders who prefer cruisers. Its website listed a 2020 Washington Backcountry Discovery Route motorcycle camping trip and publishes a 2026 calendar.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "adventure-dual-sport"
+        ],
+        "membershipEligibility": "Riders at every skill level are welcome, from novices to veterans.",
+        "bikeRequirements": "The club focuses on overland motorcycles and also welcomes cruiser riders. Riding off road is not required.",
+        "guestParticipation": "Group rides are open to non-members, and club meetings are open to everyone. Confirm current arrangements with the club before visiting."
+      }
     },
     "evidence": [
       {
@@ -28095,10 +28433,28 @@
         "factNotes": [
           "AMA identifies the exact Drifters charter in Monroe and links its website."
         ]
+      },
+      {
+        "url": "https://driftersriding.club/",
+        "checkedAt": "2026-11-28",
+        "fields": [
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "kind: page text reads \"Drifters Riding Club is an AMA (American Motorcycle Association) riding club\"",
+          "activities: page text reads \"community focused on Overland Motorcycles\"",
+          "membershipEligibility: page text reads \"welcomes riders of all skill levels, from novice to veteran rider.\"",
+          "bikeRequirements: page text reads \"We are a COED, family-friendly community focused on Overland Motorcycles, but also welcome cruiser riders.\"",
+          "guestParticipation: page text reads \"Join us for group rides and camaraderie, whether you're a member or not!\""
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-11-28",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
     "recordNamespace": "clubs.json",
