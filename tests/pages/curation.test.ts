@@ -8,7 +8,7 @@ import ClubPage from '@/app/clubs/[slug]/page';
 import CityPage from '@/app/city/[state]/[city]/page';
 import StatePage from '@/app/state/[code]/page';
 import ClubCard from '@/components/ClubCard';
-import { getAllClubs, getAllStates, getIndexableClubs, getStateSummary, getIndexableStates } from '@/lib/data';
+import { clubRoute, getAllCities, getAllClubs, getAllStates, getIndexableClubs, getStateSummary, getIndexableStates, isIndexableCity } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 
 test('homepage leads with reviewed profiles and labels its basic coverage separately', () => {
@@ -35,10 +35,21 @@ test('cards show approved club information for a useful comparison', () => {
   assert.ok(html.includes(club.description.slice(0, 45)));
 });
 
-test('basic profiles and sparse city pages carry no affiliate shopping block', async () => {
-  const clubHtml = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: '69-motorcycle-club-dover-de' }) }));
-  const cityHtml = renderToStaticMarkup(await CityPage({ params: Promise.resolve({ state: 'ak', city: 'anchorage' }) }));
-  for (const html of [clubHtml, cityHtml]) assert.doesNotMatch(html, /amazon\.com|As an Amazon Associate/);
+test('excluded notices carry no shopping block, and basic profiles and sparse cities are not pages', async () => {
+  const excluded = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: '69-motorcycle-club-dover-de' }) }));
+  assert.doesNotMatch(excluded, /amazon\.com|As an Amazon Associate/);
+
+  const redirectsTo = (href: string) => (error: unknown) => {
+    const digest = (error as { digest?: string }).digest ?? '';
+    return digest.includes(`;${href};`) && digest.includes('308');
+  };
+  const basic = getAllClubs().find((club) => clubRoute(club).kind === 'redirect')!;
+  const target = clubRoute(basic);
+  assert.equal(target.kind, 'redirect');
+  await assert.rejects(() => ClubPage({ params: Promise.resolve({ slug: basic.slug }) }), redirectsTo(target.kind === 'redirect' ? target.href : ''));
+
+  const sparse = getAllCities().find((city) => !isIndexableCity(city))!;
+  await assert.rejects(() => CityPage({ params: Promise.resolve({ state: sparse.state, city: sparse.slug }) }), redirectsTo(`/state/${sparse.state}`));
 });
 
 test('states without a full comparison remain discoverable as limited coverage', async () => {

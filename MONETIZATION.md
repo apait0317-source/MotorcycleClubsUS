@@ -4,6 +4,8 @@ Operator steps that cannot be done from the codebase. Work top to bottom once, t
 
 **November 1 readiness review:** the [wider-directory report](docs/reports/2026-11-01-adsense-readiness.md) records 24 supported descriptions, 20 separate exclusions, and 265 unresolved weak profiles. This does not establish readiness for AdSense resubmission. The owner has instructed us to assume permission for existing photos; no independent rights audit is claimed. Remaining content and location issues, runtime consent, contact delivery and account settings still need resolution or verification. Publication of the reviewed changes was subsequently authorized in chat.
 
+**November 28 follow-up:** AdSense showed "low value content" again, with new wording about a consistent presence on the web and user interest. The thin `noindex` club and city pages were retired, and a source-quoted batch added riding, membership, guest, bike, and contact facts to 167 profiles (see CLAUDE.md, known gap 7). 120 of 254 indexed profiles now meet the visitor-information rule for an ad. This does not establish readiness for a new review. Before a request, record Search Console clicks, impressions, and indexed pages for 28 days; Google publishes no threshold for the user-interest criterion.
+
 **Consent policy confirmed:** the owner uses Google's consent banner worldwide and explicitly permits Google's cookieless measurement when consent is denied. The initializer applies denied defaults worldwide and keeps the tag configured for advanced Consent Mode. Runtime acceptance, rejection, revocation, and persistence checks must verify that policy and the account's actual message audience.
 
 ## 1. Vercel
@@ -101,8 +103,8 @@ The monthly source workflow (`.github/workflows/content-source-check.yml`) runs 
 
 ## 9. Indexing rules
 
-- Club profiles require confirmed, approved prose with attributed source evidence plus the existing diagnostic score of at least 3. Score alone cannot qualify a profile. Basic pages are `noindex`, out of the sitemap, without ads or affiliate blocks; state pages keep limited entries available and basic search cards lead there.
-- City pages are indexed only with two or more source-reviewed profiles; their cards now include approved summaries for comparison.
+- Club profiles require confirmed, approved prose with attributed source evidence plus the existing diagnostic score of at least 3. Score alone cannot qualify a profile. A basic entry has no page: its URL redirects (308) to its entry on the state page, where recorded contact details stay available, and basic search cards lead there. National chapter rows redirect to their organization hub. Non-club rows return 404.
+- City pages exist only with two or more source-reviewed profiles; other city URLs redirect to the state page. Cards include approved summaries for comparison.
 - State pages are indexed only with two or more source-reviewed profiles. Sparse state coverage remains linked in a separate basic-listings section of `/states`, with no ads on those state pages.
 - Non-club categories (dealers, venues, bars, churches) are never listed.
 - Every state page carries an original intro plus data-driven counts and an FAQ.

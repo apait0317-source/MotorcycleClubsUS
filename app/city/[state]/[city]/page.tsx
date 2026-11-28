@@ -6,13 +6,13 @@ import { toPublicClub } from '@/lib/club-projection';
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ClubCard from '@/components/ClubCard';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
-import { getAllCities, getIndexableCities, getCityClubCount, getCityBySlug, getStateByCode, isIndexableCity, getStateSummary, getListableClubsByCity, getThinClubsByCity } from '@/lib/data';
+import { cityRoute, getAllCities, getIndexableCities, getCityClubCount, getCityBySlug, getStateByCode, isIndexableCity, getStateSummary, getListableClubsByCity, getThinClubsByCity } from '@/lib/data';
 import { IN_FEED_EVERY, shouldInsertInFeedAd } from '@/lib/ads';
 import { attachImages, sortForDisplay } from '@/lib/images';
 import { capitalizeCity, SITE_URL } from '@/lib/utils';
@@ -54,6 +54,9 @@ export default async function CityPage({ params }: PageProps) {
   const city = getCityBySlug(stateCode, citySlug);
   const state = getStateByCode(stateCode);
   if (!city || !state) notFound();
+  // A city without enough reviewed profiles repeats part of its state page.
+  const route = cityRoute(city);
+  if (route.kind === 'redirect') permanentRedirect(route.href);
 
   const clubs = attachImages(sortForDisplay(getListableClubsByCity(stateCode, citySlug)));
   const thinClubs = getThinClubsByCity(stateCode, citySlug);

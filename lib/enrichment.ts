@@ -138,3 +138,15 @@ export function approvedDiscoveryFacts(club: Club): ClubDiscovery {
   }
   return result as ClubDiscovery;
 }
+
+// The date shown beside the reviewed fields (identity, summary, contacts,
+// location). A later follow-up that only adds riding and membership facts
+// moves verifiedAt, but it does not re-check those fields. Each of those
+// facts shows its own checked date.
+export function reviewedFieldsCheckedAt(review: ClubEnrichment): string {
+  const isDiscoveryOnly = (source: ClubEnrichment['evidence'][number]) => source.fields.every(field => field.startsWith('discovery.'));
+  const core = review.evidence.filter(source => !isDiscoveryOnly(source)).map(source => source.checkedAt).sort().at(-1);
+  if (!core) return review.verifiedAt;
+  const laterFollowUp = review.evidence.some(source => isDiscoveryOnly(source) && source.checkedAt > core);
+  return laterFollowUp ? core : review.verifiedAt;
+}
