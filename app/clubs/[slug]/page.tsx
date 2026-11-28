@@ -21,6 +21,7 @@ import { hasVisitorInformation } from '@/lib/market-discovery';
 import { clubRoute, getAllClubs, getClubBySlug, getRelatedClubs, hasStreetAddress, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
 import { attachImages, getClubImages } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
+import { reviewedFieldsCheckedAt } from '@/lib/enrichment';
 import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
 import { clubMetaDescription, clubTitle } from '@/lib/seo';
 
@@ -223,8 +224,8 @@ export default async function ClubPage({ params }: PageProps) {
             {club.editorial && (
               <section aria-label="Information checked" className="mt-6 text-sm text-gray-600">
                 <p>
-                  Information checked: <time dateTime={club.editorial.verifiedAt}>
-                    {new Date(`${club.editorial.verifiedAt}T00:00:00Z`).toLocaleDateString('en-US', {
+                  Information checked: <time dateTime={reviewedFieldsCheckedAt(club.editorial)}>
+                    {new Date(`${reviewedFieldsCheckedAt(club.editorial)}T00:00:00Z`).toLocaleDateString('en-US', {
                       year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
                     })}
                   </time>

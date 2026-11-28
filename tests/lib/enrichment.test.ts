@@ -169,3 +169,21 @@ test('a discarded raw row cannot approve the first row sharing its route', () =>
     recordNamespace: 'clubs.json', expectedSlug: club.slug, expectedState: club.State };
   assert.ok(validateEnrichments(canonicalClubRecords([club, secondary]), [guarded]).length);
 });
+
+test('a later riding-and-membership follow-up does not move the date shown for the reviewed fields', async () => {
+  const { reviewedFieldsCheckedAt } = await import('../../lib/enrichment');
+  const base = {
+    placeId: 'x', expectedName: 'X', listingStatus: 'confirmed-club' as const, changes: {}, reviewNote: 'note',
+    verifiedAt: '2026-11-02',
+    evidence: [{ url: 'https://example.org/about', checkedAt: '2026-11-01', fields: ['description' as const, 'listingStatus' as const], factNotes: ['a'] }],
+  };
+  // Without a follow-up the editorial review date stands.
+  assert.equal(reviewedFieldsCheckedAt(base), '2026-11-02');
+  const followedUp = { ...base, verifiedAt: '2026-11-28', evidence: [...base.evidence,
+    { url: 'https://example.org/join', checkedAt: '2026-11-28', fields: ['discovery.guestParticipation' as const, 'discovery.contactUrl' as const], factNotes: ['b'] }] };
+  assert.equal(reviewedFieldsCheckedAt(followedUp), '2026-11-01');
+  // A follow-up that also re-checks a reviewed field does move the date.
+  const rechecked = { ...followedUp, evidence: [...followedUp.evidence,
+    { url: 'https://example.org/', checkedAt: '2026-11-28', fields: ['website' as const, 'discovery.kind' as const], factNotes: ['c'] }] };
+  assert.equal(reviewedFieldsCheckedAt(rechecked), '2026-11-28');
+});
