@@ -9,7 +9,7 @@ import CityPage from '@/app/city/[state]/[city]/page';
 import { generateStaticParams } from '@/app/clubs/[slug]/page';
 import HomeClubList from '@/components/home/HomeClubList';
 import ClubComparison from '@/components/ClubComparison';
-import { getAllClubs } from '@/lib/data';
+import { getAllClubs, getIndexableCities } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 import type { PublicComparisonRow } from '@/lib/market-discovery';
 
@@ -33,9 +33,12 @@ test('same-ID clubs have separate keys in the state directory list', async () =>
   assertUniqueSiblingKeys(await StatePage({ params: Promise.resolve({ code: 'tx' }) }));
 });
 
-test('same-ID clubs have separate keys in the city directory list', async () => {
-  assert.ok(houstonClubs.length >= 2);
-  assertUniqueSiblingKeys(await CityPage({ params: Promise.resolve({ state: 'tx', city: 'houston' }) }));
+test('city directory lists key clubs by their route identity', async () => {
+  const cities = getIndexableCities();
+  assert.ok(cities.length > 0);
+  for (const city of cities) {
+    assertUniqueSiblingKeys(await CityPage({ params: Promise.resolve({ state: city.state, city: city.slug }) }));
+  }
 });
 
 test('same-ID clubs retain distinct homepage, comparison and static profile routes', async () => {

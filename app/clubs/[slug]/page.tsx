@@ -18,8 +18,8 @@ import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { hasVisitorInformation } from '@/lib/market-discovery';
-import { getAllClubs, getClubBySlug, getRelatedClubs, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
-import { attachImages, getClubImages, sortForDisplay } from '@/lib/images';
+import { clubRoute, getAllClubs, getClubBySlug, getRelatedClubs, hasStreetAddress, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
+import { attachImages, getClubImages } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
 import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
 import { clubMetaDescription, clubTitle } from '@/lib/seo';
@@ -28,11 +28,18 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
-// Every club page is built ahead of time from data/clubs.json. Unknown slugs 404.
+// Every club URL is settled at build time from data/clubs.json. Unknown slugs
+// and non-club rows 404. Basic entries and chapter rows prerender a redirect.
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  return getAllClubs().map((club) => ({ slug: club.slug }));
+  return getAllClubs()
+    .filter((club) => {
+      // An alias slug resolves to its canonical profile.
+      const resolved = getClubBySlug(club.slug);
+      return resolved !== undefined && clubRoute(resolved).kind !== 'not-found';
+    })
+    .map((club) => ({ slug: club.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -81,7 +88,13 @@ export default async function ClubPage({ params }: PageProps) {
   }
   if (club.slug !== slug) permanentRedirect(`/clubs/${club.slug}`);
 
-  if (club.editorial?.listingStatus === 'excluded') {
+  const route = clubRoute(club);
+  if (route.kind === 'not-found') notFound();
+  // A basic entry has no page of its own. Its URL leads to the entry on the
+  // state page or organization hub, which shows the same recorded details.
+  if (route.kind === 'redirect') permanentRedirect(route.href);
+
+  if (route.kind === 'unavailable') {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-3xl font-bold text-gray-900 mb-4">Listing unavailable</h1>
@@ -103,7 +116,8 @@ export default async function ClubPage({ params }: PageProps) {
   const parent = getVerifiedChapterOrgs().find(org => org.chapters.some(chapter =>
     chapter.existingClubSlug && getVerifiedChapterProfile(chapter)?.slug === club.slug));
   const images = getClubImages(club.place_id);
-  const relatedClubs = attachImages(sortForDisplay(getRelatedClubs(club, 20)).slice(0, 4));
+  const heroImage = club.featured_image || club.featured_image_original;
+  const relatedClubs = attachImages(getRelatedClubs(club, 4));
   const cityRecord = getCityBySlug(club.State, club.citySlug);
   const cityHasPage = cityRecord ? isIndexableCity(cityRecord) : false;
   const amaChartered = isTemplateDescription(club.description);
@@ -112,6 +126,8 @@ export default async function ClubPage({ params }: PageProps) {
   const showAds = Boolean(comparisonRow && hasVisitorInformation(comparisonRow.facts));
   const showDescription = Boolean(club.description) && !amaChartered;
   const cityName = capitalizeCity(club.City);
+  // A city-and-state address repeats the location line under the name.
+  const showAddress = Boolean(club.editorial?.changes.location?.address) || hasStreetAddress(club);
   // A source used only to remove an unrelated website should not offer that
   // domain to visitors again as a reference link.
   const publicSourceUrls = club.editorial ? [...new Set(club.editorial.evidence
@@ -148,22 +164,26 @@ export default async function ClubPage({ params }: PageProps) {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* Main Content */}
         <div className="lg:col-span-2">
+          {/* A profile without a photo starts with its name. An empty image box adds nothing. */}
           {images.length > 0 ? (
             <div className="mb-6">
               <ClubImageGallery images={images} clubName={club.name} />
             </div>
-          ) : (
+          ) : heroImage ? (
             <div className="relative h-64 md:h-96 bg-gray-100 rounded-xl overflow-hidden mb-6">
-              <ClubImage src={club.featured_image || club.featured_image_original} alt={club.name} priority />
+              <ClubImage src={heroImage} alt={club.name} priority />
               {club.main_category && (
                 <span className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-gray-700 text-sm font-medium px-3 py-1 rounded-full z-10">
                   {club.main_category}
                 </span>
               )}
             </div>
-          )}
+          ) : null}
 
           <div className="mb-8">
+            {images.length === 0 && !heroImage && club.main_category && (
+              <p className="text-sm font-medium text-amber-700 mb-2">{club.main_category}</p>
+            )}
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">{club.name}</h1>
 
             {chapterOrg && (
@@ -215,7 +235,8 @@ export default async function ClubPage({ params }: PageProps) {
                       Object.hasOwn(club.editorial!.changes, field)),
                   ].join(', ')}
                 </p>
-                <ul className="mt-2 space-y-1">
+                {publicSourceUrls.length > 0 && <p className="mt-3 font-medium text-gray-700">Sources</p>}
+                <ul className="mt-1 space-y-1">
                   {publicSourceUrls.map((url) => (
                     <li key={url}>
                       <a href={url} target="_blank" rel="noopener noreferrer nofollow external" className="text-amber-600 hover:text-amber-700 break-all">
@@ -248,7 +269,7 @@ export default async function ClubPage({ params }: PageProps) {
           <div className="bg-gray-50 rounded-xl p-6 mb-8">
             <h2 className="text-xl font-semibold text-gray-900 mb-4">Club Details</h2>
             <dl className="space-y-4">
-              {club.address && (
+              {showAddress && (
                 <div>
                   <dt className="text-sm font-medium text-gray-500">{club.editorial?.changes.location?.address ? 'Address' : 'Address on file'}</dt>
                   <dd className="text-gray-900 mt-1">{club.address}</dd>
@@ -359,6 +380,14 @@ export default async function ClubPage({ params }: PageProps) {
                   Browse all states
                 </Link>
               </li>
+            </ul>
+          </div>
+          <div className="bg-gray-50 rounded-xl p-6">
+            <h3 className="font-semibold text-gray-900 mb-3">Before you make contact</h3>
+            <ul className="space-y-2 text-sm">
+              <li><Link href="/guides/how-to-verify-a-motorcycle-club" className="text-amber-700 hover:underline">How to verify a motorcycle club</Link></li>
+              <li><Link href="/guides/how-to-join-a-motorcycle-club" className="text-amber-700 hover:underline">How to join a motorcycle club</Link></li>
+              <li><Link href="/guides/types-of-motorcycle-clubs" className="text-amber-700 hover:underline">Types of motorcycle clubs</Link></li>
             </ul>
           </div>
         </aside>

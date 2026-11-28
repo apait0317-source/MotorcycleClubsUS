@@ -9,12 +9,21 @@ import type { ClubEnrichment } from '@/lib/types';
 const club = getAllClubs().find(isIndexableClub)!;
 const editorial: ClubEnrichment = {
   placeId: club.place_id, expectedName: club.name, listingStatus: 'confirmed-club',
-  changes: {}, verifiedAt: '2026-10-28', reviewNote: 'PRIVATE REVIEW NOTE',
+  // The approved summary keeps the profile publishable; a profile page exists only for those.
+  changes: { description: club.description }, verifiedAt: '2026-10-28', reviewNote: 'PRIVATE REVIEW NOTE',
   evidence: [
     { url: 'https://example.org/?a=1&b=%22%3E%3Cscript%3E', checkedAt: '2026-10-27', fields: ['description'], factNotes: ['PRIVATE FACT NOTE'] },
     { url: 'https://example.org/?a=1&b=%22%3E%3Cscript%3E', checkedAt: '2026-10-28', fields: ['website'], factNotes: [] },
   ],
 };
+
+// A redirect thrown during render carries its destination and status in the digest.
+function redirectsTo(href: string) {
+  return (error: unknown) => {
+    const digest = (error as { digest?: string }).digest ?? '';
+    return digest.includes(`;${href};`) && digest.includes('308');
+  };
+}
 
 async function renderProfile(review?: ClubEnrichment) {
   const original = club.editorial;
@@ -51,11 +60,12 @@ test('evidence is escaped and internal notes and inferred status badges are abse
   assert.equal(block.find('script').length, 0);
 });
 
-test('untouched profile has no checked date or evidence block', async () => {
-  const { html } = await renderProfile();
-  const $ = load(html);
-  assert.equal($('section[aria-label="Information checked"]').length, 0);
-  assert.doesNotMatch(html, /Information checked|2026-10-28/);
+test('a profile without an approved, attributed summary redirects to its state entry', async () => {
+  const entry = `/state/${club.State}#${club.slug}`;
+  await assert.rejects(() => renderProfile(), redirectsTo(entry));
+  // Identity review alone, or a summary without attributed evidence, is not enough for a page.
+  await assert.rejects(() => renderProfile({ ...editorial, changes: {} }), redirectsTo(entry));
+  await assert.rejects(() => renderProfile({ ...editorial, evidence: [{ ...editorial.evidence[0], fields: ['listingStatus'] }] }), redirectsTo(entry));
 });
 
 test('reviewed exclusion remains noindex without advertising or a confirmation badge', async () => {
@@ -67,9 +77,9 @@ test('reviewed exclusion remains noindex without advertising or a confirmation b
 test('a removed unrelated website is not offered again through the source links', async () => {
   const review: ClubEnrichment = {
     ...editorial,
-    changes: { website: '' },
+    changes: { description: club.description, website: '' },
     evidence: [
-      { url: 'https://example.org/official-newsletter', checkedAt: '2026-10-28', fields: ['listingStatus'], factNotes: ['Official club identity'] },
+      { url: 'https://example.org/official-newsletter', checkedAt: '2026-10-28', fields: ['listingStatus', 'description'], factNotes: ['Official club identity'] },
       { url: 'https://unrelated.example/', checkedAt: '2026-10-28', fields: ['website'], factNotes: ['Former club domain now serves an unrelated business'] },
     ],
   };
@@ -79,22 +89,22 @@ test('a removed unrelated website is not offered again through the source links'
   assert.equal(sources.find('a').length, 1);
   assert.equal(sources.find('a').attr('href'), review.evidence[0].url);
   assert.doesNotMatch(sources.text(), /unrelated\.example/);
-  assert.match(sources.text(), /listing classification, website/);
+  assert.match(sources.text(), /listing classification, description, website/);
 });
 
 // Evidence alone must not label unchanged legacy fields as reviewed.
 for (const { name, changes, expected } of [
-  { name: 'identity only', changes: {}, expected: 'Reviewed: organization identity, listing classification' },
-  { name: 'description only', changes: { description: 'Reviewed summary' }, expected: 'Reviewed: organization identity, listing classification, description' },
-  { name: 'website only', changes: { website: 'https://example.org/' }, expected: 'Reviewed: organization identity, listing classification, website' },
-  { name: 'phone only', changes: { phone: '555-0100' }, expected: 'Reviewed: organization identity, listing classification, phone' },
-  { name: 'all approved fields', changes: { description: 'Reviewed summary', website: 'https://example.org/', phone: '555-0100' }, expected: 'Reviewed: organization identity, listing classification, description, website, phone' },
+  { name: 'description only', changes: { description: club.description }, expected: 'Reviewed: organization identity, listing classification, description' },
+  { name: 'description and website', changes: { description: club.description, website: 'https://example.org/' }, expected: 'Reviewed: organization identity, listing classification, description, website' },
+  { name: 'description and phone', changes: { description: club.description, phone: '555-0100' }, expected: 'Reviewed: organization identity, listing classification, description, phone' },
+  { name: 'all approved fields', changes: { description: club.description, website: 'https://example.org/', phone: '555-0100' }, expected: 'Reviewed: organization identity, listing classification, description, website, phone' },
 ]) {
   test(`checked scope reflects approved changes: ${name}`, async () => {
     const { html } = await renderProfile({ ...editorial, changes });
     const $ = load(html);
     const block = $('section[aria-label="Information checked"]');
     const scope = block.find('p').eq(1).text();
+    assert.equal(block.find('p').eq(2).text(), 'Sources');
     assert.equal(scope, expected);
     assert.doesNotMatch(scope, /address|hours|expectedName|listingStatus|verifiedAt|PRIVATE/i);
     if (!Object.hasOwn(changes, 'phone')) assert.doesNotMatch(scope, /phone/i);

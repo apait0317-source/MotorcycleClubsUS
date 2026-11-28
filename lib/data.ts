@@ -158,6 +158,26 @@ export function isThinClub(club: Club): boolean {
   return isMotorcycleClub(club) && !isListableClub(club) && !isChapterListing(club);
 }
 
+// Where a club URL leads. Only a source-reviewed profile has a page of its
+// own. A basic entry or a national chapter row would be a thin page that
+// repeats one line of its state page or organization hub, so its URL redirects
+// to that anchored entry instead.
+export type ClubRoute =
+  | { kind: 'profile' }
+  | { kind: 'unavailable' }
+  | { kind: 'redirect'; href: string }
+  | { kind: 'not-found' };
+
+export function clubRoute(club: Club): ClubRoute {
+  if (club.editorial?.listingStatus === 'excluded') return { kind: 'unavailable' };
+  if (isIndexableClub(club)) return { kind: 'profile' };
+  const org = chapterOrgForId(club.place_id);
+  if (org && isMotorcycleClub(club)) return { kind: 'redirect', href: `/chapters/${org.slug}#${club.slug}` };
+  if (isThinClub(club)) return { kind: 'redirect', href: `/state/${club.State}#${club.slug}` };
+  // Bars, dealers, venues, and other non-club rows are listed nowhere.
+  return { kind: 'not-found' };
+}
+
 export function getIndexableClubs(): Club[] {
   return clubs.filter(isIndexableClub);
 }
@@ -250,6 +270,13 @@ export function isIndexableCity(city: City): boolean {
   return getCityClubCount(city) >= MIN_CITY_CLUBS_FOR_INDEX;
 }
 
+// A city page with fewer reviewed profiles repeats part of its state page.
+export type CityRoute = { kind: 'page' } | { kind: 'redirect'; href: string };
+
+export function cityRoute(city: City): CityRoute {
+  return isIndexableCity(city) ? { kind: 'page' } : { kind: 'redirect', href: `/state/${city.state}` };
+}
+
 export function getIndexableCities(): City[] {
   return cities.filter(isIndexableCity);
 }
@@ -269,14 +296,17 @@ export function getPopularCities(limit: number = 12): City[] {
     .slice(0, limit);
 }
 
+// Same-city profiles first, then other reviewed profiles in the state. The
+// state fill starts after this club's own position, so profiles in one state
+// do not all link to the same few neighbors.
 export function getRelatedClubs(club: Club, limit: number = 6): Club[] {
-  return clubs
-    .filter(isListableClub)
-    .filter(c =>
-      c.slug !== club.slug &&
-      (c.citySlug === club.citySlug && c.State === club.State)
-    )
-    .slice(0, limit);
+  const inState = getListableClubsByState(club.State);
+  const others = inState.filter(c => c.slug !== club.slug);
+  const sameCity = others.filter(c => c.citySlug === club.citySlug);
+  const position = inState.findIndex(c => c.slug === club.slug);
+  const rotated = [...inState.slice(position + 1), ...inState.slice(0, Math.max(position, 0))];
+  const elsewhere = rotated.filter(c => c.slug !== club.slug && c.citySlug !== club.citySlug);
+  return [...sameCity, ...elsewhere].slice(0, limit);
 }
 
 export function searchClubs(query: string, stateCode?: string): Club[] {

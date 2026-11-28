@@ -37,3 +37,10 @@ test('basic search cards lead to their state entry rather than promoting a thin 
   assert.ok(html.includes('href="/state/tx#iron-riders-mc-austin-tx"'));
   assert.doesNotMatch(html, /href="\/clubs\//);
 });
+
+test('a card without a photo shows its category as text and no empty image box', () => {
+  const html = renderToStaticMarkup(createElement(ClubCard, { club: club() }));
+  assert.match(html, /Motorcycle club/);
+  assert.doesNotMatch(html, /<svg[^>]*w-16/);
+  assert.doesNotMatch(html, /h-48/);
+});

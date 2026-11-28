@@ -26,25 +26,32 @@ test('all historical aliases have matching canonical metadata and permanent conf
   }
 });
 
-test('pilot hubs expose only canonical reviewed comparisons while sparse and nonpilot views retain their gates', async () => {
+// A redirect thrown during render carries its destination and status in the digest.
+function redirectsTo(href: string) {
+  return (error: unknown) => {
+    const digest = (error as { digest?: string }).digest ?? '';
+    return digest.includes(`;${href};`) && digest.includes('308');
+  };
+}
+
+test('pilot hubs expose only canonical reviewed comparisons while sparse cities have no page', async () => {
   const ca = renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'ca' }) }));
   const campbell = renderToStaticMarkup(await CityPage({ params: Promise.resolve({ state: 'ca', city: 'campbell' }) }));
   const petaluma = renderToStaticMarkup(await CityPage({ params: Promise.resolve({ state: 'ca', city: 'petaluma' }) }));
-  const sparse = renderToStaticMarkup(await CityPage({ params: Promise.resolve({ state: 'ca', city: 'daly-city' }) }));
   assert.equal(load(ca)('[data-market] tbody tr').length, getMarketClubs('sf-bay-area').length);
   assert.equal(load(campbell)('[data-market] tbody tr').length, 2);
   assert.equal(load(petaluma)('[data-market] tbody tr').length, 2);
-  assert.equal(load(sparse)('[data-market]').length, 0);
-  for (const html of [ca, campbell, petaluma, sparse]) assert.doesNotMatch(html, /reviewNote|factNotes|expectedName/);
+  await assert.rejects(() => CityPage({ params: Promise.resolve({ state: 'ca', city: 'daly-city' }) }), redirectsTo('/state/ca'));
+  for (const html of [ca, campbell, petaluma]) assert.doesNotMatch(html, /reviewNote|factNotes|expectedName/);
 });
 
-test('basic pilot screens remain ad-free even with a configured publisher', async () => {
+test('a basic pilot entry has no page and a full profile carries the loader with a configured publisher', async () => {
   const before = process.env.NEXT_PUBLIC_ADSENSE_ID;
   process.env.NEXT_PUBLIC_ADSENSE_ID = 'pub-0000000000000000';
   try {
-    const basic = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: 'it-was-the-first-american-branch-of-the-norton-owners-club-san-francisco-ca' }) }));
+    const basicSlug = 'it-was-the-first-american-branch-of-the-norton-owners-club-san-francisco-ca';
+    await assert.rejects(() => ClubPage({ params: Promise.resolve({ slug: basicSlug }) }), redirectsTo(`/state/ca#${basicSlug}`));
     const full = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: 'ghostriders-mc-san-jose-ca' }) }));
-    assert.doesNotMatch(basic, /pagead2\.googlesyndication\.com|amazon\.com/);
     assert.match(full, /pagead2\.googlesyndication\.com/);
     assert.match(full, /Published source/);
   } finally {
