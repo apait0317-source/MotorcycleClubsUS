@@ -1,15 +1,15 @@
 # US Motorcycle Clubs
 
-Directory of motorcycle clubs across the United States. Next.js 16 on Vercel, fully prerendered from JSON data, ad-supported, no database and no sign-in.
+Directory of motorcycle clubs across the United States. Next.js 16 on Vercel, built from JSON data, ad-supported, no database and no sign-in.
 
 **Live site:** https://www.usmotorcycleclubs.com
 
 ## How it works
 
-- **Data:** `data/clubs.json`, `data/cities.json`, `data/states.json`, `data/images.json`. Read at build time only.
-- **Rendering:** every public page is prerendered at build, including all 2,100+ club pages. There are no runtime data calls.
+- **Data:** `data/clubs.json`, `data/cities.json`, `data/states.json`, `data/images.json`. Bundled with the site.
+- **Rendering:** profiles, guides and hubs are prerendered. /search filters the bundled records by location, activity and published guest information on the server per request and sends at most 24 cards. No database call is required.
 - **Forms:** `/contact` and `/submit` post to `POST /api/contact`, which validates, drops honeypot hits, and emails the owner through Resend. Nothing is stored.
-- **Ads:** `lib/ads.ts` defines two fixed placements (`inline`, `sidebar`) with reserved heights. `components/AdSlot.tsx` renders them. `components/AdSenseLoader.tsx` loads the AdSense script, and only content pages render it (never the 404 page, forms, search, or legal pages). Club profiles can carry one fixed unit when they publish both an official contact route and a sourced guest, membership or motorcycle requirement. Club profiles and city pages carry no shopping blocks. The state, city and guide indexes carry no ad loader. Full profile promotion requires approved, source-backed prose; the numeric score is diagnostic only. Auto ads stay on in AdSense.
+- **Ads:** The templates use one reserved inline placement at the end of eligible content. `components/AdSlot.tsx` renders it. `components/AdSenseLoader.tsx` loads the AdSense script, and only content pages render it (never the 404 page, forms, search, or legal pages). Club profiles can carry one fixed unit when they publish both an official contact route and a sourced guest, membership or motorcycle requirement. Club profiles and city pages carry no shopping blocks. The state, city and guide indexes carry no ad loader. Full profile promotion requires approved, source-backed prose; a minimum score also applies. Verify Auto ads and exclusions in the account. See the [rider review](docs/reports/2026-12-12-rider-directory.md).
 - **Affiliate links:** `lib/affiliates.ts` holds the Amazon tag, product list, and link builder. `components/AffiliateSection.tsx` only renders it.
 - **Content:** `lib/guides.ts` (articles) and `lib/state-intros.ts` (state editorial) are data files.
 - **Reviewed content:** `data/club-enrichment.json` overlays approved facts on discovery records at build time; `data/content-source-baselines.json` stores manually reviewed source hashes.
@@ -24,9 +24,9 @@ app/
   state/[code]/page.tsx         State hub (intro, cities, clubs, FAQ)
   cities/page.tsx               All indexable cities
   city/[state]/[city]/page.tsx  City listing
-  clubs/[slug]/page.tsx         Club page (all prerendered)
+  clubs/[slug]/page.tsx         Reviewed profile or redirect to the directory
   guides/                       Rider guides
-  contact/, submit/             Forms (email only)
+  contact/, submit/             Forms and public correction instructions
   api/contact/route.ts          The one API route
   sitemap.ts, robots.ts, ads.txt/route.ts
 components/                     UI; AdSenseLoader, AdSlot, and AffiliateSection are the monetization pieces
@@ -51,7 +51,7 @@ pnpm dev          # http://localhost:3000
 pnpm test         # unit tests (tsx --test)
 pnpm typecheck    # tsc --noEmit
 pnpm lint:app     # eslint app components lib
-pnpm build        # full static build, prerenders every page
+pnpm build        # production build including request-time search
 ```
 
 ## Environment variables
@@ -61,8 +61,8 @@ Set in Vercel → Project → Settings → Environment Variables. Never commit v
 | Variable | Required | Purpose |
 |---|---|---|
 | `NEXT_PUBLIC_ADSENSE_ID` | yes | AdSense publisher ID (digits, or `pub-…`). Enables the script tag and `/ads.txt`. |
-| `NEXT_PUBLIC_AD_SLOT_INLINE` | for ads | Ad unit ID for in-content and in-feed placements. |
-| `NEXT_PUBLIC_AD_SLOT_SIDEBAR` | for ads | Ad unit ID for the sticky sidebar placement. |
+| `NEXT_PUBLIC_AD_SLOT_INLINE` | for ads | Ad unit ID for the end-of-content placement. |
+| `NEXT_PUBLIC_AD_SLOT_SIDEBAR` | unused | Legacy sidebar configuration. |
 | `RESEND_API_KEY` | yes | Resend API key for form email. Set in Vercel (production and preview) as a sensitive variable. |
 | `CONTACT_TO_EMAIL` | yes | Inbox that receives contact and submission email. Forms return an error until this is set. |
 | `CONTACT_FROM_EMAIL` | no | Sender address on a Resend-verified domain. Defaults to `onboarding@resend.dev`. |
@@ -76,6 +76,8 @@ Ad placements render nothing in production until the publisher ID and the matchi
 Analytics consent defaults live in `lib/consent.ts` and run before the measurement library/configuration. They deny storage and advertising consent worldwide while the configured Google CMP supplies the visitor's choice. The owner has approved advanced Consent Mode: Google may send cookieless measurement when consent is denied. Enable both advertising and analytics consent mode in AdSense's European regulations settings as appropriate and verify its worldwide message audience; code alone does not publish a certified consent message. See the [consent/contact checks](docs/reports/2026-11-01-consent-contact-checks.md) for verification and remaining account setup.
 
 ## Updating data
+
+See the [profile and visitor review workflow](docs/reports/2026-12-12-rider-directory.md#editorial-workflow).
 
 Quarterly session, in order (Node 22, pnpm 10):
 

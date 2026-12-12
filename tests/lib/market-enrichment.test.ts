@@ -38,7 +38,7 @@ test('every new changed field requires its own attributed evidence', () => {
 
 test('discovery rejects unknown fields, blank claims, invalid enums and unsafe contact routes', () => {
   for (const discovery of [{ kind: 'all' }, { activities: [] }, { activities: ['touring', 'touring'] },
-    { activities: ['flying'] }, { membershipEligibility: ' ' }, { contactUrl: 'javascript:alert(1)' },
+    { activities: ['flying'] }, { membershipEligibility: ' ' }, { calendarUrl: 'javascript:alert(1)' }, { contactUrl: 'javascript:alert(1)' },
     { contactUrl: 'https://user:pass@example.org' }, { acceptsEveryone: true }, null]) {
     const value = proposal();
     Object.assign(value.changes, { discovery });

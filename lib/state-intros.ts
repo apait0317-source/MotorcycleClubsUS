@@ -29,8 +29,8 @@ export const stateIntros: Record<string, string[]> = {
     'Denver, Colorado Springs, Fort Collins, and Grand Junction hold most of the clubs, with veteran clubs clustered around Fort Carson, Peterson, and the Air Force Academy.',
   ],
   ct: [
-    'Connecticut is small enough that most of its clubs ride the same roads. The Litchfield Hills in the northwest, US 7 along the Housatonic River, and CT 169 through the Quiet Corner are the local favorites, and the Berkshires and the Hudson Valley are a short run across the line. The shoreline along US 1 fills with riders on summer weekends.',
-    'Clubs cluster around Hartford, New Haven, Waterbury, and the Naugatuck Valley, with veteran chapters near the Groton submarine base.',
+    'Two Connecticut clubs make it possible to start with a Thursday meeting. New London meets in Montville and Meriden meets in Middletown. Check the clubhouse directions before using the town in a club’s name as a destination.',
+    'A meeting invitation answers only part of the question. Compare how to request a spot on a New London road ride with the advance notice Meriden asks for on a trials ride.',
   ],
   de: [
     'Delaware is flat and coastal, and its clubs ride accordingly. DE 1 runs to Rehoboth, Dewey, and Bethany Beach, the Lewes ferry connects to Cape May for a loop through New Jersey, and the Delmarva Peninsula offers long, quiet farm roads with little traffic. Ocean City Bikefest in Maryland is the big regional event each September.',
@@ -53,8 +53,8 @@ export const stateIntros: Record<string, string[]> = {
     'Oahu has the largest club population, including veteran chapters tied to the Pearl Harbor and Schofield communities.',
   ],
   id: [
-    'Idaho offers some of the longest uninterrupted curves in the West. US 12 over Lolo Pass follows the Lochsa River for nearly a hundred miles without a town. ID 21, the Ponderosa Pine Scenic Byway, links Boise to Stanley and the Sawtooths, and ID 75 crosses Galena Summit toward Sun Valley. The season runs June through October in the mountains.',
-    'The Treasure Valley around Boise has the most clubs, with others in Idaho Falls, Pocatello, and Coeur d\'Alene.',
+    'In the Boise area, choose between racing at a track and helping put on a forest enduro. Owyhee publishes race entry and gate rules. Boise Ridge Riders needs volunteers for the Idaho City 100, including jobs that keep you off the bike.',
+    'For a first meeting, check the venue separately. Owyhee lists a meeting place away from its track. Boise Ridge Riders lists Garden City for meetings and Idaho City for the event.',
   ],
   il: [
     'Illinois riding divides into Chicago and everywhere else. The metro area has the largest club population in the state. South of it, Route 66 from Chicago toward St. Louis, the Great River Road along the Mississippi, and the Shawnee National Forest at the state\'s southern tip provide the destination rides, with Grafton and Alto Pass as popular stops.',
@@ -153,8 +153,8 @@ export const stateIntros: Record<string, string[]> = {
     'Oklahoma City and Tulsa hold most clubs, with veteran chapters near Fort Sill, Tinker, and Vance.',
   ],
   or: [
-    'Oregon has a wet side and a dry side. West of the Cascades, the Historic Columbia River Highway on US 30, US 101 along the coast, and the Cascade Lakes Highway out of Bend are the classics. McKenzie Pass on OR 242 and the Crater Lake Rim Drive open in summer. East of the mountains the roads dry out and empty out.',
-    'Portland holds most clubs, with communities in Salem, Eugene, Medford, and Bend.',
+    'Start with the kind of first visit you want. In Portland, compare a breakfast with road riders and an introduction to a camping group. For off-road riding, check whether you want to meet volunteers in Clackamas or plan a trail day in southern Oregon.',
+    'Use each club’s contact page to check the meeting place. A postal city can help you find a club without telling you where to unload your bike.',
   ],
   pa: [
     'Pennsylvania is a big state with many small roads. PA Route 6 across the northern tier, the Laurel Highlands on US 40 and PA 31, PA 144 through the state forests, and PA 414 along Pine Creek, the Grand Canyon of Pennsylvania, are the long weekend routes. Gettysburg and the Poconos draw day rides.',
@@ -197,8 +197,8 @@ export const stateIntros: Record<string, string[]> = {
     'Northern Virginia, Richmond, and Hampton Roads hold most clubs, and the Navy, Marine Corps, and Army communities around Norfolk, Quantico, and Fort Gregg-Adams support many veteran chapters.',
   ],
   wa: [
-    'Washington splits at the Cascades. The North Cascades Highway on WA 20, Chuckanut Drive on WA 11, the Chinook and Cayuse passes around Mount Rainier, and the US 101 loop of the Olympic Peninsula are on the wet side. East of the mountains, the Palouse and the Columbia Basin stay dry and open longer.',
-    'Seattle, Tacoma, Everett, and Spokane hold most clubs, and Joint Base Lewis-McChord, Naval Base Kitsap, and Fairchild support a large veteran club population.',
+    'For a first visit in the Seattle area, decide whether you want to talk about a restoration, try a group ride or work at a race. The meeting point changes with the activity. A chapter name can cover two cities, and a race association may list several tracks.',
+    'Check the calendar before leaving. In Tacoma, distinguish the trail club’s meeting room from its event grounds. In Kent, look up the specific race weekend before asking about a volunteer shift.',
   ],
   wv: [
     'West Virginia is mountains end to end. US 33 past Seneca Rocks, the Highland Scenic Highway on WV 150, the Midland Trail on US 60, and the roads around the New River Gorge are the known rides, and nearly every county road qualifies. Coal and timber trucks share the narrow ones.',

@@ -2,12 +2,11 @@
  * Google AdSense configuration.
  *
  * NEXT_PUBLIC_ADSENSE_ID       publisher ID (with or without the "pub-" / "ca-pub-" prefix)
- * NEXT_PUBLIC_AD_SLOT_INLINE   ad unit ID for in-content and in-feed placements
- * NEXT_PUBLIC_AD_SLOT_SIDEBAR  ad unit ID for the sticky sidebar placement
+ * NEXT_PUBLIC_AD_SLOT_INLINE   end-of-content unit
+ * NEXT_PUBLIC_AD_SLOT_SIDEBAR  legacy configuration, unused by current pages
  *
- * Auto ads stay enabled in the AdSense account. The two placements below are
- * the fixed units. Each reserves a minimum height so a late-filling ad never
- * shifts the layout. Nothing renders in production until the IDs exist.
+ * The reserved height is a minimum. Check filled sizes and Auto ads separately.
+ * In production a fixed unit needs both IDs. The loader needs only a publisher ID.
  *
  * The AdSense loader script is not in the root layout. Pages that carry ads
  * render <AdSenseLoader /> themselves, so the 404 page, forms, search, and

@@ -3,7 +3,7 @@ import { CLUB_KINDS, RIDING_ACTIVITIES } from './types';
 import { applyReviewedLocation, isReviewedCity } from './club-geography';
 import { getStateName } from './utils';
 
-const discoveryFields = ['kind', 'activities', 'membershipEligibility', 'bikeRequirements', 'guestParticipation', 'contactUrl'];
+const discoveryFields = ['kind', 'activities', 'membershipEligibility', 'bikeRequirements', 'guestParticipation', 'contactUrl', 'calendarUrl', 'ridingArea'];
 const fields = ['description', 'website', 'phone', 'listingStatus', 'name', 'location', ...discoveryFields.map(field => `discovery.${field}`)];
 const changeFields = ['description', 'website', 'phone', 'name', 'location', 'discovery'];
 const object = (v: unknown): v is Record<string, unknown> => v !== null && typeof v === 'object' && !Array.isArray(v);
@@ -79,7 +79,7 @@ export function validateEnrichments(records: Club[], entries: unknown): string[]
           if (key === 'kind') { if (!(CLUB_KINDS as readonly unknown[]).includes(fact)) fail('invalid discovery kind'); }
           else if (key === 'activities') {
             if (!Array.isArray(fact) || !fact.length || fact.some(activity => !(RIDING_ACTIVITIES as readonly unknown[]).includes(activity)) || new Set(fact).size !== fact.length) fail('invalid discovery activities');
-          } else if (key === 'contactUrl') { if (!validUrl(fact)) fail('discovery contactUrl must be safe HTTP(S)'); }
+          } else if (key === 'contactUrl' || key === 'calendarUrl') { if (!validUrl(fact)) fail(`discovery ${key} must be safe HTTP(S)`); }
           else if (!text(fact)) fail(`discovery ${key} must be nonempty`);
         }
       } else if (!text(changed)) fail(`${field} must be a nonempty string`);

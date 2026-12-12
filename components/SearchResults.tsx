@@ -1,78 +1,85 @@
-'use client';
-
-import { useSearchParams } from 'next/navigation';
+import Link from 'next/link';
 import Breadcrumbs from './Breadcrumbs';
 import ClubCard from './ClubCard';
-import { filterPublicClubs, type PublicClub } from '@/lib/public-clubs';
-import type { State } from '@/lib/types';
+import type { PublicClub } from '@/lib/public-clubs';
+import { ACTIVITY_LABELS } from '@/lib/market-discovery';
+import { RIDING_ACTIVITIES, type RidingActivity, type State } from '@/lib/types';
 
-export default function SearchResults({ clubs, states }: { clubs: PublicClub[]; states: State[] }) {
-  const searchParams = useSearchParams();
-  const query = searchParams.get('q') || '';
-  // The home page search box passes the chosen state as ?state=xx.
-  const state = states.find((entry) => entry.code === (searchParams.get('state') || '').toLowerCase());
-  const results = query ? filterPublicClubs(clubs, query, state?.code) : [];
+interface Props {
+  clubs: PublicClub[];
+  states: State[];
+  state?: State;
+  error: string;
+  activity?: RidingActivity;
+  guest: boolean;
+  query: string;
+  total: number;
+  reviewed: number;
+  page: number;
+  pages: number;
+}
 
+export default function SearchResults({ clubs, states, state, error, activity, guest, query, total, reviewed, page, pages }: Props) {
+  const filters = { q: query, ...(activity ? { activity } : {}), ...(guest ? { guest: '1' } : {}) };
+  const pageLink = (n: number) => ({
+    pathname: '/search', query: { ...filters, state: state?.code ?? '', page: n },
+  });
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-      <Breadcrumbs items={[{ label: 'Search Results' }]} />
-
-      <div className="mb-8">
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Search Results
-        </h1>
-        <form action="/search" method="get" role="search" aria-label="Find a motorcycle club" className="mb-6">
-          <label htmlFor="club-search" className="block text-sm font-semibold text-gray-900 mb-2">
-            Club name, city, or state
-          </label>
-          <div className="flex flex-col sm:flex-row gap-3">
-            <input
-              key={query}
-              id="club-search"
-              name="q"
-              type="search"
-              defaultValue={query}
-              placeholder="Search motorcycle clubs"
-              className="min-h-12 w-full min-w-0 rounded-sm border border-gray-500 bg-white px-4 py-3 text-base text-asphalt placeholder:text-gray-600"
-            />
-            {state && <input type="hidden" name="state" value={state.code} />}
-            <button type="submit" className="brand-button w-full sm:w-auto sm:min-w-44">
-              Find clubs <span aria-hidden="true">→</span>
-            </button>
-          </div>
-        </form>
-        {query && (
-          <p className="text-lg text-gray-600">
-            {results.length} results for &quot;{query}&quot;{state ? <> in {state.name}</> : null}
-          </p>
-        )}
+      <Breadcrumbs items={[{ label: 'Search results' }]} />
+      <h1 className="text-3xl md:text-4xl font-bold mb-4">Search results</h1>
+      <form action="/search" method="get" role="search" aria-label="Find a motorcycle club"
+        className="grid gap-3 mb-6 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_auto] lg:items-end">
+        <label className="flex-1 min-w-0 font-semibold">Club name, city, or state
+          <input key={query} name="q" type="search" defaultValue={query}
+            className="block mt-2 min-h-12 w-full rounded border border-gray-500 px-3 font-normal" />
+        </label>
+        <label className="font-semibold">State or territory
+          <select key={state?.code} name="state" defaultValue={state?.code || ''}
+            className="block mt-2 min-h-12 w-full rounded border border-gray-500 bg-white px-3 font-normal">
+            <option value="">All states</option>
+            {states.map(entry => <option key={entry.code} value={entry.code}>{entry.name}</option>)}
+          </select>
+        </label>
+        <label className="font-semibold">Riding activity
+          <select key={activity} name="activity" defaultValue={activity || ''}
+            className="block mt-2 min-h-12 w-full rounded border border-gray-500 bg-white px-3 font-normal">
+            <option value="">All activities</option>
+            {RIDING_ACTIVITIES.map(value => <option key={value} value={value}>{ACTIVITY_LABELS[value]}</option>)}
+          </select>
+        </label>
+        <label className="flex gap-3 items-center min-h-12 sm:col-span-2 lg:col-span-4">
+          <input key={String(guest)} name="guest" type="checkbox" value="1" defaultChecked={guest}
+            className="w-5 h-5 shrink-0 accent-amber-800" />
+          <span>Only clubs with published guest information and an official contact.
+            <span className="block text-sm text-gray-600">Check which events allow guests. Some require an invitation.</span>
+          </span>
+        </label>
+        <button type="submit" className="brand-button min-h-12 lg:col-start-4 lg:row-start-1">Find clubs</button>
+      </form>
+      <p className="mb-3 break-words">
+        {error ? error : query || state || guest || activity ? (
+          <>{total} {total === 1 ? 'result' : 'results'}{query && <> for “{query}”</>}{state && <> in {state.name}</>}.
+            {total > 0 && <> {reviewed} with source-reviewed summaries. Reviewed profiles appear first.</>}
+          </>
+        ) : 'Enter a name or place, or choose a filter to find clubs.'}
+      </p>
+      <div className="flex flex-wrap gap-x-6 mb-6 text-amber-800 underline">
+        {state && (query || activity || guest) && <Link className="py-3" href={{ pathname: '/search', query: filters }}>Search all states</Link>}
+        {(activity || guest || error) && <Link className="py-3" href={{ pathname: '/search', query: { q: query, state: state?.code } }}>Clear filters</Link>}
+        {state && <Link className="py-3" href={`/state/${state.code}`}>Browse {state.name}</Link>}
+        <Link className="py-3" href="/states">Browse by state</Link>
       </div>
-
-      {results.length > 0 ? (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {results.map((club) => (
-            <ClubCard key={club.slug} club={club} />
-          ))}
-        </div>
-      ) : (
-        <div className="text-center py-12">
-          {query ? (
-            <>
-              <p className="text-gray-500 text-lg mb-4">
-                No motorcycle clubs found matching &quot;{query}&quot;
-              </p>
-              <p className="text-gray-400">
-                Try searching for a different club name, city, or state.
-              </p>
-            </>
-          ) : (
-            <p className="text-gray-500 text-lg">
-              Enter a search term to find motorcycle clubs.
-            </p>
-          )}
-        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        {clubs.map(club => <ClubCard key={club.slug} club={club} />)}
+      </div>
+      {pages > 1 && (
+        <nav aria-label="Search pages" className="mt-8 flex justify-center items-center gap-5">
+          {page > 1 && <Link className="py-3 underline" href={pageLink(page - 1)}>Previous</Link>}
+          Page {page} of {pages}
+          {page < pages && <Link className="py-3 underline" href={pageLink(page + 1)}>Next</Link>}
+        </nav>
       )}
     </div>
   );
 }
-

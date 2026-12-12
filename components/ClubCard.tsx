@@ -56,7 +56,7 @@ export default function ClubCard({ club }: ClubCardProps) {
           {!hasImage && club.main_category && (
             <p className="text-xs font-medium text-gray-500 mb-1">{club.main_category}</p>
           )}
-          <h3 className="font-semibold text-lg text-gray-900 mb-1 line-clamp-1">
+          <h3 className="font-semibold text-lg text-gray-900 mb-1 break-words">
             {club.name}
           </h3>
 

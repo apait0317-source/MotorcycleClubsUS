@@ -95,7 +95,7 @@ export default function SchemaMarkup(props: SchemaMarkupProps) {
         description: club.description || `${club.name} is a motorcycle club in ${club.City}, ${club.stateName}.`,
         address: {
           '@type': 'PostalAddress',
-          ...(hasStreet && { streetAddress: club.address.split(',')[0].trim() }),
+          ...(hasStreet && !/^P\.?O\.? Box/i.test(club.address) && { streetAddress: club.address.split(',')[0].trim() }),
           addressLocality: club.City,
           addressRegion: club.stateName,
           addressCountry: 'US',
@@ -103,7 +103,6 @@ export default function SchemaMarkup(props: SchemaMarkupProps) {
         ...(club.phone && { telephone: club.phone }),
         ...(club.website && { url: club.website }),
         ...(image && { image: absolute(image) }),
-        ...(club.link && { sameAs: [club.link] }),
       };
       break;
     }

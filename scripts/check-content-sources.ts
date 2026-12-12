@@ -1,3 +1,4 @@
+import { guides } from '../lib/guides';
 import aliasData from '../data/club-aliases.json';
 import { collectReviewedSourceUrls } from '../lib/source-check';
 import { readFileSync, mkdirSync, writeFileSync, appendFileSync } from 'node:fs';
@@ -23,7 +24,9 @@ async function main() {
     seen.add(value.url);
   }
   const baselines = new Map((input as SourceBaseline[]).map(value => [value.url, value]));
-  const urls = collectReviewedSourceUrls(approved as ClubEnrichment[], aliasData);
+  const guideUrls = guides.flatMap(guide => guide.sections.flatMap(section =>
+    (section.references ?? []).map(ref => ref.url).filter(validUrl)));
+  const urls = [...new Set([...collectReviewedSourceUrls(approved as ClubEnrichment[], aliasData), ...guideUrls])].sort();
   const entries: SourceReportEntry[] = [];
   // Global sequential requests also guarantee sequential requests per host.
   for (const url of urls) {

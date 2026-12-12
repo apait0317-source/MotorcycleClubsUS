@@ -1,24 +1,43 @@
-import { Suspense } from 'react';
 import SearchResults from '@/components/SearchResults';
-import { getMotorcycleClubs, getAllStates } from '@/lib/data';
+import { searchClubs, getAllStates, getIndexableClubs, isListableClub } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
+import { RIDING_ACTIVITIES } from '@/lib/types';
+import { toPublicComparisonRow } from '@/lib/market-projection';
 
-export default function SearchPage() {
-  return (
-    <Suspense fallback={
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="animate-pulse">
-          <div className="h-8 bg-gray-200 rounded w-1/4 mb-4"></div>
-          <div className="h-6 bg-gray-200 rounded w-1/2 mb-8"></div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[...Array(8)].map((_, i) => (
-              <div key={i} className="bg-gray-200 rounded-lg h-64"></div>
-            ))}
-          </div>
-        </div>
-      </div>
-    }>
-      <SearchResults clubs={getMotorcycleClubs().map(toPublicClub)} states={getAllStates()} />
-    </Suspense>
-  );
+// The directory is bundled at build time. Reuse the same approved facts and holds as profiles.
+const reviewedFacts = new Map(getIndexableClubs().map(club =>
+  [club.slug, toPublicComparisonRow(club)?.facts] as const));
+
+type Params = Record<string, string | string[] | undefined>;
+const first = (value: Params[string]) => (Array.isArray(value) ? value[0] : value)?.trim() || '';
+const pageSize = 24;
+
+export default async function SearchPage({ searchParams }: { searchParams: Promise<Params> }) {
+  const params = await searchParams;
+  const query = first(params.q);
+  const code = first(params.state).toLowerCase();
+  const states = getAllStates();
+  const state = states.find(entry => entry.code === code);
+  const requestedActivity = first(params.activity);
+  const activity = RIDING_ACTIVITIES.find(value => value === requestedActivity);
+  const guest = first(params.guest) === '1';
+  const error = code && !state ? 'Choose a valid state or territory above.'
+    : requestedActivity && !activity ? 'Choose a riding activity from the list above.' : '';
+  const matches = !error && (query || state || activity || guest) ? searchClubs(query, code).filter(club => {
+    const facts = reviewedFacts.get(club.slug);
+    return (!activity || facts?.activities?.includes(activity))
+      && (!guest || (facts?.contactUrl && facts.guestParticipation));
+  }) : [];
+  const reviewed = matches.filter(isListableClub);
+  const promoted = new Set(reviewed);
+  const results = [...reviewed, ...matches.filter(club => !promoted.has(club))];
+  const pages = Math.ceil(results.length / pageSize);
+  const requested = Number(first(params.page));
+  const page = Number.isSafeInteger(requested) && requested > 0 && requested <= pages ? requested : 1;
+
+  return <SearchResults
+    query={query} states={states} state={state} activity={activity} guest={guest} error={error}
+    clubs={results.slice((page - 1) * pageSize, page * pageSize).map(toPublicClub)}
+    total={results.length} reviewed={reviewed.length} page={page} pages={pages}
+  />;
 }
