@@ -1,4 +1,4 @@
-import OregonVisits from '@/components/OregonVisits';
+import FirstVisits from '@/components/FirstVisits';
 import { getGuide } from '@/lib/guides';
 import ClubComparison from '@/components/ClubComparison';
 import { getMarketClubs, markets } from '@/lib/markets';
@@ -71,7 +71,7 @@ export default async function CityPage({ params }: PageProps) {
   const cityName = capitalizeCity(city.name);
   const nearbyCities = getIndexableCities().filter((c) => c.state === stateCode && c.slug !== citySlug)
     .map((c) => ({ ...c, clubCount: getCityClubCount(c) })).slice(0, 4);
-  // Single-club cities are noindex duplicates of the club page; no ads there.
+  // Keep ad eligibility tied to the same reviewed coverage gate as routing.
   const indexable = isIndexableCity(city);
 
   return (
@@ -109,7 +109,7 @@ export default async function CityPage({ params }: PageProps) {
         </div>
       </div>
 
-      {state.code === 'or' && <OregonVisits clubs={clubs} />}
+      <FirstVisits clubs={clubs} />
       {indexable && regionalGuide && comparisonRows.length > 0 && <p className="mt-8"><Link href={`/guides/${regionalGuide.slug}`} className="font-semibold text-amber-700 hover:underline">{regionalGuide.shortTitle} →</Link></p>}
       {indexable && market && comparisonRows.length > 0 && <ClubComparison rows={comparisonRows} marketId={market.id} heading={`Compare reviewed clubs in ${cityName}`} />}
 
@@ -134,10 +134,6 @@ export default async function CityPage({ params }: PageProps) {
               </ul>
             </section>
           )}
-          {clubs.length === 0 && thinClubs.length === 0 && (
-            <Link href="/submit" className="inline-block py-3 text-amber-800 underline">Suggest a club in {cityName}</Link>
-          )}
-
           {thinClubs.length > 0 && (
             <section className="mt-10">
               <h2 className="text-xl font-bold text-gray-900 mb-2">Basic entries in {cityName}</h2>

@@ -1,4 +1,4 @@
-import OregonVisits from '@/components/OregonVisits';
+import FirstVisits from '@/components/FirstVisits';
 import { getGuide } from '@/lib/guides';
 import ClubComparison from '@/components/ClubComparison';
 import { getMarketClubs, markets } from '@/lib/markets';
@@ -12,7 +12,7 @@ import ClubCard from '@/components/ClubCard';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
-import { getAllStates, getStateByCode, getCitiesByState, getStateSummary, getCityClubCount, getListableClubsByState, getThinClubsByState, isIndexableCity, isIndexableState } from '@/lib/data';
+import { getClubsByState, isMotorcycleClub, isChapterListing, getAllStates, getStateByCode, getCitiesByState, getStateSummary, getCityClubCount, getListableClubsByState, getThinClubsByState, isIndexableCity, isIndexableState } from '@/lib/data';
 import { getStateIntro } from '@/lib/state-intros';
 import { attachImages, sortForDisplay } from '@/lib/images';
 import { capitalizeCity, joinNames, lowerFirst, SITE_URL } from '@/lib/utils';
@@ -53,6 +53,12 @@ export default async function StatePage({ params }: PageProps) {
   if (!state) notFound();
 
   const clubs = attachImages(sortForDisplay(getListableClubsByState(code)));
+  const chapters = getClubsByState(code).filter(club => isMotorcycleClub(club) && isChapterListing(club))
+    .sort((a, b) => a.City.localeCompare(b.City) || a.name.localeCompare(b.name)).map(toPublicClub);
+  const hasGuestDetails = clubs.some(club => {
+    const facts = toPublicComparisonRow(club)?.facts;
+    return facts?.guestParticipation && facts.contactUrl;
+  });
   const market = markets.find(entry => entry.state === code);
   const regionalGuide = market ? getGuide(market.guideSlug) : undefined;
   const comparisonRows = market ? getMarketClubs(market.id)
@@ -109,6 +115,8 @@ export default async function StatePage({ params }: PageProps) {
         <div className="flex flex-wrap gap-x-5 mb-3 text-amber-800 underline">
           {clubs.length > 0 && <a className="py-3" href="#directory">{clubs.length} reviewed {clubs.length === 1 ? 'profile' : 'profiles'}</a>}
           {thinClubs.length > 0 && <a className="py-3" href="#basic">{thinClubs.length} basic entries</a>}
+          {chapters.length > 0 && <a className="py-3" href="#chapters">{chapters.length} chapter {chapters.length === 1 ? 'listing' : 'listings'}</a>}
+          {hasGuestDetails && <Link className="py-3" href={`/search?state=${state.code}&guest=1`}>Clubs with guest information</Link>}
           <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name}</Link>
         </div>
         {summary.clubCount > 0 && intro.map((paragraph, i) => (
@@ -117,7 +125,7 @@ export default async function StatePage({ params }: PageProps) {
           </p>
         ))}
       </div>
-      {state.code === 'or' && <OregonVisits clubs={clubs} />}
+      <FirstVisits clubs={clubs} />
 
       {chapterOrgs.length > 0 && (
         <section className="mb-10">
@@ -129,6 +137,21 @@ export default async function StatePage({ params }: PageProps) {
             ))}
           </ul>
         </section>
+      )}
+
+      {chapters.length > 0 && (
+        <details className="mb-8 scroll-mt-24" id="chapters">
+          <summary className="cursor-pointer font-semibold py-3">Chapter listings by city in {state.name}</summary>
+          <ul className="sm:columns-2 lg:columns-3 gap-6">
+            {chapters.map(chapter => (
+              <li key={chapter.slug} className="break-inside-avoid">
+                <Link className="inline-block py-3 underline text-amber-800" href={chapter.directoryHref!}>
+                  {capitalizeCity(chapter.City)} · {chapter.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
       )}
 
       {cities.length > 0 && (

@@ -7,13 +7,16 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (url === facts.contactUrl) return 'Contact or joining page';
   const path = new URL(url).pathname;
   if (path === '/') return 'Club home';
+  if (path === '/resources/circuits') return 'Race circuits';
+  if (path === '/volunteer') return 'Volunteer roles';
+  if (path === '/vme-vashon.html') return 'Event invitation policy';
+  if (path === '/vme-join.html') return 'Membership';
   if (path === '/about2') return 'Club FAQ';
   if (path === '/what-we-do') return 'About the club';
   if (path === '/page-18200') return 'Riding rules';
   if (path.startsWith('/event-')) return 'Event listing';
   return new URL(url).hostname;
 }
-
 
 export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicComparisonRow; marketId?: MarketId }) {
   const { facts, sources } = row;

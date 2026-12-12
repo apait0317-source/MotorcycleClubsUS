@@ -13,11 +13,13 @@ export function isReviewedCity(city: string, state: string): boolean {
 export function applyReviewedLocation(club: Club, location: NonNullable<ClubEnrichment['changes']['location']>, states: State[] = []): Club {
   const city = location.city.trim();
   const moved = club.State !== location.state || club.City.trim().toLowerCase() !== city.toLowerCase();
+  // A newly reviewed venue can be in the same city as an obsolete pin.
+  const replacedAddress = location.address !== undefined && location.address !== club.address;
   return { ...club, City: city, State: location.state,
     stateName: states.find(state => state.code === location.state)?.name ?? getStateName(location.state),
     citySlug: city.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
     address: location.address ?? (moved ? '' : club.address),
-    link: moved && /^https?:\/\/(?:www\.)?google\.com\/maps\//i.test(club.link) ? '' : club.link,
+    link: (moved || replacedAddress) && /^https?:\/\/(?:www\.)?google\.com\/maps\//i.test(club.link) ? '' : club.link,
   };
 }
 

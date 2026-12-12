@@ -1996,104 +1996,155 @@
     "expectedName": "Washington Motorcycle Road racing Association",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Washington Motorcycle Road Racing Association organizes motorcycle road racing and provides ways to participate as a racer, volunteer, spectator, donor, or sponsor. Its 2026 race schedule includes The Ridge Motorsports Park, Portland International Raceway, and Pacific Raceways. Several rounds are shared with the Oregon Motorcycle Road Racing Association. The association publishes event schedules and programs along with racing news, including its Rumor Mill newsletter and information about an awards banquet.",
+      "description": "At Pacific Raceways in Kent, a race fan can get involved without entering a race. Washington Motorcycle Road Racing Association runs events at multiple circuits. Some volunteer jobs take a full day while others fit before, during or after a round.",
       "website": "https://wmrra.com/",
+      "location": {
+        "city": "Kent",
+        "state": "wa"
+      },
       "discovery": {
         "kind": "offroad-racing",
-        "guestParticipation": "The association invites racing fans to join race days as volunteers. Confirm current arrangements with the club before visiting."
-      }
+        "activities": [
+          "racing"
+        ],
+        "ridingArea": "Pacific Raceways in Kent, The Ridge in Shelton and Portland International Raceway in Oregon.",
+        "guestParticipation": "Nonracers can volunteer. Choose a round on the schedule and ask the race staff about the role, shift and check-in location before traveling.",
+        "contactUrl": "https://wmrra.com/contact",
+        "calendarUrl": "https://wmrra.com/race/schedule"
+      },
+      "name": "Washington Motorcycle Road Racing Association"
     },
     "evidence": [
       {
         "url": "https://wmrra.com/",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
           "listingStatus",
-          "website"
+          "website",
+          "name",
+          "discovery.kind"
         ],
         "factNotes": [
-          "Motorcycle road racing association with racer, volunteer, spectator and sponsor participation.",
-          "2026 schedule includes Ridge Motorsports Park, Portland International Raceway and Pacific Raceways.",
-          "Several rounds include OMRRA.",
-          "Publishes event schedules/programs, Rumor Mill news and awards-banquet information."
+          "WMRRA identifies motorcycle road racing as its focus."
         ]
       },
       {
-        "url": "https://wmrra.com/",
-        "checkedAt": "2026-11-28",
+        "url": "https://wmrra.com/resources/circuits",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.kind",
+          "description",
+          "location",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Pacific Raceways is in Kent.",
+          "The Ridge is in Shelton.",
+          "Portland International Raceway is another circuit."
+        ]
+      },
+      {
+        "url": "https://wmrra.com/race/schedule",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "Schedules list multiple rounds and seasons."
+        ]
+      },
+      {
+        "url": "https://wmrra.com/volunteer",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "kind: page text reads \"At WMRRA you will find a community of people passionate about racing.\"",
-          "guestParticipation: page text reads \"Love watching motorcycle racing? Want to see what happens behind the\""
+          "Nonracers can volunteer.",
+          "Some shifts need a full race day.",
+          "Other jobs require only part of the day."
+        ]
+      },
+      {
+        "url": "https://wmrra.com/contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Organization lists race staff and officials by role."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Use Kent for the recorded Pacific Raceways site. A circuit is not an office. Preserve the historical Seattle URL.",
+    "recordNamespace": "clubs.json",
+    "expectedSlug": "washington-motorcycle-road-racing-association-seattle-wa",
+    "expectedState": "wa"
   },
   {
     "placeId": "ChIJAQCNTmB7l1QRv9CJeOX5N-A",
     "expectedName": "Yakima Valley Dust Dodgers",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Yakima Valley Dust Dodgers is a motorcycle and ATV club in Washington. Its public website lists the Naches Poker Run and Rimrock Grand Prix among its events, including dated 2026 notices for both. The club publishes monthly meetings in Yakima and provides a club calendar, benefits information, and photo galleries. A separate official contact page lists club officers and a general club phone number for organizational inquiries.",
-      "phone": "+1 509-594-0564",
-      "website": "https://dustdodgers.org/"
+      "description": "Yakima Valley Dust Dodgers lists the Naches Poker Run and the Rimrock Grand Prix on its site. A first visit can start with the monthly meeting in Yakima. The club calendar distinguishes its own rides from events put on by other clubs.",
+      "website": "https://dustdodgers.org/",
+      "location": {
+        "city": "Yakima",
+        "state": "wa",
+        "address": "1300 N 40th Ave, Yakima, WA"
+      },
+      "discovery": {
+        "guestParticipation": "New members are welcome. The club lists a meeting on the second Wednesday at 6:30 p.m. at Round Table Pizza in Yakima. Confirm with the club before traveling.",
+        "contactUrl": "https://dustdodgers.org/content.aspx?page_id=4&club_id=395009",
+        "calendarUrl": "https://dustdodgers.org/content.aspx?page_id=4001&club_id=395009"
+      }
     },
     "evidence": [
       {
-        "url": "https://www.dustdodgers.org/content.aspx?page_id=0&club_id=395009",
-        "checkedAt": "2026-11-01",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Official site identifies Yakima Valley Dust Dodgers Motorcycle & ATV Club.",
-          "Lists Naches Poker Run June28,2026 and Rimrock Grand Prix October4,2026.",
-          "Publishes second-Wednesday monthly meetings in Yakima."
-        ]
-      },
-      {
-        "url": "https://www.dustdodgers.org/content.aspx?page_id=4&club_id=395009",
-        "checkedAt": "2026-11-01",
-        "fields": [
-          "description",
-          "phone"
-        ],
-        "factNotes": [
-          "Official club contact page lists general phone number 509-594-0564 and club officers."
-        ]
-      },
-      {
-        "url": "https://nmaoffroad.org/yakima-valley-dust-dodgers/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Describes its 1968 founding, Yakima meetings and motorcycle, ATV and snowmobile activities."
-        ]
-      },
-      {
         "url": "https://dustdodgers.org/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "listingStatus",
           "website",
-          "listingStatus"
+          "location",
+          "description",
+          "discovery.guestParticipation"
         ],
         "factNotes": [
-          "Identifies Yakima Valley Dust Dodgers Motorcycle and ATV Club."
+          "Club posts its meeting at 1300 N 40th Ave in Yakima.",
+          "Meetings are second Wednesdays at 6:30 p.m.",
+          "New members are welcome.",
+          "Event listings name the Naches Poker Run and Rimrock Grand Prix."
+        ]
+      },
+      {
+        "url": "https://dustdodgers.org/content.aspx?page_id=4&club_id=395009",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Contact form includes general inquiries and membership."
+        ]
+      },
+      {
+        "url": "https://dustdodgers.org/content.aspx?page_id=4001&club_id=395009",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Calendar categories distinguish club rides.",
+          "Club meetings have their own filter.",
+          "Other clubs’ events have a separate category."
         ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Prefer the public meeting location and contact form to the imported street pin or individual officer numbers.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "yakima-valley-dust-dodgers-yakima-wa",
     "expectedState": "wa"
@@ -3013,58 +3064,80 @@
     "expectedName": "Tacoma Trail Cruisers",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Tacoma Trail Cruisers formed in 1964 with a focus on trail motorcycles, fellowship and forest conservation. The club bought its Sherman Valley property in 1972 and began the Smuggler Poker Run the following year. Its history describes trail work, forest cleanup and community assistance. Proceeds from the poker run have supported local charities, including fire departments and children's health services.",
+      "description": "The Tacoma Trail Cruisers clubhouse and the Smuggler Poker Run grounds serve different purposes. The general meeting takes place in Tacoma. The club lists the event site in Olympia and uses work parties as an introduction to membership.",
+      "website": "https://www.tacomatrailcruisers.org/",
+      "location": {
+        "city": "Tacoma",
+        "state": "wa",
+        "address": "1114 S 48th St, Tacoma, WA 98408"
+      },
       "discovery": {
         "activities": [
           "trail-offroad"
         ],
-        "membershipEligibility": "The club lists steps for joining. They include coming to a work party and speaking with a member about being proposed as a new member.",
-        "guestParticipation": "Interested people are welcome at the general meeting held on the 4th Monday of each month at 7pm. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://www.tacomatrailcruisers.org/interested-in-becoming-a-member.html"
+        "guestParticipation": "Prospective members can visit the general meeting on the fourth Monday at 7 p.m. Check the calendar before heading to the Tacoma clubhouse.",
+        "membershipEligibility": "The club recommends a work party, then a meeting, followed by a conversation with a member about a proposal.",
+        "contactUrl": "https://www.tacomatrailcruisers.org/interested-in-becoming-a-member.html",
+        "calendarUrl": "https://www.tacomatrailcruisers.org/club-calendar.html"
       }
     },
     "evidence": [
       {
-        "url": "https://www.tacomatrailcruisers.org/club-history.html",
-        "checkedAt": "2026-11-01",
+        "url": "https://www.tacomatrailcruisers.org/",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
-          "listingStatus"
+          "listingStatus",
+          "website",
+          "description"
         ],
         "factNotes": [
-          "Formed1964 trail cycles and conservation.",
-          "Bought property1972; Smuggler Poker Run began1973.",
-          "Trail work forest cleanup and search and rescue assistance.",
-          "Event supports local charities including fire departments and Mary Bridge Children's Hospital."
-        ]
-      },
-      {
-        "url": "https://www.tacomatrailcruisers.org/club-history.html",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.activities"
-        ],
-        "factNotes": [
-          "activities: page text reads \"Promotes the use of trail cycles to foster good fellowship among sportsmen\""
+          "The club lists its Smuggler Poker Run.",
+          "The event address is in Olympia.",
+          "The listing identifies the event by year."
         ]
       },
       {
         "url": "https://www.tacomatrailcruisers.org/interested-in-becoming-a-member.html",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.membershipEligibility",
+          "location",
+          "description",
           "discovery.guestParticipation",
+          "discovery.membershipEligibility",
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"If you are interested in becoming a member of Tacoma Trail Cruisers, follow these 3 steps: Come to a Work Party.\"",
-          "guestParticipation: page text reads \"You are welcome to attend a general meeting held every 4th Monday of the month at 7pm\"",
-          "contactUrl: page text reads \"Speak with a TTC club member to learn how to get proposed as a new member.\""
+          "Meeting venue is the clubhouse in Tacoma.",
+          "Interested people are welcome fourth Mondays at 7 p.m.",
+          "Joining steps include a work party and a member proposal."
+        ]
+      },
+      {
+        "url": "https://www.tacomatrailcruisers.org/club-calendar.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Calendar lists the Tacoma clubhouse for meetings."
+        ]
+      },
+      {
+        "url": "https://www.tacomatrailcruisers.org/club-history.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "Club history describes trail work and trail riding."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Original summary reviewed against live official source capture m59. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Replace the event grounds with the public meeting venue. Avoid directions to a past event.",
+    "recordNamespace": "clubs.json",
+    "expectedSlug": "tacoma-trail-cruisers-tacoma-wa",
+    "expectedState": "wa"
   },
   {
     "placeId": "ChIJhQq5TKiPyIkR8jZfo1cDi3g",
@@ -28241,97 +28314,79 @@
     "expectedName": "Backcountry Discovery Routes",
     "listingStatus": "confirmed-club",
     "changes": {
+      "description": "Backcountry Discovery Routes creates off-highway routes for adventure and dual-sport motorcycles. Seattle is its mailing city. For a trip, start with the route updates and use the dedicated route contact for questions about conditions or planning.",
       "website": "https://ridebdr.com/",
-      "description": "Backcountry Discovery Routes is a nonprofit associated with Seattle that creates off-highway routes for adventure and dual-sport motorcyclists. It promotes rider education and safety and publishes trip-planning resources. The organization's 2026 progress report describes national route development.",
+      "location": {
+        "city": "Seattle",
+        "state": "wa"
+      },
       "discovery": {
         "activities": [
           "adventure-dual-sport",
           "touring"
         ],
-        "bikeRequirements": "For its routes, a motorcycle needs a license plate and knobby tire capability. It also needs room for gear and enough fuel range between gas stops."
+        "ridingArea": "Off-highway routes across the US. Seattle is the office contact, not a departure point.",
+        "bikeRequirements": "The route FAQ calls for a plated bike that can take knobby tires, carry trip gear and cover the distance between fuel stops.",
+        "contactUrl": "https://ridebdr.com/contact-us/"
       }
     },
     "evidence": [
       {
-        "url": "https://ridebdr.com/about-bdr/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Describes a 501(c)(3) organization creating off-highway motorcycle routes and promoting education and safety."
-        ]
-      },
-      {
         "url": "https://ridebdr.com/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "listingStatus",
           "website",
-          "listingStatus"
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Identifies Backcountry Discovery Routes, an adventure motorcycle routes nonprofit."
+          "Nonprofit publishes US motorcycle routes."
         ]
       },
       {
         "url": "https://ridebdr.com/about-bdr/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
           "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Organization identifies as a 501(c)(3) nonprofit.",
-          "It creates off-highway motorcycle routes.",
-          "It promotes rider education and safety."
-        ]
-      },
-      {
-        "url": "https://ridebdr.com/news/2026-progress-report-released/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "2026 progress report describes national route development and resources."
-        ]
-      },
-      {
-        "url": "https://projects.propublica.org/nonprofits/organizations/452440958",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Matched nonprofit record associates Backcountry Discovery Routes with Seattle."
-        ]
-      },
-      {
-        "url": "https://ridebdr.com/",
-        "checkedAt": "2026-11-28",
-        "fields": [
           "discovery.activities"
         ],
         "factNotes": [
-          "activities: page text reads \"We are here to help you plan adventure motorcycling trips.\""
+          "BDR is a nonprofit.",
+          "Its focus includes dual-sport motorcycles.",
+          "It develops off-highway routes."
+        ]
+      },
+      {
+        "url": "https://ridebdr.com/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "location",
+          "description",
+          "discovery.contactUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Mailing address is in Seattle.",
+          "General inquiries have a separate contact.",
+          "There is a dedicated route question channel."
         ]
       },
       {
         "url": "https://ridebdr.com/bdr-faqs/",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "description",
           "discovery.bikeRequirements"
         ],
         "factNotes": [
-          "bikeRequirements: page text reads \"Any motorcycle that has a license plate, can run knobby tires, is set-up to carry the gear you plan to bring, and has the fuel range to make the distance between gas stops.\""
+          "The FAQ calls for a plate and tire compatibility.",
+          "It covers gear and range between fuel stops.",
+          "It directs riders to the route updates page."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Represent the nonprofit as a route resource without implying a Seattle group ride."
   },
   {
     "recordNamespace": "clubs.json",
@@ -28491,86 +28546,51 @@
     "expectedName": "Drifters",
     "listingStatus": "confirmed-club",
     "changes": {
+      "description": "Drifters Riding Club combines overland motorcycle trips with road riding. The Monroe group welcomes cruisers as well as adventure bikes. Riders can start with a monthly meeting and ask which upcoming route stays on pavement.",
       "website": "https://driftersriding.club/",
-      "description": "Drifters Riding Club is an AMA-chartered club in Monroe, Washington. It describes an overland motorcycling focus, with on-road and off-road group riding, and welcomes riders who prefer cruisers. Its website listed a 2020 Washington Backcountry Discovery Route motorcycle camping trip and publishes a 2026 calendar.",
+      "location": {
+        "city": "Monroe",
+        "state": "wa"
+      },
       "discovery": {
         "kind": "riding-club",
         "activities": [
-          "adventure-dual-sport"
+          "adventure-dual-sport",
+          "road-social"
         ],
-        "membershipEligibility": "Riders at every skill level are welcome, from novices to veterans.",
-        "bikeRequirements": "The club focuses on overland motorcycles and also welcomes cruiser riders. Riding off road is not required.",
-        "guestParticipation": "Group rides are open to non-members, and club meetings are open to everyone. Confirm current arrangements with the club before visiting."
+        "membershipEligibility": "The club welcomes riders of all experience levels.",
+        "bikeRequirements": "Cruisers are welcome and off-road riding is optional.",
+        "guestParticipation": "Nonmembers can join group rides. The club lists a first-Friday meeting at 6 p.m. in Monroe. Use Contact Us on its home page to confirm the address and ride plan.",
+        "contactUrl": "https://driftersriding.club/"
       }
     },
     "evidence": [
       {
-        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c6c6-1721-0b46aea4742e",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Lists Drifters in Monroe, Washington, District 27, Region 5, Club Non-Sanctioning and links the Drifters Riding Club website."
-        ]
-      },
-      {
         "url": "https://driftersriding.club/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Describes overland, on- and off-road riding and welcomes cruisers; lists a 2020 Washington Backcountry Discovery Route camping trip and a 2026 calendar. No nonpublic meeting details reproduced."
-        ]
-      },
-      {
-        "url": "https://driftersriding.club/",
-        "checkedAt": "2026-11-02",
-        "fields": [
+          "listingStatus",
           "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Official club page describes overland and on-road/off-road motorcycling.",
-          "It welcomes cruiser riders.",
-          "It listed a 2020 motorcycle camping trip on the Washington Backcountry Discovery Route; occurrence is not independently confirmed."
-        ]
-      },
-      {
-        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c6c6-1721-0b46aea4742e",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "AMA identifies the exact Drifters charter in Monroe and links its website."
-        ]
-      },
-      {
-        "url": "https://driftersriding.club/",
-        "checkedAt": "2026-11-28",
-        "fields": [
+          "location",
+          "website",
           "discovery.kind",
           "discovery.activities",
           "discovery.membershipEligibility",
           "discovery.bikeRequirements",
-          "discovery.guestParticipation"
+          "discovery.guestParticipation",
+          "discovery.contactUrl"
         ],
         "factNotes": [
-          "kind: page text reads \"Drifters Riding Club is an AMA (American Motorcycle Association) riding club\"",
-          "activities: page text reads \"community focused on Overland Motorcycles\"",
-          "membershipEligibility: page text reads \"welcomes riders of all skill levels, from novice to veteran rider.\"",
-          "bikeRequirements: page text reads \"We are a COED, family-friendly community focused on Overland Motorcycles, but also welcome cruiser riders.\"",
-          "guestParticipation: page text reads \"Join us for group rides and camaraderie, whether you're a member or not!\""
+          "Monroe meeting on the first Friday at 6 p.m.",
+          "Club welcomes nonmembers to group rides.",
+          "Overland focus includes on-road and off-road riding.",
+          "Cruiser riders and novices welcome.",
+          "Home page contains the contact form."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Use the recurring meeting information and omit historical trip dates."
   },
   {
     "recordNamespace": "clubs.json",
@@ -28917,111 +28937,83 @@
     "expectedName": "Seattle HOG",
     "listingStatus": "confirmed-club",
     "changes": {
-      "name": "Seattle-Tacoma H.O.G. Chapter #4486",
+      "description": "Seattle-Tacoma H.O.G. Chapter #4486 lists Tacoma as its base and Grit City Harley-Davidson as its sponsor. The chapter brings together newer and experienced Harley riders for group rides and social events. Its calendar separates open rides from closed ones.",
       "website": "https://www.sthog.com/",
-      "description": "Seattle-Tacoma H.O.G. Chapter #4486 is sponsored by Grit City Harley-Davidson. It describes year-round rides, overnight trips and social events and publishes a calendar and newsletter. A 2025 chapter document uses the earlier Seattle Chapter #4486 name. The former Seattle H.O.G. domain redirects to the current Seattle-Tacoma website.",
+      "location": {
+        "city": "Tacoma",
+        "state": "wa"
+      },
       "discovery": {
         "kind": "brand-owners",
         "activities": [
           "road-social"
         ],
-        "membershipEligibility": "Members must also hold a current national H.O.G. membership. Applicants complete the chapter membership form and return it with chapter dues.",
-        "guestParticipation": "The chapter says all are welcome to come see the chapter and do some rides. The calendar lists meetings, rides and events. Confirm current arrangements with the club before visiting."
-      }
+        "ridingArea": "Seattle–Tacoma chapter, based in Tacoma.",
+        "membershipEligibility": "The chapter requires current national H.O.G. membership, a chapter form and local dues.",
+        "guestParticipation": "The chapter invites newcomers to a meeting. Look for an open ride on the calendar and confirm guest arrangements before joining a ride.",
+        "contactUrl": "https://www.sthog.com/join",
+        "calendarUrl": "https://www.sthog.com/calendar"
+      },
+      "name": "Seattle-Tacoma H.O.G. Chapter #4486"
     },
     "evidence": [
       {
         "url": "https://www.sthog.com/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "name",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Names Seattle-Tacoma Chapter #4486, its sponsor, year-round rides, events, calendar and newsletter."
-        ]
-      },
-      {
-        "url": "https://seattlehog.com/LinkClick.aspx?fileticket=PWE2w3Hyiy4%3D&portalid=0",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "name",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "2025 document names Seattle Chapter HOG #4486; no personal details reproduced."
-        ]
-      },
-      {
-        "url": "https://www.sthog.com/",
-        "checkedAt": "2026-11-02",
-        "fields": [
+          "listingStatus",
           "website",
-          "listingStatus"
+          "name"
         ],
         "factNotes": [
-          "Names Seattle-Tacoma Chapter #4486, its sponsor, year-round rides, events, calendar and newsletter."
-        ]
-      },
-      {
-        "url": "https://www.sthog.com/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Live destination identifies Seattle-Tacoma H.O.G. Chapter #4486 and Grit City Harley-Davidson sponsorship.",
-          "It describes year-round rides, overnight trips and social events.",
-          "It publishes a chapter calendar and newsletter; seattlehog.com redirects here."
-        ]
-      },
-      {
-        "url": "https://seattlehog.com/LinkClick.aspx?fileticket=PWE2w3Hyiy4%3D&portalid=0",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Inspected 2025 chapter document uses Seattle Chapter HOG #4486; no personal details retained."
+          "Chapter 4486 identifies itself as Seattle-Tacoma."
         ]
       },
       {
         "url": "https://www.sthog.com/about",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.kind"
-        ],
-        "factNotes": [
-          "kind: page text reads \"H.O.G. is the official riding club of Harley-Davidson over one-million members strong, with more than 1400 chapters around the world.\""
-        ]
-      },
-      {
-        "url": "https://www.sthog.com/",
-        "checkedAt": "2026-11-28",
-        "fields": [
+          "description",
           "discovery.activities",
+          "discovery.kind",
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "activities: page text reads \"We're a Chapter that enjoys riding, and we plan rides throughout the year.\"",
-          "guestParticipation: page text reads \"We are open to all to come see who we are and do some rides with us.\""
+          "The chapter is sponsored in Tacoma.",
+          "Newer and experienced Harley riders participate.",
+          "Meetings offer an introduction.",
+          "Activities include rides and events."
         ]
       },
       {
         "url": "https://www.sthog.com/join",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.membershipEligibility"
+          "location",
+          "name",
+          "discovery.ridingArea",
+          "discovery.membershipEligibility",
+          "discovery.contactUrl"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"You must also be a current National H.O.G. member.\""
+          "Chapter is in Tacoma. A national membership, local dues and a completed form are required."
+        ]
+      },
+      {
+        "url": "https://www.sthog.com/calendar",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Calendar distinguishes open chapter rides from closed rides."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Follow the chapter identity and current Tacoma location. Exclude the old domain and its historical PDF from visitor directions."
   },
   {
     "recordNamespace": "clubs.json",
@@ -29877,5 +29869,96 @@
     ],
     "verifiedAt": "2026-11-02",
     "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+  },
+  {
+    "placeId": "ama_amavintagemotorcycle_mjrcua8t",
+    "expectedName": "Vintage Motorcycle Enthusiasts",
+    "recordNamespace": "clubs.json",
+    "expectedSlug": "vintage-motorcycle-enthusiasts-vashon-wa",
+    "expectedState": "wa",
+    "listingStatus": "confirmed-club",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Use the public Seattle meeting for discovery. The Vashon event has a separate invitation process. Preserve the original slug.",
+    "changes": {
+      "description": "A Seattle meeting gives classic motorcycle enthusiasts a way to compare restoration projects before planning a ride. The group also meets in Puyallup and Portland. Its events range from a small-bore outing to a swap meet, with dates in the club newsletter.",
+      "website": "https://www.vmemc.org/",
+      "location": {
+        "city": "Seattle",
+        "state": "wa"
+      },
+      "discovery": {
+        "ridingArea": "Seattle, the South Sound and Portland, with rides around the Northwest.",
+        "activities": [
+          "road-social"
+        ],
+        "guestParticipation": "The club invites prospective participants to a local meeting. Seattle meets on the first Wednesday at 7 p.m. Check the home page for venue changes. Ask separately about invitations to the Isle of Vashon TT.",
+        "membershipEligibility": "Individual and joint memberships run from January through December. Membership includes the newsletter and invitations to events.",
+        "contactUrl": "https://www.vmemc.org/vme-contact.html"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.vmemc.org/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "listingStatus",
+          "description",
+          "location",
+          "website",
+          "discovery.ridingArea",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The club encourages interested people to attend local meetings.",
+          "Seattle meets first Wednesdays at 7 p.m. subject to change.",
+          "Puyallup and Portland meetings are listed.",
+          "Restoration and preservation of classic motorcycles are central aims."
+        ]
+      },
+      {
+        "url": "https://www.vmemc.org/vme-events.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "Small Bore Excursion is listed.",
+          "The list includes a swap meet.",
+          "Club newsletter carries event dates."
+        ]
+      },
+      {
+        "url": "https://www.vmemc.org/vme-join.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Individual and joint memberships run for the calendar year. Benefits include the newsletter and invitations to Northwest rides."
+        ]
+      },
+      {
+        "url": "https://www.vmemc.org/vme-vashon.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The club asks members to exercise discretion about sharing dates with nonmembers."
+        ]
+      },
+      {
+        "url": "https://www.vmemc.org/vme-contact.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Club officials page provides a general email route."
+        ]
+      }
+    ]
   }
 ]

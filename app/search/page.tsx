@@ -1,6 +1,12 @@
 import SearchResults from '@/components/SearchResults';
-import { searchClubs, getAllStates, isListableClub } from '@/lib/data';
+import { searchClubs, getAllStates, getIndexableClubs, isListableClub } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
+import { RIDING_ACTIVITIES } from '@/lib/types';
+import { toPublicComparisonRow } from '@/lib/market-projection';
+
+// The directory is bundled at build time. Reuse the same approved facts and holds as profiles.
+const reviewedFacts = new Map(getIndexableClubs().map(club =>
+  [club.slug, toPublicComparisonRow(club)?.facts] as const));
 
 type Params = Record<string, string | string[] | undefined>;
 const first = (value: Params[string]) => (Array.isArray(value) ? value[0] : value)?.trim() || '';
@@ -12,7 +18,16 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const code = first(params.state).toLowerCase();
   const states = getAllStates();
   const state = states.find(entry => entry.code === code);
-  const matches = query || state ? searchClubs(query, code) : [];
+  const requestedActivity = first(params.activity);
+  const activity = RIDING_ACTIVITIES.find(value => value === requestedActivity);
+  const guest = first(params.guest) === '1';
+  const error = code && !state ? 'Choose a valid state or territory above.'
+    : requestedActivity && !activity ? 'Choose a riding activity from the list above.' : '';
+  const matches = !error && (query || state || activity || guest) ? searchClubs(query, code).filter(club => {
+    const facts = reviewedFacts.get(club.slug);
+    return (!activity || facts?.activities?.includes(activity))
+      && (!guest || (facts?.contactUrl && facts.guestParticipation));
+  }) : [];
   const reviewed = matches.filter(isListableClub);
   const promoted = new Set(reviewed);
   const results = [...reviewed, ...matches.filter(club => !promoted.has(club))];
@@ -21,7 +36,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const page = Number.isSafeInteger(requested) && requested > 0 && requested <= pages ? requested : 1;
 
   return <SearchResults
-    query={query} states={states} state={state} invalidState={!!code && !state}
+    query={query} states={states} state={state} activity={activity} guest={guest} error={error}
     clubs={results.slice((page - 1) * pageSize, page * pageSize).map(toPublicClub)}
     total={results.length} reviewed={reviewed.length} page={page} pages={pages}
   />;

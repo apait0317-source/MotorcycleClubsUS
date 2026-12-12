@@ -7,10 +7,16 @@ const visits = [
   ['border-riders-motorcycle-club-portland-or', 'Plan a camping weekend'],
   ['lobos-mc-portland-or', 'Meet off-road volunteers'],
   ['motorcycle-riders-association-medford-or', 'Check Johns Peak trail access'],
+  ['vintage-motorcycle-enthusiasts-vashon-wa', 'Meet other classic bike owners'],
+  ['drifters-monroe-wa', 'Try an overland club on a cruiser'],
+  ['seattle-hog-seattle-wa', 'Look for an open chapter ride'],
+  ['tacoma-trail-cruisers-tacoma-wa', 'Start with a trail work party'],
+  ['yakima-valley-dust-dodgers-yakima-wa', 'Ask about the next poker run'],
+  ['washington-motorcycle-road-racing-association-seattle-wa', 'Volunteer for a race weekend'],
 ] as const;
 
 // Keep the invitations and destinations tied to the same approved fields as the profiles.
-export default function OregonVisits({ clubs }: { clubs: Club[] }) {
+export default function FirstVisits({ clubs }: { clubs: Club[] }) {
   const cards = visits.flatMap(([slug, heading]) => {
     const club = clubs.find(entry => entry.slug === slug);
     const row = club && toPublicComparisonRow(club);

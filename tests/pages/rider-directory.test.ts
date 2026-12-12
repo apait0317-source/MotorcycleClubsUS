@@ -84,3 +84,43 @@ test('review queue flags stale evidence independently of overall review date', (
   assert.ok(report.due.some(item => item.field === 'calendarUrl' && item.url === source.url));
   assert.doesNotMatch(JSON.stringify(report), /reviewNote|factNotes/);
 });
+
+test('activity and guest filters require published facts, preserve paging and do not imply invitations', async () => {
+  const trail = await search({ state: 'wa', guest: '1', activity: 'trail-offroad' });
+  assert.match(trail('article').text(), /Tacoma Trail Cruisers/);
+  assert.doesNotMatch(trail('article').text(), /Vintage Motorcycle Enthusiasts|Basic entry/);
+  assert.match(trail('form').text(), /Some require an invitation/);
+  const broad = trail('a').filter((_, link) => trail(link).text() === 'Search all states').attr('href')!;
+  assert.match(broad, /activity=trail-offroad&guest=1/);
+  assert.doesNotMatch(broad, /state=/);
+  const nationwide = await search({ guest: '1' });
+  assert.equal(nationwide('article').length, 24);
+  assert.match(nationwide('nav[aria-label="Search pages"] a').attr('href')!, /guest=1.*page=2/);
+  const invalid = await search({ activity: 'unknown', q: 'club' });
+  assert.equal(invalid('article').length, 0);
+  assert.match(invalid.text(), /Choose a riding activity/);
+});
+
+test('Washington distinguishes the meeting city from event sites and retains previous slugs', async () => {
+  for (const [slug, city] of [
+    ['tacoma-trail-cruisers-tacoma-wa', 'Tacoma'],
+    ['vintage-motorcycle-enthusiasts-vashon-wa', 'Seattle'],
+    ['washington-motorcycle-road-racing-association-seattle-wa', 'Kent'],
+    ['seattle-hog-seattle-wa', 'Tacoma'],
+  ]) {
+    const club = getClubBySlug(slug)!;
+    assert.equal(club.City, city);
+    assert.doesNotMatch(club.link, /google\.com\/maps/);
+    const $ = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
+    assert.ok($('[data-visitor-details] a').toArray().some(a => $(a).attr('href') === club.discovery!.contactUrl));
+    assert.ok($('[data-visitor-details]').text().includes(club.discovery!.guestParticipation!));
+    if (city === 'Kent') continue; // Single-profile cities redirect to the state.
+    const hub = load(renderToStaticMarkup(await CityPage({ params: Promise.resolve({ state: 'wa', city: city.toLowerCase() }) })));
+    assert.ok(hub(`a[href="/clubs/${slug}"]`).length);
+  }
+});
+
+test('sparse cities lead to a state with a direct chapter directory link when a roster exists', async () => {
+  const ak = load(renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'ak' }) })));
+  assert.equal(ak('#chapters a[href$="#cvma-chapter-43-3-big-lake-ak"]').length, 1);
+});

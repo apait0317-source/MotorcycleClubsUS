@@ -84,6 +84,13 @@ export default function AboutPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
         <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-12">December 12, 2026</time>. The{' '}
+          <Link className="underline" href="/clubs/tacoma-trail-cruisers-tacoma-wa">Tacoma Trail Cruisers profile</Link> now
+          distinguishes the Tacoma meeting venue from the Olympia event grounds. The{' '}
+          <Link className="underline" href="/clubs/vintage-motorcycle-enthusiasts-vashon-wa">Vintage Motorcycle Enthusiasts profile</Link> lists
+          a Seattle meeting separately from the Isle of Vashon event.
+        </p>
+        <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-12">December 12, 2026</time>. We moved the{' '}
           <Link className="text-amber-800 underline" href="/clubs/lobos-mc-portland-or">Lobos MC listing</Link> from Portland to Clackamas.
           The club’s two pages disagree on the street number, so we left out the street address and map.

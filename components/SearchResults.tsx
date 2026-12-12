@@ -2,13 +2,16 @@ import Link from 'next/link';
 import Breadcrumbs from './Breadcrumbs';
 import ClubCard from './ClubCard';
 import type { PublicClub } from '@/lib/public-clubs';
-import type { State } from '@/lib/types';
+import { ACTIVITY_LABELS } from '@/lib/market-discovery';
+import { RIDING_ACTIVITIES, type RidingActivity, type State } from '@/lib/types';
 
 interface Props {
   clubs: PublicClub[];
   states: State[];
   state?: State;
-  invalidState: boolean;
+  error: string;
+  activity?: RidingActivity;
+  guest: boolean;
   query: string;
   total: number;
   reviewed: number;
@@ -16,16 +19,17 @@ interface Props {
   pages: number;
 }
 
-export default function SearchResults({ clubs, states, state, invalidState, query, total, reviewed, page, pages }: Props) {
+export default function SearchResults({ clubs, states, state, error, activity, guest, query, total, reviewed, page, pages }: Props) {
+  const filters = { q: query, ...(activity ? { activity } : {}), ...(guest ? { guest: '1' } : {}) };
   const pageLink = (n: number) => ({
-    pathname: '/search', query: { q: query, state: state?.code ?? '', page: n },
+    pathname: '/search', query: { ...filters, state: state?.code ?? '', page: n },
   });
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <Breadcrumbs items={[{ label: 'Search results' }]} />
       <h1 className="text-3xl md:text-4xl font-bold mb-4">Search results</h1>
       <form action="/search" method="get" role="search" aria-label="Find a motorcycle club"
-        className="flex flex-col sm:flex-row sm:items-end gap-3 mb-6">
+        className="grid gap-3 mb-6 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_auto] lg:items-end">
         <label className="flex-1 min-w-0 font-semibold">Club name, city, or state
           <input key={query} name="q" type="search" defaultValue={query}
             className="block mt-2 min-h-12 w-full rounded border border-gray-500 px-3 font-normal" />
@@ -37,17 +41,32 @@ export default function SearchResults({ clubs, states, state, invalidState, quer
             {states.map(entry => <option key={entry.code} value={entry.code}>{entry.name}</option>)}
           </select>
         </label>
-        <button type="submit" className="brand-button min-h-12">Find clubs</button>
+        <label className="font-semibold">Riding activity
+          <select key={activity} name="activity" defaultValue={activity || ''}
+            className="block mt-2 min-h-12 w-full rounded border border-gray-500 bg-white px-3 font-normal">
+            <option value="">All activities</option>
+            {RIDING_ACTIVITIES.map(value => <option key={value} value={value}>{ACTIVITY_LABELS[value]}</option>)}
+          </select>
+        </label>
+        <label className="flex gap-3 items-center min-h-12 sm:col-span-2 lg:col-span-4">
+          <input key={String(guest)} name="guest" type="checkbox" value="1" defaultChecked={guest}
+            className="w-5 h-5 shrink-0 accent-amber-800" />
+          <span>Only clubs with published guest information and an official contact.
+            <span className="block text-sm text-gray-600">Check which events allow guests. Some require an invitation.</span>
+          </span>
+        </label>
+        <button type="submit" className="brand-button min-h-12 lg:col-start-4 lg:row-start-1">Find clubs</button>
       </form>
       <p className="mb-3 break-words">
-        {invalidState ? 'Choose a valid state or territory above.' : query || state ? (
+        {error ? error : query || state || guest || activity ? (
           <>{total} {total === 1 ? 'result' : 'results'}{query && <> for “{query}”</>}{state && <> in {state.name}</>}.
             {total > 0 && <> {reviewed} with source-reviewed summaries. Reviewed profiles appear first.</>}
           </>
-        ) : 'Enter a search term or select a state to browse its clubs.'}
+        ) : 'Enter a name or place, or choose a filter to find clubs.'}
       </p>
       <div className="flex flex-wrap gap-x-6 mb-6 text-amber-800 underline">
-        {state && query && <Link className="py-3" href={{ pathname: '/search', query: { q: query } }}>Search all states</Link>}
+        {state && (query || activity || guest) && <Link className="py-3" href={{ pathname: '/search', query: filters }}>Search all states</Link>}
+        {(activity || guest || error) && <Link className="py-3" href={{ pathname: '/search', query: { q: query, state: state?.code } }}>Clear filters</Link>}
         {state && <Link className="py-3" href={`/state/${state.code}`}>Browse {state.name}</Link>}
         <Link className="py-3" href="/states">Browse by state</Link>
       </div>

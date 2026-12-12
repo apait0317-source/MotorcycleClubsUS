@@ -197,8 +197,8 @@ export const stateIntros: Record<string, string[]> = {
     'Northern Virginia, Richmond, and Hampton Roads hold most clubs, and the Navy, Marine Corps, and Army communities around Norfolk, Quantico, and Fort Gregg-Adams support many veteran chapters.',
   ],
   wa: [
-    'Washington splits at the Cascades. The North Cascades Highway on WA 20, Chuckanut Drive on WA 11, the Chinook and Cayuse passes around Mount Rainier, and the US 101 loop of the Olympic Peninsula are on the wet side. East of the mountains, the Palouse and the Columbia Basin stay dry and open longer.',
-    'Seattle, Tacoma, Everett, and Spokane hold most clubs, and Joint Base Lewis-McChord, Naval Base Kitsap, and Fairchild support a large veteran club population.',
+    'For a first visit in the Seattle area, decide whether you want to talk about a restoration, try a group ride or work at a race. The meeting point changes with the activity. A chapter name can cover two cities, and a race association may list several tracks.',
+    'Check the calendar before leaving. In Tacoma, distinguish the trail club’s meeting room from its event grounds. In Kent, look up the specific race weekend before asking about a volunteer shift.',
   ],
   wv: [
     'West Virginia is mountains end to end. US 33 past Seneca Rocks, the Highland Scenic Highway on WV 150, the Midland Trail on US 60, and the roads around the New River Gorge are the known rides, and nearly every county road qualifies. Coal and timber trucks share the narrow ones.',
