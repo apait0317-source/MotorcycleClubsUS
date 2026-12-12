@@ -3,7 +3,7 @@
 export const stateIntros: Record<string, string[]> = {
   ar: [
     'In Jonesboro, start with the toy run if you want to help a local cause. Association Motorcycle Club worked with District 2 of A.B.A.T.E. of Arkansas on the 2025 run. Ask who is collecting toys this season before arranging a drop-off.',
-    'For a weekend on dirt, look up Razorback Riders and its campground at White Rock. Check the event directions before setting your destination to Fayetteville.',
+    'To join Razorback Riders, attend a meeting first. Email for the location before you go. The White Rock campground is a separate destination, and the club requires advance entry for Rally at the Rock.',
   ],
   az: [
     'For a touring ride around Scottsdale, check the starting point on the AZRATPack calendar. The club has Triumph roots and welcomes other makes. Ask about the planned mileage and fuel stops before choosing a ride.',
@@ -50,7 +50,7 @@ export const stateIntros: Record<string, string[]> = {
     'For a longer commitment to motocross near Seymour, Hoosier Hilltoppers takes membership questions by email. Ask about practice access and the time members spend preparing the track.',
   ],
   ks: [
-    'A Derby listing can lead to a meeting in Wichita. Cessna Motorcycle Club announced one there in its March 2026 newsletter, along with seasonal Wednesday evening rides. Look up the latest issue for the current starting point.',
+    'Check with Cessna before counting on a Wednesday ride. Its November newsletter said regular rides had stopped. The December issue mentions April 2027 and gives separate starting points for winter rides to Derby and Whitewater.',
     'To support a Patriot Guard mission, you can participate without a motorcycle or military service. Use the organization’s joining instructions and check the particular mission brief.',
   ],
   la: [
@@ -59,11 +59,12 @@ export const stateIntros: Record<string, string[]> = {
   ],
   ma: [
     'Yankee Beemers welcomes the public at events and asks guests to register ahead. If you plan to meet friends along a ride, check the date and start time together before you register.',
+    'In Brimfield, read each Springfield Motorcycle Club trial notice separately. Its June 2026 championship round required memberships. The November memorial trial required a waiver for everyone on the property.',
     'For a renewal or family application with New England Retreads, check the age rule. The group describes an over-40 membership with an exception for a member’s spouse.',
   ],
   md: [
-    'For a dirt bike outing near Baltimore, decide whether you want trail time or a short-track race. Baltimore County Trail Riders describes dual-sport riding and both indoor and outdoor short-track competition.',
-    'On the Colora side, Heart and Soul Racing has listed motorcycle and ATV flat-track events through the AMA. Look up the class and venue on the specific sanction before entering.',
+    'Going to a Baltimore County short-track race? A ticket alone won’t get you into the pits. Baltimore County Trail Riders requires an admission wristband and a pit pass. Check the class rules before printing a race number.',
+    'For Heart and Soul Racing, confirm the venue before heading to Colora. The 2026 AMA listings point to Bel Air in Maryland and New Castle across the state line in Delaware.',
   ],
   mi: [
     'For Bulldog Riders motocross, look for the grounds near Millington when you plan the drive. A Flint directory listing can put you some distance from the course. Confirm the gate location for the race you choose.',
@@ -86,8 +87,8 @@ export const stateIntros: Record<string, string[]> = {
     'In the east, Elizabeth City Motocross Club takes applications at the registration tent. In Fayetteville, Combat Veterans Motorcycle Association Chapter 15-1 publishes its own onboarding steps. The links below lead to the local instructions and help distinguish an event location from a mailing address.',
   ],
   nd: [
-    'Eagle Ridge Motorcycle Club is listed in Pisek, while its track membership form refers to Fordville. Use the race information to choose your destination and confirm the gate before towing a bike.',
-    'In Bismarck, the Freedom Riders site separates its bike show from the events calendar. Check show entry details if you plan to exhibit a motorcycle.',
+    'Eagle Ridge lists a Pisek address. For a day at the Fordville track, arrange a day membership, release and health insurance. Ask how to get through the gate, since only annual pass holders get the combination.',
+    'To show a bike in Bismarck, send Freedom Riders a photo with your application and wait for approval before paying. For a ride instead, check the Sausage Run route through central and western North Dakota.',
   ],
   nh: [
     'Manchester Motorcycle Club invites visitors to events on its calendar. Pick a listing first, then use the contact form to check the meeting point and whether the group will ride that day.',
@@ -115,7 +116,7 @@ export const stateIntros: Record<string, string[]> = {
   ],
   pa: [
     'Lebanon Valley Motorcycle Club accepts motorcycles of different makes and models. Its site lists Friday meetings. If your family rides a mix of bikes, ask about joining the next family outing together.',
-    'Researching the York Motorcycle Club? The Motor Squadron name appears in its early history. Use AMA charter 107 to distinguish it from similarly named organizations when checking records.',
+    'At York Motorcycle Club, the Harley on the pole can help you spot the club. Riders on other makes are welcome too. Ask which poker run would suit a first visit.',
   ],
   ri: [
     'For a group ride, look for events that Blackstone Valley H.O.G. specifically marks as open to all. Check who can come along before inviting another rider or a passenger.',
@@ -127,7 +128,7 @@ export const stateIntros: Record<string, string[]> = {
   ],
   tx: [
     'Waco Eagles MX Park puts you on Highway 6 in Riesel. The grounds include trails, motocross tracks and a flat track. Look for a scheduled race if you want to enter without a park membership.',
-    'To learn balance and precision at low speed, ask the North Texas Trials Association about a MotoTrials school or demonstration before entering a championship round.',
+    'Looking for a trials partner? North Texas Trials Association asks newcomers to use its contact page. Compare Red River Motorcycle Trails and Twin Hills Cycle Ranch with your riding partner before making the drive.',
   ],
   ut: [
     'In the Helper listings, the Utah Motorcycle Off-Road Racing Association offers a one-day option. Check that the round you want accepts day entries and ask where to sign in on race morning.',
@@ -160,7 +161,7 @@ export const stateIntroProfiles: Record<string, string[]> = {
   in: ['stoney-lonesome-motorcycle-club-fort-wayne-in', 'hoosier-hilltoppers-mx-club-seymour-in'],
   ks: ['cessna-motorcycle-club-derby-ks', 'national-pgr-mulvane-ks'],
   la: ['acadiana-dirt-riders-inc-lafayette-la', 'acadiana-dirt-riders-inc-lafayette-la'],
-  ma: ['yankee-beemers-boston-ma', 'new-england-retreads-norwood-ma'],
+  ma: ['yankee-beemers-boston-ma', 'springfield-motorcycle-club-inc-brimfield-ma', 'new-england-retreads-norwood-ma'],
   md: ['baltimore-county-trail-riders-assoc-white-hall-md', 'heart-and-soul-racing-colora-md'],
   mi: ['bulldog-riders-motorcycle-club-inc-flint-mi', 'flint-motorcycle-club-clio-mi'],
   mn: ['flying-dutchmen-cycle-club-brooklyn-park-mn', 'bmw-motorcycle-club-of-minnesota-minneapolis-mn'],

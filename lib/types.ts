@@ -9,6 +9,7 @@ export interface ClubDiscovery {
   bikeRequirements?: string;
   guestParticipation?: string;
   contactUrl?: string;
+  contactGuidance?: string;
   calendarUrl?: string;
   ridingArea?: string;
 }

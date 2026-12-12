@@ -51,7 +51,15 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 
   return <SearchResults
     query={query} states={states} state={state} activity={activity} guest={guest} error={error}
-    clubs={results.slice((page - 1) * pageSize, page * pageSize).map(toPublicClub)}
+    clubs={results.slice((page - 1) * pageSize, page * pageSize).map(club => {
+      const facts = reviewedFacts.get(club.slug);
+      const area = facts?.ridingArea;
+      return {
+        ...toPublicClub(club),
+        guestInformation: guest ? facts?.guestParticipation : undefined,
+        matchedArea: query && area?.toLowerCase().includes(query.toLowerCase()) ? area : undefined,
+      };
+    })}
     total={results.length} reviewed={reviewed.length} page={page} pages={pages}
   />;
 }

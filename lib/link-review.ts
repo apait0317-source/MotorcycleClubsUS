@@ -1,7 +1,19 @@
-// Manually withheld after error pages or repeated access failures on December 12, 2026. Keep monitoring
+// Manually withheld after failures, stale pages or unrelated content on December 12, 2026. Keep monitoring
 // the exact URLs in the evidence archive. Remove a hold only after inspecting
 // the restored page. An access failure does not establish a club closure.
 export const withheldUrls: readonly string[] = [
+  'http://borinqueneersmc.org/',
+  'http://gktrailriders.com',
+  'http://www.eccuma.com/',
+  'http://www.meteormc.com',
+  'http://www.norcalmc.net/',
+  'http://www.phmc-usa.com/',
+  'http://www.rockstarsmc.com',
+  'http://www.sjer.org',
+  'https://dirtdiggersnorthmc.com/',
+  'https://gktrailriders.com/about-us',
+  'https://gktrailriders.com/annual-events',
+  'https://sjer.org/index.html',
   'http://stocktonmc.org',
   'http://www.onebloodmc35.com/',
   'https://bmwmoa.org/event-organizer/bmw-club-of-northern-california/',

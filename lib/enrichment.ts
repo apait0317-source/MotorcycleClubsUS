@@ -3,7 +3,7 @@ import { CLUB_KINDS, RIDING_ACTIVITIES } from './types';
 import { applyReviewedLocation, isReviewedCity } from './club-geography';
 import { getStateName } from './utils';
 
-const discoveryFields = ['kind', 'activities', 'membershipEligibility', 'bikeRequirements', 'guestParticipation', 'contactUrl', 'calendarUrl', 'ridingArea'];
+const discoveryFields = ['kind', 'activities', 'membershipEligibility', 'bikeRequirements', 'guestParticipation', 'contactUrl', 'contactGuidance', 'calendarUrl', 'ridingArea'];
 const fields = ['description', 'website', 'phone', 'listingStatus', 'name', 'location', ...discoveryFields.map(field => `discovery.${field}`)];
 const changeFields = ['description', 'website', 'phone', 'name', 'location', 'discovery'];
 const object = (v: unknown): v is Record<string, unknown> => v !== null && typeof v === 'object' && !Array.isArray(v);

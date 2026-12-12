@@ -6,7 +6,7 @@ import { ACTIVITY_LABELS } from '@/lib/market-discovery';
 import { RIDING_ACTIVITIES, type RidingActivity, type State } from '@/lib/types';
 
 interface Props {
-  clubs: PublicClub[];
+  clubs: (PublicClub & { guestInformation?: string; matchedArea?: string })[];
   states: State[];
   state?: State;
   error: string;
@@ -52,11 +52,12 @@ export default function SearchResults({ clubs, states, state, error, activity, g
           <input key={String(guest)} name="guest" type="checkbox" value="1" defaultChecked={guest}
             className="w-5 h-5 shrink-0 accent-amber-800" />
           <span>Only clubs with published guest information and an official contact.
-            <span className="block text-sm text-gray-600">Check which events allow guests. Some require an invitation.</span>
+            <span className="block text-sm text-gray-600">Includes race entry, spectator rules and restrictions. Some require an invitation.</span>
           </span>
         </label>
         <button type="submit" className="brand-button min-h-12 lg:col-start-4 lg:row-start-1">Find clubs</button>
       </form>
+      {state && query && <p className="mb-2 text-sm text-gray-700">The state filter uses the club’s listed location. Search all states to include organizers based across a state line.</p>}
       <p className="mb-3 break-words">
         {error ? error : query || state || guest || activity ? (
           <>{total} {total === 1 ? 'result' : 'results'}{query && <> for “{query}”</>}{state && <> in {state.name}</>}.
@@ -71,7 +72,7 @@ export default function SearchResults({ clubs, states, state, error, activity, g
         <Link className="py-3" href="/states">Browse by state</Link>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-        {clubs.map(club => <ClubCard key={club.slug} club={club} />)}
+        {clubs.map(club => <ClubCard key={club.slug} club={club} guestInformation={club.guestInformation} matchedArea={club.matchedArea} />)}
       </div>
       {pages > 1 && (
         <nav aria-label="Search pages" className="mt-8 flex justify-center items-center gap-5">

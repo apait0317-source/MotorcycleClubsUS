@@ -10,9 +10,11 @@ import { emitClubInteraction } from '@/lib/analytics';
 
 interface ClubCardProps {
   club: PublicClub;
+  guestInformation?: string;
+  matchedArea?: string;
 }
 
-export default function ClubCard({ club }: ClubCardProps) {
+export default function ClubCard({ club, guestInformation, matchedArea }: ClubCardProps) {
   const [imageError, setImageError] = useState(false);
 
   // Get image from images array if available, otherwise use featured_image
@@ -64,7 +66,10 @@ export default function ClubCard({ club }: ClubCardProps) {
             {capitalizeCity(club.City)}, {club.stateName}
           </p>
 
-          {club.summary && (
+          {matchedArea && <p className="text-sm mb-3 text-gray-800"><strong>Riding area</strong> · {matchedArea}</p>}
+          {guestInformation && <p className="text-sm mb-3 text-gray-800"><strong>Guest and event information</strong> · {guestInformation}</p>}
+          {(guestInformation || matchedArea) && <p className="text-sm mb-3 text-amber-800 underline">View profile and sources</p>}
+          {club.summary && !guestInformation && !matchedArea && (
             <div className="mb-3">
               <p className="text-xs font-medium text-amber-700 mb-1">Source-reviewed summary</p>
               <p className="text-sm text-gray-700 leading-relaxed line-clamp-4">{club.summary}</p>

@@ -1,11 +1,12 @@
-import { ACTIVITY_LABELS, KIND_LABELS, hasVisitorInformation, type PublicComparisonRow } from '@/lib/market-discovery';
+import { ACTIVITY_LABELS, KIND_LABELS, contactLabel, hasVisitorInformation, type PublicComparisonRow } from '@/lib/market-discovery';
 import type { MarketId } from '@/lib/analytics';
 import TrackedClubLink from './TrackedClubLink';
 
 function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
-  if (url === facts.calendarUrl) return 'Club calendar';
+  if (url === facts.calendarUrl) return 'Event information';
   if (url === facts.contactUrl) return 'Contact or joining page';
   const path = new URL(url).pathname;
+  if (path === '/pumpkin-run/' || path === '/pages/colorado-600') return 'Event details and registration';
   if (path === '/') return 'Club home';
   if (path === '/resources/circuits') return 'Race circuits';
   if (path === '/volunteer') return 'Volunteer roles';
@@ -21,8 +22,12 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
 export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicComparisonRow; marketId?: MarketId }) {
   const { facts, sources } = row;
   if (!Object.keys(facts).length) return null;
+  const calendarLabel = facts.calendarUrl && new URL(facts.calendarUrl).hostname === 'www.bayarearidersforum.com'
+    ? 'Scheduled group rides' : 'Club calendar';
+  const checkedContact = sources.contactUrl?.find(source => source.url === facts.contactUrl);
   const items = [
-    ['Visiting as a guest', facts.guestParticipation, 'guestParticipation'],
+    ['Before you contact the club', facts.contactGuidance, 'contactGuidance'],
+    ['Guests and event entry', facts.guestParticipation, 'guestParticipation'],
     ['Membership', facts.membershipEligibility, 'membershipEligibility'],
     ['Bike requirements', facts.bikeRequirements, 'bikeRequirements'],
     ['Riding activities', facts.activities?.map(activity => ACTIVITY_LABELS[activity]).join(', '), 'activities'],
@@ -36,11 +41,14 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
         {facts.contactUrl && (
           <TrackedClubLink href={facts.contactUrl} interaction={{ name: 'club_official_contact', clubId: row.id, surface: 'profile', marketId }}
             target="_blank" rel="noopener noreferrer" className="inline-block rounded-lg bg-gray-900 px-4 py-3 font-semibold text-white hover:bg-gray-700">
-            Official contact or join page ↗
+            {contactLabel(facts.contactUrl)} ↗
           </TrackedClubLink>
         )}
-        {facts.calendarUrl && <a href={facts.calendarUrl} className="py-3 font-semibold text-amber-800 underline">Club calendar ↗</a>}
+        {facts.calendarUrl && <a href={facts.calendarUrl} className="py-3 font-semibold text-amber-800 underline">{calendarLabel} ↗</a>}
       </div>
+      {checkedContact && <p className="mb-4 text-sm text-gray-600">
+        Contact page checked <time dateTime={checkedContact.checkedAt}>{checkedContact.checkedAt}</time>
+      </p>}
       <dl className="space-y-4">
         {items.map(([label, value, field]) => value && (
           <div key={field}>
