@@ -18,6 +18,12 @@ export interface OutboundEmail {
 
 export class EmailConfigError extends Error {}
 
+export class EmailDeliveryError extends Error {
+  constructor(readonly status: number) {
+    super(`Resend responded ${status}`);
+  }
+}
+
 export function getEmailConfig(env: NodeJS.ProcessEnv = process.env) {
   const apiKey = env.RESEND_API_KEY?.trim();
   const to = env.CONTACT_TO_EMAIL?.trim();
@@ -44,10 +50,8 @@ export async function sendEmail(
     // Never let a stalled provider hold the serverless function open.
     signal: AbortSignal.timeout(10_000),
   });
-  if (!res.ok) {
-    const detail = await res.text().catch(() => '');
-    throw new Error(`Resend responded ${res.status}: ${detail.slice(0, 200)}`);
-  }
+  // Provider error bodies may echo an address or other form content.
+  if (!res.ok) throw new EmailDeliveryError(res.status);
   const json: unknown = await res.json().catch(() => null);
   const id = json && typeof json === 'object' && 'id' in json ? json.id : undefined;
   if (typeof id !== 'string' || !id.trim()) throw new Error('Resend did not acknowledge message acceptance');

@@ -31,10 +31,21 @@ export default function PrivacyPage() {
           <li>Content you submit, such as club submissions and listing corrections.</li>
         </ul>
 
+        <p>
+          We use <a href="https://resend.com/legal/privacy-policy" className="underline">Resend</a> to deliver
+          private contact and club submission forms to our inbox. Resend processes the name, email address,
+          subject and message you submit. Include only what we need to review your request.
+        </p>
+        <p>
+          A GitHub listing report is public. Anyone can see the report and your GitHub username.
+          Keep personal details out of public reports and use the <Link href="/contact" className="underline">private form</Link> for removal requests.
+        </p>
+
         <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">Information collected automatically</h3>
         <ul className="list-disc pl-6 space-y-2">
           <li>IP address, browser type, device type, and operating system.</li>
-          <li>Pages visited, time on page, and the site that referred you.</li>
+          <li>Pages visited, time on page, and the site that referred you. Directory searches put your
+            search terms in the page URL. Avoid entering personal details.</li>
           <li>Cookies and similar identifiers set by us and by the third parties listed below.</li>
         </ul>
 

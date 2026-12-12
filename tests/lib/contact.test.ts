@@ -81,3 +81,9 @@ test('correctionHref percent-encodes ampersand and hash in the club name', () =>
   assert.ok(!href.includes('#'));
   assert.equal(query.split('&').length, 2);
 });
+
+test('reply-to accepts a single mailbox without trailing header breaks', () => {
+  for (const email of ['jane@example.com\r\n', '<jane@example.com>', 'other,jane@example.com']) {
+    assert.equal(validateContact({ ...good, email }).ok, false);
+  }
+});

@@ -1,12 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createContext, runInContext } from 'node:vm';
+import { createRequire } from 'node:module';
+import { googleConsentDefaults, googleAnalyticsInitialization } from '@/lib/consent';
 import type { ReactElement } from 'react';
 
 const previous = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID = 'G-TEST123456';
 // Load the real component after setting the build-time public configuration.
-const GoogleAnalytics = require('@/components/GoogleAnalytics').default;
+const GoogleAnalytics = createRequire(import.meta.url)('../../components/GoogleAnalytics').default;
 if (previous === undefined) delete process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 else process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID = previous;
 
@@ -48,4 +50,18 @@ test('consent initialization is scheduled before loading the measurement library
   const initialization = scripts.findIndex(script => typeof script.props.children === 'string');
   const library = scripts.findIndex(script => typeof script.props.src === 'string');
   assert.ok(initialization >= 0 && library > initialization);
+});
+
+test('early defaults work without Analytics and a later config preserves the CMP choice', () => {
+  const global = { dataLayer: [] as unknown[], window: undefined as unknown };
+  global.window = global;
+  const context = createContext(global);
+  runInContext(googleConsentDefaults(), context);
+  assert.equal(global.dataLayer.length, 1);
+  runInContext("window.gtag('consent', 'update', { analytics_storage: 'granted' })", context);
+  runInContext(googleAnalyticsInitialization('G-TEST123456'), context);
+  const commands = global.dataLayer.map(command => Array.from(command as ArrayLike<string>));
+  assert.deepEqual(commands.map(command => command.slice(0, 2).join(' ')).slice(0, 2), ['consent default', 'consent update']);
+  assert.equal(commands.filter(command => command[0] === 'consent').length, 2);
+  assert.equal(commands.at(-1)?.[0], 'config');
 });

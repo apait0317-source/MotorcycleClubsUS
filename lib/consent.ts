@@ -4,7 +4,7 @@
 // advertising AND analytics consent-mode settings must be enabled. This code
 // does not publish a CMP message or grant consent.
 
-export function googleAnalyticsInitialization(measurementId: string): string {
+export function googleConsentDefaults(): string {
   const defaults = {
     ad_storage: 'denied',
     ad_user_data: 'denied',
@@ -12,12 +12,28 @@ export function googleAnalyticsInitialization(measurementId: string): string {
     analytics_storage: 'denied',
     wait_for_update: 500,
   };
-  const id = JSON.stringify(measurementId).replace(/</g, '\\u003c');
   return `
     window.dataLayer = window.dataLayer || [];
-    function gtag(){window.dataLayer.push(arguments);}
-    gtag('consent', 'default', ${JSON.stringify(defaults)});
-    gtag('js', new Date());
-    gtag('config', ${id});
+    window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+    if (!window.mcusConsentInitialized) {
+      window.gtag('consent', 'default', ${JSON.stringify(defaults)});
+      window.mcusConsentInitialized = true;
+    }
   `;
+}
+
+export function googleAnalyticsInitialization(measurementId: string): string {
+  const id = JSON.stringify(measurementId).replace(/</g, '\\u003c');
+  return `
+    ${googleConsentDefaults()}
+    window.gtag('js', new Date());
+    window.gtag('config', ${id});
+  `;
+}
+
+// Static markup only. No publisher IDs, measurement IDs or request input here.
+export function googleConsentHead(): string {
+  return process.env.NEXT_PUBLIC_ADSENSE_ID || process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+    ? `<script id="google-consent-defaults">${googleConsentDefaults()}</script>`
+    : '';
 }

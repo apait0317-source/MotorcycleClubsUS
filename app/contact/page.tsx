@@ -50,9 +50,9 @@ function ContactForm() {
 
   if (status === 'success') {
     return (
-      <div className="bg-green-50 border border-green-200 rounded-xl p-6">
-        <h3 className="text-lg font-semibold text-green-800 mb-2">Message Sent</h3>
-        <p className="text-green-700">Thanks. Your message was sent.</p>
+      <div role="status" className="bg-green-50 border border-green-200 rounded-xl p-6">
+        <h3 className="text-lg font-semibold text-green-800 mb-2">Message accepted</h3>
+        <p className="text-green-700">Thanks. Our email service accepted your message for delivery.</p>
         <button onClick={() => setStatus('idle')} className="mt-4 text-green-600 hover:underline">
           Send another message
         </button>
