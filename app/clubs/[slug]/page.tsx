@@ -16,6 +16,8 @@ import { chapterOrgForId } from '@/lib/chapter-orgs';
 import ClubImage from '@/components/ClubImage';
 import ClubImageGallery from '@/components/ClubImageGallery';
 import SchemaMarkup from '@/components/SchemaMarkup';
+import { canOfferLink } from '@/lib/link-review';
+import { isAdEnabled } from '@/lib/ads';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { hasVisitorInformation } from '@/lib/market-discovery';
@@ -28,7 +30,11 @@ import { clubMetaDescription, clubTitle } from '@/lib/seo';
 
 // Keep imported phone numbers out of the page, snippet and schema when a reviewed path exists.
 function profileContact(club: Club, row = toPublicComparisonRow(club)) {
-  return row?.facts.contactUrl ? { ...club, phone: club.editorial?.changes.phone || '' } : club;
+  return {
+    ...club,
+    phone: row?.facts.contactUrl ? club.editorial?.changes.phone || '' : club.phone,
+    website: canOfferLink(club.website) ? club.website : '',
+  };
 }
 
 interface PageProps {
@@ -131,7 +137,8 @@ export default async function ClubPage({ params }: PageProps) {
   const amaChartered = isTemplateDescription(club.description);
   const chapterOrg = chapterOrgForId(club.place_id);
   // Profiles can be indexed before their visiting or joining information is ready for ads.
-  const showAds = Boolean(comparisonRow && hasVisitorInformation(comparisonRow.facts));
+  // Publishing a new contact should never opt a profile into automatic ads.
+  const showAds = isAdEnabled('inline') && Boolean(comparisonRow && hasVisitorInformation(comparisonRow.facts));
   const showDescription = Boolean(club.description) && !amaChartered;
   const cityName = capitalizeCity(club.City);
   // A city-and-state address repeats the location line under the name.
@@ -140,7 +147,7 @@ export default async function ClubPage({ params }: PageProps) {
   // domain to visitors again as a reference link.
   const publicSourceUrls = club.editorial ? [...new Set(club.editorial.evidence
     .filter(source => !(club.editorial!.changes.website === '' && source.fields.every(field => field === 'website')))
-    .map(source => source.url))] : [];
+    .map(source => source.url).filter(canOfferLink))] : [];
   // Most links are Google Maps listings, but AMA chapters link to the association's charter search.
   const linkLabel = /americanmotorcyclist\.com/i.test(club.link) ? 'View AMA source' : 'View on Google Maps';
 
@@ -201,17 +208,23 @@ export default async function ClubPage({ params }: PageProps) {
               </span>
             </div>
 
+            {club.website && !contact.website && (
+              <p className="my-4 text-amber-900">The listed website was unavailable at our last check.
+                Confirm this club’s current activity and visitor arrangements before traveling.</p>
+            )}
             {comparisonRow?.facts.ridingArea && (
               <p className="text-gray-800">
                 <strong>Riding area</strong> · {comparisonRow.facts.ridingArea}{' '}
                 {comparisonRow.sources.ridingArea?.map(source => (
-                  <a className="underline text-sm text-amber-800" key={source.url + source.checkedAt} href={source.url}>Area source · {source.checkedAt}</a>
+                  <a className="inline-block mr-3 py-2 underline text-sm text-amber-800" key={source.url + source.checkedAt} href={source.url}>
+                    {source.url === comparisonRow.facts.contactUrl ? 'Contact location' : 'Area source'} · {source.checkedAt}
+                  </a>
                 ))}
               </p>
             )}
             {comparisonRow && <ClubDiscoveryFacts row={comparisonRow} marketId={market && isMarketId(market.id) ? market.id : undefined} />}
-            {!comparisonRow?.facts.contactUrl && club.editorial?.changes.website && (
-              <p className="my-4"><a href={club.website} className="text-amber-800 font-semibold underline">Reviewed website ↗</a> · Confirm guest access before visiting.</p>
+            {!comparisonRow?.facts.contactUrl && contact.website && club.editorial?.changes.website && (
+              <p className="my-4"><a href={contact.website} className="text-amber-800 font-semibold underline">Reviewed website ↗</a> · Confirm guest access before visiting.</p>
             )}
             {comparisonRow?.facts.contactUrl && <Link href="/guides/can-i-ride-as-a-guest" className="inline-block text-sm text-amber-800 underline mb-3">What to confirm before a guest ride</Link>}
             {showDescription && (
@@ -302,12 +315,12 @@ export default async function ClubPage({ params }: PageProps) {
                   </dd>
                 </div>
               )}
-              {club.website && (
+              {contact.website && (
                 <div>
                   <dt className="text-sm font-medium text-gray-500">{club.editorial?.changes.website ? 'Website' : 'Website on file'}</dt>
                   <dd className="mt-1">
-                    <a href={club.website} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline break-all">
-                      {club.website}
+                    <a href={contact.website} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline break-all">
+                      {contact.website}
                     </a>
                   </dd>
                 </div>

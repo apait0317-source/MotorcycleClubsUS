@@ -2,7 +2,8 @@ import { sharedProfileDomains, visitorAudit } from '../lib/visitor-audit';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { auditContent } from '../lib/content-audit';
-import { getAllClubs } from '../lib/data';
+import { getClubImages } from '../lib/images';
+import { getAllClubs, isListableClub, isMotorcycleClub } from '../lib/data';
 
 const report = auditContent(getAllClubs());
 const directory = resolve('.content-reports');
@@ -24,3 +25,13 @@ console.log('Profiles with visitor sources due for review:', visits.filter(row =
 const domains = sharedProfileDomains(getAllClubs());
 writeFileSync(resolve(directory, 'shared-domains.json'), JSON.stringify(domains, null, 2) + '\n');
 console.log('Shared website hosts to check manually:', domains.length);
+
+// Inventory only. A manifest entry or an accessible URL cannot prove permission.
+const photos = getAllClubs().filter(isMotorcycleClub).flatMap(club => {
+  const files = getClubImages(club.place_id).map(image => image.filename);
+  const external = [...new Set([club.featured_image, club.featured_image_original].filter(Boolean))];
+  if (!files.length && !external.length) return [];
+  return [{ slug: club.slug, profile: isListableClub(club), files, external }];
+});
+writeFileSync(resolve(directory, 'photo-inventory.json'), JSON.stringify(photos, null, 2) + '\n');
+console.log('Profiles with photo references to reconcile against permission records:', photos.filter(item => item.profile).length);

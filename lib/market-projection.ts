@@ -2,6 +2,7 @@ import type { Club, ClubDiscovery } from './types';
 import type { PublicComparisonRow } from './market-discovery';
 import { approvedDiscoveryFacts } from './enrichment';
 import { getClubBySlug, isListableClub } from './data';
+import { canOfferLink } from './link-review';
 import { markets } from './markets';
 
 // Only this selected provenance crosses into client comparison props.
@@ -10,8 +11,16 @@ export function toPublicComparisonRow(club: Club): PublicComparisonRow | undefin
   const facts = approvedDiscoveryFacts(club);
   const sources: PublicComparisonRow['sources'] = {};
   for (const key of Object.keys(facts) as (keyof ClubDiscovery)[]) {
-    sources[key] = [...new Map(club.editorial!.evidence.filter(source => source.fields.includes(`discovery.${key}`))
+    const value = facts[key];
+    if ((key === 'contactUrl' || key === 'calendarUrl') && typeof value === 'string' && !canOfferLink(value)) {
+      delete facts[key];
+      continue;
+    }
+    sources[key] = [...new Map(club.editorial!.evidence.filter(source =>
+      canOfferLink(source.url) && source.fields.includes(`discovery.${key}`))
       .map(source => [`${source.url}|${source.checkedAt}`, { url: source.url, checkedAt: source.checkedAt }])).values()];
+    // Avoid repeating visitor guidance that can no longer be checked.
+    if (!sources[key]?.length) delete facts[key];
   }
   return { id: club.place_id, slug: club.slug, name: club.name, city: club.City, state: club.State,
     profileHref: `/clubs/${club.slug}`, facts, sources };

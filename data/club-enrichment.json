@@ -372,7 +372,9 @@
       "phone": "+1 612-201-6938",
       "discovery": {
         "kind": "brand-owners",
-        "membershipEligibility": "The club says BMW riders and enthusiasts can join at any time. Memberships renew in September."
+        "membershipEligibility": "The club says BMW riders and enthusiasts can join at any time. Memberships renew in September.",
+        "contactUrl": "https://www.bmwmocm.com/content.aspx?page_id=4&club_id=285381",
+        "calendarUrl": "https://www.bmwmocm.com/content.aspx?page_id=4001&club_id=285381"
       }
     },
     "evidence": [
@@ -410,10 +412,30 @@
           "kind: page text reads \"The common interest is BMW motorcycles, and the club has grown to over 160 members.\"",
           "membershipEligibility: page text reads \"to provide an opportunity for BMW riders and enthusiasts to come together\""
         ]
+      },
+      {
+        "url": "https://www.bmwmocm.com/content.aspx?page_id=4&club_id=285381",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Minnesota club directory identifies the membership contact."
+        ]
+      },
+      {
+        "url": "https://www.bmwmocm.com/content.aspx?page_id=4001&club_id=285381",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The Minnesota BMW club maintains an event calendar with a grid view."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Original summary reviewed against live official source capture m7. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Original summary reviewed against live official source capture m7. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl against the linked club material."
   },
   {
     "placeId": "ChIJ-3ZxtDDV5YkRS-VmOmXMGBk",
@@ -517,7 +539,11 @@
     "expectedName": "Chula Chaser",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Chula Chaser is a Fort Worth biker organization whose charitable work focuses on children served by MHMR. Its stated purpose is to collect both money and toys for those children. The organization presents its work as a brotherhood of bikers and offers ways to help through donations and volunteering. Its official site also includes an Olds Kool Biker Rally section."
+      "description": "Chula Chaser is a Fort Worth biker organization whose charitable work focuses on children served by MHMR. Its stated purpose is to collect both money and toys for those children. The organization presents its work as a brotherhood of bikers and offers ways to help through donations and volunteering. Its official site also includes an Olds Kool Biker Rally section.",
+      "discovery": {
+        "contactUrl": "https://chulachasers.com/contact-us",
+        "guestParticipation": "Chula Chaser invites visitors to Dirty Water Saloon in Fort Worth on the first Saturday of the month. Check the time with the group before heading over. This is a chance to meet the group, with no ride departure specified."
+      }
     },
     "evidence": [
       {
@@ -532,10 +558,21 @@
           "Raises money and toys for children served by MHMR.",
           "Site identifies Fort Worth and has Olds Kool Biker Rally section."
         ]
+      },
+      {
+        "url": "https://chulachasers.com/contact-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Chula Chaser invites visitors to a Fort Worth venue on the first Saturday and offers contact through Facebook."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Original summary reviewed against live official source capture 12. Identity follows the supplied record; no location correction or unsupported chapter contact substitution."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Original summary reviewed against live official source capture 12. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. December 12 follow-up. Checked contactUrl, guestParticipation against the linked club material."
   },
   {
     "placeId": "ChIJZah8WIIfnlQRljj19mU2egg",
@@ -1021,7 +1058,13 @@
         "activities": [
           "racing"
         ],
-        "guestParticipation": "The club is private, but it says everyone is welcome to attend or take part in its public events. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "The club is private, but it says everyone is welcome to attend or take part in its public events. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "https://flyingdutchmenmotorcycleclub.com/contact/",
+        "ridingArea": "Just outside New Ulm in the Minnesota River valley. The hill climb and flat-track oval are on private club grounds."
+      },
+      "location": {
+        "city": "New Ulm",
+        "state": "mn"
       }
     },
     "evidence": [
@@ -1050,10 +1093,31 @@
           "activities: page text reads \"Road Runs, Hill Climbs and Flat Track Races\"",
           "guestParticipation: page text reads \"The Flying Dutchmen Motorcycle Club is a private club.\""
         ]
+      },
+      {
+        "url": "https://flyingdutchmenmotorcycleclub.com/contact/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The contact page lists club email and a New Ulm mailing address."
+        ]
+      },
+      {
+        "url": "https://flyingdutchmenmotorcycleclub.com/about/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "location",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club locates its grounds outside New Ulm and describes its hill and dirt oval."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, location, ridingArea against the linked club material."
   },
   {
     "placeId": "ChIJIeIoYsXBwogRpFvyp7LqzJk",
@@ -1317,7 +1381,8 @@
       "website": "https://www.mrf.org/",
       "discovery": {
         "kind": "advocacy",
-        "contactUrl": "https://www.mrf.org/join-the-mrf"
+        "contactUrl": "https://www.mrf.org/join-the-mrf",
+        "membershipEligibility": "Select a membership level online or print an application. If you are renewing, have the email from your existing membership handy."
       }
     },
     "evidence": [
@@ -1355,10 +1420,20 @@
         "factNotes": [
           "contactUrl: page text reads \"Users of iPhones and other Apple products may need to use this alternate form: [ Apple Form ]\""
         ]
+      },
+      {
+        "url": "https://www.mrf.org/join-the-mrf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The foundation accepts applications online by level and also offers a printable application."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked membershipEligibility against the linked club material."
   },
   {
     "placeId": "ChIJa_ZaHuVBAIkRVETbsBCs7N0",
@@ -1369,7 +1444,8 @@
       "discovery": {
         "kind": "brand-owners",
         "membershipEligibility": "A rider must be a national H.O.G. member before joining the local chapter. The chapter has a downloadable application form.",
-        "guestParticipation": "Guests are welcome at the chapter. A spouse without a national membership may attend meetings, events and rides as a guest. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "Guests are welcome at the chapter. A spouse without a national membership may attend meetings, events and rides as a guest. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "https://www.myrtlebeachhog.com/send-us-an-email-or-give-us-a-call--xcontact"
       }
     },
     "evidence": [
@@ -1408,10 +1484,20 @@
           "membershipEligibility: page text reads \"Please note that you must be a National H.O.G® member before joining any local H.O.G.® Chapter.\"",
           "guestParticipation: page text reads \"Remember, at Myrtle Beach H.O.G.® you can always come as a guest!\""
         ]
+      },
+      {
+        "url": "https://www.myrtlebeachhog.com/send-us-an-email-or-give-us-a-call--xcontact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The chapter accepts email inquiries through the web form."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "placeId": "ChIJfwbnb7hx1oYRrnbnCobiHng",
@@ -1489,7 +1575,8 @@
           "touring",
           "adventure-dual-sport"
         ],
-        "guestParticipation": "The club meets on Monday nights at 8 PM and invites riders to drop in. Its annual Greenhorn ride is open to the public. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "Motorcyclists can visit on open Monday evenings. Check the home page for members-only meetings, federal holidays and the winter break. Use Get in Touch to confirm the first open Monday after a break.",
+        "contactUrl": "https://www.pasadenamotorcycleclub.com/"
       }
     },
     "evidence": [
@@ -1522,17 +1609,36 @@
         "url": "https://www.pasadenamotorcycleclub.com/about-us",
         "checkedAt": "2026-11-28",
         "fields": [
-          "discovery.activities",
-          "discovery.guestParticipation"
+          "discovery.activities"
         ],
         "factNotes": [
           "activities: page text reads \"the Greenhorn evolved into a popular 2-day road ride and rally (with a Dual Sport option for dirt riders)\"",
           "guestParticipation: page text reads \"The PMC meets every Monday* night at 8PM to discuss club business. Ride over and drop in sometime.\""
         ]
+      },
+      {
+        "url": "https://www.pasadenamotorcycleclub.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Get in Touch form appears below the clubhouse visiting exceptions."
+        ]
+      },
+      {
+        "url": "https://www.pasadenamotorcycleclub.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The homepage posts a Monday visiting window with federal holiday, closed meeting and winter exceptions. The winter notice is ambiguous about the restart date."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, guestParticipation against the linked club material.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "pasadena-motorcycle-club-glendale-ca",
     "expectedState": "ca"
@@ -1553,7 +1659,8 @@
         "kind": "traditional-mc",
         "activities": [
           "touring"
-        ]
+        ],
+        "contactUrl": "https://baltimoreramblers.com/contact-us"
       }
     },
     "evidence": [
@@ -1614,10 +1721,20 @@
           "kind: page text reads \"The Baltimore Ramblers M.C. is a traditional MC – a collection of Brothers who like to ride and have a good time.\"",
           "activities: page text reads \"With the trails and hills no longer available, the Club focused more on riding and touring.\""
         ]
+      },
+      {
+        "url": "https://baltimoreramblers.com/contact-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Ramblers invite questions via club email or the web form."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "ramblers-clubhouse-ellicott-city-md",
     "expectedState": "md"
@@ -1776,6 +1893,11 @@
         ],
         "membershipEligibility": "People interested in joining are asked to attend a Thursday night meeting at the clubhouse. Confirm current arrangements with the club before visiting.",
         "guestParticipation": "Visitors can meet the club on a Thursday evening at 8:00 PM or join it on a Sunday morning. Confirm current arrangements with the club before visiting."
+      },
+      "location": {
+        "city": "Amityville",
+        "state": "ny",
+        "address": "6 Seabro Ave, Amityville, NY 11701"
       }
     },
     "evidence": [
@@ -1815,10 +1937,20 @@
         "factNotes": [
           "guestParticipation: page text reads \"meet up with us on a Thursday evening at 8:00 PM. You can also join us on a Sunday morning\""
         ]
+      },
+      {
+        "url": "http://www.southshoremotorcycleclub.com/about-us.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "location"
+        ],
+        "factNotes": [
+          "The club identifies its clubhouse on Seabro Avenue in Amityville, New York."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked location against the linked club material."
   },
   {
     "placeId": "ChIJK0IOUySoa4gR9b6wa-2I74A",
@@ -1838,7 +1970,8 @@
           "adventure-dual-sport"
         ],
         "membershipEligibility": "New members are sponsored by a current member, who invites them to a club meeting to apply. Members must belong to the AMA.",
-        "guestParticipation": "Hare scramble races and the national dual sport and adventure ride are open to the public, and public riders need AMA membership. At other times riding on the property is for members only. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "Hare scramble races and the national dual sport and adventure ride are open to the public, and public riders need AMA membership. At other times riding on the property is for members only. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "http://stoneylonesomemc.com/About-Us/Contact-Us"
       }
     },
     "evidence": [
@@ -1892,10 +2025,20 @@
           "membershipEligibility: page text reads \"Prospective club members are sponsored into the club by a current member. If you know a club member, you can ask him/her to be your sponsor. Your sponsor will need to invite you to a club meeting at which time you may fi\"",
           "guestParticipation: page text reads \"Hare Scramble races and National Dual Sport and Adventure rides are open to the public, at all other times access to ride the property is restricted to members only.\""
         ]
+      },
+      {
+        "url": "http://stoneylonesomemc.com/About-Us/Contact-Us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Stoney Lonesome asks for the subject of the inquiry in its club form."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. Independent review revision: removed the public-access restriction from description and evidence notes; no access policy asserted. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. Independent review revision: removed the public-access restriction from description and evidence notes; no access policy asserted. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "stoney-lonesome-motorcycle-club-fort-wayne-in",
     "expectedState": "in"
@@ -1912,7 +2055,9 @@
           "road-social",
           "touring"
         ],
-        "guestParticipation": "The chapter has a Take a Test Ride page about being a guest on a ride or attending a meeting. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "You can try a meeting or a ride. For a ride, look up the departure point and time on the calendar. Arrive early enough to sign the guest release and hear the road captain explain the route and group riding procedures.",
+        "contactUrl": "https://www.turquoisetrailhog.org/join",
+        "calendarUrl": "https://www.turquoisetrailhog.org/calendar"
       }
     },
     "evidence": [
@@ -1944,17 +2089,46 @@
         "url": "https://www.turquoisetrailhog.org/join",
         "checkedAt": "2026-11-28",
         "fields": [
-          "discovery.activities",
-          "discovery.guestParticipation"
+          "discovery.activities"
         ],
         "factNotes": [
           "activities: page text reads \"Most rides are led by trained Road Captains and include scenic routes, food and gas stops, and interesting activities.\"",
           "guestParticipation: page text reads \"learn about being a guest on one of our rides, or attending a meeting.\""
         ]
+      },
+      {
+        "url": "https://www.turquoisetrailhog.org/join",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The chapter joining page links its application and guest ride instructions."
+        ]
+      },
+      {
+        "url": "https://www.turquoisetrailhog.org/calendar",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The calendar distinguishes chapter business from rides."
+        ]
+      },
+      {
+        "url": "https://www.turquoisetrailhog.org/take-test-ride",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Guests may attend a meeting or ride. The chapter requires a signed guest ride release and describes a Road Captain briefing."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, guestParticipation against the linked club material."
   },
   {
     "placeId": "ChIJr22ZIv_1kFQRBQzIWr7TokE",
@@ -2236,7 +2410,10 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "Freedom Riders MC publishes its club address on East Thayer Avenue in Bismarck, North Dakota. Its official site provides an events calendar and a dedicated bike show section. The show pages distinguish applications for motorcycles, vendors and sponsors, and also solicit DAV auction donations. Separate published contacts cover the club presidency, bike show and show auction.",
-      "website": "https://frmcnd.com/"
+      "website": "https://frmcnd.com/",
+      "discovery": {
+        "contactUrl": "https://frmcnd.com/contact-us/"
+      }
     },
     "evidence": [
       {
@@ -2272,10 +2449,20 @@
         "factNotes": [
           "Uncached official club homepage identifies Freedom Riders MC in Bismarck and its bike show."
         ]
+      },
+      {
+        "url": "https://frmcnd.com/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Freedom Riders lists separate contacts for the club, bike show and auction."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Original summary reviewed against live official source capture n20. Identity follows the supplied record; no location correction or unsupported chapter contact substitution.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Original summary reviewed against live official source capture n20. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. December 12 follow-up. Checked contactUrl against the linked club material.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "freedom-riders-mc-bismarck-nd",
     "expectedState": "nd"
@@ -3772,7 +3959,13 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "Blue Knights New York VII serves Staten Island and Brooklyn as a law enforcement motorcycle chapter. Its membership rules cover qualifying active, retired and disabled former officers, along with motorcycle licensing and ownership requirements. The chapter describes its activities as family oriented. Its contact page lists meetings on Ontario Avenue in Staten Island and states that meetings and rides are closed to the general public, while members' families, invited guests and prospective members may attend meetings.",
-      "name": "Blue Knights New York VII"
+      "name": "Blue Knights New York VII",
+      "discovery": {
+        "contactUrl": "https://bkny7.com/contact-us",
+        "guestParticipation": "Meetings and rides are closed to the general public. The chapter welcomes invited guests, potential applicants, law enforcement personnel and member families at meetings. Check with the chapter before attending.",
+        "membershipEligibility": "Review the chapter’s law enforcement criteria for active, retired or disabled former officers. Active officers need arrest powers and paid government employment. Applicants need a valid motorcycle license.",
+        "bikeRequirements": "Applicants must own a motorcycle or plan to buy one within six months."
+      }
     },
     "evidence": [
       {
@@ -3811,10 +4004,32 @@
         "factNotes": [
           "Identifies Chapter VII, serving Staten Island and Brooklyn, and describes law-enforcement eligibility and riding."
         ]
+      },
+      {
+        "url": "https://bkny7.com/contact-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The chapter offers a contact form and application. Meetings and rides are closed to the general public. The meeting invitation specifically includes invited guests and prospective candidates."
+        ]
+      },
+      {
+        "url": "https://bkny7.com/about-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The application criteria cover active officers with arrest powers, retired or disabled former officers, licensing and a six-month motorcycle purchase window."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Confirm local chapter using exact address, then summarize eligibility and public-access boundaries. No general public attendance invitation, personal contacts, current event assumptions or national membership statistics are added.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Confirm local chapter using exact address, then summarize eligibility and public-access boundaries. No general public attendance invitation, personal contacts, current event assumptions or national membership statistics are added. December 12 follow-up. Checked contactUrl, guestParticipation, membershipEligibility, bikeRequirements against the linked club material.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "blue-knights-staten-island-ny",
     "expectedState": "ny"
@@ -3982,8 +4197,7 @@
         "activities": [
           "road-social",
           "touring"
-        ],
-        "contactUrl": "https://www.ppimrg.com/event-details/redstone-colorado-overnight-trip-and-rides"
+        ]
       }
     },
     "evidence": [
@@ -4053,20 +4267,10 @@
         "factNotes": [
           "activities: page text reads \"Redstone Colorado Overnight Trip and Rides Sat, Jun 21\""
         ]
-      },
-      {
-        "url": "https://www.ppimrg.com/event-details/redstone-colorado-overnight-trip-and-rides",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.contactUrl"
-        ],
-        "factNotes": [
-          "contactUrl: page text reads \"Please email pikespeakimrg@gmail.com with any questions or for instructions on how to book.\""
-        ]
       }
     ],
     "verifiedAt": "2026-11-28",
-    "reviewNote": "Summarize archived activity types without presenting the stale upcoming-events label as a current schedule. Manufacturer directory was retrieved during the New Braunfels research and also includes the exact Pikes Peak entry. No outdated dues prices or named individuals are published. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "reviewNote": "Summarize archived activity types without presenting the stale upcoming-events label as a current schedule. Manufacturer directory was retrieved during the New Braunfels research and also includes the exact Pikes Peak entry. No outdated dues prices or named individuals are published. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12. Removed the contact action for a closed June 2025 registration. The event remains historical evidence only. The membership page advertised 2024 dues."
   },
   {
     "placeId": "ChIJXfS5kzEdBYgRC-3l-JWxyeY",
@@ -4764,7 +4968,8 @@
     "changes": {
       "description": "Bikers Who Care connects motorcycling with children's charities in Clarksville. Its 2019 event flyer documents the Leslie W. Watson Memorial Toy Run and support for Camp Rainbow, described there as a summer camp for seriously ill children run by the Clarksville Dream Factory. A 2026 Montgomery County announcement also names the group as a partner in a separate mini toy run with YAIPak, county parks staff and a local motorcycle dealership.",
       "discovery": {
-        "contactUrl": "https://bikerswhocare.org/"
+        "contactUrl": "https://bikerswhocare.org/",
+        "guestParticipation": "Bikers Who Care invites the public to support its work by attending events. Ask which activities are open to spectators and which require a ride registration."
       }
     },
     "evidence": [
@@ -4802,10 +5007,20 @@
         "factNotes": [
           "contactUrl: page text reads \"Contact Us: 931.551.9878\""
         ]
+      },
+      {
+        "url": "https://bikerswhocare.org/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The charity expressly invites visitors to attend events to help its cause."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "The 2019 flyer was retrievable although home/About returned 503. Historical Camp Rainbow and memorial-event facts are scoped to published materials; the separately dated 2026 partnership is a published announcement, not an assertion of verified event completion. No personal contacts, prices or current schedule added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "The 2019 flyer was retrievable although home/About returned 503. Historical Camp Rainbow and memorial-event facts are scoped to published materials; the separately dated 2026 partnership is a published announcement, not an assertion of verified event completion. No personal contacts, prices or current schedule added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked guestParticipation against the linked club material."
   },
   {
     "placeId": "ChIJYfuwP0y_cEgR032v9uQ6Lbs",
@@ -5933,7 +6148,9 @@
         "activities": [
           "touring"
         ],
-        "bikeRequirements": "The club says it welcomes all motorcycle brands."
+        "bikeRequirements": "The club says it welcomes all motorcycle brands.",
+        "contactUrl": "https://azratpackmc.com/join/",
+        "calendarUrl": "https://azratpackmc.com/events/"
       }
     },
     "evidence": [
@@ -5973,10 +6190,30 @@
           "activities: page text reads \"We promote a sport-touring/touring lifestyle for our experienced riders\"",
           "bikeRequirements: page text reads \"We are an all brand inclusive club focusing on it’s people rather than solely on their bikes.\""
         ]
+      },
+      {
+        "url": "https://azratpackmc.com/join/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Join page explains the club contribution and membership terms."
+        ]
+      },
+      {
+        "url": "https://azratpackmc.com/events/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "AZRATPack publishes its own event listings."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -6573,7 +6810,8 @@
           "racing",
           "adventure-dual-sport"
         ],
-        "membershipEligibility": "Motorcycle riders of every skill level can join."
+        "membershipEligibility": "Riders of all skill levels can join. The club announces the location of its second Tuesday meeting in advance. Ask about attending before you make the trip.",
+        "contactUrl": "https://trsaz.org/contact-us/"
       }
     },
     "evidence": [
@@ -6601,18 +6839,38 @@
         ]
       },
       {
-        "url": "https://trsaz.org/",
-        "checkedAt": "2026-11-28",
+        "url": "https://trsaz.org/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The club has a public inquiry form separate from its members forum."
+        ]
+      },
+      {
+        "url": "https://trsaz.org/about-us/",
+        "checkedAt": "2026-12-12",
         "fields": [
           "discovery.membershipEligibility"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"TRS is open to all motorcycle riders regardless of skill level.\""
+          "The organization lists a monthly meeting with the location announced before the date."
+        ]
+      },
+      {
+        "url": "https://trsaz.org/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "TRS states that all motorcycle riders can join regardless of skill level."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, membershipEligibility against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -6824,14 +7082,17 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://www.bigbeartrailriders.com/",
-      "description": "Big Bear Trail Riders is a dual-sport motorcycle club that identifies its base near Big Bear Lake in Southern California. It says its riders have explored local dirt roads and mountain trails since the 1980s and identifies itself as an AMA District 37 Dual Sport affiliate. The club advertised a two-day dual-sport and adventure-bike ride for June 2026.",
+      "description": "Big Bear Trail Riders takes dual-sport motorcycles onto dirt roads and mountain trails near Big Bear Lake. Its second Saturday meeting is open to the public. A group ride often follows the meeting. The club calendar lists changes and cancellations for the breakfast gathering and the ride.",
       "discovery": {
         "activities": [
           "adventure-dual-sport",
           "trail-offroad"
         ],
         "membershipEligibility": "Anyone with an interest in recreational trail riding or organized dual-sport events can join. The club accepts riders of every ability level.",
-        "guestParticipation": "Monthly meetings on the second Saturday are open to the public and are usually followed by a group ride. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "Monthly meetings on the second Saturday are open to the public and are usually followed by a group ride. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "https://www.bigbeartrailriders.com/content.aspx?page_id=4&club_id=849383",
+        "calendarUrl": "https://www.bigbeartrailriders.com/content.aspx?page_id=4001&club_id=849383",
+        "ridingArea": "Around Big Bear Lake in the San Bernardino National Forest. Use the event listing for directions. South El Monte is the club contact city."
       }
     },
     "evidence": [
@@ -6850,7 +7111,6 @@
         "url": "https://www.bigbeartrailriders.com/content.aspx?club_id=849383&page_id=9",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -6863,7 +7123,6 @@
         "url": "https://www.bigbeartrailriders.com/content.aspx?club_id=849383&item_id=2883006&page_id=4002",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -6883,10 +7142,64 @@
           "membershipEligibility: page text reads \"Membership is open to anyone interested in recreational trail-riding or participating in organized dual-sport events, and we welcome riders of all ability levels\"",
           "guestParticipation: page text reads \"Our meetings are held on the second Saturday of each month. They are open to the public, and are usually followed by a group ride.\""
         ]
+      },
+      {
+        "url": "https://www.bigbeartrailriders.com/content.aspx?page_id=4001&club_id=849383",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The calendar marks the December 12 breakfast meeting and dual-sport ride as canceled."
+        ]
+      },
+      {
+        "url": "https://www.bigbeartrailriders.com/content.aspx?club_id=849383&page_id=9",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "description"
+        ],
+        "factNotes": [
+          "The club places its base near Big Bear Lake in the San Bernardino National Forest.",
+          "It describes dual-sport riding on dirt roads and trails.",
+          "The second Saturday meeting is open to the public.",
+          "A group ride often follows the meeting."
+        ]
+      },
+      {
+        "url": "https://www.bigbeartrailriders.com/content.aspx?page_id=4&club_id=849383",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The contact page lists South El Monte as the club city. Use the calendar for actual departure points."
+        ]
+      },
+      {
+        "url": "https://www.bigbeartrailriders.com/content.aspx?page_id=4&club_id=849383",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "General Information lists South El Monte as the contact city."
+        ]
+      },
+      {
+        "url": "https://www.bigbeartrailriders.com/content.aspx?page_id=4001&club_id=849383",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The December calendar shows a joint cancellation of the meeting and ride."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, ridingArea, description against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -7178,7 +7491,8 @@
         "activities": [
           "adventure-dual-sport"
         ],
-        "contactUrl": "https://cdsr.us/officialmembership/"
+        "contactUrl": "https://cdsr.us/officialmembership/",
+        "membershipEligibility": "Official membership requires at least six months. Members agree to the group’s values and put its Star and Chain logo on their bikes."
       }
     },
     "evidence": [
@@ -7237,10 +7551,20 @@
         "factNotes": [
           "contactUrl: page text reads \"Sign up to become a part of a rapidly growing group of riders\""
         ]
+      },
+      {
+        "url": "https://cdsr.us/officialmembership/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Official members agree to at least six months, follow club values and display the Star and Chain logo."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked membershipEligibility against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -7282,7 +7606,10 @@
         "activities": [
           "trail-offroad"
         ],
-        "guestParticipation": "The club's monthly board meeting is listed on its calendar as open to all. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "The club's monthly board meeting is listed on its calendar as open to all. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "https://www.pozoriders.com/contact",
+        "calendarUrl": "https://www.pozoriders.com/events-1-1-1",
+        "ridingArea": "Pozo OHV trails on the Central Coast. Ask the association which trailhead to use for a volunteer day."
       }
     },
     "evidence": [
@@ -7332,10 +7659,40 @@
         "factNotes": [
           "guestParticipation: page text reads \"Monthly Board Meeting. La Mexicana Restaurant 7495 El Camino Real Atascadero, CA. All are welcome.\""
         ]
+      },
+      {
+        "url": "https://www.pozoriders.com/contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Pozo Riders site accepts messages for the trail association."
+        ]
+      },
+      {
+        "url": "https://www.pozoriders.com/events-1-1-1",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The association publishes its meeting and event listings on the Pozo Riders site."
+        ]
+      },
+      {
+        "url": "https://www.pozoriders.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The trail group identifies the Pozo OHV trail system as its main maintenance area."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, ridingArea against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -7456,7 +7813,9 @@
           "road-social",
           "touring"
         ],
-        "membershipEligibility": "The club is for motorcyclists of all ages, interests and capabilities. AMA membership is recommended but not required."
+        "membershipEligibility": "Full membership carries an annual fee. If you want ride news before deciding, choose the mailing list option on How to Join.",
+        "contactUrl": "https://coast-riders.org/about-us/how-to-join/",
+        "calendarUrl": "https://coast-riders.org/calender/"
       }
     },
     "evidence": [
@@ -7500,18 +7859,47 @@
         "checkedAt": "2026-11-28",
         "fields": [
           "discovery.kind",
-          "discovery.activities",
-          "discovery.membershipEligibility"
+          "discovery.activities"
         ],
         "factNotes": [
           "kind: page text reads \"Coast Riders is a non-profit riding club for motorcyclists of all ages, interests and capabilities.\"",
           "activities: page text reads \"Organized rides. from half-day rides to multiple day tours.\"",
           "membershipEligibility: page text reads \"non-profit riding club for motorcyclists of all ages, interests and capabilities\""
         ]
+      },
+      {
+        "url": "https://coast-riders.org/about-us/how-to-join/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "How to Join separates paid membership from signing up for news."
+        ]
+      },
+      {
+        "url": "https://coast-riders.org/calender/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Coast Riders provides the ride and event calendar under Events."
+        ]
+      },
+      {
+        "url": "https://coast-riders.org/about-us/how-to-join/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The club offers an annual paid membership and a separate mailing list for riders who only want updates."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, membershipEligibility against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -7607,7 +7995,8 @@
         "activities": [
           "racing"
         ],
-        "membershipEligibility": "People can join online or during sign-up at a District 36 event."
+        "membershipEligibility": "People can join online or during sign-up at a District 36 event.",
+        "contactUrl": "https://ama-d36.org/contact-us/"
       }
     },
     "evidence": [
@@ -7665,10 +8054,20 @@
         "factNotes": [
           "membershipEligibility: page text reads \"Join or Renew District 36 Membership Online (PayPal and Credit Cards)\""
         ]
+      },
+      {
+        "url": "https://ama-d36.org/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The district groups contacts by area of responsibility for riding and racing."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -10692,7 +11091,9 @@
         "activities": [
           "road-social"
         ],
-        "bikeRequirements": "Motorcycles of all brands are welcome."
+        "bikeRequirements": "Motorcycles of all brands are welcome.",
+        "contactUrl": "https://crvbmw.org/questions/",
+        "calendarUrl": "https://crvbmw.org/events/"
       }
     },
     "evidence": [
@@ -10733,10 +11134,30 @@
           "activities: page text reads \"Our members enjoy weekly rides and social events throughout the entire year.\"",
           "bikeRequirements: page text reads \"Although we are a BMW motorcycle club, motorcycles of all brands are welcome.\""
         ]
+      },
+      {
+        "url": "https://crvbmw.org/questions/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The riders group embeds a form with a comments field on its Questions page."
+        ]
+      },
+      {
+        "url": "https://crvbmw.org/events/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The riders calendar has individual event listings with details."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -11623,7 +12044,9 @@
           "road-social"
         ],
         "membershipEligibility": "The club says all motorcyclists are welcome to be part of it.",
-        "bikeRequirements": "Owning a BMW is not required to be part of the club."
+        "bikeRequirements": "Owning a BMW is not required to be part of the club.",
+        "contactUrl": "https://www.bmwnef.org/content.aspx?page_id=4&club_id=931650",
+        "calendarUrl": "https://www.bmwnef.org/content.aspx?page_id=4001&club_id=931650"
       }
     },
     "evidence": [
@@ -11699,10 +12122,30 @@
           "membershipEligibility: page text reads \"all motorcyclists are welcome!\"",
           "bikeRequirements: page text reads \"but you needn’t own one to be part of our club.\""
         ]
+      },
+      {
+        "url": "https://www.bmwnef.org/content.aspx?page_id=4&club_id=931650",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "BMWNEF offers a general inquiry route on its chapter contact page."
+        ]
+      },
+      {
+        "url": "https://www.bmwnef.org/content.aspx?page_id=4001&club_id=931650",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "BMWNEF provides an event calendar through its club portal."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -13040,7 +13483,10 @@
           "trail-offroad",
           "adventure-dual-sport"
         ],
-        "membershipEligibility": "Regular memberships include a family type that covers a spouse and children under 18. Dealer and sponsor memberships come in four levels."
+        "membershipEligibility": "Regular memberships include a family type that covers a spouse and children under 18. Dealer and sponsor memberships come in four levels.",
+        "contactUrl": "https://www.gartra.org/about/join-or-donate",
+        "calendarUrl": "https://www.gartra.org/calendar",
+        "ridingArea": "Public off-road areas across Georgia, including trail work in the Chattahoochee National Forest. Check the event listing for the staging area before heading to Marietta."
       }
     },
     "evidence": [
@@ -13098,10 +13544,40 @@
         "factNotes": [
           "membershipEligibility: page text reads \"Family (includes spouse and children below 18 years old)\""
         ]
+      },
+      {
+        "url": "https://www.gartra.org/about/join-or-donate",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Join or Donate page distinguishes individual and family applications from donations."
+        ]
+      },
+      {
+        "url": "https://www.gartra.org/calendar",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "GARTRA embeds its public events calendar separately from the membership application."
+        ]
+      },
+      {
+        "url": "https://www.gartra.org/about",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "GARTRA describes statewide work on public OHV land including maintenance in the Chattahoochee National Forest."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, ridingArea against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -13704,7 +14180,8 @@
       "website": "https://www.citra.rocks/",
       "description": "Central Idaho Trail Riders Alliance is a volunteer organization based in McCall. It works to preserve motorcycle trail access, partner with land managers and teach responsible trail use.",
       "discovery": {
-        "membershipEligibility": "The alliance offers family and student memberships. Family memberships cover people in one household, and student memberships are for ages 14 to 22."
+        "membershipEligibility": "The alliance offers family and student memberships. Family memberships cover people in one household, and student memberships are for ages 14 to 22.",
+        "contactUrl": "https://www.citra.rocks/Contact"
       }
     },
     "evidence": [
@@ -13741,10 +14218,20 @@
         "factNotes": [
           "membershipEligibility: page text reads \"Family Memberships include those currently living in the same household (kids can be on a family membership until age 22).\""
         ]
+      },
+      {
+        "url": "https://www.citra.rocks/Contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "CITRA lists a public organization email on its contact page."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -15260,7 +15747,8 @@
           "racing",
           "adventure-dual-sport"
         ],
-        "contactUrl": "https://acadianadirtriders.com/contact"
+        "contactUrl": "https://acadianadirtriders.com/contact",
+        "guestParticipation": "Acadiana welcomes riders of all skill levels to its off-road events. Ask which course suits your experience and whether you need to register before bringing a bike."
       }
     },
     "evidence": [
@@ -15328,10 +15816,20 @@
         "factNotes": [
           "contactUrl: page markup carries a contact form and a phone link"
         ]
+      },
+      {
+        "url": "https://acadianadirtriders.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The club explicitly welcomes participants of all skill levels at its off-road events."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked guestParticipation against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16280,7 +16778,8 @@
         "activities": [
           "road-social"
         ],
-        "contactUrl": "https://www.ncno.org/"
+        "contactUrl": "https://www.ncno.org/",
+        "membershipEligibility": "Annual membership includes the monthly newsletter, rides and meetings. Look under Join Us for the payment button and the club email for questions."
       }
     },
     "evidence": [
@@ -16322,10 +16821,20 @@
           "activities: page text reads \"There are monthly meetings, held on the second Sunday. There are regular rides\"",
           "contactUrl: page text reads \"or contact membership@ncno.org for more information.\""
         ]
+      },
+      {
+        "url": "https://www.ncno.org/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The Norton group advertises an annual membership covering the newsletter, rides and meetings, with an email option for questions."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked membershipEligibility against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -18039,7 +18548,9 @@
         "kind": "offroad-racing",
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://www.valleytrailridersmichigan.com/about",
+        "guestParticipation": "The club invites riders to its races. Compare the family-oriented Weed Wacker Enduro with the tighter, more technical Bark Buster. Ask about entry, class and equipment rules before choosing a race."
       }
     },
     "evidence": [
@@ -18097,10 +18608,21 @@
         "factNotes": [
           "activities: page text reads \"We now feature several annual AMA District 14 off-road racing events for motorcycles and ATV’s\""
         ]
+      },
+      {
+        "url": "https://www.valleytrailridersmichigan.com/about",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The invitation on the club history page lists a family enduro and the more technical Bark Buster. A contact email follows the race descriptions."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, guestParticipation against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -18575,7 +19097,11 @@
     "expectedName": "Midwest Trail Riders Association",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Midwest Trail Riders Association promotes off-highway recreation in Missouri. The association describes trail rides and off-road racing and manages the Viburnum Trend Riding Area near Bixby."
+      "description": "Midwest Trail Riders Association promotes off-highway recreation in Missouri. The association describes trail rides and off-road racing and manages the Viburnum Trend Riding Area near Bixby.",
+      "discovery": {
+        "contactUrl": "https://ridemtra.com/membership/",
+        "membershipEligibility": "Choose an individual or family application and select new membership or renewal. Read the rules and release before signing. Ask separately about access to the riding area."
+      }
     },
     "evidence": [
       {
@@ -18590,10 +19116,21 @@
           "It describes trail-riding and off-road racing activities.",
           "It identifies its Viburnum Trend Riding Area near Bixby."
         ]
+      },
+      {
+        "url": "https://ridemtra.com/membership/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The association provides an online membership and renewal form with separate individual and family choices and a rules agreement."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Checked contactUrl, membershipEligibility against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20621,7 +21158,9 @@
       "discovery": {
         "membershipEligibility": "The club says the requirements to join are a motorcycle, a license and a desire to share a passion for riding with friends.",
         "bikeRequirements": "Members need a motorcycle. The club says it rides all brands.",
-        "guestParticipation": "The club says people can join any event listed on its calendar. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "The club says people can join any event listed on its calendar. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "https://www.manchestermotorcycleclub.org/contacts",
+        "calendarUrl": "https://www.manchestermotorcycleclub.org/calendar"
       }
     },
     "evidence": [
@@ -20670,10 +21209,30 @@
         "factNotes": [
           "bikeRequirements: page text reads \"we ride all brands of motorcycles\""
         ]
+      },
+      {
+        "url": "https://www.manchestermotorcycleclub.org/contacts",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Manchester embeds a club inquiry form on its Contacts page."
+        ]
+      },
+      {
+        "url": "https://www.manchestermotorcycleclub.org/calendar",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Manchester embeds its public club calendar on the Calendar page."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20838,7 +21397,8 @@
         "activities": [
           "touring"
         ],
-        "bikeRequirements": "Members ride their own street-legal motorcycles. Any make, model, or skill level is welcome."
+        "bikeRequirements": "Members ride their own street-legal motorcycles. Any make, model, or skill level is welcome.",
+        "contactUrl": "https://chromeangelzrc.com/contact/"
       }
     },
     "evidence": [
@@ -20917,10 +21477,20 @@
         "factNotes": [
           "bikeRequirements: page text reads \"Members ride their own street-legal motorcycles — any make, model, or skill level\""
         ]
+      },
+      {
+        "url": "https://chromeangelzrc.com/contact/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The club directs questions and requests for help to this contact page."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20937,7 +21507,8 @@
           "racing",
           "trail-offroad"
         ],
-        "membershipEligibility": "Racing is not required. The club looks for people 18 or older who will join club activities and help put on its events. Members must help at sanctioned events."
+        "membershipEligibility": "Racing is not required. The club looks for people 18 or older who will join club activities and help put on its events. Members must help at sanctioned events.",
+        "contactUrl": "http://www.eceacompetitiondirtriders.com/contact-us.html"
       }
     },
     "evidence": [
@@ -20989,10 +21560,20 @@
           "activities: page text reads \"We have club members that compete in the Enduro and Hare Scramble series as well as members who participate in non-competitive trail riding.\"",
           "membershipEligibility: page text reads \"Motorcycle racing is not a requirement to be a member of CDR. CDR is interested in people who are 18 years of age or older and are willing to be involved in Club activities and are willing to help put on our events.\""
         ]
+      },
+      {
+        "url": "http://www.eceacompetitiondirtriders.com/contact-us.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The club publishes an organization mailbox under Contact Us."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21047,6 +21628,10 @@
       "location": {
         "city": "Bloomsbury",
         "state": "nj"
+      },
+      "discovery": {
+        "contactUrl": "https://dvnr.org/about",
+        "membershipEligibility": "Norton enthusiasts can download the application and waiver from the About page. The group asks for the completed form, a check and a signed waiver."
       }
     },
     "evidence": [
@@ -21128,10 +21713,21 @@
         "factNotes": [
           "Names the same club and lists its contact locality as Bloomsbury, NJ."
         ]
+      },
+      {
+        "url": "https://dvnr.org/about",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Delaware Valley Norton Riders offers a membership form and waiver with instructions to include a check."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Checked contactUrl, membershipEligibility against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21174,7 +21770,8 @@
           "racing"
         ],
         "bikeRequirements": "Riders need an off-road motorcycle. Some events require a license plate, headlight and tail light on the bike.",
-        "guestParticipation": "Riders do not need to belong to a club to ride its events. Club membership is required for enduro championship awards. Enduro entry needs an AMA number."
+        "guestParticipation": "Riders do not need to belong to a club to ride its events. Club membership is required for enduro championship awards. Enduro entry needs an AMA number.",
+        "contactUrl": "https://ecea.org/contact"
       }
     },
     "evidence": [
@@ -21247,10 +21844,20 @@
           "bikeRequirements: page text reads \"It goes without saying that you need an offroad motorcycle\"",
           "guestParticipation: page text reads \"It is important to note that you do not need to be a member of a club to ride ECEA events, however you MUST be a member of a club to be eligible for Enduro Championship awards.\""
         ]
+      },
+      {
+        "url": "https://ecea.org/contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The association offers a form for rider questions."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -22238,7 +22845,9 @@
           "road-social",
           "touring"
         ],
-        "membershipEligibility": "The club is open to motorcyclists who ride all brands. Prospective members join through an online new member signup link."
+        "membershipEligibility": "The club is open to motorcyclists who ride all brands. Prospective members join through an online new member signup link.",
+        "contactUrl": "https://highbeemers.clubexpress.com/content.aspx?page_id=4&club_id=447654",
+        "ridingArea": "The monthly breakfast ride usually stays within 50 to 60 miles of Reno. Ask about the next breakfast instead of looking for a monthly business meeting."
       }
     },
     "evidence": [
@@ -22296,10 +22905,30 @@
         "factNotes": [
           "membershipEligibility: page text reads \"We are a motorcycle club open to motorcyclists who ride all brands.\""
         ]
+      },
+      {
+        "url": "https://highbeemers.clubexpress.com/content.aspx?page_id=4&club_id=447654",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The High Beemers contacts include the membership role."
+        ]
+      },
+      {
+        "url": "https://HighBeemers.clubexpress.com/content.aspx?page_id=22&club_id=447654&module_id=504058",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club describes a year-round breakfast ride and says it has no monthly meetings."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, ridingArea against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -24083,7 +24712,8 @@
           "racing"
         ],
         "membershipEligibility": "Applicants fill out an application. Members must be at least 21 years old and own a motorcycle.",
-        "bikeRequirements": "Members must own a motorcycle."
+        "bikeRequirements": "Members must own a motorcycle.",
+        "contactUrl": "https://westernreservemc.com/contact-us"
       }
     },
     "evidence": [
@@ -24146,10 +24776,20 @@
           "membershipEligibility: page text reads \"To become a member of the club you must fill out an application and have three current members\"",
           "bikeRequirements: page text reads \"You must be at least 21 years of age and own a motorcycle to become a member.\""
         ]
+      },
+      {
+        "url": "https://westernreservemc.com/contact-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Western Reserve offers a public form for riding inquiries."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -24160,7 +24800,12 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "name": "Women in the Wind International, Inc.",
-      "description": "Women in the Wind is an international organization of women motorcyclists founded in 1979. Its original chapter is in Toledo, Ohio, and the international organization continues to list a Toledo chapter. The chapter’s River Run commemorates the original ride along the Maumee River; its 2026 ride was advertised for June. Women in the Wind promotes women’s motorcycling and provides education about motorcycle safety and maintenance."
+      "description": "Women in the Wind is an international organization of women motorcyclists founded in 1979. Its original chapter is in Toledo, Ohio, and the international organization continues to list a Toledo chapter. The chapter’s River Run commemorates the original ride along the Maumee River; its 2026 ride was advertised for June. Women in the Wind promotes women’s motorcycling and provides education about motorcycle safety and maintenance.",
+      "discovery": {
+        "contactUrl": "https://womeninthewind.org/contact/",
+        "membershipEligibility": "Women who own or operate a motorcycle can apply to a chapter. The organization requires a valid driver’s license with a motorcycle endorsement or permit. If there is no nearby chapter, ask about associate membership.",
+        "bikeRequirements": "The organization accepts motorcycles of any make."
+      }
     },
     "evidence": [
       {
@@ -24230,10 +24875,31 @@
         "factNotes": [
           "Parent calendar advertised June 7, 2026 River Run; completion unverified."
         ]
+      },
+      {
+        "url": "https://womeninthewind.org/contact/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The contact page routes chapter searches to the chapter list and provides a form for other questions."
+        ]
+      },
+      {
+        "url": "https://womeninthewind.org/about-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The organization identifies eligibility for women riders, motorcycle endorsement or permit requirements, and an associate option where there is no chapter."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Checked contactUrl, membershipEligibility, bikeRequirements against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -25806,7 +26472,8 @@
         "activities": [
           "racing"
         ],
-        "contactUrl": "https://www.jackpinegypsies.com/membership"
+        "contactUrl": "https://www.jackpinegypsies.com/membership",
+        "membershipEligibility": "Choose active membership if you want to work at events and earn riding privileges. Associates must be at least 18 and cannot vote in club elections."
       }
     },
     "evidence": [
@@ -25888,10 +26555,20 @@
         "factNotes": [
           "contactUrl: page text reads \"For more information or to Join Reach out to us\""
         ]
+      },
+      {
+        "url": "https://www.jackpinegypsies.com/membership",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Active members help run events. Associate membership is available from 18 and has no vote."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked membershipEligibility against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -27315,8 +27992,15 @@
         ],
         "membershipEligibility": "A membership covers every family member in a household. People can join at any time, and the membership expires each August 31.",
         "guestParticipation": "The property is limited to members except at scheduled events, such as motocross races on the third Sunday of each month. No membership is required to race. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://wacoeaglesmx.com/"
-      }
+        "contactUrl": "https://wacoeaglesmx.com/",
+        "ridingArea": "The Riesel park has motocross tracks, a half-mile flat track and trails. Check which sections are available for your event."
+      },
+      "location": {
+        "city": "Riesel",
+        "state": "tx",
+        "address": "9874 E Hwy 6, Riesel, TX 76682"
+      },
+      "website": "https://wacoeaglesmx.com/"
     },
     "evidence": [
       {
@@ -27360,10 +28044,22 @@
           "guestParticipation: page text reads \"Access to the property is limited to members except for scheduled events such as motocross races held the 3rd Sunday of each month.\"",
           "contactUrl: page text reads \"You can purchase a membership conveniently online or you may also contact Munn Racing\""
         ]
+      },
+      {
+        "url": "https://wacoeaglesmx.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "location",
+          "discovery.ridingArea",
+          "website"
+        ],
+        "factNotes": [
+          "The park gives its address on Highway 6 in Riesel and lists trails, motocross and a half-mile flat track."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked location, ridingArea, website against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -27742,7 +28438,8 @@
         ],
         "membershipEligibility": "Riders need a one-day or annual UMORA and AMA membership to race. Year-end points require an annual membership.",
         "bikeRequirements": "Bikes need a U.S. Forest Service approved spark arrestor, with an exception for grand prix events.",
-        "guestParticipation": "Riders who only want to race for a day can sign up for that day instead of buying an annual membership. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "Riders who only want to race for a day can sign up for that day instead of buying an annual membership. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "https://www.raceumora.com/"
       }
     },
     "evidence": [
@@ -27809,10 +28506,20 @@
           "bikeRequirements: page text reads \"All bikes require a U.S. Forest Service approved Spark Arrestor except for GP\"",
           "guestParticipation: page text reads \"If you just want to race for the day\""
         ]
+      },
+      {
+        "url": "https://www.raceumora.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The association offers a contact form below the racing information."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",
@@ -28541,7 +29248,8 @@
       "website": "https://eagleridersmra.com/",
       "description": "Eagle Riders MRA is an AMA-chartered motorcycle riding association in Ocean Shores, Washington. It describes support for local families, children, veterans and seniors, including holiday food, clothing and toys. Its gallery captions a Rock Ride in Little Rock, Washington on April 9, 2026. A separate calendar advertised a September 2026 memorial ride; completion is unconfirmed.",
       "discovery": {
-        "contactUrl": "https://eagleridersmra.com/"
+        "contactUrl": "https://eagleridersmra.com/",
+        "guestParticipation": "The group invites riders to join fundraising rides for local families. Confirm the beneficiary, registration and start point for the outing you choose."
       }
     },
     "evidence": [
@@ -28600,10 +29308,20 @@
         "factNotes": [
           "contactUrl: page text reads \"Whether you have questions about membership, want to volunteer, or wish to offer support, please fill out the form below\""
         ]
+      },
+      {
+        "url": "https://eagleridersmra.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The organization invites riders to its fundraising rides for local families."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked guestParticipation against the linked club material."
   },
   {
     "recordNamespace": "clubs.json",

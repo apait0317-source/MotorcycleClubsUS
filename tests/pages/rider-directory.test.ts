@@ -146,3 +146,43 @@ test('a single club cannot sustain a city comparison under two names', async () 
     assert.equal(hub('section').filter((_, el) => hub(el).find('h2').first().text() === 'Choose a first visit').find('article').length, 2);
   }
 });
+
+test('search uses approved riding areas even when a postal address is elsewhere', async () => {
+  const match = await search({ state: 'ca', q: 'San Bernardino National Forest', guest: '1' });
+  assert.equal(match('a[href="/clubs/big-bear-trail-riders-inc-south-el-monte-ca"]').length, 1);
+  assert.equal((await search({ state: 'ga', q: 'San Bernardino National Forest' }))('article').length, 0);
+  assert.equal((await search({ q: 'Big Bear' }))('a[href="/clubs/big-bear-trail-riders-inc-south-el-monte-ca"]').length, 1);
+});
+
+test('directions use the corrected town and a closed trip cannot be a contact action', () => {
+  for (const [slug, city] of [
+    ['waco-eagles-mx-copperas-cove-tx', 'Riesel'],
+    ['flying-dutchmen-cycle-club-brooklyn-park-mn', 'New Ulm'],
+    ['south-shore-motorcycle-club-new-rochelle-ny', 'Amityville'],
+  ]) {
+    const club = getClubBySlug(slug)!;
+    assert.equal(club.City, city);
+    assert.doesNotMatch(club.link, /google\.com\/maps/);
+  }
+  const club = getListableClubsByState('co').find(club => club.name.includes('Pikes Peak IMRG'))!;
+  assert.equal(club.discovery?.contactUrl, undefined);
+});
+
+test('unreachable sites stay in the audit trail and out of links and organization markup', async () => {
+  for (const slug of ['one-blood-mc-jacksonville-fl', 'port-stockton-motorcycle-club-stockton-ca']) {
+    const club = getClubBySlug(slug)!;
+    assert.ok(club.editorial?.evidence.length);
+    const html = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) }));
+    assert.match(html, /website was unavailable/);
+    assert.doesNotMatch(html, /onebloodmc35\.com|portstocktonmc\.com/);
+  }
+});
+
+test('a published restriction is visible alongside the guest filter contact', async () => {
+  const slug = 'blue-knights-staten-island-ny';
+  const searchResult = await search({ q: 'Blue Knights', state: 'ny', guest: '1' });
+  assert.equal(searchResult(`a[href="/clubs/${slug}"]`).length, 1);
+  const page = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
+  assert.match(page('[data-visitor-details]').text(), /closed to the general public/);
+  assert.equal(page('[data-visitor-details] a').first().attr('href'), 'https://bkny7.com/contact-us');
+});

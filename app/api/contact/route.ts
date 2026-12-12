@@ -1,5 +1,5 @@
 import { validateContact, formatContactEmail } from '@/lib/contact';
-import { sendEmail, EmailConfigError } from '@/lib/email';
+import { sendEmail, EmailConfigError, EmailDeliveryError } from '@/lib/email';
 
 export const runtime = 'nodejs';
 
@@ -30,7 +30,7 @@ export async function POST(req: Request) {
       console.error(`Contact form is not configured: ${error.message}`);
       return Response.json({ error: 'Contact form is not configured' }, { status: 503 });
     }
-    console.error('Contact form error:', error);
+    console.error('Contact form delivery failed', error instanceof EmailDeliveryError ? error.status : 'unacknowledged');
     return Response.json({ error: 'Failed to send message' }, { status: 500 });
   }
 }

@@ -30,7 +30,7 @@ export default function SearchResults({ clubs, states, state, error, activity, g
       <h1 className="text-3xl md:text-4xl font-bold mb-4">Search results</h1>
       <form action="/search" method="get" role="search" aria-label="Find a motorcycle club"
         className="grid gap-3 mb-6 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_auto] lg:items-end">
-        <label className="flex-1 min-w-0 font-semibold">Club name, city, or state
+        <label className="flex-1 min-w-0 font-semibold">Club, riding area, city or state
           <input key={query} name="q" type="search" defaultValue={query}
             className="block mt-2 min-h-12 w-full rounded border border-gray-500 px-3 font-normal" />
         </label>

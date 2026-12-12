@@ -13,7 +13,7 @@ import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { getClubsByState, isMotorcycleClub, isChapterListing, getAllStates, getStateByCode, getCitiesByState, getStateSummary, getCityClubCount, getListableClubsByState, getThinClubsByState, isIndexableCity, isIndexableState } from '@/lib/data';
-import { getStateIntro } from '@/lib/state-intros';
+import { getStateIntro, stateIntroProfiles } from '@/lib/state-intros';
 import { attachImages, sortForDisplay } from '@/lib/images';
 import { capitalizeCity, joinNames, lowerFirst, SITE_URL } from '@/lib/utils';
 import { stateTitle } from '@/lib/seo';
@@ -70,7 +70,10 @@ export default async function StatePage({ params }: PageProps) {
     .map((city) => ({ ...city, clubCount: getCityClubCount(city) }))
     .sort((a, b) => b.clubCount - a.clubCount || a.name.localeCompare(b.name));
   const summary = getStateSummary(code);
-  const intro = getStateIntro(code);
+  const profiles = stateIntroProfiles[state.code];
+  const intro = getStateIntro(code).map((paragraph, i) => ({
+    paragraph, profile: clubs.find(club => club.slug === profiles?.[i]),
+  })).filter(({ profile }) => !profiles || profile);
   const chapterOrgs = getVerifiedChapterOrgsForState(code);
   // Sparse reviewed coverage carries no ads.
   const indexable = isIndexableState(state);
@@ -119,9 +122,12 @@ export default async function StatePage({ params }: PageProps) {
           {hasGuestDetails && <Link className="py-3" href={`/search?state=${state.code}&guest=1`}>Clubs with guest information</Link>}
           <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name}</Link>
         </div>
-        {summary.clubCount > 0 && intro.map((paragraph, i) => (
+        {summary.clubCount > 0 && intro.map(({ paragraph, profile }, i) => (
           <p key={i} className={i === 0 ? 'text-lg text-gray-700 mb-4 leading-relaxed' : 'text-gray-700 mb-4 leading-relaxed'}>
-            {paragraph}
+            {paragraph}{' '}
+            {profile && profile.slug !== intro[i + 1]?.profile?.slug && (
+              <Link className="font-medium underline text-amber-800" href={`/clubs/${profile.slug}`}>{profile.name} details and sources</Link>
+            )}
           </p>
         ))}
       </div>

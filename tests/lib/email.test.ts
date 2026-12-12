@@ -67,3 +67,10 @@ test('trims configured values while preserving a valid display-name sender', () 
   assert.equal(config.to, 'owner@example.com');
   assert.equal(config.from, 'Site <hello@example.com>');
 });
+
+test('a delivery error never includes the provider response body', async () => {
+  await assert.rejects(
+    () => sendEmail({ subject: 'Correction', text: 'Private' }, fakeFetch(403, { message: 'owner@example.com' }).impl, env),
+    { message: 'Resend responded 403' },
+  );
+});

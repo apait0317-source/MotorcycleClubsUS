@@ -67,7 +67,9 @@ test('required behaves like the old true flag and false skips the check', () => 
 });
 
 test('hasAdScript finds the loader in html', () => {
-  assert.equal(adScriptRule('/clubs/example', '<section data-visitor-details="published">'), 'required');
+  assert.equal(adScriptRule('/clubs/example', '<section data-visitor-details="published">'), 'forbidden');
+  assert.equal(adScriptRule('/clubs/example', '<section data-visitor-details="published"><ins class="adsbygoogle">'), 'required');
+  assert.equal(adScriptRule('/clubs/example', '<ins class="adsbygoogle">'), 'forbidden');
   assert.equal(adScriptRule('/clubs/example', '<section aria-label="Information checked">'), 'forbidden');
   assert.equal(hasAdScript('<link rel="dns-prefetch" href="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"/>'), false);
   assert.equal(hasAdScript(AD), true);
