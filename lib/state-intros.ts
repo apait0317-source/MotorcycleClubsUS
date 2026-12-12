@@ -1,217 +1,184 @@
-/**
- * Original editorial intros for each state hub page. Written for riders who are
- * deciding where to look for a club, so each one covers the riding geography,
- * the signature roads and events, and where clubs cluster. Keyed by state code.
- */
+// Only publish state notes with a concrete local choice. Keep the corresponding
+// primary evidence and dates on the linked profiles, not in a second fact store.
 export const stateIntros: Record<string, string[]> = {
-  al: [
-    'Alabama rides long. The season runs from early spring into December in the south, and the terrain changes from Gulf beaches to the southern end of the Appalachians in a single day. The Talladega Scenic Drive climbs toward Cheaha Mountain, the highest point in the state, and the Lookout Mountain Parkway threads the northeast corner toward Georgia. Leeds, outside Birmingham, is home to the Barber Vintage Motorsports Museum, and the Barber Vintage Festival each October draws clubs from across the Southeast.',
-    'Club life concentrates around Birmingham, Huntsville, Montgomery, and Mobile, with a strong veteran presence near Fort Novosel, Maxwell, and Redstone Arsenal.',
-  ],
-  ak: [
-    'Alaska compresses its riding into roughly four months, so clubs here ride hard from late May to September. The Seward Highway out of Anchorage follows Turnagain Arm and is the state\'s best-known paved ride. The Glenn Highway and the Parks Highway toward Denali are long, remote, and lightly serviced, and the Denali and Dalton Highways are mostly gravel. Fuel planning and layered gear are part of every ride.',
-    'Clubs cluster in Anchorage, the Mat-Su Valley, and Fairbanks, with chapters of national veteran clubs on and near the military installations.',
+  ar: [
+    'In Jonesboro, start with the toy run if you want to help a local cause. Association Motorcycle Club worked with District 2 of A.B.A.T.E. of Arkansas on the 2025 run. Ask who is collecting toys this season before arranging a drop-off.',
+    'For a weekend on dirt, look up Razorback Riders and its campground at White Rock. Check the event directions before setting your destination to Fayetteville.',
   ],
   az: [
-    'Arizona is a year-round state with two seasons: desert riding in winter and high-country riding in summer. AZ 89A from Prescott through Jerome and up Oak Creek Canyon to Flagstaff is the classic loop. The Coronado Trail on US 191 in the east and the Mount Lemmon road above Tucson deliver elevation and curves. Arizona Bike Week in Scottsdale each spring is the largest gathering in the state.',
-    'Most clubs are in the Phoenix metro, with strong communities in Tucson, Prescott, and the Verde Valley, and veteran chapters near Luke, Davis-Monthan, and Fort Huachuca.',
-  ],
-  ar: [
-    'Arkansas earns its reputation from the Ozarks. The Pig Trail Scenic Byway on AR 23, Push Mountain Road on AR 341, and Scenic Highway 7 are tight, shaded, and lightly trafficked. The Talimena Scenic Drive crosses into Oklahoma along the Ouachita ridgeline. Eureka Springs serves as the informal riding capital, and the Bikes, Blues and BBQ rally in Northwest Arkansas each fall is one of the largest charity rallies in the country.',
-    'Clubs are spread between Little Rock, Northwest Arkansas, and Fort Smith, with veteran clubs active statewide.',
+    'For a touring ride around Scottsdale, check the starting point on the AZRATPack calendar. The club has Triumph roots and welcomes other makes. Ask about the planned mileage and fuel stops before choosing a ride.',
+    'Near Tucson, Trail Riders of Southern Arizona announces the meeting location ahead of the second Tuesday. Contact the club if you want to discuss trail projects or racing.',
   ],
   ca: [
-    'California lists more clubs than any other state in this directory, and the geography explains why. The Pacific Coast Highway through Big Sur, the Angeles Crest Highway above Los Angeles, the Ortega Highway, and the Sierra passes on CA 4, CA 108, and CA 120 give riders a different kind of road in every region. Southern California rides year-round. The mountains open in late spring.',
-    'Expect every type of club: traditional MCs with decades of history, brand chapters, sport-bike riding clubs, women\'s clubs, and large veteran communities from San Diego to the Central Valley. The Los Angeles basin, the Inland Empire, the Bay Area, and San Diego County hold the largest numbers.',
+    'Planning to ride in the San Bernardino National Forest? Big Bear Trail Riders lists a contact in South El Monte and rides near Big Bear Lake. Check the calendar for cancellations before making the trip up the mountain.',
+    'For an evening visit in Pasadena, look at the clubhouse notices first. Some Monday meetings are for members only, and the club takes a winter break.',
   ],
   co: [
-    'Colorado riding is a summer and early-fall activity above the Front Range, and it is worth the wait. The Million Dollar Highway on US 550 between Ouray and Silverton, Independence Pass, Trail Ridge Road through Rocky Mountain National Park, and the road up Mount Blue Sky are among the highest paved rides in the country. Afternoon thunderstorms arrive on schedule in July and August, so clubs ride early.',
-    'Denver, Colorado Springs, Fort Collins, and Grand Junction hold most of the clubs, with veteran clubs clustered around Fort Carson, Peterson, and the Air Force Academy.',
+    'For a first group ride, Denver H.O.G. welcomes guests. Its regular meeting falls on the second to last Saturday. Count back from the end of the month and confirm the date with the chapter.',
+    'For help after a crash, BikerDown in Lakewood handles a different kind of request. Start there for information about equipment or support for a rider’s family.',
   ],
   ct: [
     'Two Connecticut clubs make it possible to start with a Thursday meeting. New London meets in Montville and Meriden meets in Middletown. Check the clubhouse directions before using the town in a club’s name as a destination.',
     'A meeting invitation answers only part of the question. Compare how to request a spot on a New London road ride with the advance notice Meriden asks for on a trials ride.',
   ],
   de: [
-    'Delaware is flat and coastal, and its clubs ride accordingly. DE 1 runs to Rehoboth, Dewey, and Bethany Beach, the Lewes ferry connects to Cape May for a loop through New Jersey, and the Delmarva Peninsula offers long, quiet farm roads with little traffic. Ocean City Bikefest in Maryland is the big regional event each September.',
-    'Clubs are concentrated around Wilmington and Dover, with veteran clubs active near Dover Air Force Base.',
-  ],
-  dc: [
-    'The District of Columbia has few clubs headquartered inside its borders. Most riders in the capital belong to chapters in the Maryland and Virginia suburbs. The city matters to club life for a different reason: the Memorial Day weekend demonstration ride, long organized by Rolling Thunder and now continued as Rolling to Remember, brings veteran clubs from every state.',
-    'Skyline Drive, the Catoctin Mountains, and the Maryland Eastern Shore are all within a two-hour ride.',
+    'Want to learn how an enduro works before entering one? Delaware Enduro Riders invites visitors to its first Tuesday meetings. Ask which event would give you a chance to watch riders start or help a checkpoint crew.',
+    'If you plan to bring family, check which Four Seasons events in the Newark area are open to the public and ask about activities for non-riders.',
   ],
   fl: [
     'Florida riders looking for a first outing can choose between a Panhandle touring club, South Florida breakfast rides and Space Coast off-road events. The South Florida Riders Club publishes seasonal ride distances. Sand Dollar in Fort Walton Beach publishes the number of guest rides you can take before joining.',
     'For a first meeting, Daytona 200 invites visitors to its monthly gathering, and Central Florida Cruisers publishes a clubhouse location in Umatilla. Use the comparison below to find each organizer’s instructions and the contact for the specific event.',
   ],
   ga: [
-    'Georgia club riding points north. GA 60 through Suches, the Richard B. Russell Scenic Highway on GA 348, Wolf Pen Gap on GA 180, and the climb over Blood Mountain on US 19 and 129 form a tight network of mountain roads an hour and a half from Atlanta. The coast around Savannah and the Golden Isles gives a flatter, warmer alternative in winter.',
-    'Metro Atlanta holds the most clubs by far, with strong veteran communities around Fort Eisenhower, Fort Stewart, Moody, and Robins.',
+    'Georgia Recreational Trail Riders Association lists a Marietta address. For a trail day, find the actual staging point on its public calendar. Volunteers also work on trails in the Chattahoochee National Forest.',
+    'Bringing family? GARTRA offers a membership covering a spouse and children under 18. Check each event separately for age limits and whether the route requires a street-legal motorcycle.',
   ],
-  hi: [
-    'Hawaii\'s clubs are island-based, and each island has a signature ride. On Oahu, the Kamehameha Highway around the North Shore and the Tantalus loop above Honolulu. On Maui, the Road to Hana. On the Big Island, Saddle Road between Hilo and Kona and the long run down to Volcanoes National Park. Trade-wind rain on the windward sides means rain gear year-round.',
-    'Oahu has the largest club population, including veteran chapters tied to the Pearl Harbor and Schofield communities.',
+  ia: [
+    'In Iowa City, Pure Stodge Touring Association accepts any make of motorcycle. Allow time to mail the membership form and payment if you want to join before a trip.',
+    'For motocross around Shell Rock, look for New Hartford Racing on the schedule. Rambling Wheels runs the races. Entrants need AMA membership and can arrange it at the track.',
   ],
   id: [
     'In the Boise area, choose between racing at a track and helping put on a forest enduro. Owyhee publishes race entry and gate rules. Boise Ridge Riders needs volunteers for the Idaho City 100, including jobs that keep you off the bike.',
     'For a first meeting, check the venue separately. Owyhee lists a meeting place away from its track. Boise Ridge Riders lists Garden City for meetings and Idaho City for the event.',
   ],
   il: [
-    'Illinois riding divides into Chicago and everywhere else. The metro area has the largest club population in the state. South of it, Route 66 from Chicago toward St. Louis, the Great River Road along the Mississippi, and the Shawnee National Forest at the state\'s southern tip provide the destination rides, with Grafton and Alto Pass as popular stops.',
-    'Expect a mix of long-established MCs, veteran chapters, and large brand and riding clubs across the Chicago suburbs, the Quad Cities, Peoria, and Springfield.',
+    'Interested in a British bike restoration? Chicago Norton Owners Club welcomes visitors to its events and monthly meetings, including people interested in other British makes. Ask which projects will be on hand before bringing parts.',
+    'If you’re looking for a touring group in Chicago, start with the Latin American Motorcycle Association. Its roots are in Humboldt Park. Check which chapter is hosting the outing.',
   ],
   in: [
-    'Indiana is flatter than its neighbors in the north and rolling in the south. Brown County on IN 135 and IN 46, the Ohio River Scenic Byway on IN 62 and 66, and the Hoosier National Forest are the weekend destinations. Indianapolis is the natural hub, and the state\'s ABATE chapter is one of the most active rider organizations in the Midwest.',
-    'Clubs cluster around Indianapolis, Fort Wayne, Evansville, and the Lake Michigan corridor.',
-  ],
-  ia: [
-    'Iowa has more good riding than its reputation suggests. The Loess Hills Scenic Byway in the west, the Great River Road along the Mississippi, and the Driftless Area in the northeast around Decorah, Elkader, and McGregor offer real hills and river bluffs. ABATE of Iowa\'s annual rally is a fixture of the Midwest calendar.',
-    'Des Moines, Cedar Rapids, Davenport, and Sioux City hold most of the clubs.',
+    'Stoney Lonesome in Columbus opens certain events to public riders, including hare scrambles. Riders still need active AMA membership. Ask about race entry and the next public date before loading a trailer.',
+    'For a longer commitment to motocross near Seymour, Hoosier Hilltoppers takes membership questions by email. Ask about practice access and the time members spend preparing the track.',
   ],
   ks: [
-    'Kansas rewards riders who look past the interstate. The Flint Hills Scenic Byway on K-177 between Council Grove and Cassoday, the Gypsum Hills Scenic Byway on US 160 near Medicine Lodge, and the Cassoday bike gatherings on the first Sunday of the month are the known stops. Wind is the constant. Plan for it.',
-    'Wichita and the Kansas City suburbs hold most of the clubs, with veteran chapters near Fort Riley, Fort Leavenworth, and McConnell.',
-  ],
-  ky: [
-    'Kentucky club riders have the Red River Gorge on KY 11, 77, and 715, the Daniel Boone National Forest, the Land Between the Lakes Trace, and the long two-lane roads of the eastern coalfields. Bourbon country around Bardstown and Lexington gives a gentler day on rolling horse-farm roads.',
-    'Louisville and Lexington have the largest club communities, with veteran clubs clustered around Fort Campbell and Fort Knox.',
+    'A Derby listing can lead to a meeting in Wichita. Cessna Motorcycle Club announced one there in its March 2026 newsletter, along with seasonal Wednesday evening rides. Look up the latest issue for the current starting point.',
+    'To support a Patriot Guard mission, you can participate without a motorcycle or military service. Use the organization’s joining instructions and check the particular mission brief.',
   ],
   la: [
-    'Louisiana riding is flat, hot, and social. The River Road between New Orleans and Baton Rouge, the Creole Nature Trail in the southwest, and the crossing of the Atchafalaya Basin are the signature routes. Summer heat and afternoon storms move most club rides to mornings, and the season runs year-round otherwise.',
-    'New Orleans, Baton Rouge, Lafayette, and Shreveport hold most of the clubs, with veteran chapters near Fort Johnson and Barksdale.',
-  ],
-  me: [
-    'US 1 follows the coast through Portland, Brunswick, and Belfast. The 27-mile Park Loop Road in Acadia National Park runs around the east side of Mount Desert Island. Most of it closes each year from December 1 through April 14. Inland, the Rangeley Lakes Scenic Byway follows ME 4 and ME 17. The Old Canada Road follows US 201 for 78 miles from Solon to the Canadian border. Clubs from across the state meet for an annual toy run each September.',
-    'Military and veteran sites include Bangor Air National Guard Base, Portsmouth Naval Shipyard in Kittery, and the Togus VA Medical Center in Augusta.',
-  ],
-  md: [
-    'Maryland packs a lot into a small state. Garrett County in the west, with Deep Creek Lake and the Savage River roads, is the mountain destination. US 40, the old National Pike, crosses the ridges. The Eastern Shore is flat and quiet. Ocean City Bikefest each September is the largest event in the Mid-Atlantic.',
-    'Baltimore, the Washington suburbs, Annapolis, and Frederick hold most clubs, with veteran chapters near Fort Meade, Aberdeen, and Andrews.',
+    'Acadiana Dirt Riders is based in Lafayette. Its Cajun Classic Enduro has been listed near Forest Hill. Get the event directions before choosing where to stay or tow a trailer.',
+    'The group welcomes participants across skill levels. Ask which route suits your bike and experience, whether entries are still available and what to expect at the first checkpoint.',
   ],
   ma: [
-    'Massachusetts riders head west. The Mohawk Trail on Route 2, with its hairpin turn above North Adams, the Mount Greylock summit road, and Route 8 through the Berkshires are the classics. Cape Cod\'s Route 6A and the Quabbin Reservoir loop fill summer weekends. Springfield\'s history as the home of Indian Motocycle still shows in the local club scene.',
-    'The Boston metro, Worcester, and Springfield hold the most clubs.',
+    'Yankee Beemers welcomes the public at events and asks guests to register ahead. If you plan to meet friends along a ride, check the date and start time together before you register.',
+    'For a renewal or family application with New England Retreads, check the age rule. The group describes an over-40 membership with an exception for a member’s spouse.',
+  ],
+  md: [
+    'For a dirt bike outing near Baltimore, decide whether you want trail time or a short-track race. Baltimore County Trail Riders describes dual-sport riding and both indoor and outdoor short-track competition.',
+    'On the Colora side, Heart and Soul Racing has listed motorcycle and ATV flat-track events through the AMA. Look up the class and venue on the specific sanction before entering.',
   ],
   mi: [
-    'Michigan has two riding states in one. The Lower Peninsula offers the Tunnel of Trees on M-119, M-22 around the Leelanau Peninsula, and the Lake Michigan shoreline. Cross the Mackinac Bridge and the Upper Peninsula delivers Brockway Mountain Drive, the Keweenaw, and Pictured Rocks with little traffic. The season runs May into October.',
-    'Metro Detroit has the largest club population in the state, followed by Grand Rapids, Lansing, and Flint.',
+    'For Bulldog Riders motocross, look for the grounds near Millington when you plan the drive. A Flint directory listing can put you some distance from the course. Confirm the gate location for the race you choose.',
+    'For a community fundraiser in Genesee County, check with Flint Motorcycle Club. Ask whether the organizer needs riders, volunteers at the start or help collecting donations.',
   ],
   mn: [
-    'Minnesota\'s signature ride is MN 61 along the North Shore of Lake Superior from Duluth to the Canadian border. The Great River Road begins at Lake Itasca, and the bluff country around Lanesboro and MN 16 in the southeast has the state\'s best curves. The riding season runs roughly May to October.',
-    'The Twin Cities hold most clubs, with active communities in Duluth, Rochester, and St. Cloud.',
-  ],
-  ms: [
-    'Mississippi has the longest stretch of the Natchez Trace Parkway, a 444-mile commercial-free road from Natchez toward Nashville with a low speed limit and no trucks. US 61 through the Delta and US 90 along the Gulf Coast are the other long rides. Heat and humidity shape the summer schedule.',
-    'Jackson, the Gulf Coast, Hattiesburg, and the Memphis suburbs hold most clubs, with veteran chapters near Keesler and Camp Shelby.',
+    'Visitors can watch or take part in public events at the Flying Dutchmen grounds just outside New Ulm. Decide whether you want the hill climb or the flat-track oval and confirm the event date before traveling.',
+    'In Minneapolis, BMW riders and enthusiasts can join the BMW Motorcycle Club of Minnesota during the year. Membership renews in September, so check what a late-summer application covers.',
   ],
   mo: [
-    'Missouri club riding lives in the Ozarks. MO 19 through Eminence, MO 125, and MO 21 are the known twisties, and Route 66 survives in long drivable sections from St. Louis through Rolla, Springfield, and Joplin. The Lake of the Ozarks Bikefest each September is the state\'s largest rally.',
-    'St. Louis, Kansas City, and Springfield hold most clubs, with veteran chapters near Fort Leonard Wood and Whiteman.',
+    'Gateway Riders asks visitors to send a guest form before attending a meeting. The group generally meets on the third Wednesday. Leave time to hear back before planning a trip to the Hillsboro area.',
+    'For a trail ride, look for the Viburnum Trend Riding Area near Bixby. Midwest Trail Riders Association manages the site and can clarify access for your date.',
   ],
   mt: [
-    'Montana delivers two of the most famous roads in North America. The Beartooth Highway on US 212 climbs out of Red Lodge to nearly 11,000 feet, and Going-to-the-Sun Road crosses Glacier National Park. Both close in winter and open late. Distances between towns are long, weather changes fast, and wildlife is on the road at dawn and dusk.',
-    'Billings, Missoula, Great Falls, and Bozeman hold most clubs, with veteran chapters near Malmstrom.',
-  ],
-  ne: [
-    'Nebraska\'s best ride is NE 2, the Sandhills Journey Scenic Byway, nearly 270 miles of rolling grass dunes between Grand Island and Alliance with almost no traffic. The Pine Ridge country around Chadron and the Niobrara River valley add contour in the north. Wind is the main hazard.',
-    'Omaha and Lincoln hold most clubs, with veteran chapters near Offutt.',
-  ],
-  nv: [
-    'Nevada is desert riding at scale. US 50, the Loneliest Road in America, crosses the state through a dozen mountain ranges. Near Las Vegas, the Red Rock Canyon loop and the Mount Charleston road climb out of the heat. Near Reno, Mount Rose and the Lake Tahoe loop do the same. Street Vibrations in Reno and Las Vegas BikeFest anchor the fall calendar.',
-    'Las Vegas and Reno hold almost all of the state\'s clubs, with veteran chapters near Nellis.',
-  ],
-  nh: [
-    'New Hampshire hosts Laconia Motorcycle Week each June, the oldest rally in the country, centered on Weirs Beach in the Lakes Region. The Kancamagus Highway on NH 112, the Mount Washington Auto Road, and the notches of the White Mountains on US 302 and NH 16 make the state a destination through foliage season.',
-    'Manchester, Nashua, Concord, and the Seacoast hold most of the clubs.',
-  ],
-  nj: [
-    'New Jersey riding is better than its traffic suggests. The Pine Barrens on NJ 563 and 542, Old Mine Road along the Delaware Water Gap, High Point on NJ 23, and the shore roads give variety within an hour of most of the state. Density means clubs ride early on weekends and plan fuel and parking in advance.',
-    'Clubs are spread across North and Central Jersey, with strong veteran communities near Joint Base McGuire-Dix-Lakehurst and Picatinny.',
-  ],
-  nm: [
-    'New Mexico\'s Enchanted Circle links Taos, Red River, Eagle Nest, and Angel Fire on NM 522, 38, and 64, and the Red River rally each Memorial Day weekend fills it with clubs. The Turquoise Trail on NM 14 between Albuquerque and Santa Fe, the High Road to Taos, and Emory Pass on NM 152 are the other classics. Elevation keeps summer riding comfortable.',
-    'Albuquerque holds most clubs, with others in Santa Fe, Las Cruces, and Farmington, and veteran chapters near Kirtland, Holloman, and Cannon.',
-  ],
-  ny: [
-    'New York offers Americade at Lake George each June, one of the largest touring rallies in the country, plus the Adirondacks on NY 73, 28, and 30, the Catskills on NY 23A, Route 97 along the Delaware at Hawk\'s Nest, and the Finger Lakes. Harriman State Park and Seven Lakes Drive serve the metro area.',
-    'New York City and Long Island hold the largest club population, with strong communities in the Hudson Valley, Albany, Syracuse, Rochester, and Buffalo, and veteran chapters near Fort Drum.',
+    'Billings Motorcycle Club opens several events to the public. Check which parts of the grounds spectators can reach and where entrants should unload before you decide whether to bring a bike.',
+    'In Missoula, the H.O.G. chapter posts local membership forms in its download section. Chapter members also belong to the national Harley Owners Group. Have those details ready when you apply.',
   ],
   nc: [
     'Several North Carolina groups give newcomers a specific way to get started. The Charlotte chapter of the Concerned Bikers Association welcomes nonmembers to a meeting in Concord. Carolina Virginia Observed Trials Club offers a mentor who can ride with a first-time competitor for a day.',
     'In the east, Elizabeth City Motocross Club takes applications at the registration tent. In Fayetteville, Combat Veterans Motorcycle Association Chapter 15-1 publishes its own onboarding steps. The links below lead to the local instructions and help distinguish an event location from a mailing address.',
   ],
   nd: [
-    'North Dakota riding is open and windy. The Enchanted Highway\'s giant sculptures between Gladstone and Regent, the scenic loop in Theodore Roosevelt National Park, ND 1804 and 1806 along the Missouri River, and the Sheyenne River Valley Scenic Byway are the destinations. The Sturgis rally in South Dakota is a short run south each August.',
-    'Fargo, Bismarck, Grand Forks, and Minot hold most clubs, with veteran chapters near the Minot and Grand Forks bases.',
+    'Eagle Ridge Motorcycle Club is listed in Pisek, while its track membership form refers to Fordville. Use the race information to choose your destination and confirm the gate before towing a bike.',
+    'In Bismarck, the Freedom Riders site separates its bike show from the events calendar. Check show entry details if you plan to exhibit a motorcycle.',
+  ],
+  nh: [
+    'Manchester Motorcycle Club invites visitors to events on its calendar. Pick a listing first, then use the contact form to check the meeting point and whether the group will ride that day.',
+    'For summer trail riding, Merrimack Valley Trail Riders welcomes different ability levels on informal Wednesday outings. Skip the first Wednesday of the month when looking for one of these rides.',
+  ],
+  nj: [
+    'Trying an enduro before joining a club? East Coast Enduro Association distinguishes entry from championship awards. An AMA number is required for enduro entry. Club membership matters for the awards.',
+    'Chrome Angelz is a women’s riding organization with roots in Galloway Township. Ask which chapter serves your town and where that group next plans to meet.',
+  ],
+  nm: [
+    'Albuquerque offers two ways to try a group ride. For a road outing, Turquoise Trail H.O.G. asks guests to sign a release. Check the departure point and allow time for the briefing.',
+    'To try a circuit for the first time, look at Sandia Motorcycle Roadracing track days. Ask about novice sessions and the inspection requirements for your motorcycle and gear.',
+  ],
+  ny: [
+    'For South Shore Motorcycle Club on Long Island, look for the clubhouse in Amityville. A Thursday meeting gives you a chance to ask about the Sunday route before committing to an early start.',
+    'In Brooklyn, NY Road Runners asks prospective visitors to get in touch about a Saturday evening meeting. Include your preferred date so the club can confirm the arrangements.',
   ],
   oh: [
-    'Ohio is home to the American Motorcyclist Association in Pickerington and the AMA Motorcycle Hall of Fame, which explains the large number of AMA-chartered clubs in this directory. The Hocking Hills on OH 374, 664, and 56, the Triple Nickel on OH 555, the Ohio River Scenic Byway, and Amish country in Holmes County are the riding destinations.',
-    'Columbus, Cleveland, Cincinnati, Dayton, and Toledo all have substantial club populations, with veteran chapters near Wright-Patterson.',
-  ],
-  ok: [
-    'Oklahoma has the Talimena National Scenic Byway on OK 1 across the Ouachita ridgeline into Arkansas and the longest drivable stretch of Route 66 of any state, more than 400 miles. The Wichita Mountains near Lawton add granite and bison. Spring brings wind and storm season, so clubs watch the forecast.',
-    'Oklahoma City and Tulsa hold most clubs, with veteran chapters near Fort Sill, Tinker, and Vance.',
+    'Thinking of applying to Western Reserve in Salem? The club requires applicants to own a motorcycle and be at least 21. Use its contact form to ask how the application process works.',
+    'For off-road competition in Waterford, look for Pioneer Motorcycle Club. Ask which race is suitable for a first entry and whether a separate practice day is available.',
   ],
   or: [
     'Start with the kind of first visit you want. In Portland, compare a breakfast with road riders and an introduction to a camping group. For off-road riding, check whether you want to meet volunteers in Clackamas or plan a trail day in southern Oregon.',
     'Use each club’s contact page to check the meeting place. A postal city can help you find a club without telling you where to unload your bike.',
   ],
   pa: [
-    'Pennsylvania is a big state with many small roads. PA Route 6 across the northern tier, the Laurel Highlands on US 40 and PA 31, PA 144 through the state forests, and PA 414 along Pine Creek, the Grand Canyon of Pennsylvania, are the long weekend routes. Gettysburg and the Poconos draw day rides.',
-    'Philadelphia and Pittsburgh hold the largest club populations, with substantial communities in Harrisburg, Allentown, Scranton, and Erie.',
-  ],
-  pr: [
-    'Puerto Rico stays warm all year. Even in January, highs average in the low 80s Fahrenheit. The Ruta Panorámica links about 40 secondary roads along the Cordillera Central. PR 143 runs from Adjuntas to Barranquitas and crosses Toro Negro State Forest. Hurricane season runs from June 1 to November 30.',
-    'Military and veteran sites include Fort Buchanan, an Army post near Guaynabo and San Juan. Muñiz Air National Guard Base is in Carolina, and Coast Guard Air Station Borinquen is in Aguadilla. The San Juan VA Medical Center serves veterans.',
+    'Lebanon Valley Motorcycle Club accepts motorcycles of different makes and models. Its site lists Friday meetings. If your family rides a mix of bikes, ask about joining the next family outing together.',
+    'Researching the York Motorcycle Club? The Motor Squadron name appears in its early history. Use AMA charter 107 to distinguish it from similarly named organizations when checking records.',
   ],
   ri: [
-    'Rhode Island is small, so its clubs ride the shore and the neighbors. Ocean Drive in Newport, RI 1A along the South County beaches, and the ferry to Block Island are the local rides, and the Connecticut hills and Massachusetts South Coast are a short run away.',
-    'Providence, Warwick, and the Newport area hold most clubs, with veteran chapters near the Newport naval station.',
+    'For a group ride, look for events that Blackstone Valley H.O.G. specifically marks as open to all. Check who can come along before inviting another rider or a passenger.',
+    'For a working role with Rhody Rovers in Coventry, plan for at least three official meetings and one event shift each year. Ask which jobs are available on race weekends.',
   ],
   sc: [
-    'South Carolina pairs mountain and beach. SC 11, the Cherokee Foothills Scenic Highway, and US 276 over Caesars Head give Upstate riders real curves, and Myrtle Beach Bike Week in May and Atlantic Beach Bikefest over Memorial Day fill the Grand Strand. The Lowcountry around Charleston and Beaufort rides year-round.',
-    'Columbia, Greenville, and Charleston hold most clubs, and the military communities around Fort Jackson, Shaw, Parris Island, and Beaufort support many veteran chapters.',
-  ],
-  sd: [
-    'South Dakota means Sturgis. The rally each August brings hundreds of thousands of riders to the Black Hills, and the roads are the reason: Needles Highway on SD 87, Iron Mountain Road on US 16A with its pigtail bridges and tunnels framing Mount Rushmore, Spearfish Canyon on US 14A, and the Badlands Loop on SD 240. The rest of the year, those roads are quiet.',
-    'Rapid City and Sioux Falls hold most clubs, with veteran chapters near Ellsworth.',
-  ],
-  tn: [
-    'Tennessee holds the other half of the Tail of the Dragon, the Cherohala Skyway, the Foothills Parkway along the Smokies, the Devil\'s Triangle on TN 116, and the northern end of the Natchez Trace Parkway near Nashville. The state rides from March into December.',
-    'Nashville, Memphis, Knoxville, and Chattanooga all have large club communities, with veteran chapters clustered around Fort Campbell.',
+    'Riding with a spouse who lacks national H.O.G. membership? Myrtle Beach allows a spouse to attend as a guest. Ask the chapter about paperwork for the specific ride you want to join.',
+    'In Columbia, full membership with the Buffalo Soldiers involves a nomination at a monthly meeting and a vote. Ask how to meet a sponsoring member first.',
   ],
   tx: [
-    'Texas is the largest riding state by distance and the third-largest by club count in this directory. The Hill Country\'s Twisted Sisters on Ranch Roads 335, 336, and 337, the Willow City Loop in bluebonnet season, and the FM 170 River Road through Big Bend are the signature rides. The Republic of Texas Rally in Austin each June and the Lone Star Rally in Galveston each November anchor the calendar.',
-    'Houston, Dallas-Fort Worth, San Antonio, and Austin hold the largest numbers, and the state\'s many installations support a large veteran club population.',
+    'Waco Eagles MX Park puts you on Highway 6 in Riesel. The grounds include trails, motocross tracks and a flat track. Look for a scheduled race if you want to enter without a park membership.',
+    'To learn balance and precision at low speed, ask the North Texas Trials Association about a MotoTrials school or demonstration before entering a championship round.',
   ],
   ut: [
-    'Utah\'s UT 12 between Bryce Canyon and Torrey, including the Hogback ridge near Boulder, is one of the most scenic paved roads in the country. UT 128 along the Colorado River into Moab, UT 9 through Zion, the Mirror Lake Highway, and the Alpine and Nebo loops round out a long list. Elevation keeps the mountains cool while the desert bakes.',
-    'The Wasatch Front from Ogden to Provo holds most clubs, with others in St. George and Moab, and veteran chapters near Hill Air Force Base.',
-  ],
-  vt: [
-    'Vermont\'s VT 100 runs the length of the state through the Green Mountains, and the gap roads that cross it, Appalachian Gap on VT 17, Lincoln Gap, and Smugglers\' Notch on VT 108, are steep, tight, and seasonal. Dirt roads are common and well maintained. Foliage season brings the heaviest traffic.',
-    'Burlington and Chittenden County hold most clubs, with others in Rutland and the Upper Valley.',
+    'In the Helper listings, the Utah Motorcycle Off-Road Racing Association offers a one-day option. Check that the round you want accepts day entries and ask where to sign in on race morning.',
+    'To join Sage Riders, compare the two membership options. You can bring a completed application to a club meeting or send it by mail or email.',
   ],
   va: [
-    'Virginia has Skyline Drive, 105 miles along the crest of Shenandoah National Park, and the northern end of the Blue Ridge Parkway. The Back of the Dragon on VA 16 between Marion and Tazewell, VA 39 through Goshen Pass, and US 33 over the Alleghenies give the state its own tight roads. Hampton Roads provides flat coastal riding year-round.',
-    'Northern Virginia, Richmond, and Hampton Roads hold most clubs, and the Navy, Marine Corps, and Army communities around Norfolk, Quantico, and Fort Gregg-Adams support many veteran chapters.',
+    'Want to meet a group before joining? Rolling Thunder Chapter 3 in Virginia welcomes nonmembers at meetings and events. Ask which date is best for learning about a volunteer role.',
+    'For a day on the trails, Washington Area Trail Riders has a separate guest process. Check the guest fee, arrange the waiver and confirm the riding area entrance with the club.',
   ],
   wa: [
     'For a first visit in the Seattle area, decide whether you want to talk about a restoration, try a group ride or work at a race. The meeting point changes with the activity. A chapter name can cover two cities, and a race association may list several tracks.',
     'Check the calendar before leaving. In Tacoma, distinguish the trail club’s meeting room from its event grounds. In Kent, look up the specific race weekend before asking about a volunteer shift.',
   ],
-  wv: [
-    'West Virginia is mountains end to end. US 33 past Seneca Rocks, the Highland Scenic Highway on WV 150, the Midland Trail on US 60, and the roads around the New River Gorge are the known rides, and nearly every county road qualifies. Coal and timber trucks share the narrow ones.',
-    'Charleston, Huntington, Morgantown, and the Eastern Panhandle hold most clubs.',
-  ],
   wi: [
-    'Wisconsin is the home of Harley-Davidson, and the Harley-Davidson Museum in Milwaukee draws clubs from every state. Door County on WI 42, the Great River Road on WI 35, the Driftless Area on WI 33 and 131, and the Kettle Moraine are the riding destinations. The Tomahawk Fall Ride is a long-running fixture.',
-    'Milwaukee holds the most clubs, followed by Madison, Green Bay, and the Fox Valley.',
+    'At Aztalan in Lake Mills, choose a race date if you want to visit with a member. On non-race days the club bars guests, even people who only want to watch. Ask which course will be running before bringing a bike.',
+    'In Milwaukee, Raw Iron Brotherhood publishes its chapter history. Check with the chapter about introductions before treating its headquarters address as an invitation to visit.',
   ],
-  wy: [
-    'Wyoming shares the Beartooth Highway with Montana and adds the Chief Joseph Scenic Byway on WY 296, the loops through Yellowstone and Grand Teton, the Snowy Range Scenic Byway on WY 130, and the Bighorn passes on US 14, 14A, and 16. Wind, distance, and wildlife define every ride.',
-    'Cheyenne and Casper hold most clubs, with veteran chapters near F.E. Warren.',
-  ],
+};
+
+// One profile per paragraph. Unavailable profiles must not become dead links.
+export const stateIntroProfiles: Record<string, string[]> = {
+  ar: ['association-motorcycle-club-jonesboro-ar', 'razorback-riders-fayetteville-ar'],
+  az: ['azratpack-scottsdale-az', 'trail-riders-of-southern-arizona-tucson-az'],
+  ca: ['big-bear-trail-riders-inc-south-el-monte-ca', 'pasadena-motorcycle-club-glendale-ca'],
+  co: ['denver-hog-denver-co', 'biker-down-lakewood-co'],
+  de: ['delaware-enduro-riders-wilmington-de', 'four-seasons-mc-newark-de'],
+  ga: ['georgia-recreational-trail-riders-association-marietta-ga', 'georgia-recreational-trail-riders-association-marietta-ga'],
+  ia: ['pure-stodge-touring-association-iowa-city-ia', 'rambling-wheels-motorcycle-club-muscatine-ia'],
+  il: ['chicago-norton-owners-club-carol-stream-il', 'latin-american-motorcycle-association-chicago-il'],
+  in: ['stoney-lonesome-motorcycle-club-fort-wayne-in', 'hoosier-hilltoppers-mx-club-seymour-in'],
+  ks: ['cessna-motorcycle-club-derby-ks', 'national-pgr-mulvane-ks'],
+  la: ['acadiana-dirt-riders-inc-lafayette-la', 'acadiana-dirt-riders-inc-lafayette-la'],
+  ma: ['yankee-beemers-boston-ma', 'new-england-retreads-norwood-ma'],
+  md: ['baltimore-county-trail-riders-assoc-white-hall-md', 'heart-and-soul-racing-colora-md'],
+  mi: ['bulldog-riders-motorcycle-club-inc-flint-mi', 'flint-motorcycle-club-clio-mi'],
+  mn: ['flying-dutchmen-cycle-club-brooklyn-park-mn', 'bmw-motorcycle-club-of-minnesota-minneapolis-mn'],
+  mo: ['gateway-riders-bmw-club-hillsboro-mo', 'midwest-trail-riders-association-maryland-heights-mo'],
+  mt: ['billings-motorcycle-club-billings-mt', 'missoula-chapter-hog-missoula-mt'],
+  nd: ['eagle-ridge-motorcycle-club-pisek-nd', 'freedom-riders-mc-bismarck-nd'],
+  nh: ['manchester-motorcycle-club-inc-bow-nh', 'merrimack-valley-trail-riders-chester-nh'],
+  nj: ['east-coast-enduro-association-inc-hainesport-nj', 'chrome-angelz-rc-inc-galloway-nj'],
+  nm: ['turquoise-trail-hog-albuquerque-nm', 'sandia-motorcycle-roadracing-inc-albuquerque-nm'],
+  ny: ['south-shore-motorcycle-club-new-rochelle-ny', 'ny-road-runners-mc-brooklyn-ny'],
+  oh: ['western-reserve-motorcycle-club-salem-oh', 'pioneer-motorcycle-club-inc-waterford-oh'],
+  pa: ['lebanon-valley-motorcycle-club-lebanon-pa', 'the-york-motorcycle-club-york-pa'],
+  ri: ['blackstone-valley-hog-chapter-4735-providence-ri', 'rhody-rovers-mc-coventry-ri'],
+  sc: ['myrtle-beach-harley-owners-group-myrtle-beach-sc', 'columbia-sc-buffalo-soldiers-motorcycle-club-columbia-sc'],
+  tx: ['waco-eagles-mx-copperas-cove-tx', 'north-texas-trials-association-wylie-tx'],
+  ut: ['utah-motorcycle-off-road-racing-association-helper-ut', 'sage-riders-mc-helper-ut'],
+  va: ['rolling-thunder-chapter-3-virginia-dumfries-va', 'washington-area-trail-riders-inc-falls-church-va'],
+  wi: ['aztalan-cycle-club-janesville-wi', 'raw-iron-brotherhood-mc-milwaukee-wi'],
 };
 
 export function getStateIntro(code: string): string[] {

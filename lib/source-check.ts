@@ -74,6 +74,29 @@ import type { ClubEnrichment } from './types';
 import type { ClubAlias } from './club-aliases';
 
 export function collectReviewedSourceUrls(enrichments: readonly ClubEnrichment[], aliases: readonly ClubAlias[]): string[] {
-  return [...new Set([...enrichments.flatMap(entry => entry.evidence.map(source => source.url)),
+  return [...new Set([...enrichments.flatMap(entry => [
+    ...entry.evidence.map(source => source.url),
+    entry.changes.website, entry.changes.discovery?.contactUrl, entry.changes.discovery?.calendarUrl,
+  ].filter((value): value is string => Boolean(value))),
     ...aliases.flatMap(alias => alias.sources.map(source => source.url))])].sort();
+}
+
+// Each organization gets a single queue, even when URLs mix HTTP, HTTPS and www.
+// Keep the output in input order so two audit runs are easy to compare.
+export async function observeByHost(urls: string[], observe = observeSource): Promise<SourceObservation[]> {
+  const queues = new Map<string, number[]>();
+  urls.forEach((url, i) => {
+    const host = new URL(url).hostname.replace(/^www\./, '');
+    if (!queues.has(host)) queues.set(host, []);
+    queues.get(host)!.push(i);
+  });
+  const pending = Array.from(queues.values()).sort((a, b) => b.length - a.length).values();
+  const observations: SourceObservation[] = [];
+  async function worker() {
+    for (const queue of pending) {
+      for (const index of queue) observations[index] = await observe(urls[index]);
+    }
+  }
+  await Promise.all(Array.from({ length: 5 }, worker));
+  return observations;
 }

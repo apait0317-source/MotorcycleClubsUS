@@ -52,3 +52,32 @@ test('monitoring includes sorted unique alias and enrichment sources without mut
   assert.deepEqual(api.collectReviewedSourceUrls([review], aliases), ['https://example.org/about', 'https://example.org/alias']);
   assert.deepEqual([review, aliases], before);
 });
+
+test('monitoring also checks distinct website, contact and calendar destinations', async () => {
+  const { collectReviewedSourceUrls } = await import('@/lib/source-check');
+  const { makeReviewedClub } = await import('../fixtures/market-clubs');
+  const review = structuredClone(makeReviewedClub().editorial!);
+  review.changes.website = 'https://example.org/';
+  review.changes.discovery = { contactUrl: 'https://example.org/join', calendarUrl: 'https://example.org/calendar' };
+  assert.deepEqual(collectReviewedSourceUrls([review], []), [
+    'https://example.org/', 'https://example.org/about', 'https://example.org/calendar', 'https://example.org/join',
+  ]);
+});
+
+test('source workers preserve order and never overlap www and bare host requests', async () => {
+  const { observeByHost } = await import('@/lib/source-check');
+  const urls = ['https://example.org/', 'http://www.example.org/help', 'https://example.net/'];
+  const active = new Set<string>();
+  let peak = 0;
+  const result = await observeByHost(urls, async url => {
+    const host = new URL(url).hostname.replace(/^www\./, '');
+    assert.ok(!active.has(host));
+    active.add(host);
+    peak = Math.max(peak, active.size);
+    await Promise.resolve();
+    active.delete(host);
+    return { url, checkedAt: '2026-11-01', status: 200 };
+  });
+  assert.equal(peak, 2);
+  assert.deepEqual(result.map(item => item.url), urls);
+});

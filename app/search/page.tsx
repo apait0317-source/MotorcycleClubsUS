@@ -5,7 +5,8 @@ import { RIDING_ACTIVITIES } from '@/lib/types';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 
 // The directory is bundled at build time. Reuse the same approved facts and holds as profiles.
-const reviewedFacts = new Map(getIndexableClubs().map(club =>
+const profiles = getIndexableClubs();
+const reviewedFacts = new Map(profiles.map(club =>
   [club.slug, toPublicComparisonRow(club)?.facts] as const));
 
 type Params = Record<string, string | string[] | undefined>;
@@ -23,11 +24,24 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const guest = first(params.guest) === '1';
   const error = code && !state ? 'Choose a valid state or territory above.'
     : requestedActivity && !activity ? 'Choose a riding activity from the list above.' : '';
-  const matches = !error && (query || state || activity || guest) ? searchClubs(query, code).filter(club => {
+  const candidates = !error && (query || state || activity || guest) ? searchClubs(query, code) : [];
+  // A contact city can be far from the trail. Only search area notes approved
+  // for the public comparison, respecting directory and market holds.
+  if (query && !error) {
+    const term = query.toLowerCase();
+    const found = new Set(candidates);
+    for (const club of profiles) {
+      if ((!code || club.State === code) && !found.has(club)
+          && reviewedFacts.get(club.slug)?.ridingArea?.toLowerCase().includes(term)) {
+        candidates.push(club);
+      }
+    }
+  }
+  const matches = candidates.filter(club => {
     const facts = reviewedFacts.get(club.slug);
     return (!activity || facts?.activities?.includes(activity))
       && (!guest || (facts?.contactUrl && facts.guestParticipation));
-  }) : [];
+  });
   const reviewed = matches.filter(isListableClub);
   const promoted = new Set(reviewed);
   const results = [...reviewed, ...matches.filter(club => !promoted.has(club))];

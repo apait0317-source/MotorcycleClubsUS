@@ -45,16 +45,19 @@ test('pilot hubs expose only canonical reviewed comparisons while sparse cities 
   for (const html of [ca, campbell, petaluma]) assert.doesNotMatch(html, /reviewNote|factNotes|expectedName/);
 });
 
-test('a basic pilot entry has no page and a full profile carries the loader with a configured publisher', async () => {
+test('a basic pilot entry has no page and a full profile needs an inline unit as well as a publisher', async () => {
   const before = process.env.NEXT_PUBLIC_ADSENSE_ID;
+  const slot = process.env.NEXT_PUBLIC_AD_SLOT_INLINE;
+  delete process.env.NEXT_PUBLIC_AD_SLOT_INLINE;
   process.env.NEXT_PUBLIC_ADSENSE_ID = 'pub-0000000000000000';
   try {
     const basicSlug = 'it-was-the-first-american-branch-of-the-norton-owners-club-san-francisco-ca';
     await assert.rejects(() => ClubPage({ params: Promise.resolve({ slug: basicSlug }) }), redirectsTo(`/state/ca#${basicSlug}`));
     const full = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: 'ghostriders-mc-san-jose-ca' }) }));
-    assert.match(full, /pagead2\.googlesyndication\.com/);
+    assert.doesNotMatch(full, /pagead2\.googlesyndication\.com/);
     assert.match(full, /Published source/);
   } finally {
+    if (slot !== undefined) process.env.NEXT_PUBLIC_AD_SLOT_INLINE = slot;
     if (before === undefined) delete process.env.NEXT_PUBLIC_ADSENSE_ID;
     else process.env.NEXT_PUBLIC_ADSENSE_ID = before;
   }

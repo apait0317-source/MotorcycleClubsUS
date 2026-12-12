@@ -11,7 +11,7 @@ import {
   isIndexableState,
   MIN_STATE_CLUBS_FOR_INDEX,
 } from '@/lib/data';
-import { getStateIntro } from '@/lib/state-intros';
+import { getStateIntro, stateIntroProfiles } from '@/lib/state-intros';
 
 const stateCodes = new Set(statesData.map((s) => s.code));
 const clubRows = clubsData as { State: string; stateName: string; citySlug: string }[];
@@ -81,5 +81,14 @@ test('state intros follow the copy rules: no em dashes, no empty paragraphs', ()
       assert.ok(paragraph.trim().length > 0, `${state.code} has an empty paragraph`);
       assert.doesNotMatch(paragraph, /\u2014/, `${state.code} uses an em dash`);
     }
+  }
+});
+
+test('state reading links lead to promoted profiles in the same state', () => {
+  for (const [code, slugs] of Object.entries(stateIntroProfiles)) {
+    const local = new Set(getListableClubsByState(code).map(club => club.slug));
+    assert.equal(slugs.length, getStateIntro(code).length);
+    for (const slug of slugs) assert.ok(local.has(slug), slug);
+    assert.doesNotMatch(getStateIntro(code).join(' '), /holds? (most|the largest)|most clubs/i);
   }
 });
