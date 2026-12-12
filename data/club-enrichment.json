@@ -328,7 +328,10 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "CROSS MC Ministries is a Christian motorcycle club founded in 1999. Its Gilroy, California, website lists a local address on Lena Avenue. The ministry uses motorcycles, fellowship, and events as ways to build relationships and share its Christian faith. It describes an interdenominational approach that includes cooperation with local churches, other Christian motorcycle ministries, and the surrounding community. Outreach and discipleship are central to the purpose described on its official site.",
-      "name": "CROSS MC Ministries"
+      "name": "CROSS MC Ministries",
+      "discovery": {
+        "contactUrl": "https://www.crossmc103.club/contact"
+      }
     },
     "evidence": [
       {
@@ -355,10 +358,20 @@
         "factNotes": [
           "Identifies Christian motorcycle ministry, 1999 founding, outreach and Gilroy location."
         ]
+      },
+      {
+        "url": "https://www.crossmc103.club/contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Official CONTACT page has a Send form and identifies Gilroy, CA."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. December 12 follow-up. Official CONTACT page has a Send form and identifies Gilroy, CA.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "cross-mc-clubhouse-gilroy-ca",
     "expectedState": "ca"
@@ -1750,9 +1763,14 @@
         "kind": "offroad-racing",
         "activities": [
           "trail-offroad",
-          "racing"
+          "racing",
+          "adventure-dual-sport"
         ],
-        "ridingArea": "White Rock is the club campground. The meeting venue varies."
+        "ridingArea": "White Rock is the club campground. The meeting venue varies.",
+        "contactUrl": "https://razorbackriders.org/contact.html",
+        "membershipEligibility": "You must attend a meeting to join. Email the club first to confirm the location.",
+        "calendarUrl": "https://razorbackriders.org/DualSport.html",
+        "guestParticipation": "Rally at the Rock requires advance entry. The club lists May 12–16 and October 13–17, 2027, with registration marked closed when checked. AMA membership is optional. Check for reopening before booking travel."
       }
     },
     "evidence": [
@@ -1773,10 +1791,42 @@
           "White Rock campground",
           "Changing first Tuesday meeting venue"
         ]
+      },
+      {
+        "url": "https://razorbackriders.org/contact.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The page invites club questions and membership inquiries by email."
+        ]
+      },
+      {
+        "url": "https://razorbackriders.org/monthlymeetings.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The page says to email for the meeting location and states that attendance at a meeting is required to join."
+        ]
+      },
+      {
+        "url": "https://razorbackriders.org/DualSport.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.guestParticipation",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The club lists May 12–16 and October 13–17, 2027. It says pre-entry only, no on-site registration and no AMA membership required. Registration is currently closed."
+        ]
       }
     ],
     "verifiedAt": "2026-12-12",
-    "reviewNote": "Contact and meeting links resolved to the home content during review. Remove the unsupported joining rule and direct-contact claim.",
+    "reviewNote": "Contact and meeting links resolved to the home content during review. Remove the unsupported joining rule and direct-contact claim. December 12 follow-up. Restored the direct contact after inspection. The club requires a meeting before joining and shows rally registration closed.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "razorback-riders-fayetteville-ar",
     "expectedState": "ar"
@@ -1892,7 +1942,8 @@
           "road-social"
         ],
         "membershipEligibility": "People interested in joining are asked to attend a Thursday night meeting at the clubhouse. Confirm current arrangements with the club before visiting.",
-        "guestParticipation": "Visitors can meet the club on a Thursday evening at 8:00 PM or join it on a Sunday morning. Confirm current arrangements with the club before visiting."
+        "guestParticipation": "Visitors can meet the club on a Thursday evening at 8:00 PM or join it on a Sunday morning. Confirm current arrangements with the club before visiting.",
+        "contactUrl": "http://www.southshoremotorcycleclub.com/about-us.html"
       },
       "location": {
         "city": "Amityville",
@@ -1947,10 +1998,20 @@
         "factNotes": [
           "The club identifies its clubhouse on Seabro Avenue in Amityville, New York."
         ]
+      },
+      {
+        "url": "http://www.southshoremotorcycleclub.com/about-us.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The club asks prospective members to attend a Thursday night meeting. The page specifies 8 p.m. and the Amityville clubhouse."
+        ]
       }
     ],
     "verifiedAt": "2026-12-12",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked location against the linked club material."
+    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked location against the linked club material. December 12 follow-up. The club asks prospective members to attend a Thursday night meeting. The page specifies 8 p.m. and the Amityville clubhouse."
   },
   {
     "placeId": "ChIJK0IOUySoa4gR9b6wa-2I74A",
@@ -2299,7 +2360,9 @@
         "state": "mo"
       },
       "discovery": {
-        "membershipEligibility": "The club describes itself as a private club of men who ride motorcycles."
+        "membershipEligibility": "The club describes itself as a private club of men who ride motorcycles.",
+        "calendarUrl": "https://www.crownroyalsmc.org/upcoming-events",
+        "contactGuidance": "The club lists a fish fry in Kirkwood on the last Friday of each month. Check whether the date is current and whether you need an invitation."
       }
     },
     "evidence": [
@@ -2348,10 +2411,21 @@
         "factNotes": [
           "membershipEligibility: page text reads \"We are a private club of men who ride motorcycles.\""
         ]
+      },
+      {
+        "url": "https://www.crownroyalsmc.org/upcoming-events",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The club’s Upcoming Events page includes a recurring fish fry flyer for the last Friday of each month at 6 p.m. in Kirkwood."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Original summary reviewed against live official source capture 15. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Original summary reviewed against live official source capture 15. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The club’s Upcoming Events page includes a recurring fish fry flyer for the last Friday of each month at 6 p.m. in Kirkwood.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "crown-royals-motorcycle-club-st-louis-mo",
     "expectedState": "mo"
@@ -2363,7 +2437,13 @@
     "changes": {
       "description": "Dayton Buffalo Soldiers MC documents a local Adopt a Highway commitment on US Route 42 in Xenia, Ohio. The adopted section is near the Charles Young Buffalo Soldiers National Monument. Its official site provides a Dayton riding schedule and a scholarship section, alongside chapter information and event photographs. The chapter publishes a Clayton, Ohio, postal address and a phone contact.",
       "discovery": {
-        "contactUrl": "https://daytonbuffalosoldiers.com/contact-us"
+        "contactUrl": "https://daytonbuffalosoldiers.com/contact-us",
+        "guestParticipation": "Prospective members can visit Buckeye Harley in Dayton at 11 a.m. on the second Saturday of each month. Use the last door at the end of the building.",
+        "ridingArea": "The Dayton chapter’s 2026 schedule included Port Clinton and Sandusky in Ohio and longer trips to Tulsa and Milwaukee.",
+        "activities": [
+          "road-social",
+          "touring"
+        ]
       }
     },
     "evidence": [
@@ -2399,10 +2479,31 @@
         "factNotes": [
           "contactUrl: page text reads \"Send us a message with any questions or suggestions on events, shows, and more.\""
         ]
+      },
+      {
+        "url": "https://daytonbuffalosoldiers.com/dayton-chapter-info",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The chapter’s Recruiting Flyer invites anyone interested to stop by Buckeye Harley at 11:00am on any 2nd Saturday of the month."
+        ]
+      },
+      {
+        "url": "https://daytonbuffalosoldiers.com/dayton-riding-schedule",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The 2026 riding schedule includes Port Clinton, Sandusky and trips to Tulsa and Milwaukee."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Original summary reviewed against live official source capture m17. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Original summary reviewed against live official source capture m17. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The chapter’s Recruiting Flyer invites anyone interested to stop by Buckeye Harley at 11:00am on any 2nd Saturday of the month."
   },
   {
     "placeId": "ChIJobVNquGC11IRuKa2M-__NwM",
@@ -2412,7 +2513,13 @@
       "description": "Freedom Riders MC publishes its club address on East Thayer Avenue in Bismarck, North Dakota. Its official site provides an events calendar and a dedicated bike show section. The show pages distinguish applications for motorcycles, vendors and sponsors, and also solicit DAV auction donations. Separate published contacts cover the club presidency, bike show and show auction.",
       "website": "https://frmcnd.com/",
       "discovery": {
-        "contactUrl": "https://frmcnd.com/contact-us/"
+        "contactUrl": "https://frmcnd.com/contact-us/",
+        "calendarUrl": "https://frmcnd.com/calendar-of-events/",
+        "guestParticipation": "To exhibit at the Motorcycle Classic, include a photo with your bike application. Wait for approval before paying the entry fee.",
+        "ridingArea": "The Sausage Run takes riders through central and western North Dakota and back to Bismarck.",
+        "activities": [
+          "road-social"
+        ]
       }
     },
     "evidence": [
@@ -2459,10 +2566,41 @@
         "factNotes": [
           "Freedom Riders lists separate contacts for the club, bike show and auction."
         ]
+      },
+      {
+        "url": "https://frmcnd.com/calendar-of-events/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Calendar of Events links the Motorcycle Classic, Memorial Run, Sausage Run and Pre-Sturgis Scramble."
+        ]
+      },
+      {
+        "url": "https://frmcnd.com/bike-application/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Bike application requires a picture, lists $25 per bike and says fees are collected when approved."
+        ]
+      },
+      {
+        "url": "https://frmcnd.com/event/sausage-run-june-26th/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The club describes a tour of sausage shops in central and western North Dakota with a return to Bismarck."
+        ]
       }
     ],
     "verifiedAt": "2026-12-12",
-    "reviewNote": "Original summary reviewed against live official source capture n20. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. December 12 follow-up. Checked contactUrl against the linked club material.",
+    "reviewNote": "Original summary reviewed against live official source capture n20. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. December 12 follow-up. Checked contactUrl against the linked club material. December 12 follow-up. Calendar of Events links the Motorcycle Classic, Memorial Run, Sausage Run and Pre-Sturgis Scramble.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "freedom-riders-mc-bismarck-nd",
     "expectedState": "nd"
@@ -3338,7 +3476,14 @@
     "expectedName": "The York Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "York Motorcycle Club used the Motor Squadron name in the early 1940s before adopting its current name in 1948. It holds AMA charter 107. The club's history includes flat track racing at the York Fair Grounds from 1959 through 1994, along with poker runs and charity events. It describes a membership riding multiple motorcycle brands and an award for annual riding mileage."
+      "description": "York Motorcycle Club used the Motor Squadron name in the early 1940s before adopting its current name in 1948. It holds AMA charter 107. The club's history includes flat track racing at the York Fair Grounds from 1959 through 1994, along with poker runs and charity events. It describes a membership riding multiple motorcycle brands and an award for annual riding mileage.",
+      "discovery": {
+        "contactUrl": "https://yorkmotorcycle.com/",
+        "bikeRequirements": "The Harley on the pole is a landmark. York welcomes riders on other brands too.",
+        "activities": [
+          "road-social"
+        ]
+      }
     },
     "evidence": [
       {
@@ -3354,10 +3499,22 @@
           "York Fair Grounds flat track1959to1994.",
           "Multibrand members poker runs charity events mileage award."
         ]
+      },
+      {
+        "url": "https://yorkmotorcycle.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.bikeRequirements",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The homepage links Get in Touch and explains that the motorcycle on the pole does not limit riders to one make. It discusses attending poker runs."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Original summary reviewed against live official source capture 61. Identity follows the supplied record; no location correction or unsupported chapter contact substitution."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Original summary reviewed against live official source capture 61. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. December 12 follow-up. The homepage links Get in Touch and explains that the motorcycle on the pole does not limit riders to one make. It discusses attending poker runs."
   },
   {
     "placeId": "ChIJKzn7zIGhToYR6XBXZZpSQFk",
@@ -3428,7 +3585,9 @@
       "description": "Mid-West Motorcycle Club was founded in Indianapolis in 1923 and holds AMA charter 81. It describes itself as a club for multiple motorcycle brands. Its history includes hill climbs, flat track racing and motocross. The club's New Year's Day Hangover Rally benefits Damar Services, while its swap meet, established in 1983, moved to Hendricks County Fairgrounds in 2021.",
       "name": "Mid-West Motorcycle Club of Indiana",
       "discovery": {
-        "contactUrl": "https://www.midwestmc.com/contact"
+        "contactUrl": "https://www.midwestmc.com/contact",
+        "bikeRequirements": "Mid-West welcomes multiple motorcycle brands. Check the rules for the particular run you plan to enter.",
+        "guestParticipation": "The club’s timed runs may include solo riders, passengers and teams. All entrants must sign a liability release."
       }
     },
     "evidence": [
@@ -3478,10 +3637,30 @@
         "factNotes": [
           "contactUrl: page markup carries a contact form and an email link"
         ]
+      },
+      {
+        "url": "https://www.midwestmc.com/about",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "“We are multi-brand motorcycle club.”"
+        ]
+      },
+      {
+        "url": "https://www.midwestmc.com/_files/ugd/a46bb3_4b15772929a7466c8374ce72133d8a22.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Hangover Rally page links these as current timed run rules. Entrant classes are determined at registration and a liability release is mandatory."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. “We are multi-brand motorcycle club.”",
     "recordNamespace": "clubs.json",
     "expectedSlug": "midwest-mc-indianapolis-in",
     "expectedState": "in"
@@ -3502,7 +3681,10 @@
         "activities": [
           "racing"
         ],
-        "ridingArea": "Lansing is the mailing city. Use the event flyer for the start location."
+        "ridingArea": "The 2026 schedule lists the Pine Cone and Jack Pine enduros in Moorestown and the Jack Pine Adventure Ride in Lansing.",
+        "contactUrl": "https://lansingmotorcycleclub.org/contact.html",
+        "guestParticipation": "The 2026 Jack Pine Enduro allowed AMA riders from other districts to enter without joining District 14. They could not earn District 14 points.",
+        "bikeRequirements": "The 2026 Jack Pine Enduro required a USFS-approved spark arrestor and a 96 dB sound limit. A license plate was optional."
       }
     },
     "evidence": [
@@ -3514,8 +3696,7 @@
           "website",
           "description",
           "location",
-          "discovery.activities",
-          "discovery.ridingArea"
+          "discovery.activities"
         ],
         "factNotes": [
           "Jack Pine Enduro",
@@ -3534,10 +3715,41 @@
           "Group rides from Lansing",
           "Sunday hill climbs"
         ]
+      },
+      {
+        "url": "https://lansingmotorcycleclub.org/contact.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Lansing Motorcycle Club Contact Us form requests a message and uses reCAPTCHA."
+        ]
+      },
+      {
+        "url": "https://lansingmotorcycleclub.org/events.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club events page names these towns and links to individual flyers. All dates currently listed have passed."
+        ]
+      },
+      {
+        "url": "https://lansingmotorcycleclub.org/flyers/Jack_Pine_2026.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The flyer expressly exempts members of other AMA districts and lists spark arrestor, sound and plate conditions."
+        ]
       }
     ],
     "verifiedAt": "2026-12-12",
-    "reviewNote": "Use the public correspondence address instead of an unconfirmed street and pin in another city.",
+    "reviewNote": "Use the public correspondence address instead of an unconfirmed street and pin in another city. December 12 follow-up. Lansing Motorcycle Club Contact Us form requests a message and uses reCAPTCHA.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "lansing-motorcycle-club-lansing-mi",
     "expectedState": "mi"
@@ -3922,7 +4134,12 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "ABATE of Georgia is a statewide motorcycle rights and education organization with a mailing address in Roswell. Its June 2026 newsletter describes work on legislation, rider education and public awareness. Membership spans different kinds of riders and motorcycle brands. The organization also uses local districts to coordinate activities and presents itself as an information source on laws, proposed legislation and motorcyclists' rights.",
-      "website": ""
+      "website": "",
+      "discovery": {
+        "guestParticipation": "Middle Georgia’s District 7 welcomes guests at monthly meetings. Check the district directory for the invitation and venue in your area.",
+        "contactUrl": "https://anyflip.com/vstfk/iqox/basic",
+        "contactGuidance": "In the June 2026 newsletter, look for the state membership director for dues questions or your local district for meeting details."
+      }
     },
     "evidence": [
       {
@@ -3948,10 +4165,22 @@
         "factNotes": [
           "An ordinary public GET on November 1, 2026 returned HTTP 200 after redirecting the listed abategeorgia.com domain to an ExpiredDomains domain-sale page, rather than the club website. The original domain is not a valid club contact."
         ]
+      },
+      {
+        "url": "https://anyflip.com/vstfk/iqox/basic",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The June 2026 state newsletter lists a membership contact and district contacts. District 7 explicitly invites everyone to its meetings."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Organization-authored newsletter retrieved in full from its publication host; use organizational mission and local identity, omitting personnel and unsupported legal/safety claims. Original supplied domain is parked and historical abatega.org serves unrelated gambling content; neither is approved as verified contact information. No supported replacement homepage or phone is proposed. The current legacy website was independently corroborated as a domain-sale redirect and explicitly removed. The website-only removal source is retained internally and is not offered again as a public reference link. The existing phone and address remain outside the reviewed change scope."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Organization-authored newsletter retrieved in full from its publication host; use organizational mission and local identity, omitting personnel and unsupported legal/safety claims. Original supplied domain is parked and historical abatega.org serves unrelated gambling content; neither is approved as verified contact information. No supported replacement homepage or phone is proposed. The current legacy website was independently corroborated as a domain-sale redirect and explicitly removed. The website-only removal source is retained internally and is not offered again as a public reference link. The existing phone and address remain outside the reviewed change scope. December 12 follow-up. The June 2026 state newsletter lists a membership contact and district contacts. District 7 explicitly invites everyone to its meetings."
   },
   {
     "placeId": "ChIJ__8L3mFOwokR9suzggCX13k",
@@ -4085,7 +4314,10 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "description": "IMRG New Braunfels is Indian Motorcycle Riders Group chapter 1979, sponsored by Woods Indian Motorcycle in New Braunfels. The manufacturer's chapter directory places it at the Woods dealership on the Interstate 35 frontage road. A dealer announcement for May 2026 named the chapter to lead the 125 Miles for 125 Years ride to Bent Rim Grill in Leakey, with breakfast and a rider briefing before departure.",
-      "website": "https://www.indianmotorcycle.com/en-us/riders-group/chapters/"
+      "website": "https://www.indianmotorcycle.com/en-us/riders-group/chapters/",
+      "discovery": {
+        "ridingArea": "Woods named New Braunfels IMRG to lead a May 2026 ride to Leakey, Texas."
+      }
     },
     "evidence": [
       {
@@ -4124,10 +4356,20 @@
         "factNotes": [
           "Names 1979 New Braunfels and its Woods Indian Motorcycle sponsor; refers visitors to sponsoring dealers."
         ]
+      },
+      {
+        "url": "https://www.woodscyclecountry.com/default.asp?page=xcalendar&CalendarIDs=1988&id=608279",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The sponsoring dealer listed the local chapter as ride leader and Bent Rim Grill in Leakey as the destination. No future invitation."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Use manufacturer directory for exact local identity, with sponsoring dealer as an authoritative event participant. The May 2026 ride is described as an announcement, not claimed to have occurred or recur. No membership eligibility or personal phone is inferred.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Use manufacturer directory for exact local identity, with sponsoring dealer as an authoritative event participant. The May 2026 ride is described as an announcement, not claimed to have occurred or recur. No membership eligibility or personal phone is inferred. December 12 follow-up. The sponsoring dealer listed the local chapter as ride leader and Bent Rim Grill in Leakey as the destination. No future invitation.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "imrg-new-braunfels-new-braunfels-tx",
     "expectedState": "tx"
@@ -4197,7 +4439,8 @@
         "activities": [
           "road-social",
           "touring"
-        ]
+        ],
+        "ridingArea": "The chapter documents a lunch ride from Colorado Springs to Colorado City via Highway 115."
       }
     },
     "evidence": [
@@ -4267,10 +4510,20 @@
         "factNotes": [
           "activities: page text reads \"Redstone Colorado Overnight Trip and Rides Sat, Jun 21\""
         ]
+      },
+      {
+        "url": "https://www.ppimrg.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The homepage video caption describes the Pikes Peak Indian Motorcycle Rider Group ride from Colorado Springs down 115 to Colorado City."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Summarize archived activity types without presenting the stale upcoming-events label as a current schedule. Manufacturer directory was retrieved during the New Braunfels research and also includes the exact Pikes Peak entry. No outdated dues prices or named individuals are published. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12. Removed the contact action for a closed June 2025 registration. The event remains historical evidence only. The membership page advertised 2024 dues."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Summarize archived activity types without presenting the stale upcoming-events label as a current schedule. Manufacturer directory was retrieved during the New Braunfels research and also includes the exact Pikes Peak entry. No outdated dues prices or named individuals are published. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12. Removed the contact action for a closed June 2025 registration. The event remains historical evidence only. The membership page advertised 2024 dues. December 12 follow-up. The homepage video caption describes the Pikes Peak Indian Motorcycle Rider Group ride from Colorado Springs down 115 to Colorado City."
   },
   {
     "placeId": "ChIJXfS5kzEdBYgRC-3l-JWxyeY",
@@ -4396,7 +4649,8 @@
       "description": "BikerDown's Colorado organization supports motorcycle riders and their families after an accident. Its published services include emotional support, medical equipment, financial assistance and help organizing fundraisers. The Colorado chapter began in August 2011 and also serves as the foundation's national organization. Its Lakewood identity is documented in the group's sponsor materials, while the Colorado page describes its work with motorcycle advocacy organizations on distracted-driving issues.",
       "website": "https://bikerdown.org/national-chapters/bikerdown-colorado/",
       "discovery": {
-        "contactUrl": "https://bikerdown.org/national-chapters/bikerdown-colorado/"
+        "contactUrl": "https://bikerdown.org/contact/",
+        "contactGuidance": "You can request help after a motorcycle accident without joining BikerDown. Describe the help you need when contacting the organization."
       }
     },
     "evidence": [
@@ -4428,18 +4682,28 @@
         ]
       },
       {
-        "url": "https://bikerdown.org/national-chapters/bikerdown-colorado/",
-        "checkedAt": "2026-11-28",
+        "url": "https://bikerdown.org/join-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Membership page says “You need not be a member of BikerDown to request help in the event of an accident.”"
+        ]
+      },
+      {
+        "url": "https://bikerdown.org/contact/",
+        "checkedAt": "2026-12-12",
         "fields": [
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "contactUrl: page text reads \"please contact BikerDown at 888-BIKERDOWN\""
+          "Dedicated Contact Us page has separate paths to ask a question or request help for an injured rider."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Official Colorado chapter page and sponsor PDF match the exact Lakewood street address and canonical phone. Replaces the unrelated/nonresolving cmavf.org website lead with the official Colorado chapter page. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Official Colorado chapter page and sponsor PDF match the exact Lakewood street address and canonical phone. Replaces the unrelated/nonresolving cmavf.org website lead with the official Colorado chapter page. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Membership page says “You need not be a member of BikerDown to request help in the event of an accident.”"
   },
   {
     "placeId": "ChIJd0J6d_ndyEcR0FpD2eEJoIo",
@@ -4583,7 +4847,10 @@
     "expectedName": "Motorcycle Charity Associates Inc",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Motorcycle Charity Associates is a Huntington Beach organization that produces and promotes events supporting charitable causes. Its stated mission supports charities working in research, education, community programs and advocacy. The group's website documents motorcycle rides through Hollywood, Beverly Hills and Malibu, including routes along Pacific Coast Highway. Its published ride material also connects those events with supporters of the armed forces."
+      "description": "Motorcycle Charity Associates is a Huntington Beach organization that produces and promotes events supporting charitable causes. Its stated mission supports charities working in research, education, community programs and advocacy. The group's website documents motorcycle rides through Hollywood, Beverly Hills and Malibu, including routes along Pacific Coast Highway. Its published ride material also connects those events with supporters of the armed forces.",
+      "discovery": {
+        "contactUrl": "https://www.vipride.net/charity.html"
+      }
     },
     "evidence": [
       {
@@ -4599,10 +4866,20 @@
           "Site documents motorcycle rides through Hollywood, Beverly Hills, Pacific Coast Highway and Malibu.",
           "Ride material identifies participation by armed forces supporters."
         ]
+      },
+      {
+        "url": "https://www.vipride.net/charity.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The dedicated Charity page displays Motorcycle Charity Associates Inc., “please contact us” and a club mail link."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Supplied organization website redirects to its own VIP Ride site, which repeats the exact organization name and Huntington Beach address. Summary describes a motorcycle charity event organization, with no unsupported club membership claims."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Supplied organization website redirects to its own VIP Ride site, which repeats the exact organization name and Huntington Beach address. Summary describes a motorcycle charity event organization, with no unsupported club membership claims. December 12 follow-up. The dedicated Charity page displays Motorcycle Charity Associates Inc., “please contact us” and a club mail link."
   },
   {
     "placeId": "ChIJ33wTX1e35YgRXqiyRvd7CyE",
@@ -4682,7 +4959,11 @@
     "changes": {
       "description": "LDMC Mesa Clubhouse is the Mesa location of Lost Dutchman MC. The club connects riders around Harley-Davidson motorcycles, motorcycle club culture and fellowship. Its published activities include chapter open houses, chapter runs and a Christmas toy run involving multiple chapters. Its website lists a Mesa open house on the last Friday of the month. The wider Arizona club also lists locations in Peoria and Queen Creek.",
       "website": "https://lostdutchmanmc.com/",
-      "name": "Lost Dutchman MC - Mesa"
+      "name": "Lost Dutchman MC - Mesa",
+      "discovery": {
+        "contactUrl": "https://lostdutchmanmc.com/",
+        "guestParticipation": "The Mesa chapter holds an open house at 7 p.m. on the last Friday of each month."
+      }
     },
     "evidence": [
       {
@@ -4722,10 +5003,21 @@
         "factNotes": [
           "Names Lost Dutchman MC Mesa and lists an October 2026 open house at the same Mesa location. It does not prove occurrence."
         ]
+      },
+      {
+        "url": "https://lostdutchmanmc.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Contact Us includes a “Drop us a line!” form and lists monthly open houses at 7 p.m., with Mesa on the last Friday."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Official Lost Dutchman MC site identifies the Mesa clubhouse at the canonical street address; Arizona Confederation venue page corroborates the identity. Omitted the hedged founding-date claim.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Official Lost Dutchman MC site identifies the Mesa clubhouse at the canonical street address; Arizona Confederation venue page corroborates the identity. Omitted the hedged founding-date claim. December 12 follow-up. Contact Us includes a “Drop us a line!” form and lists monthly open houses at 7 p.m., with Mesa on the last Friday.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "ldmc-mesa-clubhouse-mesa-az",
     "expectedState": "az"
@@ -5113,7 +5405,15 @@
     "expectedName": "Des Moines Enduro Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Des Moines Enduro Riders centers on dirt-bike competition. Its public introduction describes a club formed by dirt-bike enthusiasts to organize off-road motorcycle events. The Iowa Enduro Riders Association includes the group in its club directory and lists two sponsored races: the Dallas Enduro and the Dallas Sprint Enduro Hare Scramble."
+      "description": "Des Moines Enduro Riders centers on dirt-bike competition. Its public introduction describes a club formed by dirt-bike enthusiasts to organize off-road motorcycle events. The Iowa Enduro Riders Association includes the group in its club directory and lists two sponsored races: the Dallas Enduro and the Dallas Sprint Enduro Hare Scramble.",
+      "discovery": {
+        "contactUrl": "https://iera22.com/about/clubs/",
+        "contactGuidance": "Find Des Moines Enduro Riders in the Iowa Enduro Riders Association directory. Use the club contact in that section for questions about the Dallas Enduro.",
+        "ridingArea": "Des Moines Enduro Riders sponsored the Dallas Enduro near Knoxville, Iowa.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -5141,10 +5441,32 @@
           "Native ordinary public GET retrieved og:title Des Moines Enduro Riders Club.",
           "Public og:description says the motorcycle club was founded by dirt-bike enthusiasts with the goal of putting on off-road motorcycle events; promotional best wording was omitted."
         ]
+      },
+      {
+        "url": "https://iera22.com/about/clubs/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The IERA Clubs directory has a Des Moines Enduro Riders section with a labeled Club contact and email distinct from the other clubs."
+        ]
+      },
+      {
+        "url": "https://iera22.com/enduros/dallas/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The IERA Dallas Enduro page names Des Moines Enduro Riders as sponsoring club and gives a Knoxville race address."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
-    "reviewNote": "Native public-page metadata supplements a fully retrieved authoritative IERA directory with an exact canonical phone match. The directory phone is used only as an internal identity anchor; the existing phone remains unchanged and no personal member name is published. Individual race pages were unavailable and no specific date, venue, result or event-format rule was added. The canonical address remains Clive and City remains Des Moines; official sources identify the same specifically named Des Moines club with matching phone."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Native public-page metadata supplements a fully retrieved authoritative IERA directory with an exact canonical phone match. The directory phone is used only as an internal identity anchor; the existing phone remains unchanged and no personal member name is published. Individual race pages were unavailable and no specific date, venue, result or event-format rule was added. The canonical address remains Clive and City remains Des Moines; official sources identify the same specifically named Des Moines club with matching phone. December 12 follow-up. The IERA Clubs directory has a Des Moines Enduro Riders section with a labeled Club contact and email distinct from the other clubs."
   },
   {
     "placeId": "ChIJ92iWAQVn_ogRbRwD-LZrMeM",
@@ -6681,7 +7003,14 @@
     "expectedName": "Rockstars MC",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Rockstars MC is an AMA-chartered club listed in Fountain Hills, Arizona, for off-road racing events. The club hosted the 2026 Grinding Stone Hard Enduro in Page, a three-day event that included an amateur race. Arizona Motorcycle Riders Association results also list Rockstars with the 2025 Ram-Page hare scramble in Page. Its AMA charter lists it in District 31 and Region 6."
+      "description": "Rockstars MC is an AMA-chartered club listed in Fountain Hills, Arizona, for off-road racing events. The club hosted the 2026 Grinding Stone Hard Enduro in Page, a three-day event that included an amateur race. Arizona Motorcycle Riders Association results also list Rockstars with the 2025 Ram-Page hare scramble in Page. Its AMA charter lists it in District 31 and Region 6.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c79d-87e5-0b404320c2d6",
+        "ridingArea": "Rockstars MC has organized the Grinding Stone Hard Enduro in Page, Arizona.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -6718,10 +7047,31 @@
         "factNotes": [
           "AMRA index lists Rockstars with the 2025 Ram-Page hare scramble in Page."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c79d-87e5-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA charter lists the Fountain Hills club, its website, email and phone for off-road racing."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c79d-87e5-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The AMA lists Grinding Stone competitions in Page from 2022 through 2026."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The AMA charter lists the Fountain Hills club, its website, email and phone for off-road racing."
   },
   {
     "recordNamespace": "clubs.json",
@@ -7041,7 +7391,12 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://www.bayarearidersforum.com/",
-      "description": "Bay Area Riders Forum, often called BARF, is an online motorcycling community serving northern California and beyond. The forum says it began in 2002 and offers discussions about riding, safety, training and motorcycling events. Members also use it to organize rides and rallies."
+      "description": "Bay Area Riders Forum, often called BARF, is an online motorcycling community serving northern California and beyond. The forum says it began in 2002 and offers discussions about riding, safety, training and motorcycling events. Members also use it to organize rides and rallies.",
+      "discovery": {
+        "contactUrl": "https://www.bayarearidersforum.com/forums/misc/contact",
+        "calendarUrl": "https://www.bayarearidersforum.com/forums/forums/group-rides-scheduled-w-date-in-the-title.32/",
+        "membershipEligibility": "The online forum welcomes anyone interested in motorcycling. Check each group ride post for the organizer’s conditions before joining a ride."
+      }
     },
     "evidence": [
       {
@@ -7068,10 +7423,40 @@
           "Provides discussion about rider safety, training and motorcycling events.",
           "Describes members organizing group rides and rallies."
         ]
+      },
+      {
+        "url": "https://www.bayarearidersforum.com/forums/misc/contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Contact us form for forum visitors includes an email field and verification."
+        ]
+      },
+      {
+        "url": "https://www.bayarearidersforum.com/forums/forums/group-rides-scheduled-w-date-in-the-title.32/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The public scheduled group rides board requires dated titles and lists December 2026 rides."
+        ]
+      },
+      {
+        "url": "https://www.bayarearidersforum.com/forums/help/terms/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The terms say everyone with an interest in motorcycling is welcome and specify that they govern the website."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Contact us form for forum visitors includes an email field and verification."
   },
   {
     "recordNamespace": "clubs.json",
@@ -7214,7 +7599,9 @@
         "kind": "offroad-racing",
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://checkersmc.com/sp/contact/",
+        "ridingArea": "Checkers lists Johnson Valley for its hare and hound race. Confirm the next staging area with the club before towing a bike."
       }
     },
     "evidence": [
@@ -7272,10 +7659,30 @@
         "factNotes": [
           "activities: page text reads \"do become a member, you are expected to race all scheduled\""
         ]
+      },
+      {
+        "url": "https://checkersmc.com/sp/contact/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Contact page’s “Drop us a line here” has a mailto link."
+        ]
+      },
+      {
+        "url": "https://checkersmc.com/sp/schedule/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The 2026 District 37 schedule lists Checkers MC Hare & Hound at Johnson Valley."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The Contact page’s “Drop us a line here” has a mailto link."
   },
   {
     "recordNamespace": "clubs.json",
@@ -7915,7 +8322,9 @@
         "activities": [
           "racing"
         ],
-        "contactUrl": "https://hangtownmx.com/ddnmc/"
+        "contactUrl": "https://hangtownmx.com/contact-us/",
+        "guestParticipation": "Hangtown spectators can buy general admission in advance or at the gate. Bring a chair because general admission does not include seating.",
+        "ridingArea": "Dirt Diggers North holds the Hangtown Motocross Classic at Prairie City OHV Park."
       }
     },
     "evidence": [
@@ -7969,17 +8378,46 @@
         "url": "https://hangtownmx.com/ddnmc/",
         "checkedAt": "2026-11-28",
         "fields": [
-          "discovery.activities",
-          "discovery.contactUrl"
+          "discovery.activities"
         ],
         "factNotes": [
           "activities: page text reads \"the oldest race on the AMA National Motocross Championship Series and the only one still continuously organized by a club\"",
           "contactUrl: page text reads \"Email: info@dirtdiggersnorthmc.com\""
         ]
+      },
+      {
+        "url": "https://hangtownmx.com/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Official Contact Us form offers General Information, Tickets and Parking under Regarding."
+        ]
+      },
+      {
+        "url": "https://hangtownmx.com/faqs/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Hangtown FAQ says general admission is available at the gate and seating is not provided."
+        ]
+      },
+      {
+        "url": "https://hangtownmx.com/ddnmc/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The official history identifies Prairie City OHV Park as Hangtown’s permanent home since 1979."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Official Contact Us form offers General Information, Tickets and Parking under Regarding."
   },
   {
     "recordNamespace": "clubs.json",
@@ -8709,7 +9147,13 @@
     "expectedName": "NORCAL M/C",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "NorCal Motorcycle Club is a Northern California off-road racing organization. AMA District 36 traces the Wilseyville Hare Scrambles to 1949 and credits NorCal with helping revive it in 2015 after a period away. The District 36 results index lists NorCal MC with the 2026 Wilseyville Sprint Enduro and a RESULTS marker. A district history also previewed a November 2026 return of the hare scrambles to Schaad Ranch."
+      "description": "NorCal Motorcycle Club is a Northern California off-road racing organization. AMA District 36 traces the Wilseyville Hare Scrambles to 1949 and credits NorCal with helping revive it in 2015 after a period away. The District 36 results index lists NorCal MC with the 2026 Wilseyville Sprint Enduro and a RESULTS marker. A district history also previewed a November 2026 return of the hare scrambles to Schaad Ranch.",
+      "discovery": {
+        "ridingArea": "NorCal helped revive the Wilseyville Hare Scrambles in Northern California. The 2026 course was planned for Schaad Ranch.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -8735,10 +9179,21 @@
         "factNotes": [
           "Result index lists NorCal MC with 2026 Wilseyville Sprint Enduro and a RESULTS marker; detailed results were not inspected."
         ]
+      },
+      {
+        "url": "https://ama-d36.org/2026/09/23/the-wilseyville-hare-scrambles/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "AMA District 36 credits NorCal with reviving the race in 2015 and describes its 2026 return to Schaad Ranch. This is a race venue, with no public access implied."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. AMA District 36 credits NorCal with reviving the race in 2015 and describes its 2026 return to Schaad Ranch. This is a race venue, with no public access implied."
   },
   {
     "recordNamespace": "clubs.json",
@@ -9777,7 +10232,14 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://socalmc.com/",
-      "description": "Southern California Motorcycle Club, also known as So Cal MC, is an AMA District 37 desert-racing club whose website dates the organization to 1944. Its site advertised a hare-and-hound race near Lucerne Valley in April 2026. District 37 results list a SoCal hare-and-hound event in Johnson Valley that month."
+      "description": "Southern California Motorcycle Club, also known as So Cal MC, is an AMA District 37 desert-racing club whose website dates the organization to 1944. Its site advertised a hare-and-hound race near Lucerne Valley in April 2026. District 37 results list a SoCal hare-and-hound event in Johnson Valley that month.",
+      "discovery": {
+        "ridingArea": "The club’s recent hare and hound races have taken place in Johnson Valley.",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c51f-7e39-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -9814,10 +10276,31 @@
         "factNotes": [
           "District race index lists 2026 SoCal hare-and-hound results in Johnson Valley."
         ]
+      },
+      {
+        "url": "https://www.moto-tally.com/d37/desert/Results.aspx",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "District 37 results list SoCal hare and hound races in Johnson Valley in 2024, 2025 and 2026."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c51f-7e39-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA lists Southern California Motorcycle Club in Valencia, CA with a public organization contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -9917,7 +10400,14 @@
     "expectedName": "Stockton Motorcycle Club, Inc.",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Stockton Motorcycle Club was founded in Stockton, California, in 1924. An American Motorcyclist Association profile describes its history of racing and road riding, including the High Sierras Overniter, Sonora Pass Ride and Hoot Owl Poker Run. AMA District 36 lists Stockton Motorcycle Club among its road-riding clubs."
+      "description": "Stockton Motorcycle Club was founded in Stockton, California, in 1924. An American Motorcyclist Association profile describes its history of racing and road riding, including the High Sierras Overniter, Sonora Pass Ride and Hoot Owl Poker Run. AMA District 36 lists Stockton Motorcycle Club among its road-riding clubs.",
+      "discovery": {
+        "membershipEligibility": "District 36 says Stockton is seeking members and lists Wednesday evening meetings. Ask about an introduction. Look for Stockton Motorcycle Club, founded in 1924. Port Stockton is a separate organization.",
+        "activities": [
+          "road-social"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb80-7e0a-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -9943,10 +10433,31 @@
         "factNotes": [
           "District 36 road-club roster lists Stockton MC and its official domain."
         ]
+      },
+      {
+        "url": "https://www.ama-d36-road-rider.org/d36-clubs",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "District 36 identifies Stockton as a road club founded in 1924, solicits members and lists meetings. It has a separate entry for Port Stockton."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb80-7e0a-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA lists Stockton Motorcycle Club, Inc. in Stockton, CA with a public organization contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -10125,7 +10636,17 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://www.meetup.com/wanderlust-motorcyle-club/",
-      "description": "Wanderlust Motorcycle Club is a Concord-listed East Bay riding group. Its public Meetup page describes short rides, day trips and longer motorcycle outings, with different types of motorcycles and passengers represented. The group says members must be over 21 and do not need to own a motorcycle. Its page also describes past charity rides."
+      "description": "Wanderlust Motorcycle Club is a Concord-listed East Bay riding group. Its public Meetup page describes short rides, day trips and longer motorcycle outings, with different types of motorcycles and passengers represented. The group says members must be over 21 and do not need to own a motorcycle. Its page also describes past charity rides.",
+      "discovery": {
+        "contactUrl": "https://www.meetup.com/wanderlust-motorcyle-club/",
+        "membershipEligibility": "Select “Join this group” on Meetup. Members must be over 21. Joining is free, although individual outings can have a fee.",
+        "bikeRequirements": "You can join without owning a motorcycle. The group welcomes different makes and passengers. Arrange a seat with a rider before committing to a trip.",
+        "ridingArea": "The group covers the San Francisco East Bay. Check the departure point and duration for each trip, from a few hours to several days.",
+        "activities": [
+          "road-social",
+          "touring"
+        ]
+      }
     },
     "evidence": [
       {
@@ -10152,10 +10673,24 @@
           "Says members must be over 21 and need not own a motorcycle.",
           "Describes past charity rides; visible event date lacks a year."
         ]
+      },
+      {
+        "url": "https://www.meetup.com/wanderlust-motorcyle-club/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements",
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The group page specifies over 21, no ownership rule, passengers, free membership, possible outing fees and East Bay rides of varying lengths."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The group page specifies over 21, no ownership rule, passengers, free membership, possible outing fees and East Bay rides of varying lengths."
   },
   {
     "recordNamespace": "clubs.json",
@@ -10791,7 +11326,14 @@
       "website": "https://coloradotpa.org/",
       "description": "Trails Preservation Alliance is a Colorado Springs-based nonprofit that supports off-highway motorcycle access through trail stewardship, advocacy and education. Its trail crews work with land managers and other outdoor users. In June 2025, a crew helped reopen West Stillwater Pass Trail in Grand County after damage from the East Troublesome Fire.",
       "discovery": {
-        "kind": "advocacy"
+        "kind": "advocacy",
+        "ridingArea": "The September 2027 Colorado 600 is based in South Fork in the San Juan Mountains. Colorado Springs is the alliance’s mailing address.",
+        "guestParticipation": "Registration for the Colorado 600 covers a ride and symposium. Ask about difficulty before choosing a GPS track for adventure, dual-sport or single-track riding.",
+        "activities": [
+          "adventure-dual-sport",
+          "trail-offroad"
+        ],
+        "contactUrl": "https://coloradotpa.org/pages/contact"
       }
     },
     "evidence": [
@@ -10840,10 +11382,33 @@
         "factNotes": [
           "kind: page text reads \"We protect and promote off-highway recreation by empowering local clubs, fostering responsible use, investing in trail sustainability, and advocating for fair access across public lands.\""
         ]
+      },
+      {
+        "url": "https://coloradotpa.org/pages/colorado-600",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.guestParticipation",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The organizer lists South Fork, registration and three GPS route options for the September 2027 Colorado 600."
+        ]
+      },
+      {
+        "url": "https://coloradotpa.org/pages/contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The inquiry form lists a Colorado Springs postal box."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The organizer lists South Fork, registration and three GPS route options for the September 2027 Colorado 600."
   },
   {
     "recordNamespace": "clubs.json",
@@ -10885,7 +11450,11 @@
         "activities": [
           "trail-offroad",
           "racing"
-        ]
+        ],
+        "contactUrl": "https://mudslinger.org/join/",
+        "guestParticipation": "Prospective members can confirm a visit through the Join form. Meetings start at 8 p.m. on the first Thursday of each month at Barkhamsted Fire Department.",
+        "membershipEligibility": "Attend a club meeting before joining.",
+        "ridingArea": "The club maintains off-road trails in New England. Private land and trails posted as closed are off limits to the public."
       }
     },
     "evidence": [
@@ -10955,10 +11524,32 @@
         "factNotes": [
           "activities: page text reads \"From meandering trail rides thoughout the picturesque Berkshire Mountain Range, to competitive single-track Enduros, to multi-lap Hare Scrambles\""
         ]
+      },
+      {
+        "url": "https://mudslinger.org/join/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.guestParticipation",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The form says “Planning to Join Meeting - Confirm Here” and the notice says prospective members need to attend first."
+        ]
+      },
+      {
+        "url": "https://mudslinger.org/about/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The association advocates off-road riding in greater New England and excludes private or posted trails from public access."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The form says “Planning to Join Meeting - Confirm Here” and the notice says prospective members need to attend first."
   },
   {
     "recordNamespace": "clubs.json",
@@ -10968,7 +11559,12 @@
     "expectedName": "Borinqueneers MC Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "The Borinqueneers Motorcycle Club was founded in Connecticut in 2005 to honor the U.S. Army’s 65th Infantry Regiment. A 2009 newsletter reported that the club welcomed riders sharing its purpose. Hartford’s Puerto Rican parade listed the organization among its 2024 honorees."
+      "description": "The Borinqueneers Motorcycle Club was founded in Connecticut in 2005 to honor the U.S. Army’s 65th Infantry Regiment. A 2009 newsletter reported that the club welcomed riders sharing its purpose. Hartford’s Puerto Rican parade listed the organization among its 2024 honorees.",
+      "discovery": {
+        "contactUrl": "http://borinqueneersmc.com/chapters-capitolos/ct/",
+        "membershipEligibility": "Applicants must be at least 18 and hold a motorcycle endorsement. Joining includes a probationary period.",
+        "bikeRequirements": "Connecticut applicants need a registered, insured, roadworthy motorcycle of at least 600 cc. A chapter president may waive the displacement minimum for advanced riders."
+      }
     },
     "evidence": [
       {
@@ -10994,10 +11590,31 @@
         "factNotes": [
           "Parade organizer lists the motorcycle club as its 2024 parade dedication."
         ]
+      },
+      {
+        "url": "http://borinqueneersmc.com/chapters-capitolos/ct/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Connecticut page identifies the mother chapter founded in May 2005 and gives a dedicated chapter contact."
+        ]
+      },
+      {
+        "url": "http://borinqueneersmc.com/requirements/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The requirements apply to members and prospects. The 550cc exception is for Puerto Rico only. Presidents can waive the minimum for advanced riding ability."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Connecticut page identifies the mother chapter founded in May 2005 and gives a dedicated chapter contact."
   },
   {
     "recordNamespace": "clubs.json",
@@ -11889,7 +12506,10 @@
           "racing",
           "adventure-dual-sport"
         ],
-        "contactUrl": "https://apollomotorcycleclub.com/about-the-club/"
+        "contactUrl": "https://apollomotorcycleclub.com/about-the-club/",
+        "guestParticipation": "The February 19–21, 2027 Pumpkin Run in Bunnell offers registration for all skill levels. Every guest must sign a waiver.",
+        "bikeRequirements": "The Pumpkin Run accepts dirt bikes, quads and side-by-sides. The guided night ride requires working headlights and taillights.",
+        "ridingArea": "The Ranch in Bunnell, Florida, has a single-track dirt bike loop for the Pumpkin Run."
       }
     },
     "evidence": [
@@ -11963,10 +12583,22 @@
         "factNotes": [
           "The club's April 2026 Wild Bear program included an adventure-bike ride on the Space Coast."
         ]
+      },
+      {
+        "url": "https://apollomotorcycleclub.com/pumpkin-run/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "February 19–21, 2027 event lists registration, all skill levels, a guest waiver, dirt bikes, quads, SXS and lighting rules."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-14",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 14 follow-up: Distinguished the Cocoa meeting location from the Sharpes post office box. No riding venue or clubhouse street address inferred."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 14 follow-up: Distinguished the Cocoa meeting location from the Sharpes post office box. No riding venue or clubhouse street address inferred. December 12 follow-up. February 19–21, 2027 event lists registration, all skill levels, a guest waiver, dirt bikes, quads, SXS and lighting rules."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14987,7 +15619,14 @@
     "expectedName": "Grand Kankakee Trail Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Grand Kankakee Trail Riders is an off-road riding club associated with the Sand Goblin Enduro and Sand Booger Family Trail Ride near Roselawn, Indiana. The club says it works with landowners for events instead of maintaining designated club grounds. AMA District 17’s 2026 schedule marks the Sand Goblin Enduro as run. The club describes the Sand Booger as a noncompetitive family trail ride."
+      "description": "Grand Kankakee Trail Riders is an off-road riding club associated with the Sand Goblin Enduro and Sand Booger Family Trail Ride near Roselawn, Indiana. The club says it works with landowners for events instead of maintaining designated club grounds. AMA District 17’s 2026 schedule marks the Sand Goblin Enduro as run. The club describes the Sand Booger as a noncompetitive family trail ride.",
+      "discovery": {
+        "ridingArea": "Grand Kankakee held the 2026 Sand Goblin Enduro near Roselawn, Indiana.",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c93e-86ab-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -15024,10 +15663,31 @@
         "factNotes": [
           "The club describes the 2026 Sand Booger as a noncompetitive family trail ride."
         ]
+      },
+      {
+        "url": "https://www.amadistrict17.com/services/2026schedule.htm",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The AMA District 17 2026 enduro table marks the Sand Goblin Enduro, GKTR, Roselawn IN as run."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c93e-86ab-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA lists Grand Kankakee Trail Riders in La Porte, IN with a public organization contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -15514,14 +16174,20 @@
     "expectedName": "Cessna Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Cessna Motorcycle Club is a Kansas riding group. Its March 2026 newsletter announced a Wichita meeting and seasonal Wednesday-night rides and described 2026 as the club’s 40th anniversary."
+      "description": "Cessna Motorcycle Club’s winter plans include the January 1, 2027 Frostbite Ride to Derby and the February 6 Groundhog Ride to Whitewater. The November newsletter reported that regular Wednesday rides had stopped. The December issue mentions a possible return in April 2027. Confirm the schedule and guest arrangements with the club before traveling.",
+      "discovery": {
+        "ridingArea": "The Frostbite Ride heads to Derby and the Groundhog Ride to Whitewater, Kansas. The December newsletter gives a different meeting point for each ride.",
+        "activities": [
+          "road-social"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c803-8097-0b404320c2d6"
+      }
     },
     "evidence": [
       {
         "url": "https://txtavec.org/wp-content/uploads/2026/03/2026-3-motorcycle-club.pdf",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -15529,10 +16195,44 @@
           "It announced seasonal Wednesday-night rides for 2026.",
           "The newsletter described 2026 as the club’s 40th anniversary; it did not prove the announced meetings or rides occurred."
         ]
+      },
+      {
+        "url": "https://txtavec.org/wp-content/uploads/2026/12/2026-12-motorcycle-club.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The January 1, 2027 Frostbite Ride goes to Derby.",
+          "The February 6, 2027 ride goes to Whitewater from a separate meeting point.",
+          "The December ride notice mentions a return in April 2027 without confirming a weekly schedule."
+        ]
+      },
+      {
+        "url": "https://txtavec.org/wp-content/uploads/2026/11/2026-11-motorcycle-club.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The November newsletter reports that regular Wednesday rides stopped and discusses the club’s future."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c803-8097-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA lists Cessna Motorcycle Club in Derby, KS with a public organization contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Compare the November and December schedule notices before recommending a ride."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16130,7 +16830,9 @@
       "discovery": {
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://monson.monster/#124cf7be-3e0c-473a-bdb3-8c69f9602528",
+        "ridingArea": "The Monson Monster hillclimb grounds are at the end of King Avenue off Route 32 in Monson."
       }
     },
     "evidence": [
@@ -16178,10 +16880,30 @@
         "factNotes": [
           "activities: page text reads \"We have run motorcycle scrambles, motocross, and motorcycle hillclimbs.\""
         ]
+      },
+      {
+        "url": "https://monson.monster/#124cf7be-3e0c-473a-bdb3-8c69f9602528",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The section ID belongs to QRMC Email, with a Drop us a line message form and a Send button."
+        ]
+      },
+      {
+        "url": "https://monson.monster/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The Quaboag Riders site names the Monson Monster and gives the club grounds location."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The section ID belongs to QRMC Email, with a Drop us a line message form and a Send button."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16224,7 +16946,8 @@
           "road-social",
           "racing"
         ],
-        "contactUrl": "https://springfieldmotorcycleclub.wordpress.com/contact/"
+        "contactUrl": "https://springfieldmotorcycleclub.wordpress.com/contact/",
+        "guestParticipation": "Check the rules for the specific trial. Springfield’s June 2026 championship round required AMA and NETA membership, with a NETA day pass available. The November 2026 memorial trial required neither, but everyone entering the property had to sign a waiver."
       }
     },
     "evidence": [
@@ -16282,10 +17005,30 @@
         "factNotes": [
           "contactUrl: page markup carries a contact form"
         ]
+      },
+      {
+        "url": "https://springfieldmotorcycleclub.wordpress.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The June 14 championship notice required both memberships with a one-day option for NETA."
+        ]
+      },
+      {
+        "url": "https://newenglandtrials.com/11-1-2026-bertrand-family-fun-trial/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The November 1 event notice expressly waived both memberships and required a waiver from visitors and riders."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The June 14 championship notice required both memberships with a one-day option for NETA."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16497,7 +17240,12 @@
           "trail-offroad",
           "adventure-dual-sport",
           "racing"
-        ]
+        ],
+        "contactUrl": "https://bctra.com/contact/",
+        "calendarUrl": "https://bctra.com/events/",
+        "guestParticipation": "To enter the pits, you need both an admission wristband and a pit pass. Riders receive two pit passes.",
+        "bikeRequirements": "Race number plates must have one or two digits. Check the class rules for engine and wheel limits.",
+        "ridingArea": "Indoor and outdoor short-track racing in Baltimore County, Maryland."
       }
     },
     "evidence": [
@@ -16523,10 +17271,51 @@
         "factNotes": [
           "activities: page text reads \"We ride dirt bikes off road, we ride adventure/dual sport bikes on and off road, and we still keep our racing roots firmly planted in Baltimore County with our indoor and outdoor short track racing program.\""
         ]
+      },
+      {
+        "url": "https://bctra.com/contact/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Official Contact page lists the association’s officers and a public contact route."
+        ]
+      },
+      {
+        "url": "https://bctra.com/events/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Event flyers list Timonium indoor racing on December 12 and 19, plus open practice, race signup and race times."
+        ]
+      },
+      {
+        "url": "https://bctra.com/class-rules/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Class rules image IMG_5641 says “must have pit pass and admission band to enter pits” and requires one or two digits. IMG_5640 gives class limits."
+        ]
+      },
+      {
+        "url": "https://bctra.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club locates its indoor and outdoor short-track racing in Baltimore County."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Official Contact page lists the association’s officers and a public contact route."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16642,7 +17431,9 @@
       "discovery": {
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c127-3899-0b4081942181",
+        "ridingArea": "The 2026 AMA listings put the short-track races in New Castle, Delaware, and Bel Air, Maryland."
       }
     },
     "evidence": [
@@ -16712,10 +17503,30 @@
         "factNotes": [
           "activities: page text reads \"Track racing (hillclimb, ice, land speed, dirt track, road, etc.)\""
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c127-3899-0b4081942181",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "AMA lists Heart and Soul Racing in Colora as a sanctioning club and provides email and phone contact fields."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c127-3899-0b4081942181",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Club-only AMA event index includes New Castle in May and October 2026 and Bel Air in July 2026."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. AMA lists Heart and Soul Racing in Colora as a sanctioning club and provides email and phone contact fields."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16730,7 +17541,11 @@
         "kind": "offroad-racing",
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://mamamx.com/contact-us/",
+        "membershipEligibility": "MAMA offers separate membership applications for racers and non-racers.",
+        "guestParticipation": "Under the 2026 rules, racers can buy a one-day MAMA membership. A valid AMA membership is also required for practice or racing.",
+        "bikeRequirements": "For 2026 scoring, each rider needs a working MYLAPS transponder on the bike. MAMA offers rentals."
       }
     },
     "evidence": [
@@ -16758,10 +17573,41 @@
           "kind: page text reads \"MAMA MX is a nonprofit organization that provides motocross racing opportunities for youth and individuals of all ages and skill levels.\"",
           "activities: page text reads \"MAMA MX is a nonprofit organization that provides motocross racing opportunities for youth and individuals of all ages and skill levels.\""
         ]
+      },
+      {
+        "url": "https://mamamx.com/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Contact Us page contains a dedicated message form."
+        ]
+      },
+      {
+        "url": "https://mamamx.com/membership-application/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The Applications page links to Racer Applications and Non Racer Applications."
+        ]
+      },
+      {
+        "url": "https://mamamx.com/wp-content/uploads/2026/02/2026-MAMA-Rulebook.docx",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Rules of Competition lists a one-day MAMA membership per race day, requires AMA membership for practice and racing, and specifies MYLAPS transponders for scoring."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The Contact Us page contains a dedicated message form."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16849,7 +17695,10 @@
         "kind": "riding-club",
         "activities": [
           "trail-offroad"
-        ]
+        ],
+        "membershipEligibility": "A primary member can add a spouse and children under 18 living in the same household. Ask for the current application before sending payment. The linked form is labeled 2024.",
+        "contactGuidance": "The club’s pages list both first and second Wednesdays. Confirm the meeting date before traveling.",
+        "contactUrl": "https://smdr.org/contact-us/"
       }
     },
     "evidence": [
@@ -16877,10 +17726,32 @@
           "kind: page text reads \"Southern Maryland Dirt Riders is anon profit recreational riding club, dedicated to all segments of the off road riding sport.\"",
           "activities: page text reads \"SMDR offers a wide variety of off-road riding for all ages and skill levels.\""
         ]
+      },
+      {
+        "url": "https://smdr.org/membership-forms-community-service/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The membership page explains household eligibility and still links a 2024 application."
+        ]
+      },
+      {
+        "url": "https://smdr.org/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Contact Us lists the membership role and an inquiry address. Its sidebar shows first Wednesdays while the membership page says second Wednesdays."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The membership page explains household eligibility and still links a 2024 application."
   },
   {
     "recordNamespace": "clubs.json",
@@ -17334,7 +18205,9 @@
         "activities": [
           "racing"
         ],
-        "contactUrl": "https://bulldogs-mx.squarespace.com/contact-impact"
+        "contactUrl": "https://bulldogs-mx.squarespace.com/contact-impact",
+        "contactGuidance": "For online race registration, have current AMA and District 14 cards ready. Confirm the race date with Bulldog before signing up.",
+        "ridingArea": "The motocross track near Millington, Michigan, is mostly sand and has no double jumps."
       }
     },
     "evidence": [
@@ -17405,10 +18278,30 @@
         "factNotes": [
           "contactUrl: page markup carries a contact form"
         ]
+      },
+      {
+        "url": "https://bulldogs-mx.squarespace.com/schedule",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The Race Event Info page specifies up-to-date AMA and D14 cards for online signup."
+        ]
+      },
+      {
+        "url": "https://bulldogs-mx.squarespace.com/history",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The track description says a few miles from Millington, almost all sand and no doubles."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The Race Event Info page specifies up-to-date AMA and D14 cards for online signup."
   },
   {
     "recordNamespace": "clubs.json",
@@ -17596,7 +18489,10 @@
     "expectedName": "Flint Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Flint Motorcycle Club combines motorcycling and community fundraising in Genesee County. A local profile dates the club to 1946, describes a long relationship with Big Brothers Big Sisters and identifies an Otisville clubhouse. Its indoor motorcycle ice races have supported the youth mentoring organization. A 2025 announcement advertised the club’s 65th annual race in Flint."
+      "description": "Flint Motorcycle Club combines motorcycling and community fundraising in Genesee County. A local profile dates the club to 1946, describes a long relationship with Big Brothers Big Sisters and identifies an Otisville clubhouse. Its indoor motorcycle ice races have supported the youth mentoring organization. A 2025 announcement advertised the club’s 65th annual race in Flint.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c5e8-7df3-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -17622,10 +18518,20 @@
         "factNotes": [
           "A 2025 announcement advertised the club’s 65th annual indoor ice race in Flint for Big Brothers Big Sisters; completion was not established."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c5e8-7df3-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA lists Flint Motorcycle Club in Clio, MI with a public organization contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -17842,7 +18748,10 @@
     "expectedName": "Knights of the Road M/C Fowlerville",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "The AMA lists Knights of the Road M/C Fowlerville as a non-sanctioning club in Fowlerville, Michigan, with an on-highway recreation focus. A 2024 podcast episode description reported meeting a club representative at the Michigan Riders Memorial Wall in Fowlerville. An event calendar advertised the club’s LoudFest there in August 2023."
+      "description": "The AMA lists Knights of the Road M/C Fowlerville as a non-sanctioning club in Fowlerville, Michigan, with an on-highway recreation focus. A 2024 podcast episode description reported meeting a club representative at the Michigan Riders Memorial Wall in Fowlerville. An event calendar advertised the club’s LoudFest there in August 2023.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c942-8b4e-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -17879,10 +18788,20 @@
         "factNotes": [
           "An event calendar advertised Knights of the Road LoudFest in Fowlerville for August 2023; completion was not established."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c942-8b4e-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Fowlerville club’s AMA charter listing includes public email and phone fields and on-highway recreation."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The Fowlerville club’s AMA charter listing includes public email and phone fields and on-highway recreation."
   },
   {
     "recordNamespace": "clubs.json",
@@ -17944,7 +18863,14 @@
     "expectedName": "Lucky Thumb Motorcycle Club, Inc.",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "The AMA lists Lucky Thumb Motorcycle Club in Snover, Michigan, in District 14. A calendar advertised its TT state championship in Deford in September 2025. The AMA announced Lucky Thumb as host of the Michigan Midwest Road to the Flat Track Grand Championship round for June 12 and 13, 2026, with TT and short-track races. These announcements do not confirm the races occurred."
+      "description": "The AMA lists Lucky Thumb Motorcycle Club in Snover, Michigan, in District 14. A calendar advertised its TT state championship in Deford in September 2025. The AMA announced Lucky Thumb as host of the Michigan Midwest Road to the Flat Track Grand Championship round for June 12 and 13, 2026, with TT and short-track races. These announcements do not confirm the races occurred.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c384-7e98-0b404320c2d6",
+        "ridingArea": "The AMA lists Lucky Thumb’s 2026 TT and short-track races in Deford, Michigan.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -17981,10 +18907,31 @@
           "The announced round dates were June 12–13, 2026.",
           "The announced competition included TT and short-track races; the announcement does not establish completion."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c384-7e98-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA charter identifies Lucky Thumb Motorcycle Club, Inc. in Snover and has public club email and phone fields."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c384-7e98-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The club’s event index shows TT and short-track listings in Deford from June through September 2026."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The AMA charter identifies Lucky Thumb Motorcycle Club, Inc. in Snover and has public club email and phone fields."
   },
   {
     "recordNamespace": "clubs.json",
@@ -18503,7 +19450,10 @@
     "expectedName": "Tribe Farms Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Tribe Farms Motorcycle Club is listed by the AMA in Cheboygan, Michigan. A local radio calendar named the club as host of a July 2026 Motorcycle Rescue Rally in Cheboygan. The announcement described a motorcycle ride and a food-sale contribution benefiting the local humane society."
+      "description": "Tribe Farms Motorcycle Club is listed by the AMA in Cheboygan, Michigan. A local radio calendar named the club as host of a July 2026 Motorcycle Rescue Rally in Cheboygan. The announcement described a motorcycle ride and a food-sale contribution benefiting the local humane society.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cf1e-98f8-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -18529,10 +19479,20 @@
           "The advertised program included a motorcycle ride in Cheboygan.",
           "The announcement described a food-sale contribution benefiting the local humane society; event completion was not established."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cf1e-98f8-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "AMA identifies Tribe Farms as the Cheboygan club and publishes its contact route."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. AMA identifies Tribe Farms as the Cheboygan club and publishes its contact route."
   },
   {
     "recordNamespace": "clubs.json",
@@ -19146,7 +20106,9 @@
         "activities": [
           "racing"
         ],
-        "contactUrl": "https://www.momudders.com/contact.html"
+        "contactUrl": "https://www.momudders.com/contact.html",
+        "guestParticipation": "To race in the 2027 Leadbelt Hare Scrambles or Sprint Enduro, riders need AMA membership. Minors also need an annual release.",
+        "ridingArea": "Both 2027 Leadbelt races list the Mudders Shelter in St. Joe State Park as their staging area."
       }
     },
     "evidence": [
@@ -19187,18 +20149,29 @@
         ]
       },
       {
+        "url": "https://www.momudders.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The 2027 race listings both state “AMA required and Annual Release required for minors” and name the Mudders Shelter."
+        ]
+      },
+      {
         "url": "https://www.momudders.com/contact.html",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "contactUrl: page text reads \"If you are interested in volunteering and helping with events, request information via email .\""
+          "The club provides separate email links for event questions and volunteering."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The 2027 race listings both state “AMA required and Annual Release required for minors” and name the Mudders Shelter."
   },
   {
     "recordNamespace": "clubs.json",
@@ -19298,7 +20271,13 @@
     "expectedName": "Asgard Mc",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Asgard Motorcycle Club organizes community events on Mississippi’s Gulf Coast. Local television reported that it was behind the 2026 Memorial Day Blowout at Gulfport Dragway, raising funds for the Boys and Girls Club of Biloxi."
+      "description": "Asgard Motorcycle Club organizes community events on Mississippi’s Gulf Coast. Local television reported that it was behind the 2026 Memorial Day Blowout at Gulfport Dragway, raising funds for the Boys and Girls Club of Biloxi.",
+      "discovery": {
+        "ridingArea": "Asgard MC’s 2025 Memorial Day Blowout featured motorcycle drag racing at Gulfport Dragway, Mississippi.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -19313,10 +20292,21 @@
           "It places the event at Gulfport Dragway.",
           "It identifies the Boys and Girls Club of Biloxi as a fundraising beneficiary."
         ]
+      },
+      {
+        "url": "https://gulfportdragway.com/42nd-annual-mississippi-gulf-coast-memorial-day-blowout-may-23-26/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The official venue’s flyers identify Asgard M.C., Gulfport Dragway and the motorcycle drag race schedule for the 2025 event."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The official venue’s flyers identify Asgard M.C., Gulfport Dragway and the motorcycle drag race schedule for the 2025 event."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20293,8 +21283,14 @@
       "discovery": {
         "kind": "offroad-racing",
         "activities": [
-          "racing"
-        ]
+          "racing",
+          "adventure-dual-sport"
+        ],
+        "contactUrl": "https://greenvilleenduroriders.us3.list-manage.com/subscribe?u=6a91aee7283b6cc47a2ad29c9&id=cc75303e9a",
+        "contactGuidance": "Choose “Prospective Member” on the club’s mailing list form to register your interest. Ask the club what comes next.",
+        "membershipEligibility": "The club invites both new off-road riders and experienced racers to join.",
+        "ridingArea": "The club promotes enduros, dual-sport rides and flat-track racing across Upstate South Carolina.",
+        "bikeRequirements": "For its 2026 Little Brown Jug dual-sport ride, the club recommended street-legal knobbies and discouraged adventure bikes over 800 cc."
       }
     },
     "evidence": [
@@ -20355,10 +21351,43 @@
           "kind: page text reads \"The Greenville Enduro Riders are an avid off-road motorcycle club interested in Enduros, Hare Scrambles, Dual Sport, and Flat Track Racing.\"",
           "activities: page text reads \"We are the proud promoting club of the Little Brown Jug Enduro\""
         ]
+      },
+      {
+        "url": "https://greenvilleenduroriders.us3.list-manage.com/subscribe?u=6a91aee7283b6cc47a2ad29c9&id=cc75303e9a",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The club-linked Greenville Enduro Riders Association Mailing List includes “Prospective Member” as a Member Type."
+        ]
+      },
+      {
+        "url": "https://greenvilleenduroriders.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "Join The Club addresses seasoned racers and those just getting into off-road riding. The Today section identifies Upstate South Carolina."
+        ]
+      },
+      {
+        "url": "https://greenvilleenduroriders.com/data/2026DualSport.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The event flyer recommends tires and discourages larger bikes without banning them. This advice was specific to the 2026 course."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The club-linked Greenville Enduro Riders Association Mailing List includes “Prospective Member” as a Member Type."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20406,7 +21435,8 @@
       "description": "Freak City Crew is the Asheville, North Carolina charter of the Iron Order Motorcycle Club. Its website links to a tattoo raffle benefiting Black Mountain Home for Children. The fundraiser page names Freak City IOMC as the organizer and shows ticket sales closed.",
       "discovery": {
         "kind": "traditional-mc",
-        "contactUrl": "https://www.iomcasheville.com/contact"
+        "contactUrl": "https://www.iomcasheville.com/contact",
+        "contactGuidance": "The Asheville chapter invites introductions on the road and questions through its contact form. Ask about a specific visit before making plans."
       }
     },
     "evidence": [
@@ -20486,10 +21516,20 @@
         "factNotes": [
           "The inquiry form addresses the Freak City Crew in Asheville."
         ]
+      },
+      {
+        "url": "https://www.iomcasheville.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "“If you see us out on the road, come over and meet us.” The chapter also directs questions to its contact link."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-14",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 14 follow-up: Verified a contact channel for the Asheville charter itself."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 14 follow-up: Verified a contact channel for the Asheville charter itself. December 12 follow-up. “If you see us out on the road, come over and meet us.” The chapter also directs questions to its contact link."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20819,7 +21859,13 @@
         "kind": "offroad-racing",
         "activities": [
           "racing"
-        ]
+        ],
+        "ridingArea": "Eagle Ridge lists its track and motoclimb in Fordville and the Brick Mine course near Walhalla, North Dakota.",
+        "contactUrl": "https://ugc.production.linktr.ee/df2e9515-6248-4513-98c1-c549c555f65b_ERMC-Riding-Membership-Application--5-6-2026-.pdf",
+        "guestParticipation": "Fordville offers day memberships for individuals and families. Before riding, you need health insurance, a signed release and paid membership.",
+        "membershipEligibility": "Individual and family riding memberships are available by the day or year. Only annual pass holders receive the gate combination.",
+        "bikeRequirements": "UTVs are prohibited on the Fordville track.",
+        "contactGuidance": "The Fordville riding application is a PDF. Check the current terms with Eagle Ridge before sending a payment."
       }
     },
     "evidence": [
@@ -20891,10 +21937,34 @@
           "kind: page text reads \"Motorcycle club that hosts annual motorcycle race events in North Dakota\"",
           "activities: page text reads \"Motorcycle club that hosts annual motorcycle race events in North Dakota\""
         ]
+      },
+      {
+        "url": "https://linktr.ee/eagleridgemotorcycleclub",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The official club links page names both venues and embeds the Fordville ERMC MX Track Membership Form."
+        ]
+      },
+      {
+        "url": "https://ugc.production.linktr.ee/df2e9515-6248-4513-98c1-c549c555f65b_ERMC-Riding-Membership-Application--5-6-2026-.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.guestParticipation",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "ERMC form updated May 6, 2026. It requires health insurance, a signed release and payment before riding, lists daily and annual options, limits gate combinations to annual pass holders and prohibits UTVs on the track."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The official club links page names both venues and embeds the Fordville ERMC MX Track Membership Form."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20962,7 +22032,9 @@
         "activities": [
           "racing"
         ],
-        "membershipEligibility": "AMA membership is required at the May 2-Day, October 2-Day and National Round events."
+        "membershipEligibility": "Bring an AMA membership card to register for the May and October two-day trials and national rounds.",
+        "ridingArea": "The 2026 schedule lists most trials at Rock Riders Quarry in Nehawka and a June weekend in Alma.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c39f-80d1-0b404320c2d6"
       }
     },
     "evidence": [
@@ -21048,17 +22120,37 @@
       },
       {
         "url": "https://www.mwta-trials.com/event-info",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
           "discovery.membershipEligibility"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"AMA Membership required at May 2-Day, October 2-Day and National Round events!\""
+          "Event Registration says AMA membership is required at the two-day and national events and asks riders to bring the card. Its menu links the Membership Form."
+        ]
+      },
+      {
+        "url": "https://www.mwta-trials.com/schedule",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The 2026 schedule lists sign-up times, youth classes and trials at the two venues. Last scheduled date December 6."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c39f-80d1-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA charter page for Midwest Trials Association identifies Elkhorn, matches mwta-trials.com and provides a contact email and phone line."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Event Registration says AMA membership is required at the two-day and national events and asks riders to bring the card. Its menu links the Membership Form."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21350,7 +22442,11 @@
     "expectedName": "Branchburg Rotary Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Branchburg Rotary Riders is an AMA District 2 club in Branchburg, New Jersey. Branchburg Rotary says the riders were established in 2017 to raise money for partner veterans’ organizations. Its 2019 Ride and Fly brought riders together for a roughly 35-mile ride through Somerset and Hunterdon counties, followed by a gathering at Central New Jersey Airport. The event was organized to benefit local veterans’ groups."
+      "description": "Branchburg Rotary Riders is an AMA District 2 club in Branchburg, New Jersey. Branchburg Rotary says the riders were established in 2017 to raise money for partner veterans’ organizations. Its 2019 Ride and Fly brought riders together for a roughly 35-mile ride through Somerset and Hunterdon counties, followed by a gathering at Central New Jersey Airport. The event was organized to benefit local veterans’ groups.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c17c-9978-0b404320c2d6",
+        "contactGuidance": "Use the phone contact in the AMA listing to confirm the best way to reach the riders before sending any information."
+      }
     },
     "evidence": [
       {
@@ -21377,10 +22473,21 @@
         "factNotes": [
           "The AMA charter names Branchburg Rotary Riders in Branchburg, New Jersey, District 2."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c17c-9978-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA identifies Branchburg Rotary Riders in Branchburg, NJ, District 2 with a public telephone and email. Email spelling differs from the Rotary club’s site."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The AMA identifies Branchburg Rotary Riders in Branchburg, NJ, District 2 with a public telephone and email. Email spelling differs from the Rotary club’s site."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21870,7 +22977,7 @@
       "website": "https://www.foreverfriendsmotorcycleawareness.org/",
       "description": "Forever Friends Motorcycle Awareness is a New Jersey organization dedicated to motorcycle safety education and helping injured and fallen riders and their families. Its founders describe outreach to new drivers and non-riders, assistance for local emergency services and scholarships for high school students. The group listed a charity event and run for September 2025 in Augusta; an event notice described it as the final memorial run while saying the wider awareness mission would continue.",
       "discovery": {
-        "contactUrl": "https://www.foreverfriendsmotorcycleawareness.org/bike-run-event/"
+        "contactUrl": "https://www.foreverfriendsmotorcycleawareness.org/contact-us/"
       }
     },
     "evidence": [
@@ -21921,18 +23028,18 @@
         ]
       },
       {
-        "url": "https://www.foreverfriendsmotorcycleawareness.org/bike-run-event/",
-        "checkedAt": "2026-11-28",
+        "url": "https://www.foreverfriendsmotorcycleawareness.org/contact-us/",
+        "checkedAt": "2026-12-12",
         "fields": [
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "contactUrl: page text reads \"CONTACT US AT foreverfriends4923@gmail.c om\""
+          "The Contact Us page has required name, email and message fields for Forever Friends Motorcycle Awareness."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The Contact Us page has required name, email and message fields for Forever Friends Motorcycle Awareness."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21946,6 +23053,12 @@
       "location": {
         "city": "hackensack",
         "state": "nj"
+      },
+      "discovery": {
+        "contactUrl": "https://www.fourthwatchmc.org/#contact",
+        "membershipEligibility": "Fourth Watch describes its members as active or retired law enforcement, corrections, fire, EMS, public safety communications or military personnel.",
+        "calendarUrl": "https://www.fourthwatchmc.org/events",
+        "guestParticipation": "The mother chapter hosts an open house in Hackensack at 8 p.m. on the third Saturday of each month."
       }
     },
     "evidence": [
@@ -21984,10 +23097,41 @@
         "factNotes": [
           "Independently lists Fourth Watch as based in Hackensack, though source could derive from club material."
         ]
+      },
+      {
+        "url": "https://www.fourthwatchmc.org/#contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The site contains a Contact section with id=\"contact\" and a Contact Us block listing the mother chapter’s inquiry details."
+        ]
+      },
+      {
+        "url": "https://www.fourthwatchmc.org/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The official national site lists these active and retired public safety and military roles."
+        ]
+      },
+      {
+        "url": "https://www.fourthwatchmc.org/events",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Events invites support and lists Hackensack, every third Saturday at 8 p.m. The footer calls it the Mother Chapter Open House."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The site contains a Contact section with id=\"contact\" and a Contact Us block listing the mother chapter’s inquiry details."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21997,7 +23141,16 @@
     "expectedName": "Meteor MC",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Meteor Motorcycle Club is a Gibbstown, New Jersey, off-road organization with roots in the early 1930s. The East Coast Enduro Association identifies Meteor as an AMA-chartered club. Its Sandy Lane Enduro takes riders through the New Jersey Pinelands: a firsthand report described the 87th edition in 2026, and the association’s results index lists the event. The East Coast Enduro Association’s club directory provides further information."
+      "description": "Meteor Motorcycle Club is a Gibbstown, New Jersey, off-road organization with roots in the early 1930s. The East Coast Enduro Association identifies Meteor as an AMA-chartered club. Its Sandy Lane Enduro takes riders through the New Jersey Pinelands: a firsthand report described the 87th edition in 2026, and the association’s results index lists the event. The East Coast Enduro Association’s club directory provides further information.",
+      "discovery": {
+        "contactUrl": "https://ecea.org/clubs/mmc/",
+        "bikeRequirements": "Check the exhaust before trailering to the event. The 2026 ECEA rules called for a USFS-approved spark arrestor and a muffler or silencer within the 99 dB(A) limit.",
+        "guestParticipation": "For the Sandy Lane Enduro, check both credentials before entering. In 2026 the series required a valid AMA card plus an ECEA Enduro day pass or annual membership.",
+        "ridingArea": "The 2026 Sandy Lane Enduro used state forest roads between private sections. Landowner permission covered the event weekend only.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -22034,10 +23187,42 @@
         "factNotes": [
           "Regional timing index lists Sandy Lane results under MMC."
         ]
+      },
+      {
+        "url": "https://ecea.org/clubs/mmc/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The ECEA listing identifies Meteor in Gibbstown and provides “Get Involved with MMC” for club-specific inquiries."
+        ]
+      },
+      {
+        "url": "https://ecea.org/documents/ecea-rulebook-current.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "2026 ECEA rulebook, enduro equipment section IV B–C. Entry also requires a valid AMA card and an annual ECEA Enduro membership or day pass. The ECEA FAQ separately confirms local club membership is unnecessary to enter, but required for enduro championship awards."
+        ]
+      },
+      {
+        "url": "https://ecea.org/attachments/events/2026-sandylane-confirmation.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The Sandy Lane confirmation names Meteor and expressly limits permission to that weekend."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The ECEA listing identifies Meteor in Gibbstown and provides “Get Involved with MMC” for club-specific inquiries."
   },
   {
     "recordNamespace": "clubs.json",
@@ -22051,7 +23236,9 @@
       "discovery": {
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://ride-mci.com/#644db7ea-72d9-4c57-a280-74f23e724972",
+        "ridingArea": "The club has used Bass River State Forest for enduros and private land in Eagleswood for hare scrambles."
       }
     },
     "evidence": [
@@ -22099,10 +23286,30 @@
         "factNotes": [
           "activities: page text reads \"This race consists of scored laps on a course of woods and open paths on private land.\""
         ]
+      },
+      {
+        "url": "https://ride-mci.com/#644db7ea-72d9-4c57-a280-74f23e724972",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Verified a stable section ID twice in the HTML, including a fresh HTTP 200 request to this fragment. The Contact Us form contains name, email, message and Send controls."
+        ]
+      },
+      {
+        "url": "https://ecea.org/clubs/mci/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The East Coast Enduro Association identifies both event venues for MCI."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Verified a stable section ID twice in the HTML, including a fresh HTTP 200 request to this fragment. The Contact Us form contains name, email, message and Send controls."
   },
   {
     "recordNamespace": "clubs.json",
@@ -22283,7 +23490,8 @@
     "changes": {
       "description": "Sinister Steel Motorcycle Association is a New Jersey riding organization founded in 2008 by family and friends with a shared interest in motorcycling. The association says riders use a variety of motorcycle brands and that it supports motorcycle awareness and events for veterans, first responders and charities. Its public event page lists rides and meetings, although the displayed dates do not consistently show a year.",
       "discovery": {
-        "membershipEligibility": "The association says its membership covers a wide range of ages, genders, races and professions. People interested in joining are asked to reach out by email."
+        "membershipEligibility": "The association says its membership covers a wide range of ages, genders, races and professions. People interested in joining are asked to reach out by email.",
+        "contactUrl": "https://sinistersteelma.wixsite.com/sinistersteelmotorcy/contact"
       }
     },
     "evidence": [
@@ -22321,10 +23529,20 @@
         "factNotes": [
           "membershipEligibility: page text reads \"Our membership does not discriminate and covers a wide range of people in both age, genders, races and profession\""
         ]
+      },
+      {
+        "url": "https://sinistersteelma.wixsite.com/sinistersteelmotorcy/contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The official Contact Us page names Sinister Steel Motorcycle Association and displays a contact form and association email. The page references Jackson, NJ."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The official Contact Us page names Sinister Steel Motorcycle Association and displays a contact form and association email. The page references Jackson, NJ."
   },
   {
     "recordNamespace": "clubs.json",
@@ -22418,7 +23636,11 @@
     "expectedName": "South Jersey Enduro Riders, Inc.",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "South Jersey Enduro Riders is a New Jersey off-road motorcycle organization whose history dates to 1963. The group promotes enduro and dual-sport riding and has a long association with the Curly Fern Enduro. Its website thanked participants after the March 2026 Curly Fern, while the state Pinelands Commission recorded approval for a 65-mile route using Wharton State Forest."
+      "description": "South Jersey Enduro Riders is a New Jersey off-road motorcycle organization whose history dates to 1963. The group promotes enduro and dual-sport riding and has a long association with the Curly Fern Enduro. Its website thanked participants after the March 2026 Curly Fern, while the state Pinelands Commission recorded approval for a 65-mile route using Wharton State Forest.",
+      "discovery": {
+        "ridingArea": "New Jersey approved a 65-mile route in Wharton State Forest for the March 2026 Curly Fern Enduro. Ask about current event access before planning a ride.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c665-7e9b-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -22455,10 +23677,30 @@
         "factNotes": [
           "The Pinelands Commission recorded approval for a 65-mile 2026 route through Wharton State Forest."
         ]
+      },
+      {
+        "url": "https://www.nj.gov/pinelands/infor/online/March_2026_Mgt_Rpt_FINAL.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The New Jersey Pinelands Commission records approval for the March 15, 2026 Curly Fern Enduro on a 65-mile route in Wharton State Forest."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c665-7e9b-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA lists South Jersey Enduro Riders, Inc. in Southampton, NJ with a public organization contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -22630,7 +23872,9 @@
       "discovery": {
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://prairiedawgsmc.com/#b2aa669e-9975-4cbf-b945-41f22a12a7f9",
+        "ridingArea": "The club builds and maintains trails at Red Sands OHV Area in New Mexico."
       }
     },
     "evidence": [
@@ -22678,10 +23922,30 @@
         "factNotes": [
           "activities: page text reads \"Welcome to the Prairie Dawgs MC TARANTULA 100 1974-2026\""
         ]
+      },
+      {
+        "url": "https://prairiedawgsmc.com/#b2aa669e-9975-4cbf-b945-41f22a12a7f9",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The linked Contact Us section invites questions and contains a message form with a Send Message button."
+        ]
+      },
+      {
+        "url": "https://prairiedawgsmc.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club describes creating trails and maintaining the Red Sands OHV Area."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The linked Contact Us section invites questions and contains a message form with a Send Message button."
   },
   {
     "recordNamespace": "clubs.json",
@@ -23824,7 +25088,13 @@
         "state": "oh"
       },
       "discovery": {
-        "kind": "offroad-racing"
+        "kind": "offroad-racing",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cad2-7ec1-0b404320c2d6",
+        "membershipEligibility": "The club welcomes off-road enthusiasts who share its emphasis on safe riding, fair competition and responsibility.",
+        "ridingArea": "COCR holds closed-course races on private club grounds in Sugar Grove, Ohio.",
+        "activities": [
+          "racing"
+        ]
       }
     },
     "evidence": [
@@ -23905,10 +25175,32 @@
         "factNotes": [
           "kind: page text reads \"COCR's purpose is dedicated to the promotion of organized, sanctioned off road racing events for motorcycles and ATV's.\""
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cad2-7ec1-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "AMA District 11 charter identifies the club in Sugar Grove, Ohio, and provides a club contact email and phone."
+        ]
+      },
+      {
+        "url": "https://www.pitracer.com/members/10807/about",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The COCR profile specifies private club grounds and says membership is open to enthusiasts committed to responsibility, safety, fair competition and fellowship."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. AMA District 11 charter identifies the club in Sugar Grove, Ohio, and provides a club contact email and phone."
   },
   {
     "recordNamespace": "clubs.json",
@@ -24002,7 +25294,9 @@
       "website": "https://www.fifthchaptermc.com/about-history.html",
       "description": "Fifth Chapter Motorcycle Club lists an Akron, Ohio, charter among its locations. The club describes itself as a clean and sober motorcycle organization for people in recovery, with roots in Manhattan Beach, California, in 1978. Its charter history describes riding and charitable activities across the organization. A public event listing named the Akron charter as organizer of a breakfast in August 2020.",
       "discovery": {
-        "membershipEligibility": "The organization's website says members are recovering alcoholics and addicts, and that every member must abstain from alcohol and drugs."
+        "membershipEligibility": "Fifth Chapter describes its members as people in recovery who abstain from alcohol and drugs. Possession of alcohol or illegal drugs is prohibited at club functions.",
+        "contactUrl": "https://www.fifthchaptermc.com/contact-us.html",
+        "contactGuidance": "Name the Akron charter when you use the organization’s general inquiry form."
       }
     },
     "evidence": [
@@ -24051,10 +25345,31 @@
         "factNotes": [
           "membershipEligibility: page text reads \"Members of the Fifth Chapter Motorcycle Club are comprised of recovering alcoholics, and addicts. All members must practice abstinence from alcohol and drugs.\""
         ]
+      },
+      {
+        "url": "https://www.fifthchaptermc.com/contact-us.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Fifth Chapter’s Contact Us page has a comments form. The charter directory links Akron to a social page."
+        ]
+      },
+      {
+        "url": "https://www.fifthchaptermc.com/home.html",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Possession of alcohol and/or illegal drugs is prohibited at all Fifth Chapter functions."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Fifth Chapter’s Contact Us page has a comments form. The charter directory links Akron to a social page."
   },
   {
     "recordNamespace": "clubs.json",
@@ -24185,7 +25500,9 @@
         "kind": "offroad-racing",
         "activities": [
           "racing"
-        ]
+        ],
+        "ridingArea": "At the Waterford club grounds, the hare scramble course runs 7 to 9 miles and the Grand Prix course runs 3 to 5 miles.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cec4-7e21-0b404320c2d6"
       }
     },
     "evidence": [
@@ -24235,10 +25552,30 @@
           "kind: page text reads \"Racing events held at the club grounds include hillclimbs, harescrambles, and off road GP’s.\"",
           "activities: page text reads \"Racing events held at the club grounds include hillclimbs, harescrambles, and off road GP’s.\""
         ]
+      },
+      {
+        "url": "https://pioneermotorcycleclub.com/about/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club lists the two track lengths and says “Whether you are a racer, a racing fan or just like to ride, it’s family fun for everyone!”"
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cec4-7e21-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA lists Pioneer Motorcycle Club Inc in Waterford, OH with a public organization contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -24630,7 +25967,14 @@
     "expectedName": "Upper Cumberland Trail Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Upper Cumberland Trail Riders is an off-road riding group associated with the Upper Cumberland Fall Classic in Crawford, Tennessee. A regional motorsports article says the group formed in 2018, held its first Fall Classic in 2019, and organized a community litter cleanup in 2023. The AMA lists a promoter record in Franklin, Ohio. A 2026 event notice described the Tennessee ride’s mix of single-track, two-track and pavement."
+      "description": "Upper Cumberland Trail Riders is an off-road riding group associated with the Upper Cumberland Fall Classic in Crawford, Tennessee. A regional motorsports article says the group formed in 2018, held its first Fall Classic in 2019, and organized a community litter cleanup in 2023. The AMA lists a promoter record in Franklin, Ohio. A 2026 event notice described the Tennessee ride’s mix of single-track, two-track and pavement.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb9a-a020-0b441d6e7e7e",
+        "ridingArea": "AMA records place the 2022–2026 Upper Cumberland Fall Classic in Crawford, Tennessee. Franklin, Ohio is the promoter’s address. Check the next event notice for the staging point.",
+        "activities": [
+          "adventure-dual-sport"
+        ]
+      }
     },
     "evidence": [
       {
@@ -24667,10 +26011,31 @@
         "factNotes": [
           "A 2026 event listing describes single-track, two-track and pavement in the Crawford ride; completion is unverified."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb9a-a020-0b441d6e7e7e",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The AMA promoter record lists Franklin, Ohio and provides a public contact route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cb9a-a020-0b441d6e7e7e",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The AMA event archive lists the 2022 through 2026 Fall Classic in Crawford, Tennessee, including the October 2026 dual-sport event."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The AMA promoter record lists Franklin, Ohio and provides a public contact route."
   },
   {
     "recordNamespace": "clubs.json",
@@ -26010,7 +27375,16 @@
     "expectedName": "Green Marble Enduro Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Green Marble Enduro Riders is an off-road motorcycle group with roots among Maryland and Virginia enthusiasts. The East Coast Enduro Association says the club was chartered in 1982 and describes its history organizing enduros. A 2025 results archive associates the club with the Three Springs Enduro."
+      "description": "Green Marble Enduro Riders is an off-road motorcycle group with roots among Maryland and Virginia enthusiasts. The East Coast Enduro Association says the club was chartered in 1982 and describes its history organizing enduros. A 2025 results archive associates the club with the Three Springs Enduro.",
+      "discovery": {
+        "contactUrl": "https://ecea.org/clubs/gmer/",
+        "bikeRequirements": "The 2026 ECEA enduro rules require a USFS-approved spark arrestor and a muffler or silencer that passes the 99 dB(A) sound test.",
+        "guestParticipation": "For a single ECEA enduro, the 2026 rules allowed a day pass in place of annual ECEA Enduro membership. Entrants also needed a valid AMA card. Check the new rulebook before registering.",
+        "ridingArea": "The 2026 Three Springs Enduro used private trails in Three Springs, Pennsylvania. Permission to ride applied only on race day.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -26036,10 +27410,42 @@
         "factNotes": [
           "The 2025 ACES results archive associates Green Marble Enduro Riders with the August 10 Three Springs Enduro."
         ]
+      },
+      {
+        "url": "https://ecea.org/clubs/gmer/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The York Springs club listing includes “Get Involved with GMER” addressed specifically to the club."
+        ]
+      },
+      {
+        "url": "https://ecea.org/documents/ecea-rulebook-current.pdf",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "2026 ECEA rulebook, enduro equipment section IV B–C. Entry also requires a valid AMA card and an annual ECEA Enduro membership or day pass. The ECEA FAQ separately confirms local club membership is unnecessary to enter, but required for enduro championship awards."
+        ]
+      },
+      {
+        "url": "https://ecea.org/events/2026/26-en-gmer",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "ECEA lists GMER as host and explicitly asks riders not to return after the event."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The York Springs club listing includes “Get Involved with GMER” addressed specifically to the club."
   },
   {
     "recordNamespace": "clubs.json",
@@ -27746,7 +29152,12 @@
     "changes": {
       "description": "Motorcycle Missions is a Georgetown-area nonprofit that uses motorcycle building and riding programs to support veterans and first responders. Its activities include build mentorship, track riding and welding classes. The organization reported a 2024 pilot in which Georgetown firefighters rebuilt a mini bike at their station. MotoUP reported raising $80,000 for Motorcycle Missions at its 2025 Austin MotoGP charity event.",
       "discovery": {
-        "contactUrl": "https://motorcyclemissions.org/pages/contact-us"
+        "contactUrl": "https://motorcyclemissions.org/pages/contact-us",
+        "calendarUrl": "https://motorcyclemissions.org/pages/ride-track",
+        "membershipEligibility": "Track days are for veterans and first responders with post-traumatic stress.",
+        "bikeRequirements": "On regular track days the program provides a Kawasaki Ninja 400, a suit, boots, helmet and gloves.",
+        "guestParticipation": "Apply online for a 2027 track day. Accepted riders pay a deposit that is refunded after attendance. All riders start in the novice group.",
+        "ridingArea": "The 2027 track schedule includes Motorsports Ranch Houston, Motorsports Ranch Cresson and Eagles Canyon Raceway."
       }
     },
     "evidence": [
@@ -27787,17 +29198,31 @@
       },
       {
         "url": "https://motorcyclemissions.org/pages/contact-us",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "contactUrl: page markup carries a contact form and an email link"
+          "The dedicated Contact Us page includes a public inquiry form."
+        ]
+      },
+      {
+        "url": "https://motorcyclemissions.org/pages/ride-track",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "“TRACK DAYS 2027” lists eight dates and an application. WHO states “Veterans and First Responders with PTS(D)”. Equipment includes the Ninja 400 for regular track days. A $50 deposit is returned at day’s end and forfeited for no-shows. All riders start in Novice."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The dedicated Contact Us page includes a public inquiry form."
   },
   {
     "recordNamespace": "clubs.json",
@@ -27814,7 +29239,9 @@
         "activities": [
           "racing"
         ],
-        "contactUrl": "https://www.ntxtrials.com/contactus"
+        "contactUrl": "https://www.ntxtrials.com/contactus",
+        "ridingArea": "The association points riders to Red River Motorcycle Trails and Twin Hills Cycle Ranch.",
+        "contactGuidance": "Looking for another trials rider? The association directs newcomers to its Contact Us page to find a riding partner."
       }
     },
     "evidence": [
@@ -27885,18 +29312,29 @@
         ]
       },
       {
+        "url": "https://www.ntxtrials.com/whereweride",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "“If you are new to the sport and looking for riding buddies, visit the Contact Us page to get started!” The page names both parks."
+        ]
+      },
+      {
         "url": "https://www.ntxtrials.com/contactus",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "contactUrl: page text reads \"For any questions regarding membership, club activities, or general MotoTrials questions, fill out the form below\""
+          "The club asks riders to use its form for membership, club activity or MotoTrials questions."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. “If you are new to the sport and looking for riding buddies, visit the Contact Us page to get started!” The page names both parks."
   },
   {
     "recordNamespace": "clubs.json",
@@ -28131,7 +29569,14 @@
     "expectedName": "Firebirds MC",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Firebirds Motorcycle Club is a Utah off-road racing club listed among the organizers of UMORA series events. Its website advertised an April 2026 hare-and-hound at Jericho under UMORA rules, with separate big-bike and mini courses. The timing service lists Firebirds adult and youth results for that date. The club's notice links a race flyer and online registration."
+      "description": "Firebirds Motorcycle Club is a Utah off-road racing club listed among the organizers of UMORA series events. Its website advertised an April 2026 hare-and-hound at Jericho under UMORA rules, with separate big-bike and mini courses. The timing service lists Firebirds adult and youth results for that date. The club's notice links a race flyer and online registration.",
+      "discovery": {
+        "contactUrl": "https://firebirdsmc.com/#contact",
+        "ridingArea": "Firebirds listed Firebirds Campground in Jericho, Utah, as the site of its 2026 hare and hound.",
+        "activities": [
+          "racing"
+        ]
+      }
     },
     "evidence": [
       {
@@ -28169,10 +29614,31 @@
         "factNotes": [
           "Timing index lists Firebirds adult and youth results at Jericho on April 25, 2026."
         ]
+      },
+      {
+        "url": "https://firebirdsmc.com/#contact",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The Contact Us menu targets #contact and leads to a name, email, comments and Send Message form."
+        ]
+      },
+      {
+        "url": "https://firebirdsmc.com/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The April 2026 Hare and Hound notice names Firebirds Campground, Jericho, Utah."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The Contact Us menu targets #contact and leads to a name, email, comments and Send Message form."
   },
   {
     "recordNamespace": "clubs.json",
@@ -28350,7 +29816,14 @@
     "expectedName": "Sugarloafers MC",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Sugarloafers Motorcycle Club is an off-road racing organization that the AMA lists in Mona, Utah, and is associated with the Cherry Creek National Hare and Hound. Cycle News reported that the club hosted the 65th edition in April 2026, with a course through the Little Sahara area’s dunes and hills. The Utah Motorcycle Off-Road Racing Association’s timing service lists adult and youth results for the event."
+      "description": "Sugarloafers Motorcycle Club is an off-road racing organization that the AMA lists in Mona, Utah, and is associated with the Cherry Creek National Hare and Hound. Cycle News reported that the club hosted the 65th edition in April 2026, with a course through the Little Sahara area’s dunes and hills. The Utah Motorcycle Off-Road Racing Association’s timing service lists adult and youth results for the event.",
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ce92-841b-0b404320c2d6",
+        "activities": [
+          "racing"
+        ],
+        "ridingArea": "The April 2026 national hare and hound was at Little Sahara Recreation Area. Get the next race directions before heading to the club’s listed town of Mona."
+      }
     },
     "evidence": [
       {
@@ -28387,10 +29860,31 @@
         "factNotes": [
           "UMORA timing index lists adult and youth Cherry Creek results under Sugarloafers in 2026."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ce92-841b-0b404320c2d6",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "AMA lists the Mona organization with a contact section and identifies off-road competition."
+        ]
+      },
+      {
+        "url": "https://nationalhareandhound.com/sugarloafers/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "National Hare and Hound identifies the host and venue for April 11, 2026."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. AMA lists the Mona organization with a contact section and identifies off-road competition."
   },
   {
     "recordNamespace": "clubs.json",
@@ -28848,7 +30342,9 @@
         "kind": "offroad-racing",
         "activities": [
           "racing"
-        ]
+        ],
+        "contactUrl": "https://greenmountainplonk.wixsite.com/greenmtnplonkers/contact-us",
+        "ridingArea": "The New England Trials Association lists Plonkers venues in Swanton and at Bolton Valley Ski Resort in Vermont."
       }
     },
     "evidence": [
@@ -28920,10 +30416,30 @@
           "kind: page text reads \"Motorcycle Trials Club of Vermont\"",
           "activities: page text reads \"We compete around New England, host competitions, or just ride to practice and improve our skills.\""
         ]
+      },
+      {
+        "url": "https://greenmountainplonk.wixsite.com/greenmtnplonkers/contact-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "Club navigation links to Contact us, which has a message form with a Send control."
+        ]
+      },
+      {
+        "url": "https://newenglandtrials.com/green-mountain-plonkers-gmp/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The association’s Green Mountain Plonkers page lists both venues. No general access rights stated."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Club navigation links to Contact us, which has a message form with a Send control."
   },
   {
     "recordNamespace": "clubs.json",

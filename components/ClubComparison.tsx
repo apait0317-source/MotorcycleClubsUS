@@ -4,7 +4,7 @@ import { useId, useState } from 'react';
 import Link from 'next/link';
 import TrackedClubLink from './TrackedClubLink';
 import { emitClubInteraction, isMarketId } from '@/lib/analytics';
-import { ACTIVITY_LABELS, KIND_LABELS, UNKNOWN_FACT, comparisonCoverage, filterComparisonRows, type PublicComparisonRow } from '@/lib/market-discovery';
+import { ACTIVITY_LABELS, KIND_LABELS, UNKNOWN_FACT, contactLabel, comparisonCoverage, filterComparisonRows, type PublicComparisonRow } from '@/lib/market-discovery';
 import { getStateName } from '@/lib/utils';
 import type { ClubKind, RidingActivity } from '@/lib/types';
 
@@ -74,9 +74,10 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
                     <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700">
                       <span className="font-semibold lg:hidden">Guests</span>
                       <p>{row.facts.guestParticipation ?? UNKNOWN_FACT}</p>
+                      {row.facts.contactGuidance && <p className="mt-2">{row.facts.contactGuidance}</p>}
                       <div className="flex flex-wrap gap-x-4 gap-y-2 mt-3">
                         <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-medium text-amber-700 hover:underline">Full profile</TrackedClubLink>
-                        {row.facts.contactUrl && <TrackedClubLink href={row.facts.contactUrl} interaction={{ name: 'club_official_contact', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} target="_blank" rel="noopener noreferrer" className="font-medium text-amber-700 hover:underline">Official contact / joining information ↗</TrackedClubLink>}
+                        {row.facts.contactUrl && <TrackedClubLink href={row.facts.contactUrl} interaction={{ name: 'club_official_contact', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} target="_blank" rel="noopener noreferrer" className="font-medium text-amber-700 hover:underline">{contactLabel(row.facts.contactUrl)} ↗</TrackedClubLink>}
                       </div>
                       {sources.length > 0 && <details className="mt-4 text-xs text-gray-500"><summary className="cursor-pointer hover:text-gray-900">Sources and review dates</summary><ul className="mt-2 space-y-2">{sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer nofollow external" className="break-all hover:underline">{source.url}</a><br />Checked <time dateTime={source.checkedAt}>{source.checkedAt}</time></li>)}</ul></details>}
                     </td>

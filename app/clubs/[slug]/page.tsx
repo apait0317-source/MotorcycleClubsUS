@@ -315,7 +315,7 @@ export default async function ClubPage({ params }: PageProps) {
                   </dd>
                 </div>
               )}
-              {contact.website && (
+              {contact.website && contact.website !== comparisonRow?.facts.contactUrl && (
                 <div>
                   <dt className="text-sm font-medium text-gray-500">{club.editorial?.changes.website ? 'Website' : 'Website on file'}</dt>
                   <dd className="mt-1">
@@ -351,7 +351,7 @@ export default async function ClubPage({ params }: PageProps) {
               )}
             </dl>
 
-            {club.link && (
+            {club.link && club.link !== comparisonRow?.facts.contactUrl && canOfferLink(club.link) && (
               <div className="mt-6">
                 <a
                   href={club.link}
