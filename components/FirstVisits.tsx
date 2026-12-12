@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { Club } from '@/lib/types';
+import { contactLabel } from '@/lib/market-discovery';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 
 const visits = [
@@ -17,6 +18,10 @@ const visits = [
   ['new-london-motorcycle-club-inc-norwalk-ct', 'Request a place on a road ride'],
   ['owyhee-motorcycle-club-boise-id', 'Enter a race as a nonmember'],
   ['boise-ridge-riders-boise-id', 'Volunteer at an enduro'],
+  ['eagle-ridge-motorcycle-club-pisek-nd', 'Plan a day at the Fordville track'],
+  ['freedom-riders-mc-bismarck-nd', 'Enter a bike in the Motorcycle Classic'],
+  ['baltimore-county-trail-riders-assoc-white-hall-md', 'Check short-track pit access'],
+  ['middle-atlantic-motocross-association-inc-whiteford-md', 'Race with a one-day membership'],
 ] as const;
 
 // Keep the invitations and destinations tied to the same approved fields as the profiles.
@@ -32,7 +37,7 @@ export default function FirstVisits({ clubs }: { clubs: Club[] }) {
         <Link href={row.profileHref} className="inline-block underline py-2">{row.name}</Link>
         <p className="text-gray-700">{row.facts.guestParticipation}</p>
         <div className="flex flex-wrap gap-x-5 mt-2 text-amber-800 font-semibold">
-          <a className="py-3 underline" href={row.facts.contactUrl}>Contact or join<span className="sr-only"> {row.name}</span> ↗</a>
+          <a className="py-3 underline" href={row.facts.contactUrl}>{contactLabel(row.facts.contactUrl)}<span className="sr-only"> {row.name}</span> ↗</a>
           {row.facts.calendarUrl && <a className="py-3 underline" href={row.facts.calendarUrl}>{row.name} calendar ↗</a>}
         </div>
         <ul className="text-sm text-gray-600 space-y-2">

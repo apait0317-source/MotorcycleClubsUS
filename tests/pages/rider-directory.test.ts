@@ -186,3 +186,56 @@ test('a published restriction is visible alongside the guest filter contact', as
   assert.match(page('[data-visitor-details]').text(), /closed to the general public/);
   assert.equal(page('[data-visitor-details] a').first().attr('href'), 'https://bkny7.com/contact-us');
 });
+
+const profile = async (slug: string) => load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
+
+test('show the whole guest rule in filtered results and keep general contact advice separate', async () => {
+  const guest = await search({ state: 'ma', guest: '1', q: 'Springfield' });
+  assert.match(guest('article').text(), /NETA day pass.*everyone entering the property had to sign a waiver/);
+  assert.doesNotMatch(guest('article').html()!, /line-clamp|reviewNote|factNotes/);
+  const club = await profile('iron-order-mc-asheville-asheville-nc');
+  assert.match(club.text(), /introductions on the road/);
+  assert.equal(club('[data-visitor-details]').length, 0);
+  const filtered = await search({ state: 'nc', q: 'Iron Order', guest: '1' });
+  assert.equal(filtered('article').length, 0);
+  const historical = await profile('lucky-thumb-motorcycle-club-inc-snover-mi');
+  assert.match(historical.text(), /Deford/);
+  assert.doesNotMatch(historical.text(), /Club calendar/);
+});
+
+test('riding-area search explains an out-of-state result and preserves the organizer filter', async () => {
+  const selector = 'a[href="/clubs/upper-cumberland-trail-riders-franklin-oh"] article';
+  const result = await search({ q: 'Crawford', activity: 'adventure-dual-sport' });
+  assert.match(result(selector).text(), /Crawford, Tennessee.*Franklin, Ohio/);
+  const local = await search({ q: 'Crawford', state: 'tn' });
+  assert.equal(local(selector).length, 0);
+  assert.match(local.text(), /based across a state line/);
+});
+
+test('the on-file site can be withheld while an independently verified AMA contact stays available', async () => {
+  const $ = await profile('south-jersey-enduro-riders-inc-southampton-nj');
+  assert.doesNotMatch($.html(), /sjer\.org/);
+  const contact = $('a').filter((_, link) => $(link).text().includes('Club contact via AMA'));
+  assert.match(contact.attr('href')!, /^https:\/\/services\.americanmotorcyclist\.com\/CharterAndEventSearch\/Charter\/Details\//);
+  assert.match($.text(), /Guest access is unconfirmed/);
+  assert.equal($('[data-visitor-details]').length, 0);
+});
+
+test('Cessna shows both issues and keeps the uncertain Wednesday schedule out of guest results', async () => {
+  const $ = await profile('cessna-motorcycle-club-derby-ks');
+  for (const month of ['11', '12']) {
+    assert.ok($('a[href$="2026-' + month + '-motorcycle-club.pdf"]').length > 0);
+  }
+  assert.match($.text(), /regular Wednesday rides had stopped.*possible return in April/);
+  assert.equal((await search({ state: 'ks', guest: '1', q: 'Cessna' }))('article').length, 0);
+});
+
+test('Maryland and North Dakota compare two distinct first visits with direct evidence', async () => {
+  for (const [code, expected] of [['md', /pit pass.*one-day MAMA membership/], ['nd', /health insurance.*bike application/]] as const) {
+    const $ = load(renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code }) })));
+    const visits = $('section').filter((_, el) => $(el).find('h2').first().text() === 'Choose a first visit');
+    assert.equal(visits.find('article').length, 2);
+    assert.match(visits.text(), expected);
+    assert.ok(visits.find('article time').length >= 2);
+  }
+});

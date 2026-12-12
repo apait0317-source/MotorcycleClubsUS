@@ -1187,10 +1187,10 @@ const standardGuides: Guide[] = [
     slug: 'can-i-ride-as-a-guest',
     title: 'Can I ride as a guest if the meeting is public?',
     shortTitle: 'Can I ride as a guest?',
-    description: 'Read a club calendar, distinguish a social invitation from permission to ride, and send a useful first message. Four Oregon examples show what to check.',
+    description: 'Read a club calendar, distinguish a social invitation from permission to ride, and send a useful first message. Check a breakfast ride, a race waiver and access to private trails.',
     published: '2026-12-12',
     updated: '2026-12-12',
-    readingMinutes: 3,
+    readingMinutes: 4,
     sections: [
       {
         paragraphs: [
@@ -1232,6 +1232,28 @@ const standardGuides: Guide[] = [
           { title: 'MRA contact page', url: 'https://motorcycleridersassociation.org/Contact' },
           { title: 'Johns Peak staging areas', url: 'https://motorcycleridersassociation.org/mra-property' },
           { title: 'Current property notices', url: 'https://motorcycleridersassociation.org/notices' },
+        ],
+      },
+      {
+        heading: 'If the club ran a race there, can I ride the course later?',
+        paragraphs: [
+          'A saved route can lead to a locked gate. Green Marble’s Three Springs Enduro used private trails with permission for race day only. Meteor’s Sandy Lane course connected private sections by state forest roads. Permission for the private sections lasted only through the event weekend.',
+          'Before following an old track, ask the organizer which stretches, if any, are open for recreation on your date. Check the land manager’s current map and closures. Leave a section out if you cannot establish permission to ride it.',
+        ],
+        references: [
+          { title: 'Green Marble’s Three Springs access notice', url: 'https://ecea.org/events/2026/26-en-gmer' },
+          { title: 'Meteor’s Sandy Lane rider instructions (PDF)', url: 'https://ecea.org/attachments/events/2026-sandylane-confirmation.pdf' },
+        ],
+      },
+      {
+        heading: 'Read the entry rules again, even at a familiar venue',
+        paragraphs: [
+          'At Springfield Motorcycle Club, a rider comparing two 2026 trials would have needed two different checklists. June’s championship round required both AMA and New England Trials Association membership, with a day pass available for the latter. The November memorial trial required neither membership. Everyone entering the property still had to sign a waiver.',
+          'Tell the organizer whether you plan to ride, help at a section or watch. Ask what each person in your party needs to bring. A rider’s registration may leave a spectator’s paperwork unresolved.',
+        ],
+        references: [
+          { title: 'Springfield’s championship round', url: 'https://springfieldmotorcycleclub.wordpress.com/' },
+          { title: 'New England Trials Association memorial event', url: 'https://newenglandtrials.com/11-1-2026-bertrand-family-fun-trial/' },
         ],
       },
       {
