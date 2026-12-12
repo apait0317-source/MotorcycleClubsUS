@@ -56,6 +56,7 @@ export default function AdSlot({ placement, className = '' }: AdSlotProps) {
       aria-label="Advertisement"
       data-ad-placement={placement}
     >
+      <p className="mb-2 text-center text-xs text-gray-600">Advertisements</p>
       <ins
         ref={adRef}
         className={`adsbygoogle ${heightClass}`}

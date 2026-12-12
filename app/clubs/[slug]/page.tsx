@@ -112,6 +112,10 @@ export default async function ClubPage({ params }: PageProps) {
   }
 
   const comparisonRow = toPublicComparisonRow(club);
+  // Prefer the reviewed contact route over an unreviewed imported phone.
+  const contact = comparisonRow?.facts.contactUrl ? {
+    ...club, phone: club.editorial?.changes.phone || '',
+  } : club;
   const market = markets.find(entry => entry.state === club.State && getMarketClubs(entry.id).some(row => row.slug === club.slug));
   const regionalGuide = market ? getGuide(market.guideSlug) : undefined;
   const parent = getVerifiedChapterOrgs().find(org => org.chapters.some(chapter =>
@@ -149,7 +153,7 @@ export default async function ClubPage({ params }: PageProps) {
         ]}
       />
 
-      <SchemaMarkup type="club" club={club} parentOrganization={parent ? { name: parent.name, url: `/chapters/${parent.slug}` } : undefined} />
+      {isIndexableClub(club) && <SchemaMarkup type="club" club={contact} parentOrganization={parent ? { name: parent.name, url: `/chapters/${parent.slug}` } : undefined} />}
 
       <SchemaMarkup
         type="breadcrumb"
@@ -164,23 +168,7 @@ export default async function ClubPage({ params }: PageProps) {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* Main Content */}
-        <div className="lg:col-span-2">
-          {/* A profile without a photo starts with its name. An empty image box adds nothing. */}
-          {images.length > 0 ? (
-            <div className="mb-6">
-              <ClubImageGallery images={images} clubName={club.name} />
-            </div>
-          ) : heroImage ? (
-            <div className="relative h-64 md:h-96 bg-gray-100 rounded-xl overflow-hidden mb-6">
-              <ClubImage src={heroImage} alt={club.name} priority />
-              {club.main_category && (
-                <span className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-gray-700 text-sm font-medium px-3 py-1 rounded-full z-10">
-                  {club.main_category}
-                </span>
-              )}
-            </div>
-          ) : null}
-
+        <div className="lg:col-span-2 min-w-0">
           <div className="mb-8">
             {images.length === 0 && !heroImage && club.main_category && (
               <p className="text-sm font-medium text-amber-700 mb-2">{club.main_category}</p>
@@ -204,12 +192,25 @@ export default async function ClubPage({ params }: PageProps) {
                   <span className="text-gray-500">({formatReviews(club.reviews, 'Google')})</span>
                 </div>
               )}
-              <span className="text-gray-400">•</span>
+
               <span className="text-gray-600">
                 {cityName}, {club.stateName}
               </span>
             </div>
 
+            {comparisonRow?.facts.ridingArea && (
+              <p className="text-gray-800">
+                <strong>Riding area</strong> · {comparisonRow.facts.ridingArea}{' '}
+                {comparisonRow.sources.ridingArea?.map(source => (
+                  <a className="underline text-sm text-amber-800" key={source.url + source.checkedAt} href={source.url}>Area source · {source.checkedAt}</a>
+                ))}
+              </p>
+            )}
+            {comparisonRow && <ClubDiscoveryFacts row={comparisonRow} marketId={market && isMarketId(market.id) ? market.id : undefined} />}
+            {!comparisonRow?.facts.contactUrl && club.editorial?.changes.website && (
+              <p className="my-4"><a href={club.website} className="text-amber-800 font-semibold underline">Reviewed website ↗</a> · Confirm guest access before visiting.</p>
+            )}
+            {comparisonRow?.facts.contactUrl && <Link href="/guides/can-i-ride-as-a-guest" className="inline-block text-sm text-amber-800 underline mb-3">What to confirm before a guest ride</Link>}
             {showDescription && (
               <p className="text-gray-700 text-lg leading-relaxed whitespace-pre-line">{club.description}</p>
             )}
@@ -240,7 +241,7 @@ export default async function ClubPage({ params }: PageProps) {
                 <ul className="mt-1 space-y-1">
                   {publicSourceUrls.map((url) => (
                     <li key={url}>
-                      <a href={url} target="_blank" rel="noopener noreferrer nofollow external" className="text-amber-600 hover:text-amber-700 break-all">
+                      <a href={url} target="_blank" rel="noopener noreferrer nofollow external" className="text-amber-800 underline break-all">
                         {url}
                       </a>
                     </li>
@@ -262,9 +263,23 @@ export default async function ClubPage({ params }: PageProps) {
             </div>
           </div>
 
-          {comparisonRow && <ClubDiscoveryFacts row={comparisonRow} marketId={market && isMarketId(market.id) ? market.id : undefined} />}
           {parent && <p className="mb-6 text-sm text-gray-600">A source-listed chapter of {parent.name}. <Link href={`/chapters/${parent.slug}`} className="text-amber-700 hover:underline">View the chapter directory and sources</Link>.</p>}
           {regionalGuide && <p className="mb-8 text-sm"><Link href={`/guides/${regionalGuide.slug}`} className="font-medium text-amber-700 hover:underline">{regionalGuide.shortTitle} →</Link></p>}
+
+          {images.length > 0 ? (
+            <div className="mb-6">
+              <ClubImageGallery images={images} clubName={club.name} />
+            </div>
+          ) : heroImage ? (
+            <div className="relative h-64 md:h-96 bg-gray-100 rounded-xl overflow-hidden mb-6">
+              <ClubImage src={heroImage} alt={club.name} priority />
+              {club.main_category && (
+                <span className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-gray-700 text-sm font-medium px-3 py-1 rounded-full z-10">
+                  {club.main_category}
+                </span>
+              )}
+            </div>
+          ) : null}
 
           {/* Details */}
           <div className="bg-gray-50 rounded-xl p-6 mb-8">
@@ -276,11 +291,11 @@ export default async function ClubPage({ params }: PageProps) {
                   <dd className="text-gray-900 mt-1">{club.address}</dd>
                 </div>
               )}
-              {club.phone && (
+              {contact.phone && (
                 <div>
                   <dt className="text-sm font-medium text-gray-500">{club.editorial?.changes.phone ? 'Phone' : 'Phone on file'}</dt>
                   <dd className="mt-1">
-                    <a href={`tel:${club.phone}`} className="text-blue-600 hover:underline">{club.phone}</a>
+                    <a href={`tel:${contact.phone}`} className="text-blue-600 hover:underline">{contact.phone}</a>
                   </dd>
                 </div>
               )}
@@ -337,8 +352,6 @@ export default async function ClubPage({ params }: PageProps) {
             )}
           </div>
 
-          {showAds && <AdSlot placement="inline" className="mb-8" />}
-
           {relatedClubs.length > 0 && (
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Related clubs in {club.stateName}</h2>
@@ -393,6 +406,7 @@ export default async function ClubPage({ params }: PageProps) {
           </div>
         </aside>
       </div>
+      {showAds && <AdSlot placement="inline" className="mt-16 mb-10" />}
     </div>
   );
 }

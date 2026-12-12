@@ -3,6 +3,7 @@ export interface GuideSection {
   heading?: string;
   paragraphs?: string[];
   list?: string[];
+  references?: { title: string; url: string }[];
 }
 
 export interface Guide {
@@ -1179,6 +1180,67 @@ const standardGuides: Guide[] = [
         paragraphs: [
           'If you find that a listing on this site is out of date, use the contact page to tell us. Listings are compiled from public sources and club submissions, and corrections from riders and club officers are how it improves.',
         ],
+      },
+    ],
+  },
+  {
+    slug: 'can-i-ride-as-a-guest',
+    title: 'Can I ride as a guest if the meeting is public?',
+    shortTitle: 'Can I ride as a guest?',
+    description: 'Read a club calendar, distinguish a social invitation from permission to ride, and send a useful first message. Four Oregon examples show what to check.',
+    published: '2026-12-12',
+    updated: '2026-12-12',
+    readingMinutes: 3,
+    sections: [
+      {
+        paragraphs: [
+          'Treat the meeting and the ride as two separate decisions. You might have enough information to join the group for coffee and still need an answer about the ride. Before you pack, find the sentence that tells you who may attend each part.',
+          'Start with the dated entry on the club’s own calendar. Read the year, town and event title together. A search result for a monthly ride can land on last year’s sign-up page. If you see only a past date, ask for the next one.',
+        ],
+      },
+      {
+        heading: '“Stop by” can be enough for breakfast',
+        paragraphs: [
+          'Rose City Motorcycle Club invites visitors to its third-Saturday social. The calendar lists the venue and time, and describes a possible ride afterward if the weather cooperates. A good first plan is to come for the meal. Ask the organizer whether a first-time guest can join the group afterward and where the ride ends.',
+          'If you can spare just the morning, find out whether you can leave at the first stop. That answer matters more than the distance on the flyer when you need to get home by noon.',
+        ],
+        references: [
+          { title: 'Rose City meeting FAQ', url: 'https://www.rosecitymotorcycleclub.org/about2' },
+          { title: 'Rose City calendar', url: 'https://www.rosecitymotorcycleclub.org/events2' },
+        ],
+      },
+      {
+        heading: 'An invitation and a reservation can both matter',
+        paragraphs: [
+          'Border Riders asks prospective guests to seek an invitation from a member. Its weekend rides and campouts also require registration. If a friend invites you, ask for the registration link and check whether your passenger needs a separate place.',
+          'The club specifies a motorcycle capable of freeway speeds. Describe your bike and your comfortable cruising range when you ask about the route. A machine that can keep up on the highway might still need fuel sooner than the planned stop.',
+        ],
+        references: [
+          { title: 'Border Riders guest invitations', url: 'https://www.borderriders.com/' },
+          { title: 'Weekend registration and bike requirements', url: 'https://www.borderriders.com/what-we-do' },
+        ],
+      },
+      {
+        heading: 'Resolve conflicting directions before leaving',
+        paragraphs: [
+          'Lobos lists the same Thursday meeting time in Clackamas on two pages, but the street numbers differ. Send the two links and ask which entrance to use. Save the reply with the date. A map pin alone cannot resolve the discrepancy.',
+          'A mailing city can also be miles from the ride. The Motorcycle Riders Association lists Medford for correspondence and describes staging areas near Jacksonville for Johns Peak. Ask which staging area the group will use and read the current property notices before loading a trailer.',
+        ],
+        references: [
+          { title: 'Lobos meeting details', url: 'https://www.lobosmc.com/' },
+          { title: 'Lobos visitor directions', url: 'https://www.lobosmc.com/getinvolved' },
+          { title: 'MRA contact page', url: 'https://motorcycleridersassociation.org/Contact' },
+          { title: 'Johns Peak staging areas', url: 'https://motorcycleridersassociation.org/mra-property' },
+          { title: 'Current property notices', url: 'https://motorcycleridersassociation.org/notices' },
+        ],
+      },
+      {
+        heading: 'Send one message the organizer can answer',
+        paragraphs: [
+          '“Hi, I’m interested in the [date] social in [town]. Can I attend as a first-time guest and join the ride afterward? I ride a [bike] and usually refuel after [miles]. Do I need an invitation, registration or waiver? Where and when is the rider briefing, and where will you post a cancellation?”',
+          'Use the official contact or joining page on the profile. Leave personal documents out of a first inquiry. If you only receive a welcome to the social, plan for the social. If access is still unclear, wait for a reply before heading to a private address or trail.',
+        ],
+        references: [{ title: 'Compare the Oregon clubs in this guide', url: '/state/or' }],
       },
     ],
   },

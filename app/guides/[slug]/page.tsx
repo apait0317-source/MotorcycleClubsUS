@@ -101,6 +101,11 @@ export default async function GuidePage({ params }: PageProps) {
                   {section.list.map((item, j) => <li key={j}>{item}</li>)}
                 </ul>
               )}
+              {section.references && (
+                <ul className="flex flex-wrap gap-x-5 gap-y-3 text-sm text-amber-800 underline">
+                  {section.references.map(ref => <li key={ref.url}><a href={ref.url}>{ref.title}</a></li>)}
+                </ul>
+              )}
               {i === 0 && market && comparisonRows.length > 0 && <>
                 <ClubComparison rows={comparisonRows} marketId={market.id} heading={`Compare ${market.title} clubs`} />
                 <nav aria-label="Regional guide next steps" className="flex flex-wrap gap-4 text-sm font-medium">
@@ -112,10 +117,10 @@ export default async function GuidePage({ params }: PageProps) {
               {affiliateOffer && section.heading === affiliateOffer.afterHeading && (
                 <AffiliateSection title={affiliateOffer.title} products={affiliateOffer.products} placement="guide_inline" compact className="mt-6" />
               )}
-              {/* Fixed unit: after the second section. */}
-              {i === 1 && <AdSlot placement="inline" className="mt-8" />}
             </section>
           ))}
+
+          <AdSlot placement="inline" className="my-16" />
 
           {guide.sources && guide.sources.length > 0 && (
             <section aria-label="Sources and further reading" className="border-t border-gray-200 pt-6 mt-10">
@@ -155,8 +160,6 @@ export default async function GuidePage({ params }: PageProps) {
             </ul>
             <Link href="/states" className="inline-block mt-4 text-sm font-medium text-amber-700 hover:underline">All states</Link>
           </div>
-          {/* Last in the column so it sticks without covering the blocks above. */}
-          <AdSlot placement="sidebar" className="lg:sticky lg:top-20" />
         </aside>
       </div>
     </div>

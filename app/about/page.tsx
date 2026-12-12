@@ -84,6 +84,11 @@ export default function AboutPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
         <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-12">December 12, 2026</time>. We moved the{' '}
+          <Link className="text-amber-800 underline" href="/clubs/lobos-mc-portland-or">Lobos MC listing</Link> from Portland to Clackamas.
+          The club’s two pages disagree on the street number, so we left out the street address and map.
+        </p>
+        <p className="text-gray-600 mb-4">
           <time dateTime="2026-11-14">November 14, 2026</time>. We corrected two racing locations using the
           clubs&apos; track directions. <Link href="/clubs/aztalan-cycle-club-janesville-wi" className="text-amber-700 hover:underline">Aztalan Cycle Club</Link> now
           appears in Lake Mills, Wisconsin, and <Link href="/clubs/battle-creek-motorcycle-club-kalamazoo-mi" className="text-amber-700 hover:underline">Battle

@@ -32,8 +32,8 @@ Operator steps that cannot be done from the codebase. Work top to bottom once, t
 1. Publisher ID `pub-3750726644611991`, set as `NEXT_PUBLIC_ADSENSE_ID`.
 2. **Sites:** `usmotorcycleclubs.com` listed against the canonical host `www.usmotorcycleclubs.com`. Check the approval status each quarter.
 3. **ads.txt:** served at `/ads.txt`; AdSense should show *Authorized*.
-4. **Ads → By ad unit → Display ads:** two responsive units, `inline` and `sidebar`. Put their `data-ad-slot` values in `NEXT_PUBLIC_AD_SLOT_INLINE` and `NEXT_PUBLIC_AD_SLOT_SIDEBAR`. Each placement renders only when its own slot ID and the publisher ID exist. Missing both slot IDs means no fixed containers.
-5. **Auto ads:** enabled. The fixed units are in addition.
+4. Confirm the publisher account, consent configuration and responsive display unit before setting `NEXT_PUBLIC_AD_SLOT_INLINE`. The loader can run with just a publisher ID. Leave both unset in a clean review build. The legacy sidebar slot is unused.
+5. Check Auto ads in the account. The [December review](docs/reports/2026-12-12-rider-directory.md) recommends keeping automatic insertion off pending placement and consent checks.
 6. **Auto ads page exclusions (do once, second layer).** Google forbids ads on dead-end screens such as thank-you and error pages ([policy](https://support.google.com/publisherpolicies/answer/11112688)). The code already keeps the AdSense script off those pages on a hard load. Add the exclusions too, because a visitor who clicks from a content page to `/contact` keeps the script already loaded, and Google's help pages do not say how Auto ads behave then. Steps ([source](https://support.google.com/adsense/answer/9262311)):
    1. AdSense → **Ads** → click **Edit** next to the site.
    2. In **Page exclusions**, click **Manage**, then **+ Add exclusion**.
@@ -51,8 +51,7 @@ The homepage, individual guides and indexable state and city pages load AdSense.
 
 | Fixed placement | Where it appears | Reserved height |
 |---|---|---|
-| Inline | After the state introduction, after the second guide section, after qualifying club details, and within state and city grids | 250px |
-| Sidebar | Guide articles and indexable city pages | 280px on phones and 600px on large screens |
+| Inline | After the directory and controls on eligible club, state and city pages. After the article body on individual guides. | 250px minimum |
 
 The homepage has no fixed unit. Club profiles have at most one fixed unit. City and club pages have no affiliate shopping blocks.
 

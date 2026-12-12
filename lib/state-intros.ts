@@ -153,8 +153,8 @@ export const stateIntros: Record<string, string[]> = {
     'Oklahoma City and Tulsa hold most clubs, with veteran chapters near Fort Sill, Tinker, and Vance.',
   ],
   or: [
-    'Oregon has a wet side and a dry side. West of the Cascades, the Historic Columbia River Highway on US 30, US 101 along the coast, and the Cascade Lakes Highway out of Bend are the classics. McKenzie Pass on OR 242 and the Crater Lake Rim Drive open in summer. East of the mountains the roads dry out and empty out.',
-    'Portland holds most clubs, with communities in Salem, Eugene, Medford, and Bend.',
+    'Start with the kind of first visit you want. In Portland, compare a breakfast with road riders and an introduction to a camping group. For off-road riding, check whether you want to meet volunteers in Clackamas or plan a trail day in southern Oregon.',
+    'Use each club’s contact page to check the meeting place. A postal city can help you find a club without telling you where to unload your bike.',
   ],
   pa: [
     'Pennsylvania is a big state with many small roads. PA Route 6 across the northern tier, the Laurel Highlands on US 40 and PA 31, PA 144 through the state forests, and PA 414 along Pine Creek, the Grand Canyon of Pennsylvania, are the long weekend routes. Gettysburg and the Poconos draw day rides.',

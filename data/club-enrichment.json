@@ -2423,27 +2423,56 @@
     "expectedName": "Lobos MC",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Lobos MC dates its motorcycle involvement to 1964. The club describes a mix of racers, dual sport enthusiasts, backroad riders and trials riders among its members. Its stated aims include supporting off road riding and creating an inclusive motorcycle community. The official site describes the club as family friendly and displays sponsors for its 2026 China Hat event.",
+      "description": "Members ride dual-sport bikes, compete in races and practice trials. For a way to help off the bike, ask about clearing trails or repairing erosion damage in the forest.",
+      "website": "https://www.lobosmc.com/",
+      "location": {
+        "city": "Clackamas",
+        "state": "or"
+      },
       "discovery": {
-        "kind": "offroad-racing",
         "activities": [
+          "trail-offroad",
+          "adventure-dual-sport",
           "racing"
-        ]
+        ],
+        "guestParticipation": "Lobos invites visitors on Thursdays at 7:30 p.m. Its home page and visitor page give different street numbers on SE 94th Avenue. Email the club for the entrance before traveling.",
+        "contactUrl": "https://www.lobosmc.com/getinvolved",
+        "ridingArea": "Forest trail work and off-road riding. Meet the club in Clackamas.",
+        "kind": "offroad-racing"
       }
     },
     "evidence": [
       {
         "url": "https://www.lobosmc.com/",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "listingStatus",
+          "website",
           "description",
-          "listingStatus"
+          "discovery.activities",
+          "discovery.guestParticipation",
+          "location"
         ],
         "factNotes": [
-          "Motorcycle club since 1964.",
-          "Members include racers dual sport backroad and trials riders.",
-          "Family friendly and supports future of off road riding.",
-          "2026 China Hat sponsors listed."
+          "Club lists trials, racing and dual-sport interests.",
+          "Weekly meetings are in Clackamas.",
+          "Home page lists Thursday at 7:30 p.m. and a different street number from Get Involved."
+        ]
+      },
+      {
+        "url": "https://www.lobosmc.com/getinvolved",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "location",
+          "description",
+          "discovery.guestParticipation",
+          "discovery.contactUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Visitor page lists Clackamas on Thursday evenings.",
+          "Membership email route is published.",
+          "Volunteers clear trails and address erosion in national forests."
         ]
       },
       {
@@ -2467,8 +2496,11 @@
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Original summary reviewed against live official source capture 29. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Retain the historic slug. Both pages agree on municipality and hours. Withhold street and map until the club resolves the discrepancy.",
+    "recordNamespace": "clubs.json",
+    "expectedSlug": "lobos-mc-portland-or",
+    "expectedState": "or"
   },
   {
     "placeId": "ChIJ2fTfjOukhVQRhv9EgVXh5F8",
@@ -24505,34 +24537,79 @@
     "expectedName": "Border Riders Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://www.borderriders.com/"
+      "description": "Border Riders brings gay motorcyclists together for day rides and overnight trips. Try a local meet and greet before committing to a weekend of touring and camping.",
+      "website": "https://www.borderriders.com/",
+      "location": {
+        "city": "Portland",
+        "state": "or"
+      },
+      "discovery": {
+        "activities": [
+          "touring",
+          "road-social"
+        ],
+        "guestParticipation": "Ask a member for an invitation. Register ahead for weekend rides and campouts. Use the board contact form if you need an introduction.",
+        "bikeRequirements": "Riders must be licensed and insured. The club welcomes different makes and experience levels. Your motorcycle needs to be in good running order and able to sustain freeway speeds.",
+        "contactUrl": "https://www.borderriders.com/contact-us",
+        "calendarUrl": "https://www.borderriders.com/rides",
+        "ridingArea": "Pacific Northwest touring, with socials in Portland, Seattle and Vancouver, BC."
+      }
     },
     "evidence": [
       {
-        "url": "https://www.borderriders.com/what-we-do",
-        "checkedAt": "2026-11-02",
+        "url": "https://www.borderriders.com/",
+        "checkedAt": "2026-12-12",
         "fields": [
           "website",
-          "listingStatus"
+          "listingStatus",
+          "discovery.guestParticipation"
         ],
         "factNotes": [
-          "Describes membership from Washington, Oregon and British Columbia."
+          "Club asks interested riders to get an invitation from a member."
         ]
       },
       {
-        "url": "https://www.borderriders.com/",
-        "checkedAt": "2026-11-02",
+        "url": "https://www.borderriders.com/what-we-do",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "website",
-          "listingStatus"
+          "location",
+          "description",
+          "discovery.activities",
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Names Border Riders Motorcycle Club and advertises events in Portland and Seattle."
+          "Club describes its gay touring community.",
+          "Portland, Seattle and Vancouver BC host socials.",
+          "Camping weekends require registration.",
+          "Licensed and insured riders need a roadworthy motorcycle capable of freeway speeds."
+        ]
+      },
+      {
+        "url": "https://www.borderriders.com/rides",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Runs and Events includes dated listings and past events."
+        ]
+      },
+      {
+        "url": "https://www.borderriders.com/contact-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Board contact form includes an Oregon option."
         ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Portland is a documented activity area. No claim of a separate Portland chapter, headquarters or future event."
   },
   {
     "recordNamespace": "clubs.json",
@@ -24726,88 +24803,111 @@
     "expectedName": "Motorcycle Riders Association",
     "listingStatus": "confirmed-club",
     "changes": {
+      "description": "The Motorcycle Riders Association describes wide double-track and steep hill climbs on the same property. The Johns Peak property page identifies two staging areas, and the association posts separate notices about access along private boundaries.",
       "website": "https://motorcycleridersassociation.org/",
-      "description": "The Motorcycle Riders Association is a southern Oregon nonprofit focused on off-road motorcycle and ATV riding. The association describes trail maintenance, access and stewardship work near Jacksonville, and its contact page lists Medford. In 2026 it announced a grant-supported volunteer and trail-maintenance role.",
+      "location": {
+        "city": "Medford",
+        "state": "or"
+      },
       "discovery": {
         "activities": [
           "trail-offroad"
         ],
-        "bikeRequirements": "The club's riding land is for dirt bikes and OHV vehicles under 50 inches wide.",
-        "contactUrl": "https://motorcycleridersassociation.org/membership"
+        "guestParticipation": "The general meeting listing invites active members. Ask the committee about visitor access before attending or using the trails.",
+        "membershipEligibility": "Individual and family memberships are available. The family option covers two adults in one household and includes children 17 and younger at no charge.",
+        "bikeRequirements": "The association describes its terrain as suitable for dirt bikes and OHVs under 50 inches wide. The association lists a spark arrestor and Oregon ATV permit among its riding requirements. Read the full rules for safety cards and youth requirements.",
+        "contactUrl": "https://motorcycleridersassociation.org/Contact",
+        "ridingArea": "Johns Peak near Jacksonville. Medford is the mailing city."
       }
     },
     "evidence": [
       {
         "url": "https://motorcycleridersassociation.org/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "listingStatus",
           "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Describes its southern Oregon nonprofit off-road riding, education and trail stewardship."
-        ]
-      },
-      {
-        "url": "https://motorcycleridersassociation.org/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Identifies the Southern Oregon Motorcycle Riders Association and its off-road riding programs."
-        ]
-      },
-      {
-        "url": "https://motorcycleridersassociation.org/",
-        "checkedAt": "2026-11-02",
-        "fields": [
+          "discovery.activities",
           "description",
-          "listingStatus"
+          "discovery.bikeRequirements"
         ],
         "factNotes": [
-          "MRA identifies as a southern Oregon nonprofit for off-road motorcycles and ATVs.",
-          "It describes trail maintenance and access stewardship near Jacksonville.",
-          "It describes off-road rider education."
+          "Southern Oregon association maintains private trails.",
+          "Property is above Jacksonville.",
+          "Off-road riding includes dirt bikes.",
+          "The site specifies dirt bikes and OHVs under 50 inches wide."
         ]
       },
       {
         "url": "https://motorcycleridersassociation.org/Contact",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "location",
           "description",
-          "listingStatus"
+          "discovery.contactUrl"
         ],
         "factNotes": [
-          "Official contact page lists Medford and announces a grant-supported trail-maintenance and volunteer position beginning July 2026."
+          "Official mailing address is in Medford.",
+          "Committee contact links are by role.",
+          "Trail maintenance has a designated contact."
         ]
       },
       {
-        "url": "https://motorcycleridersassociation.org/",
-        "checkedAt": "2026-11-28",
+        "url": "https://motorcycleridersassociation.org/mra-property",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.activities",
-          "discovery.bikeRequirements"
+          "description",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "activities: page text reads \"trails and terrain for dirt bikes and OHV vehicles under 50\" wide\"",
-          "bikeRequirements: page text reads \"trails and terrain for dirt bikes and OHV vehicles under 50\" wide\""
+          "Johns Peak has multiple staging areas.",
+          "Trails include double-track and hill climbs.",
+          "Association links maps and asks riders to read notices."
+        ]
+      },
+      {
+        "url": "https://motorcycleridersassociation.org/event-5983810",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Meeting invitation specifies active members. No public invitation inferred."
         ]
       },
       {
         "url": "https://motorcycleridersassociation.org/membership",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.contactUrl"
+          "discovery.membershipEligibility"
         ],
         "factNotes": [
-          "contactUrl: page text reads \"Become a member today by filling out the form below\""
+          "Annual individual and household options, with children through 17 free."
+        ]
+      },
+      {
+        "url": "https://motorcycleridersassociation.org/page-18200",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Rules list permits, spark arrestors, safety cards and youth certification."
+        ]
+      },
+      {
+        "url": "https://motorcycleridersassociation.org/notices",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "Association posts private property boundaries and access restrictions."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Keep the postal city separate from the trailhead. Use the committee page, without copying personal details. No inference of public trail access."
   },
   {
     "recordNamespace": "clubs.json",
@@ -24927,76 +25027,92 @@
     "expectedName": "Rose City Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Rose City Motorcycle Club traces its roots to Portland in 1911. Its 2026 FunPac program advertised the Rose City Oregon 500, the Grand Tour and the Rose City 250 charity poker run. The club says event proceeds benefit local food banks and a regional vintage vehicle museum. Oregon motorcycle-safety committee minutes also record participation in the club-hosted Oregon 250 in 2024.",
+      "description": "Meet Portland road riders over breakfast before choosing a distance. Rose City runs the Oregon 500 as a single day on the road. Its Grand Tour spreads the challenge over a season, with checkpoints across the Pacific Northwest and into Canada.",
+      "website": "https://www.rosecitymotorcycleclub.org/",
+      "location": {
+        "city": "Portland",
+        "state": "or"
+      },
       "discovery": {
         "activities": [
+          "road-social",
           "touring"
         ],
-        "guestParticipation": "The Oregon 500 road rally is not a race, and riders who are not AMA members are welcome. Confirm current arrangements with the club before attending."
-      }
+        "guestParticipation": "The club invites visitors to its third-Saturday breakfast or brunch. Look up the time and venue on the calendar. A ride may follow if weather allows. Ask about joining the ride before bringing your bike. The Oregon 500 also accepts riders without AMA membership.",
+        "membershipEligibility": "Membership is open to everyone. The club offers free junior membership to children of full members. Annual membership runs January through December.",
+        "contactUrl": "https://www.rosecitymotorcycleclub.org/join",
+        "calendarUrl": "https://www.rosecitymotorcycleclub.org/events2",
+        "ridingArea": "Portland socials and Pacific Northwest road tours."
+      },
+      "phone": "(503) 860-3658"
     },
     "evidence": [
       {
-        "url": "https://www.rosecitymotorcycleclub.org/funpac",
-        "checkedAt": "2026-11-02",
+        "url": "https://www.rosecitymotorcycleclub.org/",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
-          "listingStatus"
+          "website",
+          "listingStatus",
+          "phone",
+          "location"
         ],
         "factNotes": [
-          "Official FunPac page names the Oregon 500, Grand Tour and Rose City 250 charity poker run.",
-          "It states event proceeds support local food banks.",
-          "It identifies the Northwest Vintage Car & Motorcycle Museum as a beneficiary."
+          "Club footer lists a Portland postal contact and public club phone."
         ]
       },
       {
         "url": "https://www.rosecitymotorcycleclub.org/about2",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
           "description",
-          "listingStatus"
+          "discovery.activities",
+          "discovery.membershipEligibility",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Club history traces roots to Portland in 1911."
+          "RCMC organizes a third-Saturday breakfast social.",
+          "Oregon 500 is a one-day road tour.",
+          "Grand Tour checkpoints extend into Canada.",
+          "Open membership with juniors for children of full members."
         ]
       },
       {
-        "url": "https://www.rosecitymotorcycleclub.org/news/2026-funpac-is-released-event-registration-is-open",
-        "checkedAt": "2026-11-02",
+        "url": "https://www.rosecitymotorcycleclub.org/events2",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
-          "listingStatus"
+          "discovery.calendarUrl",
+          "discovery.guestParticipation",
+          "location"
         ],
         "factNotes": [
-          "The 2026 program announcement advertised riding events; no completion inferred."
+          "Portland calendar entries invite visitors to brunch and qualify the subsequent ride by weather."
         ]
       },
       {
-        "url": "https://www.oregon.gov/odot/Safety/Documents/2024-05-16_GAC_MS_APPROVED_Minutes.pdf",
-        "checkedAt": "2026-11-02",
+        "url": "https://www.rosecitymotorcycleclub.org/join",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
-          "listingStatus"
+          "discovery.contactUrl",
+          "discovery.membershipEligibility"
         ],
         "factNotes": [
-          "Oregon motorcycle-safety committee minutes record participation in the club-hosted Oregon 250 in 2024."
+          "Online joining form states calendar-year membership."
         ]
       },
       {
         "url": "https://www.rosecitymotorcycleclub.org/funpac",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.activities",
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "activities: page text reads \"The FunPic 100 and FunPic 550: Complete 100 or 550 miles in 24 hours.\"",
-          "guestParticipation: page text reads \"It is NOT a race and non-AMA members are welcome.\""
+          "The Oregon 500 description explicitly welcomes non-AMA members."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Calendar and FAQ checked together. Do not infer a standing departure time or a guaranteed ride."
   },
   {
     "recordNamespace": "clubs.json",

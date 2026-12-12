@@ -148,5 +148,27 @@
       }
     ],
     "reviewNote": "Both records name the same club and list its own domain. The club identifies a single facility at the location on the reviewed profile. Preserve the charter-directory URL as a redirect."
+  },
+  {
+    "aliasSlug": "rose-city-motorcycle-club-beaverton-or",
+    "canonicalSlug": "rose-city-motorcycle-club-portland-or",
+    "sources": [
+      {
+        "url": "https://www.rosecitymotorcycleclub.org/",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "Both rows share the same club name, official domain and public phone. The official footer identifies Portland."
+  },
+  {
+    "aliasSlug": "lobos-mc-inc-or",
+    "canonicalSlug": "lobos-mc-portland-or",
+    "sources": [
+      {
+        "url": "https://www.lobosmc.com/",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "Same Lobos club name and domain. The statewide import uses Lobos as a city. The official meeting is in Clackamas."
   }
 ]

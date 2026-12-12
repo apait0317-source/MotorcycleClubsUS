@@ -9,6 +9,8 @@ export interface ClubDiscovery {
   bikeRequirements?: string;
   guestParticipation?: string;
   contactUrl?: string;
+  calendarUrl?: string;
+  ridingArea?: string;
 }
 export type EnrichmentField = 'description' | 'website' | 'phone' | 'listingStatus' | 'name' | 'location' | `discovery.${keyof ClubDiscovery}`;
 

@@ -1,9 +1,9 @@
+import OregonVisits from '@/components/OregonVisits';
 import { getGuide } from '@/lib/guides';
 import ClubComparison from '@/components/ClubComparison';
 import { getMarketClubs, markets } from '@/lib/markets';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 import { toPublicClub } from '@/lib/club-projection';
-import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
@@ -12,8 +12,7 @@ import ClubCard from '@/components/ClubCard';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
-import { cityRoute, getAllCities, getIndexableCities, getCityClubCount, getCityBySlug, getStateByCode, isIndexableCity, getStateSummary, getListableClubsByCity, getThinClubsByCity } from '@/lib/data';
-import { IN_FEED_EVERY, shouldInsertInFeedAd } from '@/lib/ads';
+import { cityRoute, getClubsByCity, isMotorcycleClub, isChapterListing, getAllCities, getIndexableCities, getCityClubCount, getCityBySlug, getStateByCode, isIndexableCity, getListableClubsByCity, getThinClubsByCity } from '@/lib/data';
 import { attachImages, sortForDisplay } from '@/lib/images';
 import { capitalizeCity, SITE_URL } from '@/lib/utils';
 import { cityTitle } from '@/lib/seo';
@@ -32,18 +31,21 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!city) return { title: 'City Not Found' };
 
   const cityName = capitalizeCity(city.name);
-  const count = getListableClubsByCity(state, citySlug).length + getThinClubsByCity(state, citySlug).length;
+  const count = getCityClubCount(city);
   const indexable = isIndexableCity(city);
 
+  const description = count
+    ? `Browse ${count} source-reviewed motorcycle club ${count === 1 ? 'profile' : 'profiles'} in ${cityName}, ${city.stateName}. Check club sources before visiting.`
+    : `Check directory coverage in ${cityName} and explore other motorcycle clubs in ${city.stateName}.`;
   return {
     title: cityTitle(cityName, city.stateName, city.state),
-    description: `${count} motorcycle ${count === 1 ? 'club' : 'clubs'} in ${cityName}, ${city.stateName}, with categories, websites, and phone numbers. Browse nearby cities and the full ${city.stateName} list.`,
+    description,
     alternates: { canonical: `/city/${city.state}/${city.slug}` },
     // Cities with a single club duplicate that club's page; keep them out of the index.
     ...(indexable ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `Motorcycle Clubs in ${cityName}, ${city.stateName}`,
-      description: `Find ${count} motorcycle clubs in ${cityName}, ${city.stateName}.`,
+      description,
       url: `${SITE_URL}/city/${city.state}/${city.slug}`,
     },
   };
@@ -59,19 +61,18 @@ export default async function CityPage({ params }: PageProps) {
   if (route.kind === 'redirect') permanentRedirect(route.href);
 
   const clubs = attachImages(sortForDisplay(getListableClubsByCity(stateCode, citySlug)));
+  const chapters = getClubsByCity(stateCode, citySlug)
+    .filter(club => isMotorcycleClub(club) && isChapterListing(club)).map(toPublicClub);
   const thinClubs = getThinClubsByCity(stateCode, citySlug);
   const market = markets.find(entry => entry.state === stateCode);
   const regionalGuide = market ? getGuide(market.guideSlug) : undefined;
   const comparisonRows = market ? getMarketClubs(market.id).filter(club => club.citySlug === citySlug)
     .map(toPublicComparisonRow).filter(row => row !== undefined) : [];
   const cityName = capitalizeCity(city.name);
-  const summary = getStateSummary(stateCode);
   const nearbyCities = getIndexableCities().filter((c) => c.state === stateCode && c.slug !== citySlug)
     .map((c) => ({ ...c, clubCount: getCityClubCount(c) })).slice(0, 4);
   // Single-club cities are noindex duplicates of the club page; no ads there.
   const indexable = isIndexableCity(city);
-  // Short lists never reach the in-feed spacing, so give phones one unit after the grid.
-  const needsGridAd = clubs.length > 0 && clubs.length <= IN_FEED_EVERY;
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -98,50 +99,49 @@ export default async function CityPage({ params }: PageProps) {
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
           Motorcycle Clubs in {cityName}, {city.stateName}
         </h1>
-        <p className="text-lg text-gray-600">
-          {clubs.length + thinClubs.length} motorcycle {clubs.length + thinClubs.length === 1 ? 'club is' : 'clubs are'} listed in {cityName}.
-          {' '}{state.name} has {summary.clubCount} clubs in {summary.cityCount} cities, so widen the search to the{' '}
-          <Link href={`/state/${state.code}`} className="text-amber-700 hover:underline">full {state.name} list</Link>
-          {' '}if none of these fit.
+        <p className="text-lg text-gray-700">
+          {clubs.length ? <>{clubs.length} source-reviewed {clubs.length === 1 ? 'profile' : 'profiles'}</> : <>No reviewed profiles in {cityName} yet</>}
+          {thinClubs.length > 0 && <> · {thinClubs.length} basic {thinClubs.length === 1 ? 'entry' : 'entries'}</>}
         </p>
-        {clubs.length > 0 && (
-          <p className="text-gray-600 mt-4">
-            Compare the {clubs.length} source-reviewed {clubs.length === 1 ? 'profile' : 'profiles'} below by the
-            activities and membership information in each summary. Source review covers the fields named on the
-            profile; confirm current guest access, location and requirements with the club before visiting.
-          </p>
-        )}
+        <div className="flex flex-wrap gap-x-6 text-amber-800 underline">
+          <Link className="py-3" href={`/state/${state.code}`}>Browse all of {state.name}</Link>
+          <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name} by name</Link>
+        </div>
       </div>
 
+      {state.code === 'or' && <OregonVisits clubs={clubs} />}
       {indexable && regionalGuide && comparisonRows.length > 0 && <p className="mt-8"><Link href={`/guides/${regionalGuide.slug}`} className="font-semibold text-amber-700 hover:underline">{regionalGuide.shortTitle} →</Link></p>}
       {indexable && market && comparisonRows.length > 0 && <ClubComparison rows={comparisonRows} marketId={market.id} heading={`Compare reviewed clubs in ${cityName}`} />}
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
         <div className="lg:col-span-3">
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
-            {clubs.map((club, index) => (
-              <React.Fragment key={club.slug}>
-                <ClubCard club={toPublicClub(club)} />
-                {indexable && shouldInsertInFeedAd(index, clubs.length) && (
-                  <AdSlot placement="inline" className="col-span-full" />
-                )}
-              </React.Fragment>
+            {clubs.map(club => (
+              <ClubCard key={club.slug} club={toPublicClub(club)} />
             ))}
           </div>
 
-          {indexable && needsGridAd && <AdSlot placement="inline" className="mt-8" />}
-
+          {chapters.length > 0 && (
+            <section className="my-6">
+              <h2 className="text-xl font-bold">Chapter listings for {cityName}</h2>
+              <p className="my-2 text-gray-700">Check the national directory for local chapter details and contacts.</p>
+              <ul>
+                {chapters.map(chapter => (
+                  <li key={chapter.slug}>
+                    <Link href={chapter.directoryHref!} className="inline-block py-3 text-amber-800 underline">{chapter.name} in the chapter directory</Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           {clubs.length === 0 && thinClubs.length === 0 && (
-            <div className="text-center py-12">
-              <p className="text-gray-500">No motorcycle clubs are listed in {cityName} yet.</p>
-              <Link href="/submit" className="inline-block mt-4 text-amber-700 hover:underline">Submit one</Link>
-            </div>
+            <Link href="/submit" className="inline-block py-3 text-amber-800 underline">Suggest a club in {cityName}</Link>
           )}
 
           {thinClubs.length > 0 && (
             <section className="mt-10">
-              <h2 className="text-xl font-bold text-gray-900 mb-2">Other clubs in {cityName}</h2>
-              <p className="text-sm text-gray-500 mb-3">Clubs with limited public details on file. Names link to the club&apos;s own website where one is published.</p>
+              <h2 className="text-xl font-bold text-gray-900 mb-2">Basic entries in {cityName}</h2>
+              <p className="text-sm text-gray-500 mb-3">Names, locations and links may be out of date. Check the organization’s identity before sharing information.</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 {thinClubs.map((club) => (
                   <li key={club.slug}>
@@ -150,7 +150,7 @@ export default async function CityPage({ params }: PageProps) {
                     ) : (
                       <span>{club.name}</span>
                     )}
-                    {club.main_category && <span className="text-gray-400"> · {club.main_category}</span>}
+                    {club.main_category && <span className="text-gray-600"> · {club.main_category}</span>}
                   </li>
                 ))}
               </ul>
@@ -185,10 +185,9 @@ export default async function CityPage({ params }: PageProps) {
               <li><Link href="/guides/motorcycle-club-etiquette-and-patches" className="text-amber-700 hover:underline">Club etiquette and patches</Link></li>
             </ul>
           </div>
-          {/* Last in the column so it sticks without covering the blocks above. */}
-          {indexable && <AdSlot placement="sidebar" className="lg:sticky lg:top-20" />}
         </aside>
       </div>
+      {indexable && <AdSlot placement="inline" className="mt-16 mb-10" />}
     </div>
   );
 }

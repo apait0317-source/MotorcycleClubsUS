@@ -1,0 +1,26 @@
+import { isListableClub } from './data';
+import { toPublicComparisonRow } from './market-projection';
+import { hasVisitorInformation } from './market-discovery';
+import type { Club } from './types';
+
+// A work queue, never a publication decision. A missing fact needs research,
+// and may stay unknown indefinitely. Ignore dates unrelated to visitor access.
+export function visitorAudit(clubs: Club[], today: Date) {
+  const cutoff = new Date(today.getTime() - 90 * 86400000).toISOString().slice(0, 10);
+  return clubs.filter(isListableClub).map(club => {
+    const row = toPublicComparisonRow(club);
+    const facts = row?.facts ?? {};
+    const missing = (['contactUrl', 'guestParticipation', 'activities'] as const).filter(field => !facts[field]);
+    const sources = Object.entries(row?.sources ?? {}).flatMap(([field, evidence]) =>
+      evidence.map(({ url, checkedAt }) => ({ field, url, checkedAt })));
+    const due = sources.filter(source => source.checkedAt <= cutoff);
+    return {
+      slug: club.slug, city: club.City, state: club.State, held: !row,
+      hasVisitorInformation: hasVisitorInformation(facts),
+      missing, due, sources,
+      reviewUrls: [...new Set(club.editorial!.evidence.map(source => source.url))],
+    };
+  }).sort((a, b) => Number(b.due.length > 0) - Number(a.due.length > 0)
+    || Number(a.hasVisitorInformation) - Number(b.hasVisitorInformation)
+    || a.slug.localeCompare(b.slug));
+}

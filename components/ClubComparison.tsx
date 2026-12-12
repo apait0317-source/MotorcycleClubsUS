@@ -54,24 +54,25 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
       </div>
       {shown.length ? (
         <div role="region" aria-label={`${heading} comparison table`} tabIndex={0} className="overflow-x-auto focus-visible:outline-amber-600">
-          <table className="w-full min-w-[1050px] text-sm text-left">
+          <table className="w-full text-sm text-left lg:min-w-[1050px] max-lg:block">
             <caption className="sr-only">Published club activities, membership and visiting information. Scroll horizontally to compare all fields.</caption>
-            <thead className="bg-gray-50 text-xs uppercase tracking-wide text-gray-600">
+            <thead className="max-lg:sr-only bg-gray-50 text-xs uppercase tracking-wide text-gray-600">
               <tr>{['Club', 'Riding', 'Membership and bike requirements', 'Guests and next steps'].map(label => <th key={label} scope="col" className="px-5 py-4 font-semibold">{label}</th>)}</tr>
             </thead>
-            <tbody className="divide-y divide-gray-200">
+            <tbody className="max-lg:block divide-y divide-gray-200">
               {shown.map(row => {
                 const sources = [...new Map(Object.values(row.sources).flat().map(source => [source.url, source])).values()];
                 return (
-                  <tr key={row.slug} className="align-top">
-                    <th scope="row" className="px-5 py-5 w-1/5 font-normal">
+                  <tr key={row.slug} className="align-top max-lg:block max-lg:p-5">
+                    <th scope="row" className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 font-normal">
                       <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-semibold text-gray-900 hover:text-amber-700 hover:underline">{row.name}</TrackedClubLink>
                       <p className="text-gray-500 mt-1">{row.city}, {row.state.toUpperCase()}</p>
                       <p className="text-xs text-gray-600 mt-2">{row.facts.kind ? KIND_LABELS[row.facts.kind] : UNKNOWN_FACT}</p>
                     </th>
-                    <td className="px-5 py-5 w-1/5 text-gray-700">{row.facts.activities?.length ? <ul className="space-y-1">{row.facts.activities.map(activity => <li key={activity}>{ACTIVITY_LABELS[activity]}</li>)}</ul> : UNKNOWN_FACT}</td>
-                    <td className="px-5 py-5 w-[30%] text-gray-700"><p>{row.facts.membershipEligibility ?? UNKNOWN_FACT}</p><p className="mt-3"><span className="font-medium text-gray-900">Bike requirements: </span>{row.facts.bikeRequirements ?? UNKNOWN_FACT}</p></td>
-                    <td className="px-5 py-5 w-[30%] text-gray-700">
+                    <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 text-gray-700"><span className="font-semibold lg:hidden">Riding</span>{row.facts.activities?.length ? <ul className="space-y-1">{row.facts.activities.map(activity => <li key={activity}>{ACTIVITY_LABELS[activity]}</li>)}</ul> : UNKNOWN_FACT}</td>
+                    <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700"><span className="font-semibold lg:hidden">Membership</span><p>{row.facts.membershipEligibility ?? UNKNOWN_FACT}</p><p className="mt-3"><span className="font-medium text-gray-900">Bike requirements: </span>{row.facts.bikeRequirements ?? UNKNOWN_FACT}</p></td>
+                    <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700">
+                      <span className="font-semibold lg:hidden">Guests</span>
                       <p>{row.facts.guestParticipation ?? UNKNOWN_FACT}</p>
                       <div className="flex flex-wrap gap-x-4 gap-y-2 mt-3">
                         <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-medium text-amber-700 hover:underline">Full profile</TrackedClubLink>

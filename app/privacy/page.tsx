@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: `Privacy Policy for ${SITE_NAME}: what we collect, how advertising cookies work on this site, and how to opt out.`,
 };
 
-const UPDATED = 'November 1, 2026';
+const UPDATED = 'December 12, 2026';
 
 export default function PrivacyPage() {
   return (
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">4. Advertising and cookies</h2>
         <p>
-          We use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on your prior
+          Where enabled, we use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on your prior
           visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve
           ads to you based on your visit to this site and other sites on the Internet.
         </p>
@@ -59,7 +59,7 @@ export default function PrivacyPage() {
           You can opt out of some third-party vendors&apos; use of cookies for personalized advertising at{' '}
           <a href="https://www.aboutads.info/choices" className="text-amber-600 hover:underline" rel="noopener noreferrer" target="_blank">www.aboutads.info</a>.
           Google&apos;s own policies are described at{' '}
-          <a href="https://policies.google.com/technologies/ads" className="text-amber-600 hover:underline" rel="noopener noreferrer" target="_blank">How Google uses information from sites that use its services</a>.
+          <a href="https://policies.google.com/technologies/partner-sites" className="text-amber-600 hover:underline" rel="noopener noreferrer" target="_blank">How Google uses information from sites that use its services</a>.
         </p>
         <p>
           Where a consent or privacy choices message is displayed, use its controls to choose the advertising options
@@ -69,7 +69,9 @@ export default function PrivacyPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">5. Analytics</h2>
         <p>
-          We use Google Analytics to understand how the site is used. Google Analytics sets cookies and collects usage data
+          We use Vercel Web Analytics to measure page views and referrals. See the{' '}
+          <a href="https://vercel.com/docs/analytics/privacy-policy" className="underline">Vercel Web Analytics privacy documentation</a>.
+          Where configured, we use Google Analytics to understand how the site is used. Google Analytics sets cookies and collects usage data
           in aggregate. Where analytics storage is denied, Google may still receive cookieless measurement requests.
           Consent choices and regional settings affect how storage is used. You can prevent Google Analytics measurement with the{' '}
           <a href="https://tools.google.com/dlpage/gaoptout" className="text-amber-600 hover:underline" rel="noopener noreferrer" target="_blank">Google Analytics opt-out browser add-on</a>.
