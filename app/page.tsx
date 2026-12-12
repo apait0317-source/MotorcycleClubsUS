@@ -49,6 +49,9 @@ export default function HomePage() {
         <p className="mt-4 text-sm leading-relaxed text-gray-700">
           {reviewed.length} source-reviewed profiles. Basic directory entries across {stats.stateCount} states and territories.
         </p>
+        <Link className="inline-block py-3 font-semibold text-amber-800 underline" href="/search?guest=1">
+          Find clubs with guest information by riding activity
+        </Link>
       </HomeHero>
 
       <section aria-labelledby="states-heading" className="bg-paper py-12 md:py-16">

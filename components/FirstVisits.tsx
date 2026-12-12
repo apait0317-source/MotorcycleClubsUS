@@ -13,6 +13,10 @@ const visits = [
   ['tacoma-trail-cruisers-tacoma-wa', 'Start with a trail work party'],
   ['yakima-valley-dust-dodgers-yakima-wa', 'Ask about the next poker run'],
   ['washington-motorcycle-road-racing-association-seattle-wa', 'Volunteer for a race weekend'],
+  ['meriden-motorcycle-club-inc-norwalk-ct', 'Ask about a weekly trials ride'],
+  ['new-london-motorcycle-club-inc-norwalk-ct', 'Request a place on a road ride'],
+  ['owyhee-motorcycle-club-boise-id', 'Enter a race as a nonmember'],
+  ['boise-ridge-riders-boise-id', 'Volunteer at an enduro'],
 ] as const;
 
 // Keep the invitations and destinations tied to the same approved fields as the profiles.

@@ -7,9 +7,9 @@ Directory of motorcycle clubs across the United States. Next.js 16 on Vercel, bu
 ## How it works
 
 - **Data:** `data/clubs.json`, `data/cities.json`, `data/states.json`, `data/images.json`. Bundled with the site.
-- **Rendering:** profiles, guides and hubs are prerendered. /search filters the bundled records on the server per request and sends at most 24 cards. No database call is required.
+- **Rendering:** profiles, guides and hubs are prerendered. /search filters the bundled records by location, activity and published guest information on the server per request and sends at most 24 cards. No database call is required.
 - **Forms:** `/contact` and `/submit` post to `POST /api/contact`, which validates, drops honeypot hits, and emails the owner through Resend. Nothing is stored.
-- **Ads:** The templates use one reserved inline placement at the end of eligible content. `components/AdSlot.tsx` renders it. `components/AdSenseLoader.tsx` loads the AdSense script, and only content pages render it (never the 404 page, forms, search, or legal pages). Club profiles can carry one fixed unit when they publish both an official contact route and a sourced guest, membership or motorcycle requirement. Club profiles and city pages carry no shopping blocks. The state, city and guide indexes carry no ad loader. Full profile promotion requires approved, source-backed prose; the numeric score is diagnostic only. Verify Auto ads and exclusions in the account. See the [rider review](docs/reports/2026-12-12-rider-directory.md).
+- **Ads:** The templates use one reserved inline placement at the end of eligible content. `components/AdSlot.tsx` renders it. `components/AdSenseLoader.tsx` loads the AdSense script, and only content pages render it (never the 404 page, forms, search, or legal pages). Club profiles can carry one fixed unit when they publish both an official contact route and a sourced guest, membership or motorcycle requirement. Club profiles and city pages carry no shopping blocks. The state, city and guide indexes carry no ad loader. Full profile promotion requires approved, source-backed prose; a minimum score also applies. Verify Auto ads and exclusions in the account. See the [rider review](docs/reports/2026-12-12-rider-directory.md).
 - **Affiliate links:** `lib/affiliates.ts` holds the Amazon tag, product list, and link builder. `components/AffiliateSection.tsx` only renders it.
 - **Content:** `lib/guides.ts` (articles) and `lib/state-intros.ts` (state editorial) are data files.
 - **Reviewed content:** `data/club-enrichment.json` overlays approved facts on discovery records at build time; `data/content-source-baselines.json` stores manually reviewed source hashes.
@@ -24,7 +24,7 @@ app/
   state/[code]/page.tsx         State hub (intro, cities, clubs, FAQ)
   cities/page.tsx               All indexable cities
   city/[state]/[city]/page.tsx  City listing
-  clubs/[slug]/page.tsx         Club page (all prerendered)
+  clubs/[slug]/page.tsx         Reviewed profile or redirect to the directory
   guides/                       Rider guides
   contact/, submit/             Forms and public correction instructions
   api/contact/route.ts          The one API route

@@ -170,5 +170,170 @@
       }
     ],
     "reviewNote": "Same Lobos club name and domain. The statewide import uses Lobos as a city. The official meeting is in Clackamas."
+  },
+  {
+    "aliasSlug": "meriden-motorcycle-club-madison-ct",
+    "canonicalSlug": "meriden-motorcycle-club-inc-norwalk-ct",
+    "sources": [
+      {
+        "url": "https://www.meridenmotorcycle.org/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.meridenmotorcycle.org/membership",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "Both records point to the same incorporated club, Stantack Road clubhouse and membership requirements. Keep one Middletown profile."
+  },
+  {
+    "aliasSlug": "new-london-motorcycle-club-quaker-hill-ct",
+    "canonicalSlug": "new-london-motorcycle-club-inc-norwalk-ct",
+    "sources": [
+      {
+        "url": "https://newlondonmotorcycleclub.com/about-us",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://newlondonmotorcycleclub.com/contact-us",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "The two entries describe the same 1939 club. Quaker Hill is its postal address and Montville is its clubhouse."
+  },
+  {
+    "aliasSlug": "owyhee-motorcycle-club-meridian-id",
+    "canonicalSlug": "owyhee-motorcycle-club-boise-id",
+    "sources": [
+      {
+        "url": "https://www.omcracing.com/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.omcracing.com/contact/",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "Both records describe the Boise motocross and trials facility. The organization lists one Cartwright Road facility and a separate meeting venue."
+  },
+  {
+    "aliasSlug": "boise-ridge-riders-middleton-id",
+    "canonicalSlug": "boise-ridge-riders-boise-id",
+    "sources": [
+      {
+        "url": "https://boiseridgeriders.org/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://boiseridgeriders.org/join-us",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://boiseridgeriders.org/idaho-city-100",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "The same organization runs the Idaho City 100 and offers the same volunteer route into membership on both records."
+  },
+  {
+    "aliasSlug": "huntington-beach-motorcycle-club-canyon-country-ca",
+    "canonicalSlug": "huntington-beach-mc-ca",
+    "sources": [
+      {
+        "url": "https://www.huntingtonbeachmc.com/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.huntingtonbeachmc.com/faq",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.huntingtonbeachmc.com/about-1",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "Both describe the same District 37 club with a six-event application process and guest pit roster. Its name is historical, not a race venue."
+  },
+  {
+    "aliasSlug": "hocking-valley-motorcycle-club-pickerington-oh",
+    "canonicalSlug": "hocking-valley-motorcycle-club-grounds-springfield-oh",
+    "sources": [
+      {
+        "url": "https://hockingvalleymc.com/about/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://hockingvalleymc.com/contact/",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "One club and its own grounds. The Logan street on the imported grounds row matches the organization contact page."
+  },
+  {
+    "aliasSlug": "new-hartford-racing-association-inc-muscatine-ia",
+    "canonicalSlug": "rambling-wheels-motorcycle-club-muscatine-ia",
+    "sources": [
+      {
+        "url": "https://newhartfordracing.com/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://newhartfordracing.com/contact-us/",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "The operator names Rambling Wheels as the club that prepares and runs New Hartford Racing events. Present the club and event brand together without assuming legal identity."
+  },
+  {
+    "aliasSlug": "rrmc-motorcycle-club-dba-razorback-riders-motorcycle-club-fayetteville-ar",
+    "canonicalSlug": "razorback-riders-fayetteville-ar",
+    "sources": [
+      {
+        "url": "https://razorbackriders.org/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://razorbackriders.org/clubbackground.html",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "The DBA import names the same Fayetteville group and both describe the White Rock campground and off-road events."
+  },
+  {
+    "aliasSlug": "southern-california-mc-ca",
+    "canonicalSlug": "southern-california-motorcycle-club-valencia-ca",
+    "sources": [
+      {
+        "url": "https://socalmc.com/",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "Both entries describe the same Southern California Motorcycle Club, established in 1944, and its District 37 desert race. The regional name is not a separate city."
+  },
+  {
+    "aliasSlug": "prairie-dawg-mc-inc-nm",
+    "canonicalSlug": "prairie-dawgs-mc-inc-alamogordo-nm",
+    "sources": [
+      {
+        "url": "https://prairiedawgsmc.com/",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "The singular statewide row and local entry identify the same Prairie Dawgs Tarantula 100 organizer. Prairie Dawg is not a separate local chapter."
+  },
+  {
+    "aliasSlug": "lansing-motorcycle-club-houghton-lake-mi",
+    "canonicalSlug": "lansing-motorcycle-club-lansing-mi",
+    "sources": [
+      {
+        "url": "https://lansingmotorcycleclub.org/",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://lansingmotorcycleclub.org/about.html",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "reviewNote": "Both profiles describe the Lansing Motorcycle Club founded in 1920 that runs the Jack Pine Enduro. The official site lists one Lansing correspondence address."
   }
 ]

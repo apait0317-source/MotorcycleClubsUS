@@ -24,3 +24,20 @@ export function visitorAudit(clubs: Club[], today: Date) {
     || Number(a.hasVisitorInformation) - Number(b.hasVisitorInformation)
     || a.slug.localeCompare(b.slug));
 }
+
+// Shared domains warrant human review. Separate chapters can share a parent site.
+export function sharedProfileDomains(clubs: Club[]) {
+  const byHost = new Map<string, string[]>();
+  for (const club of clubs.filter(isListableClub)) {
+    if (!club.website) continue;
+    let host: string;
+    try {
+      host = new URL(club.website).hostname.toLowerCase().replace(/^www\./, '');
+    } catch {
+      continue;
+    }
+    if (host) byHost.set(host, [...(byHost.get(host) ?? []), club.slug]);
+  }
+  return [...byHost].filter(([, slugs]) => slugs.length > 1)
+    .map(([host, slugs]) => ({ host, slugs: slugs.sort() })).sort((a, b) => a.host.localeCompare(b.host));
+}

@@ -1627,7 +1627,7 @@
     "expectedName": "Razorback Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Razorback Riders is an off-road motorcycling group whose website dates its riding history to 1968. It promotes trail rides, races, and other events for members and the community, with a stated emphasis on family riding. Protecting public riding areas is part of its purpose. The club identifies a campground at White Rock, Arkansas, and provides separate information pages for the White Rock Mountain Enduro and Rally at the Rock.",
+      "description": "Razorback Riders combines trail rides and racing with work to keep public riding areas available. The club identifies its campground at White Rock, Arkansas. Its first-Tuesday meeting moves between venues. Confirm the meeting location separately before setting out.",
       "website": "https://razorbackriders.org/",
       "discovery": {
         "kind": "offroad-racing",
@@ -1635,69 +1635,34 @@
           "trail-offroad",
           "racing"
         ],
-        "membershipEligibility": "Joining requires attendance at a club meeting. The club meets monthly on the first Tuesday. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://razorbackriders.org/contact.html"
+        "ridingArea": "White Rock is the club campground. The meeting venue varies."
       }
     },
     "evidence": [
       {
         "url": "https://razorbackriders.org/",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
           "listingStatus",
-          "website"
+          "website",
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Riding history dated to 1968.",
-          "Off-road motorcycle group promotes trail rides, races and community events.",
-          "Purpose includes preserving public riding areas and family-oriented riding.",
-          "Club campground identified at White Rock, Arkansas; website links WRM Enduro and Rally at the Rock."
-        ]
-      },
-      {
-        "url": "https://razorbackriders.org/",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.kind"
-        ],
-        "factNotes": [
-          "kind: page text reads \"A team of off road enthusiasts committed to perpetuating the off road motorcycling lifestyle\""
-        ]
-      },
-      {
-        "url": "https://razorbackriders.org/clubbackground.html",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.activities"
-        ],
-        "factNotes": [
-          "activities: page text reads \"Our club is a family club with our main interest in trail riding and dirt racing.\""
-        ]
-      },
-      {
-        "url": "https://razorbackriders.org/monthlymeetings.html",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.membershipEligibility"
-        ],
-        "factNotes": [
-          "membershipEligibility: page text reads \"You must attend a meeting to join the club.\""
-        ]
-      },
-      {
-        "url": "https://razorbackriders.org/contact.html",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.contactUrl"
-        ],
-        "factNotes": [
-          "contactUrl: page text reads \"Or would you like to become a member of our club? Please get in touch!\""
+          "Public land access work",
+          "Trail rides and races",
+          "White Rock campground",
+          "Changing first Tuesday meeting venue"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Contact and meeting links resolved to the home content during review. Remove the unsupported joining rule and direct-contact claim.",
+    "recordNamespace": "clubs.json",
+    "expectedSlug": "razorback-riders-fayetteville-ar",
+    "expectedState": "ar"
   },
   {
     "placeId": "ChIJKSAvPK41hIARr9QEIH20IVg",
@@ -2320,53 +2285,76 @@
     "expectedName": "Hocking Valley Motorcycle Club Grounds",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Hocking Valley Motorcycle Club organizes motorcycle riding in southern Ohio. Its official site identifies it as an AMA chartered nonprofit club in Logan. Its programs include adventure routes across dirt and paved roads, dual sport riding with single track linked by backroads, and closed course family enduro riding. The club publishes its grounds address on Jake Tom Road in Logan.",
+      "description": "Hocking Valley Motorcycle Club gives riders a choice of surfaces. Its adventure routes mix pavement, chip seal and dirt. The dual-sport event links sections of single-track by back roads. Families can look at the closed-course enduro instead.",
+      "website": "https://hockingvalleymc.com/",
+      "location": {
+        "city": "Logan",
+        "state": "oh",
+        "address": "13121 Jake Tom Road, Logan, OH"
+      },
+      "name": "Hocking Valley Motorcycle Club",
       "discovery": {
-        "kind": "offroad-racing",
         "activities": [
-          "adventure-dual-sport"
+          "adventure-dual-sport",
+          "trail-offroad"
         ],
-        "membershipEligibility": "Members are expected to take part in half of the work parties and half of the meetings.",
-        "guestParticipation": "The club grounds are open to the public only during the AMA-sanctioned events held each year. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://hockingvalleymc.com/about/"
+        "ridingArea": "The club is in Logan and runs events in southern Ohio.",
+        "guestParticipation": "The public can use the club property only during designated AMA-sanctioned events. Ask which event fits your bike and whether registration is still open.",
+        "membershipEligibility": "Members are expected to attend half of each category of commitment, including meetings, events and work parties. Ask about the work calendar before applying.",
+        "contactUrl": "https://hockingvalleymc.com/contact/"
       }
     },
     "evidence": [
       {
         "url": "https://hockingvalleymc.com/",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "website",
+          "listingStatus",
+          "name",
           "description",
-          "listingStatus"
+          "discovery.activities",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "AMA chartered nonprofit in Logan Ohio.",
-          "Adventure rides use dirt tar and chip and pavement.",
-          "Dual sport singletrack linked by backroads and closed course family enduro.",
-          "Grounds address 13121 Jake Tom Road."
+          "Southern Ohio rides",
+          "Mixed-surface adventure routes",
+          "Dual-sport single-track",
+          "Family enduro"
         ]
       },
       {
         "url": "https://hockingvalleymc.com/about/",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.kind",
-          "discovery.activities",
+          "name",
           "discovery.membershipEligibility",
           "discovery.guestParticipation",
-          "discovery.contactUrl"
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "kind: page text reads \"dedicated to the promotion of off-road and adventure motorcycling through hosted events such as enduros, harescrambles, dual sports and adventure rides.\"",
-          "activities: page text reads \"The club organizes an AMA National Dual Sport and a couple adventure rides each year.\"",
-          "membershipEligibility: page text reads \"50% participation at work parties (generally 5 or more yearly, plus offsite trail work)\"",
-          "guestParticipation: page text reads \"The club owns 120 acres of land that is accessible to the public only during the few AMA-sanctioned events held each year.\"",
-          "contactUrl: page text reads \"Fill out the application here and we’ll be in touch!\""
+          "Logan club",
+          "Public access limited to sanctioned events",
+          "Half participation in each category"
+        ]
+      },
+      {
+        "url": "https://hockingvalleymc.com/contact/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.contactUrl",
+          "location"
+        ],
+        "factNotes": [
+          "Club contact form and Jake Tom Road address"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Original summary reviewed against live official source capture 22. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Separate general access to the property from attendance at an event.",
+    "recordNamespace": "clubs.json",
+    "expectedSlug": "hocking-valley-motorcycle-club-grounds-springfield-oh",
+    "expectedState": "oh"
   },
   {
     "placeId": "ChIJ51cdVqZFQogRcLjppVX7puk",
@@ -2752,69 +2740,88 @@
     "expectedName": "Owyhee Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Owyhee Motorcycle Club was founded in 1940 in Boise, Idaho. It identifies as an AMA chartered club with both motocross and trials facilities. Its motocross track sits at about 2,400 feet, while the trials area uses natural obstacles. The club publishes practice and racing information and states that people do not need to be members to race at its events.",
+      "description": "Race day, practice and a club meeting involve different kinds of access at Owyhee Motorcycle Club. A nonmember can enter a race. Outside event hours, the club requires a membership card for the gate. Check the calendar for the meeting venue before using the track address.",
+      "website": "https://www.omcracing.com/",
+      "location": {
+        "city": "Boise",
+        "state": "id",
+        "address": "6600 Cartwright Rd, Boise, ID"
+      },
       "discovery": {
         "kind": "offroad-racing",
         "activities": [
           "racing"
         ],
-        "membershipEligibility": "Applicants are voted in after attending two meetings and working half the required hours, or after attending three meetings. Members must be in good standing.",
-        "guestParticipation": "Prospective members and guests are welcome at monthly meetings on the first Thursday at 7:00 PM. Non-members can race at club events. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://www.omcracing.com/membership/"
+        "ridingArea": "The motocross and trials facility is on Cartwright Road in Boise. Check the calendar for meetings at Maple Grove Grange.",
+        "guestParticipation": "Guests can attend the first Thursday meeting at 7 p.m. Boise time. Nonmembers can race at club events. Use the race registration link on the contact page.",
+        "membershipEligibility": "The club lists two meeting options before a vote. Attend twice and work half the required hours, or attend three times. Review waiver and dues requirements before applying.",
+        "contactUrl": "https://www.omcracing.com/contact/",
+        "calendarUrl": "https://www.omcracing.com/calendar/"
       }
     },
     "evidence": [
       {
         "url": "https://www.omcracing.com/",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Founded Boise 1940.",
-          "AMA chartered motocross and trials club.",
-          "Motocross track about 2400 feet and natural obstacle trials area.",
-          "Nonmembers may race."
-        ]
-      },
-      {
-        "url": "https://www.omcracing.com/",
-        "checkedAt": "2026-11-28",
-        "fields": [
+          "listingStatus",
+          "website",
           "discovery.kind",
-          "discovery.activities"
+          "discovery.activities",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "kind: page text reads \"AMA-chartered motocross and trials club in Southwest Idaho.\"",
-          "activities: page text reads \"Open to all skill levels for practice and competitive racing events throughout the season.\""
-        ]
-      },
-      {
-        "url": "https://www.omcracing.com/membership/",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.membershipEligibility",
-          "discovery.contactUrl"
-        ],
-        "factNotes": [
-          "membershipEligibility: page text reads \"To be voted in, attend 2 meetings and work half your required hours, or attend 3 meetings.\"",
-          "contactUrl: page text reads \"Available at meetings, events, or by contacting a board member.\""
+          "Boise club with motocross and trials facilities"
         ]
       },
       {
         "url": "https://www.omcracing.com/contact/",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.guestParticipation"
+          "description",
+          "location",
+          "discovery.guestParticipation",
+          "discovery.ridingArea",
+          "discovery.contactUrl"
         ],
         "factNotes": [
-          "guestParticipation: page text reads \"Club meetings are held on the first Thursday of each month at 7:00 PM . All members are expected to attend. Prospective members and guests are welcome.\""
+          "Race entries open to nonmembers",
+          "Gate requires membership outside events",
+          "First Thursday guests welcome",
+          "Track at 6600 Cartwright Road"
+        ]
+      },
+      {
+        "url": "https://www.omcracing.com/membership/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Two routes to a vote",
+          "Annual waiver and dues"
+        ]
+      },
+      {
+        "url": "https://www.omcracing.com/calendar/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.ridingArea",
+          "description"
+        ],
+        "factNotes": [
+          "Mountain time calendar",
+          "Upcoming club meetings",
+          "Maple Grove Grange venue"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Original summary reviewed against live official source capture 41. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "The event calendar may convert to the visitor time zone. Use the local hour from the club contact page.",
+    "recordNamespace": "clubs.json",
+    "expectedSlug": "owyhee-motorcycle-club-boise-id",
+    "expectedState": "id"
   },
   {
     "placeId": "ChIJE6zG9kptkIAROPFF89xg_bI",
@@ -3297,50 +3304,53 @@
     "expectedName": "Lansing Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Lansing Motorcycle Club began in spring 1920 with riders who had been traveling together since the end of World War I. Its early program included hill climbs, and the club later promoted Class C racing at the East Lansing track. It also fielded a motorcycle polo team. Today its official site identifies the club with the Jack Pine and Pine Cone enduros.",
-      "website": "https://www.lansingmotorcycleclub.org/"
+      "description": "Lansing Motorcycle Club lists two enduros, Jack Pine and Pine Cone. The club traces its roots to a group of riders who used to leave Lansing together for Sunday hill climbs. Look for the flyer for the correct event and year before planning a trip.",
+      "website": "https://lansingmotorcycleclub.org/",
+      "location": {
+        "city": "Lansing",
+        "state": "mi",
+        "address": "P.O. Box 15153, Lansing, MI 48901"
+      },
+      "discovery": {
+        "activities": [
+          "racing"
+        ],
+        "ridingArea": "Lansing is the mailing city. Use the event flyer for the start location."
+      }
     },
     "evidence": [
       {
-        "url": "https://lansingmotorcycleclub.org/about.html",
-        "checkedAt": "2026-11-01",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Club founded in early spring1920 by riders together since end of World War I.",
-          "Early events included hill climbs.",
-          "Club held Class C racing at East Lansing track.",
-          "Fielded motorcycle polo team."
-        ]
-      },
-      {
         "url": "https://lansingmotorcycleclub.org/",
-        "checkedAt": "2026-11-01",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "listingStatus",
+          "website",
           "description",
-          "listingStatus"
+          "location",
+          "discovery.activities",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Identifies as home of Jack Pine Enduro.",
-          "April2026 news says2026 Jack Pine and Pine Cone flyers available."
+          "Jack Pine Enduro",
+          "Pine Cone Enduro",
+          "Correspondence goes to a Lansing post office box"
         ]
       },
       {
         "url": "https://lansingmotorcycleclub.org/about.html",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "website",
-          "listingStatus"
+          "description"
         ],
         "factNotes": [
-          "Describes the club’s 1920 origins and historical activities in the Lansing region."
+          "Club formed in 1920",
+          "Group rides from Lansing",
+          "Sunday hill climbs"
         ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Third backup: unique club's own history and current event page, not a parent organization or generic chapter description. Raw city query labels and street address are unchanged.",
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Use the public correspondence address instead of an unconfirmed street and pin in another city.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "lansing-motorcycle-club-lansing-mi",
     "expectedState": "mi"
@@ -7831,83 +7841,67 @@
     "expectedName": "HUNTINGTON BEACH MC",
     "listingStatus": "confirmed-club",
     "changes": {
+      "description": "A first race with Huntington Beach Motorcycle Club can start in the pits. Find the blue and yellow flags and ask about joining the pit roster for the day. The pit captain uses the list to account for riders, so check back in after the race before heading home.",
       "website": "https://www.huntingtonbeachmc.com/",
-      "description": "Huntington Beach Motorcycle Club is a Southern California off-road racing club associated with AMA District 37. Its site explains the volunteer work that clubs contribute to desert races and describes opportunities for riders to learn about the club at events. District 37 listed Huntington Beach MC as presenter of the Trudy Beck Memorial Dual European Scrambles in March 2026, with a youth event also on the schedule.",
+      "name": "Huntington Beach Motorcycle Club",
       "discovery": {
         "kind": "offroad-racing",
         "activities": [
           "racing"
         ],
-        "membershipEligibility": "An applicant asks a current member to act as sponsor. After the club secretary has the application, the applicant must complete six racing events.",
-        "guestParticipation": "Riders can ask to guest pit at the club's camp or contact a club officer. Guests sign the pit roster. Confirm current arrangements with the club before visiting.",
+        "ridingArea": "Southern California desert racing. The name comes from Huntington Beach Cycle Park. Get the race location from the organizer.",
+        "guestParticipation": "Ask an officer in advance or request a guest pit spot at camp. Sign the roster and check out with the pit captain after finishing.",
+        "membershipEligibility": "Find a member sponsor and submit the application. Complete six racing events after the secretary receives it, then the club votes.",
         "contactUrl": "https://www.huntingtonbeachmc.com/faq"
       }
     },
     "evidence": [
       {
         "url": "https://www.huntingtonbeachmc.com/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
           "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Identifies club and describes District 37 volunteer racing and guest-pit practices."
-        ]
-      },
-      {
-        "url": "https://www.huntingtonbeachmc.com/",
-        "checkedAt": "2026-11-02",
-        "fields": [
+          "listingStatus",
           "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Identifies Huntington Beach MC as a Southern California off-road racing club associated with District 37.",
-          "Describes club volunteer work contributing to desert races.",
-          "Describes ways visiting riders can learn about the club at events."
-        ]
-      },
-      {
-        "url": "https://www.amadistrict37.org/2026-trophy-list.html",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "District 37 advertised HBMC as presenter of the March 2026 Trudy Beck Memorial Dual European Scrambles and youth event; completion is unverified."
-        ]
-      },
-      {
-        "url": "https://www.huntingtonbeachmc.com/",
-        "checkedAt": "2026-11-28",
-        "fields": [
           "discovery.kind",
           "discovery.activities",
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "kind: page text reads \"Huntington Beach MC | District 37 Off-Road Desert Racing\"",
-          "activities: page text reads \"Putting on a race is a lot of work. Each club takes time to scout trail, ribbon and stake the courses\"",
-          "guestParticipation: page text reads \"You can show up to our camp and ask to guest pit or contact any of our club officers listed below.\""
+          "Desert racing support",
+          "Guest pit roster",
+          "Finish check with pit captain"
         ]
       },
       {
         "url": "https://www.huntingtonbeachmc.com/faq",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.membershipEligibility",
-          "discovery.contactUrl"
+          "description",
+          "discovery.contactUrl",
+          "discovery.membershipEligibility"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"Contact a current member of the club and ask them to be your sponsor.\"",
-          "contactUrl: page text reads \"You can send an email to huntingtonbeachmc@gmail.com or stop by the club any time during racing.\""
+          "Blue and yellow flags",
+          "Sponsor and application",
+          "Six events before vote"
+        ]
+      },
+      {
+        "url": "https://www.huntingtonbeachmc.com/about-1",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "name",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Huntington Beach Motorcycle Club name comes from the cycle park",
+          "Southern California membership and desert racing"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Keep the recognizable club name. The city label should not be used as directions."
   },
   {
     "recordNamespace": "clubs.json",
@@ -10887,121 +10881,88 @@
     "expectedName": "Meriden Motorcycle Club, Inc.",
     "listingStatus": "confirmed-club",
     "changes": {
+      "description": "At Meriden Motorcycle Club, a Thursday meeting is a chance to meet a sponsor. A rider who wants to try the weekly trials ride has a separate step. The event page asks guests to give advance notice, even if they have been to a meeting.",
       "website": "https://www.meridenmotorcycle.org/",
-      "description": "Meriden Motorcycle Club is a nonprofit club founded in 1923, with a clubhouse in Middletown, Connecticut. Its members describe interests in trials, enduros, hare scrambles and street rides. The club’s 2026 calendar advertised spring and fall trials events open to the public. Riders can consult the club website for its event calendar and additional club information.",
       "location": {
         "city": "Middletown",
-        "state": "ct"
+        "state": "ct",
+        "address": "110 Stantack Road, Middletown, CT"
       },
       "discovery": {
         "activities": [
           "racing",
           "road-social"
         ],
-        "membershipEligibility": "Applicants get to know a member and secure a sponsor. They attend half of club meetings for six months and help with club events.",
-        "bikeRequirements": "Members need to own a motorcycle. A dirt bike, trials bike or street bike of any kind counts.",
-        "guestParticipation": "Guests are welcome at the weekly club meeting, held on Thursday nights at 8 p.m. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://www.meridenmotorcycle.org/about-us"
+        "ridingArea": "The clubhouse is in Middletown. Use the map on the club home page. GPS can lead to a private driveway on Old Stantack Road.",
+        "guestParticipation": "Guests can attend Thursday meetings at 8 p.m. Check for holiday changes. For the weekly trials ride, contact the club in advance and confirm the date.",
+        "membershipEligibility": "Find a sponsor, attend half the meetings for six months and help with events.",
+        "bikeRequirements": "Applicants need a motorcycle. Street, trials and dirt bikes all count.",
+        "contactUrl": "https://www.meridenmotorcycle.org/membership",
+        "calendarUrl": "https://www.meridenmotorcycle.org/upcoming-events"
       }
     },
     "evidence": [
       {
         "url": "https://www.meridenmotorcycle.org/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "listingStatus",
           "website",
-          "listingStatus"
+          "location",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Identifies Meriden Motorcycle Club Inc. and its Middletown clubhouse."
+          "Clubhouse at 110 Stantack Road in Middletown",
+          "Map on home page",
+          "GPS warning for Old Stantack Road"
         ]
       },
       {
         "url": "https://www.meridenmotorcycle.org/about-us",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
           "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Club says it was founded in 1923.",
-          "Describes a nonprofit motorcycle organization.",
-          "Describes trials, enduros, hare scrambles and street-riding interests."
-        ]
-      },
-      {
-        "url": "https://www.meridenmotorcycle.org/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Official site identifies Meriden Motorcycle Club and its Middletown clubhouse."
-        ]
-      },
-      {
-        "url": "https://www.meridenmotorcycle.org/upcoming-events",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Advertised public spring and fall 2026 trials events; occurrence not established."
-        ]
-      },
-      {
-        "url": "https://www.meridenmotorcycle.org/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "location",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Identifies Meriden Motorcycle Club Inc. and its Middletown clubhouse."
-        ]
-      },
-      {
-        "url": "https://americanmotorcyclist.com/meriden-mc-hits-century-mark/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "location",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "AMA identifies the Connecticut club, charter, and 1923 history."
-        ]
-      },
-      {
-        "url": "https://www.meridenmotorcycle.org/about-us",
-        "checkedAt": "2026-11-28",
-        "fields": [
           "discovery.activities",
-          "discovery.guestParticipation",
-          "discovery.contactUrl"
+          "discovery.guestParticipation"
         ],
         "factNotes": [
-          "activities: page text reads \"to promote interest in and conduct of motorcycle trials, enduro events, hare scrambles, poker runs, street rides and other forms of motorcycle competition and ridership.\"",
-          "guestParticipation: page text reads \"Guests are welcome at our weekly meetings to learn more about the club.\"",
-          "contactUrl: page text reads \"Contact any of the following individuals for more information.\""
+          "Guests may visit",
+          "Thursday at 8 p.m. with exceptions",
+          "Trials and street rides"
         ]
       },
       {
         "url": "https://www.meridenmotorcycle.org/membership",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "description",
+          "discovery.contactUrl",
           "discovery.membershipEligibility",
           "discovery.bikeRequirements"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"Get to know a member and secure a sponsor\"",
-          "bikeRequirements: page text reads \"Own a motorcycle. This could be a dirtbike, trials bike, or street bike\""
+          "Applicants seek a sponsor",
+          "Meeting attendance and event work",
+          "Different motorcycle types accepted"
+        ]
+      },
+      {
+        "url": "https://www.meridenmotorcycle.org/upcoming-events",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
+          "discovery.guestParticipation",
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Weekly trials ride",
+          "Guests give advance notice",
+          "Event page lists how to reach an organizer"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Keep the club map warning beside the area. No future date inferred from the event list."
   },
   {
     "recordNamespace": "clubs.json",
@@ -11090,97 +11051,95 @@
     "expectedName": "New London Motorcycle Club Inc",
     "listingStatus": "confirmed-club",
     "changes": {
+      "description": "The name, mailing address and meeting town point to three different places. New London Motorcycle Club receives mail in Quaker Hill and invites prospective members to its clubhouse in Montville. For a ride, start with the guest page and read how the group positions guests.",
       "website": "https://newlondonmotorcycleclub.com/",
-      "description": "New London Motorcycle Club says it was established in 1939 and has a clubhouse in Montville, Connecticut. The all-brands club promotes motorcycle riding and community activities. A Connecticut state representative attended its Blessing of the Bikes on the New London waterfront in 2024. A 2026 announcement advertised another waterfront blessing and bike show to support local charities. The club website provides visitor and event information.",
+      "location": {
+        "city": "Montville",
+        "state": "ct",
+        "address": "330 Moxley Road, Montville, CT"
+      },
       "discovery": {
-        "membershipEligibility": "Riders need a valid motorcycle endorsement. The club says it accepts riders of every race and gender.",
-        "bikeRequirements": "The club describes itself as an all brands motorcycle club.",
-        "guestParticipation": "Guest riders can join selected club rides with authorization from the road captain or president. Guests follow group riding guidelines. Confirm current arrangements with the club before visiting.",
+        "activities": [
+          "road-social"
+        ],
+        "ridingArea": "The clubhouse is on Moxley Road in Montville. Quaker Hill is for correspondence.",
+        "guestParticipation": "Prospective members can visit a Thursday meeting at 7 p.m. Ask the road captain or president for permission to join a specific ride. Guest places are available only on selected rides.",
+        "membershipEligibility": "The club asks riders to have a motorcycle endorsement. It also describes an option for a qualifying household member of a rider.",
+        "bikeRequirements": "All motorcycle brands are welcome.",
         "contactUrl": "https://newlondonmotorcycleclub.com/contact-us"
       }
     },
     "evidence": [
       {
-        "url": "https://newlondonmotorcycleclub.com/about-us",
-        "checkedAt": "2026-11-02",
+        "url": "https://newlondonmotorcycleclub.com/",
+        "checkedAt": "2026-12-12",
         "fields": [
           "website",
           "listingStatus"
         ],
         "factNotes": [
-          "Says the club was established in 1939, accepts all brands and has its clubhouse in Montville."
+          "New London Motorcycle Club public site"
         ]
       },
       {
         "url": "https://newlondonmotorcycleclub.com/about-us",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
           "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Club says it was established in 1939.",
-          "Identifies a clubhouse in Montville.",
-          "Accepts all motorcycle brands."
-        ]
-      },
-      {
-        "url": "https://housedems.ct.gov/index.php/nolan/memorial-day-vets-bill-and-more",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "State representative reports attending its 2024 waterfront blessing."
-        ]
-      },
-      {
-        "url": "https://haymondlaw.com/event-id/new-london-mc-presents-blessing-on-the-waterfront/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Public listing advertised a 2026 waterfront blessing and bike show with local charity beneficiaries; completion is unverified."
-        ]
-      },
-      {
-        "url": "https://newlondonmotorcycleclub.com/about-us",
-        "checkedAt": "2026-11-28",
-        "fields": [
+          "discovery.ridingArea",
           "discovery.membershipEligibility",
           "discovery.bikeRequirements"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"We include all riders of all races and genders who have a valid motorcycle endorsement.\"",
-          "bikeRequirements: page text reads \"we are proud to be an\"all brands\" motorcycle club.\""
+          "Club formed in 1939",
+          "All brands",
+          "Montville clubhouse and Quaker Hill postal address",
+          "Motorcycle endorsement"
+        ]
+      },
+      {
+        "url": "https://newlondonmotorcycleclub.com/membership",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
+          "location",
+          "discovery.guestParticipation",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Thursday at 7 p.m.",
+          "330 Moxley Road, Montville",
+          "Direct affiliate option"
         ]
       },
       {
         "url": "https://newlondonmotorcycleclub.com/guest-riders-corner",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "description",
+          "discovery.activities",
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "guestParticipation: page text reads \"With proper authorization from the Club Road Captain/President, guests can join selected rides.\""
+          "Selected guest rides",
+          "Officer authorization",
+          "Guest positions in formation"
         ]
       },
       {
         "url": "https://newlondonmotorcycleclub.com/contact-us",
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.contactUrl"
+          "discovery.contactUrl",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "contactUrl: page text reads \"To reach our Executive Board members and/or Web Manager select the appropriate email link below:\""
+          "Board inquiries and correspondence address"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Use the club address instead of the imported Norwalk label."
   },
   {
     "recordNamespace": "clubs.json",
@@ -13423,72 +13382,60 @@
     "expectedName": "Rambling Wheels Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
+      "description": "New Hartford Racing is the name to look for on race information. Rambling Wheels Motorcycle Club prepares the track and runs the events. The organizer lists a motocross course over a mile long. Confirm the next race with the organizer before driving to Shell Rock.",
       "website": "https://newhartfordracing.com/",
-      "description": "Rambling Wheels Motorcycle Club prepares and holds races at New Hartford Racing’s motocross venue near Shell Rock, Iowa, according to the venue website. The site dates the club’s establishment to 1955. The American Motorcyclist Association lists New Hartford Racing Association with a motocross event in Shell Rock in May 2024.",
+      "location": {
+        "city": "Shell Rock",
+        "state": "ia",
+        "address": "28028 Temple Ave, Shell Rock, IA"
+      },
+      "name": "Rambling Wheels Motorcycle Club (New Hartford Racing)",
       "discovery": {
         "kind": "offroad-racing",
         "activities": [
           "racing"
         ],
-        "guestParticipation": "Race participants must be AMA members. Membership can be bought at the track. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://newhartfordracing.com/"
+        "guestParticipation": "Race entrants need AMA membership. The organizer offers membership at the track. Ask about entries and spectator arrangements separately.",
+        "contactUrl": "https://newhartfordracing.com/contact-us/"
       }
     },
     "evidence": [
       {
         "url": "https://newhartfordracing.com/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
+          "listingStatus",
+          "name",
           "website",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Identifies the Shell Rock venue and says Rambling Wheels Motorcycle Club prepares and holds races; club established in 1955."
-        ]
-      },
-      {
-        "url": "https://newhartfordracing.com/",
-        "checkedAt": "2026-11-02",
-        "fields": [
           "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Official venue site identifies New Hartford Racing near Shell Rock.",
-          "Identifies Rambling Wheels Motorcycle Club as preparing and holding its races.",
-          "Says Rambling Wheels was established in 1955."
-        ]
-      },
-      {
-        "url": "https://results.americanmotorcyclist.com/results/MOTOCROSS/2024/78746-new-hartford-racing-mx",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "AMA lists New Hartford Racing Association with May 5, 2024 motocross event in Shell Rock."
-        ]
-      },
-      {
-        "url": "https://newhartfordracing.com/",
-        "checkedAt": "2026-11-28",
-        "fields": [
           "discovery.kind",
           "discovery.activities",
-          "discovery.guestParticipation",
-          "discovery.contactUrl"
+          "discovery.guestParticipation"
         ],
         "factNotes": [
-          "kind: page text reads \"The club behind New Hartford Racing is Rambling Wheels Motorcycle Club. The members of RWMC do all the work of preparing and holding the races.\"",
-          "activities: page text reads \"The members of RWMC do all the work of preparing and holding the races.\"",
-          "guestParticipation: page text reads \"Participants must be AMA Members. Membership can be purchased at the track or use the join AMA button.\"",
-          "contactUrl: page text reads \"or email us today!\""
+          "Rambling Wheels runs New Hartford Racing events",
+          "Club prepares the course",
+          "Track over one mile",
+          "AMA membership for entrants"
+        ]
+      },
+      {
+        "url": "https://newhartfordracing.com/contact-us/",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "location",
+          "discovery.contactUrl",
+          "description"
+        ],
+        "factNotes": [
+          "Shell Rock track address",
+          "Organization email and phone",
+          "Contact page links to race details"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "The published schedule page yielded no usable dates. Preserve both names in search."
   },
   {
     "recordNamespace": "clubs.json",
@@ -13521,82 +13468,73 @@
     "expectedName": "Boise Ridge Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Boise Ridge Riders is an Idaho off-road motorcycle club that organizes the Idaho City 100. The club describes it as a two-day, AMA-sanctioned reliability enduro. Local television covered the 2026 event, and the club’s website reports a two-day finish that year. The group also describes support for trail maintenance and injured riders.",
+      "description": "Boise Ridge Riders needs help with registration and scoring as well as trail clearing. A prospective volunteer can work on the Idaho City 100 without riding a dirt bike. The club reviews applications for full membership after the event.",
+      "website": "https://boiseridgeriders.org/",
+      "location": {
+        "city": "Garden City",
+        "state": "id"
+      },
       "discovery": {
-        "kind": "offroad-racing",
         "activities": [
+          "trail-offroad",
           "racing"
         ],
-        "membershipEligibility": "People work the Idaho City 100 event, then become a member by paying the treasurer at a meeting and signing the annual waiver.",
-        "guestParticipation": "The club meets on the second Tuesday of each month at 6:30 p.m. and invites people interested in volunteering or joining. Confirm current arrangements with the club before visiting."
+        "ridingArea": "Meet in Garden City. The Idaho City 100 runs in the forests around Idaho City. Boise is the mailing city.",
+        "guestParticipation": "The club invites people to ride or volunteer with a member. Meetings are on the second Tuesday. The home page and joining page give different start times, so ask before traveling.",
+        "membershipEligibility": "Full membership requires working an Idaho City 100 and a club vote. The joining page explains how to apply.",
+        "contactUrl": "https://boiseridgeriders.org/join-us"
       }
     },
     "evidence": [
       {
         "url": "https://boiseridgeriders.org/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
-          "listingStatus"
+          "listingStatus",
+          "website",
+          "location",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Official site identifies Boise Ridge Riders and Idaho City 100."
+          "Cobby’s in Garden City",
+          "Second Tuesday at 6:30 p.m. on home page",
+          "Volunteer alongside a member",
+          "Boise mailing address"
         ]
       },
       {
         "url": "https://boiseridgeriders.org/idaho-city-100",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-12",
         "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Event page describes a two-day AMA-sanctioned reliability enduro."
-        ]
-      },
-      {
-        "url": "https://boiseridgeriders.org/",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Club reports the Idaho City 100 two-day finish in 2026.",
-          "Describes support for trail maintenance.",
-          "Describes support for injured riders."
-        ]
-      },
-      {
-        "url": "https://www.kivitv.com/backroads/idaho-city-100-continues-to-be-a-popular-enduro-race-in-boise-county",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Local television covered Boise Ridge Riders and Idaho City 100 in 2026."
-        ]
-      },
-      {
-        "url": "https://boiseridgeriders.org/",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.kind",
           "discovery.activities",
-          "discovery.membershipEligibility",
-          "discovery.guestParticipation"
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "kind: page text reads \"Boise Ridge Riders - Dirtbike, Enduro\"",
-          "activities: page text reads \"To encourage, promote, and host events and displays of dirtbike riding\"",
-          "membershipEligibility: page text reads \"Work the IDC 100 event then become a member\"",
-          "guestParticipation: page text reads \"Want to volunteer or join BRR?\""
+          "Off-road enduro around Idaho City"
+        ]
+      },
+      {
+        "url": "https://boiseridgeriders.org/join-us",
+        "checkedAt": "2026-12-12",
+        "fields": [
+          "description",
+          "discovery.contactUrl",
+          "discovery.membershipEligibility",
+          "discovery.guestParticipation",
+          "location"
+        ],
+        "factNotes": [
+          "Registration and scoring volunteers",
+          "Trail work",
+          "Event work before vote",
+          "No dirt bike required to help",
+          "Meeting at 7 p.m. on joining page"
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-12",
+    "reviewNote": "Do not repeat the obsolete street or choose between 6:30 and 7 p.m."
   },
   {
     "recordNamespace": "clubs.json",

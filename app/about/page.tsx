@@ -38,7 +38,7 @@ export default function AboutPage() {
         <ul className="space-y-3 text-gray-600 mb-6">
           <li className="flex items-start gap-2">
             {check}
-            <span>Club listings with the club type, city, website, and phone number where the club has published them</span>
+            <span>Club type and city, with links to official contacts where available. Basic entries can include unverified directory information.</span>
           </li>
           <li className="flex items-start gap-2">
             {check}
@@ -53,7 +53,7 @@ export default function AboutPage() {
           </li>
           <li className="flex items-start gap-2">
             {check}
-            <span>Search by club name, city, or state, plus a page for each state and for each city with two or more clubs</span>
+            <span>Search by name, city, state, riding activity or published guest information. City pages compare at least two reviewed profiles.</span>
           </li>
         </ul>
 
@@ -83,6 +83,12 @@ export default function AboutPage() {
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
+        <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-12">December 12, 2026</time>. We combined duplicate listings for{' '}
+          <Link className="underline" href="/clubs/meriden-motorcycle-club-inc-norwalk-ct">Meriden Motorcycle Club</Link> in
+          Middletown and corrected the meeting city for{' '}
+          <Link className="underline" href="/clubs/new-london-motorcycle-club-inc-norwalk-ct">New London Motorcycle Club</Link> to Montville.
+        </p>
         <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-12">December 12, 2026</time>. The{' '}
           <Link className="underline" href="/clubs/tacoma-trail-cruisers-tacoma-wa">Tacoma Trail Cruisers profile</Link> now

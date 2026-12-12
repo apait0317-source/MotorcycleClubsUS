@@ -29,8 +29,8 @@ export const stateIntros: Record<string, string[]> = {
     'Denver, Colorado Springs, Fort Collins, and Grand Junction hold most of the clubs, with veteran clubs clustered around Fort Carson, Peterson, and the Air Force Academy.',
   ],
   ct: [
-    'Connecticut is small enough that most of its clubs ride the same roads. The Litchfield Hills in the northwest, US 7 along the Housatonic River, and CT 169 through the Quiet Corner are the local favorites, and the Berkshires and the Hudson Valley are a short run across the line. The shoreline along US 1 fills with riders on summer weekends.',
-    'Clubs cluster around Hartford, New Haven, Waterbury, and the Naugatuck Valley, with veteran chapters near the Groton submarine base.',
+    'Two Connecticut clubs make it possible to start with a Thursday meeting. New London meets in Montville and Meriden meets in Middletown. Check the clubhouse directions before using the town in a club’s name as a destination.',
+    'A meeting invitation answers only part of the question. Compare how to request a spot on a New London road ride with the advance notice Meriden asks for on a trials ride.',
   ],
   de: [
     'Delaware is flat and coastal, and its clubs ride accordingly. DE 1 runs to Rehoboth, Dewey, and Bethany Beach, the Lewes ferry connects to Cape May for a loop through New Jersey, and the Delmarva Peninsula offers long, quiet farm roads with little traffic. Ocean City Bikefest in Maryland is the big regional event each September.',
@@ -53,8 +53,8 @@ export const stateIntros: Record<string, string[]> = {
     'Oahu has the largest club population, including veteran chapters tied to the Pearl Harbor and Schofield communities.',
   ],
   id: [
-    'Idaho offers some of the longest uninterrupted curves in the West. US 12 over Lolo Pass follows the Lochsa River for nearly a hundred miles without a town. ID 21, the Ponderosa Pine Scenic Byway, links Boise to Stanley and the Sawtooths, and ID 75 crosses Galena Summit toward Sun Valley. The season runs June through October in the mountains.',
-    'The Treasure Valley around Boise has the most clubs, with others in Idaho Falls, Pocatello, and Coeur d\'Alene.',
+    'In the Boise area, choose between racing at a track and helping put on a forest enduro. Owyhee publishes race entry and gate rules. Boise Ridge Riders needs volunteers for the Idaho City 100, including jobs that keep you off the bike.',
+    'For a first meeting, check the venue separately. Owyhee lists a meeting place away from its track. Boise Ridge Riders lists Garden City for meetings and Idaho City for the event.',
   ],
   il: [
     'Illinois riding divides into Chicago and everywhere else. The metro area has the largest club population in the state. South of it, Route 66 from Chicago toward St. Louis, the Great River Road along the Mississippi, and the Shawnee National Forest at the state\'s southern tip provide the destination rides, with Grafton and Alto Pass as popular stops.',

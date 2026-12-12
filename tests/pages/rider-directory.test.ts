@@ -10,7 +10,7 @@ import CityPage, { generateMetadata } from '@/app/city/[state]/[city]/page';
 import sitemap from '@/app/sitemap';
 import robots from '@/app/robots';
 import { getClubBySlug, getListableClubsByState } from '@/lib/data';
-import { visitorAudit } from '@/lib/visitor-audit';
+import { sharedProfileDomains, visitorAudit } from '@/lib/visitor-audit';
 import { getGuide } from '@/lib/guides';
 import { SITE_URL } from '@/lib/utils';
 
@@ -123,4 +123,26 @@ test('Washington distinguishes the meeting city from event sites and retains pre
 test('sparse cities lead to a state with a direct chapter directory link when a roster exists', async () => {
   const ak = load(renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'ak' }) })));
   assert.equal(ak('#chapters a[href$="#cvma-chapter-43-3-big-lake-ak"]').length, 1);
+});
+
+test('shared hosts flag possible duplicates without changing either profile', () => {
+  const original = getClubBySlug('meriden-motorcycle-club-inc-norwalk-ct')!;
+  const sibling = { ...original, slug: 'separate-chapter', website: 'http://meridenmotorcycle.org/chapter' };
+  assert.deepEqual(sharedProfileDomains([original, sibling]), [
+    { host: 'meridenmotorcycle.org', slugs: [original.slug, sibling.slug] },
+  ]);
+  assert.equal(sibling.website, 'http://meridenmotorcycle.org/chapter');
+});
+
+test('a single club cannot sustain a city comparison under two names', async () => {
+  const results = await search({ q: 'Meriden Motorcycle Club', state: 'ct' });
+  assert.equal(results('article').length, 1);
+  assert.equal(getClubBySlug('meriden-motorcycle-club-madison-ct')?.slug, 'meriden-motorcycle-club-inc-norwalk-ct');
+  assert.ok(!sitemap().some(entry => entry.url.endsWith('/city/ct/middletown')));
+  await assert.rejects(() => CityPage({ params: Promise.resolve({ state: 'ct', city: 'middletown' }) }),
+    (error: unknown) => (error as { digest: string }).digest.includes(';/state/ct;308'));
+  for (const code of ['ct', 'id']) {
+    const hub = load(renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code }) })));
+    assert.equal(hub('section').filter((_, el) => hub(el).find('h2').first().text() === 'Choose a first visit').find('article').length, 2);
+  }
 });

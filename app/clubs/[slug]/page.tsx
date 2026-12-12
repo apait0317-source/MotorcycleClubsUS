@@ -5,6 +5,7 @@ import { isMarketId } from '@/lib/analytics';
 import { getGuide } from '@/lib/guides';
 import { getVerifiedChapterOrgs, getVerifiedChapterProfile } from '@/lib/verified-chapters';
 import { toPublicClub } from '@/lib/club-projection';
+import type { Club } from '@/lib/types';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
@@ -24,6 +25,11 @@ import { correctionHref } from '@/lib/contact';
 import { reviewedFieldsCheckedAt } from '@/lib/enrichment';
 import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
 import { clubMetaDescription, clubTitle } from '@/lib/seo';
+
+// Keep imported phone numbers out of the page, snippet and schema when a reviewed path exists.
+function profileContact(club: Club, row = toPublicComparisonRow(club)) {
+  return row?.facts.contactUrl ? { ...club, phone: club.editorial?.changes.phone || '' } : club;
+}
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -63,7 +69,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const cityName = capitalizeCity(club.City);
   const indexable = isIndexableClub(club);
 
-  const description = clubMetaDescription(club);
+  const description = clubMetaDescription(profileContact(club));
 
   return {
     title: clubTitle(club),
@@ -112,10 +118,7 @@ export default async function ClubPage({ params }: PageProps) {
   }
 
   const comparisonRow = toPublicComparisonRow(club);
-  // Prefer the reviewed contact route over an unreviewed imported phone.
-  const contact = comparisonRow?.facts.contactUrl ? {
-    ...club, phone: club.editorial?.changes.phone || '',
-  } : club;
+  const contact = profileContact(club, comparisonRow);
   const market = markets.find(entry => entry.state === club.State && getMarketClubs(entry.id).some(row => row.slug === club.slug));
   const regionalGuide = market ? getGuide(market.guideSlug) : undefined;
   const parent = getVerifiedChapterOrgs().find(org => org.chapters.some(chapter =>
@@ -139,7 +142,7 @@ export default async function ClubPage({ params }: PageProps) {
     .filter(source => !(club.editorial!.changes.website === '' && source.fields.every(field => field === 'website')))
     .map(source => source.url))] : [];
   // Most links are Google Maps listings, but AMA chapters link to the association's charter search.
-  const linkLabel = /americanmotorcyclist\.com/i.test(club.link) ? 'View AMA charter listing' : 'View on Google Maps';
+  const linkLabel = /americanmotorcyclist\.com/i.test(club.link) ? 'View AMA source' : 'View on Google Maps';
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">

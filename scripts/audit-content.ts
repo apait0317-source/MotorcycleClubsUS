@@ -1,4 +1,4 @@
-import { visitorAudit } from '../lib/visitor-audit';
+import { sharedProfileDomains, visitorAudit } from '../lib/visitor-audit';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { auditContent } from '../lib/content-audit';
@@ -21,3 +21,6 @@ const visits = visitorAudit(getAllClubs(), new Date());
 writeFileSync(resolve(directory, 'visitor-review.json'), JSON.stringify(visits, null, 2) + '\n');
 console.log('Profiles with an approved contact and visitor detail:', visits.filter(row => row.hasVisitorInformation).length);
 console.log('Profiles with visitor sources due for review:', visits.filter(row => row.due.length).length);
+const domains = sharedProfileDomains(getAllClubs());
+writeFileSync(resolve(directory, 'shared-domains.json'), JSON.stringify(domains, null, 2) + '\n');
+console.log('Shared website hosts to check manually:', domains.length);
