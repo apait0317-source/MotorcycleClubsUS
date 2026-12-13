@@ -10,6 +10,7 @@ import CityPage, { generateMetadata } from '@/app/city/[state]/[city]/page';
 import sitemap from '@/app/sitemap';
 import robots from '@/app/robots';
 import { getClubBySlug, getListableClubsByState } from '@/lib/data';
+import { getMarketClubs } from '@/lib/markets';
 import { sharedProfileDomains, visitorAudit } from '@/lib/visitor-audit';
 import { getGuide } from '@/lib/guides';
 import { SITE_URL } from '@/lib/utils';
@@ -165,7 +166,9 @@ test('directions use the corrected town and a closed trip cannot be a contact ac
     assert.doesNotMatch(club.link, /google\.com\/maps/);
   }
   const club = getListableClubsByState('co').find(club => club.name.includes('Pikes Peak IMRG'))!;
-  assert.equal(club.discovery?.contactUrl, undefined);
+  assert.equal(club.discovery?.contactUrl, 'https://www.ppimrg.com/');
+  assert.match(club.discovery?.contactGuidance ?? '', /Facebook group/);
+  assert.doesNotMatch(club.discovery?.contactUrl ?? '', /event-details/);
 });
 
 test('unreachable sites stay in the audit trail and out of links and organization markup', async () => {
@@ -195,7 +198,11 @@ test('show the whole guest rule in filtered results and keep general contact adv
   assert.doesNotMatch(guest('article').html()!, /line-clamp|reviewNote|factNotes/);
   const club = await profile('iron-order-mc-asheville-asheville-nc');
   assert.match(club.text(), /introductions on the road/);
-  assert.equal(club('[data-visitor-details]').length, 0);
+  assert.match(club('[data-visitor-details]').text(), /cruiser over 650 cc/);
+  assert.ok(club('a[href="https://ironordermc.net/about-us-iron-order-mc/faqs/"]').length);
+  const adviceOnly = await profile('motorcycle-charity-associates-inc-huntington-beach-ca');
+  assert.match(adviceOnly.text(), /beneficiary/);
+  assert.equal(adviceOnly('[data-visitor-details]').length, 0);
   const filtered = await search({ state: 'nc', q: 'Iron Order', guest: '1' });
   assert.equal(filtered('article').length, 0);
   const historical = await profile('lucky-thumb-motorcycle-club-inc-snover-mi');
@@ -218,7 +225,8 @@ test('the on-file site can be withheld while an independently verified AMA conta
   const contact = $('a').filter((_, link) => $(link).text().includes('Club contact via AMA'));
   assert.match(contact.attr('href')!, /^https:\/\/services\.americanmotorcyclist\.com\/CharterAndEventSearch\/Charter\/Details\//);
   assert.match($.text(), /Guest access is unconfirmed/);
-  assert.equal($('[data-visitor-details]').length, 0);
+  assert.match($('[data-visitor-details]').text(), /March 2026 Curly Fern Enduro/);
+  assert.equal((await search({ q: 'South Jersey Enduro Riders', guest: '1' }))('article').length, 0);
 });
 
 test('Cessna shows both issues and keeps the uncertain Wednesday schedule out of guest results', async () => {
@@ -237,5 +245,70 @@ test('Maryland and North Dakota compare two distinct first visits with direct ev
     assert.equal(visits.find('article').length, 2);
     assert.match(visits.text(), expected);
     assert.ok(visits.find('article time').length >= 2);
+  }
+});
+
+test('the stray Bay Area import stays outside comparisons while Modesto has its own evidence', async () => {
+  const slug = 'soldiers-of-the-cross-motorcycle-ministry-modesto-ca';
+  const club = getClubBySlug(slug)!;
+  assert.equal(getClubBySlug('unlike-a-motorcycle-club-san-francisco-ca')?.slug, slug);
+  assert.ok(!getMarketClubs('sf-bay-area').some(item => item.slug === slug));
+  const $ = await profile(slug);
+  assert.match($('[data-visitor-details]').text(), /Thursday Bible study.*motorcycle endorsement/);
+  assert.equal($('[data-visitor-details] a').first().attr('href'), 'https://sotc.faith/become-a-member');
+  const results = await search({ q: 'Modesto', state: 'ca', guest: '1' });
+  assert.ok(results('a[href="/clubs/' + slug + '"]').length);
+  assert.equal(visitorAudit([club], new Date())[0].held, false);
+});
+
+test('partner details help with an event but cannot qualify a club for guest search', async () => {
+  for (const [slug, label] of [
+    ['asgard-mc-gulfport-ms', 'Contact the event venue'],
+    ['association-motorcycle-club-jonesboro-ar', 'Event partner contacts (PDF)'],
+  ] as const) {
+    const club = getClubBySlug(slug)!;
+    const $ = await profile(slug);
+    const button = $('a').filter((_, el) => $(el).text().includes(label));
+    assert.equal(button.attr('href'), club.discovery?.eventContactUrl);
+    assert.match($.text(), /verify a direct club contact/);
+    assert.equal($('[data-visitor-details], a[href^="tel:"], a[href*="google.com/maps"]').length, 0);
+    assert.ok(!$('a[href*="guest=1"]').length || club.State === 'ar');
+    const [audit] = visitorAudit([club], new Date());
+    assert.equal(audit.nextCheck, 'verify-club-beyond-event');
+    assert.equal(audit.hasVisitorInformation, false);
+    assert.equal(audit.guestSearchEligible, false);
+    assert.equal((await search({ q: club.name, guest: '1' }))('article').length, 0);
+  }
+});
+
+test('unconfirmed profiles have working recovery paths with real guest results or a guide', async () => {
+  for (const slug of ['one-blood-mc-jacksonville-fl', 'motorcycle-charity-associates-inc-huntington-beach-ca', 'stnmc-anchorage-ak']) {
+    const club = getClubBySlug(slug)!;
+    const $ = await profile(slug);
+    const more = $('a[href^="/search?state="][href$="guest=1"]');
+    if (more.length) {
+      const query = Object.fromEntries(new URL(more.attr('href')!, SITE_URL).searchParams);
+      assert.equal(query.state, club.State);
+      assert.ok((await search(query))('article').length > 0);
+    } else {
+      assert.ok($('a[href="/guides/can-i-ride-as-a-guest"]').length);
+    }
+    assert.ok($('a[href^="/contact?"]').toArray().some(a => $(a).attr('href')?.includes(slug)));
+  }
+});
+
+test('historical flyers retain the entry terms, date caveat and sign-in warning', async () => {
+  for (const [slug, expected] of [
+    ['port-city-wheelers-motorcycle-club-wilmington-nc', /January 2026.*21 and up.*\$20/],
+    ['viper-unit-motorcycle-club-albany-ga', /\$20 Saturday.*leaves out the year/],
+    ['riders-for-life-motorcycle-awareness-center-cincinnati-oh', /March 28, 2026.*safety briefing/],
+  ] as const) {
+    const $ = await profile(slug);
+    const facts = $('[data-visitor-details]');
+    assert.match(facts.text(), expected);
+    assert.match(facts.find('a').first().text(), /sign-in may be required/);
+    assert.equal(facts.find('a[href^="tel:"], a[href^="mailto:"]').length, 0);
+    assert.equal(facts.find('a').filter((_, a) => /Club calendar/.test($(a).text())).length, 0);
+    assert.ok(facts.find('time[datetime="2026-12-13"]').length);
   }
 });

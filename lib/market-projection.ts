@@ -12,7 +12,7 @@ export function toPublicComparisonRow(club: Club): PublicComparisonRow | undefin
   const sources: PublicComparisonRow['sources'] = {};
   for (const key of Object.keys(facts) as (keyof ClubDiscovery)[]) {
     const value = facts[key];
-    if ((key === 'contactUrl' || key === 'calendarUrl') && typeof value === 'string' && !canOfferLink(value)) {
+    if ((key === 'contactUrl' || key === 'eventContactUrl' || key === 'calendarUrl') && typeof value === 'string' && !canOfferLink(value)) {
       delete facts[key];
       continue;
     }

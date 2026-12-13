@@ -4,8 +4,13 @@ import TrackedClubLink from './TrackedClubLink';
 
 function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (url === facts.calendarUrl) return 'Event information';
-  if (url === facts.contactUrl) return 'Contact or joining page';
+  if (url === facts.contactUrl) return contactLabel(url);
+  if (url === facts.eventContactUrl) return 'Event organizer';
+  if (new URL(url).hostname === 'www.facebook.com') return 'Facebook notice (sign-in may be required)';
+  if (new URL(url).hostname === 'www.youtube.com') return 'Officer interview';
   const path = new URL(url).pathname;
+  if (path.endsWith('.tif')) return 'Race flyer (TIFF download)';
+  if (path === '/about-us-iron-order-mc/faqs/') return 'National membership FAQ';
   if (path === '/pumpkin-run/' || path === '/pages/colorado-600') return 'Event details and registration';
   if (path === '/') return 'Club home';
   if (path === '/resources/circuits') return 'Race circuits';
@@ -22,11 +27,13 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
 export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicComparisonRow; marketId?: MarketId }) {
   const { facts, sources } = row;
   if (!Object.keys(facts).length) return null;
-  const calendarLabel = facts.calendarUrl && new URL(facts.calendarUrl).hostname === 'www.bayarearidersforum.com'
-    ? 'Scheduled group rides' : 'Club calendar';
+  const eventContact = facts.eventContactUrl;
+  const calendarHost = facts.calendarUrl && new URL(facts.calendarUrl).hostname;
+  const calendarLabel = calendarHost === 'www.bayarearidersforum.com' ? 'Scheduled group rides'
+    : calendarHost === 'www.amadistrict37.org' ? 'District 37 calendar' : 'Club calendar';
   const checkedContact = sources.contactUrl?.find(source => source.url === facts.contactUrl);
   const items = [
-    ['Before you contact the club', facts.contactGuidance, 'contactGuidance'],
+    ['How to follow up', facts.contactGuidance, 'contactGuidance'],
     ['Guests and event entry', facts.guestParticipation, 'guestParticipation'],
     ['Membership', facts.membershipEligibility, 'membershipEligibility'],
     ['Bike requirements', facts.bikeRequirements, 'bikeRequirements'],
@@ -37,15 +44,20 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
     <section data-visitor-details={hasVisitorInformation(facts) ? 'published' : undefined}
       aria-label="Published riding and membership information" className="my-5 rounded-xl border border-gray-200 bg-gray-50 p-4 sm:p-6">
       <h2 className="text-xl font-semibold mb-3">Riding and membership</h2>
-      <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mb-4">
+      {(facts.contactUrl || eventContact || facts.calendarUrl) && <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mb-4">
         {facts.contactUrl && (
           <TrackedClubLink href={facts.contactUrl} interaction={{ name: 'club_official_contact', clubId: row.id, surface: 'profile', marketId }}
             target="_blank" rel="noopener noreferrer" className="inline-block rounded-lg bg-gray-900 px-4 py-3 font-semibold text-white hover:bg-gray-700">
             {contactLabel(facts.contactUrl)} ↗
           </TrackedClubLink>
         )}
+        {eventContact && (
+          <a href={eventContact} target="_blank" rel="noopener noreferrer" className="py-3 font-semibold text-amber-800 underline">
+            {new URL(eventContact).pathname.toLowerCase().endsWith('.pdf') ? 'Event partner contacts (PDF)' : 'Contact the event venue'} ↗
+          </a>
+        )}
         {facts.calendarUrl && <a href={facts.calendarUrl} className="py-3 font-semibold text-amber-800 underline">{calendarLabel} ↗</a>}
-      </div>
+      </div>}
       {checkedContact && <p className="mb-4 text-sm text-gray-600">
         Contact page checked <time dateTime={checkedContact.checkedAt}>{checkedContact.checkedAt}</time>
       </p>}
@@ -65,7 +77,7 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
           </div>
         ))}
       </dl>
-      {!facts.guestParticipation && <p className="mt-4 text-gray-700">Guest access is unconfirmed. Ask before attending.</p>}
+      {!facts.guestParticipation && facts.contactUrl && <p className="mt-4 text-gray-700">Guest access is unconfirmed. Ask before attending.</p>}
     </section>
   );
 }

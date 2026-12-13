@@ -20,19 +20,22 @@ import { canOfferLink } from '@/lib/link-review';
 import { isAdEnabled } from '@/lib/ads';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
-import { hasVisitorInformation } from '@/lib/market-discovery';
-import { clubRoute, getAllClubs, getClubBySlug, getRelatedClubs, hasStreetAddress, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
+import { hasGuestInformation, hasVisitorInformation } from '@/lib/market-discovery';
+import { clubRoute, getListableClubsByState, getAllClubs, getClubBySlug, getRelatedClubs, hasStreetAddress, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
 import { attachImages, getClubImages } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
 import { reviewedFieldsCheckedAt } from '@/lib/enrichment';
 import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
 import { clubMetaDescription, clubTitle } from '@/lib/seo';
 
-// Keep imported phone numbers out of the page, snippet and schema when a reviewed path exists.
+// Keep unreviewed phone numbers out of the profile, snippet and schema.
 function profileContact(club: Club, row = toPublicComparisonRow(club)) {
   return {
     ...club,
-    phone: row?.facts.contactUrl ? club.editorial?.changes.phone || '' : club.phone,
+    // An imported phone number is especially risky when there is no way
+    // for a visitor to validate the club's identity or location.
+    phone: club.editorial?.changes.phone || '',
+    address: row?.facts.contactUrl || club.editorial?.changes.location?.address ? club.address : '',
     website: canOfferLink(club.website) ? club.website : '',
   };
 }
@@ -125,6 +128,10 @@ export default async function ClubPage({ params }: PageProps) {
 
   const comparisonRow = toPublicComparisonRow(club);
   const contact = profileContact(club, comparisonRow);
+  const hasPath = Boolean(comparisonRow?.facts.contactUrl);
+  const needsHelp = !comparisonRow || !hasVisitorInformation(comparisonRow.facts);
+  const guestAlternative = needsHelp && getListableClubsByState(club.State).some(other =>
+    other.slug !== club.slug && hasGuestInformation(toPublicComparisonRow(other)?.facts));
   const market = markets.find(entry => entry.state === club.State && getMarketClubs(entry.id).some(row => row.slug === club.slug));
   const regionalGuide = market ? getGuide(market.guideSlug) : undefined;
   const parent = getVerifiedChapterOrgs().find(org => org.chapters.some(chapter =>
@@ -142,7 +149,7 @@ export default async function ClubPage({ params }: PageProps) {
   const showDescription = Boolean(club.description) && !amaChartered;
   const cityName = capitalizeCity(club.City);
   // A city-and-state address repeats the location line under the name.
-  const showAddress = Boolean(club.editorial?.changes.location?.address) || hasStreetAddress(club);
+  const showAddress = Boolean(club.editorial?.changes.location?.address) || hasStreetAddress(contact);
   // A source used only to remove an unrelated website should not offer that
   // domain to visitors again as a reference link.
   const publicSourceUrls = club.editorial ? [...new Set(club.editorial.evidence
@@ -223,10 +230,25 @@ export default async function ClubPage({ params }: PageProps) {
               </p>
             )}
             {comparisonRow && <ClubDiscoveryFacts row={comparisonRow} marketId={market && isMarketId(market.id) ? market.id : undefined} />}
-            {!comparisonRow?.facts.contactUrl && contact.website && club.editorial?.changes.website && (
+            {needsHelp && (
+              <div className="my-4 border-l-4 border-amber-600 pl-4 text-gray-800">
+                {!hasPath && <p>We couldn’t verify a direct club contact. Confirm the organizer and date before traveling or sending payment.</p>}
+                {guestAlternative ? (
+                  <Link href={`/search?state=${club.State}&guest=1`} className="inline-block py-3 font-semibold text-amber-800 underline">
+                    Compare {club.stateName} clubs with published guest or event rules
+                  </Link>
+                ) : (
+                  <Link href="/guides/can-i-ride-as-a-guest" className="inline-block py-3 font-semibold text-amber-800 underline">
+                    How to check an invitation before you go
+                  </Link>
+                )}
+                <p className="text-sm">Have an official notice? <Link href={correctionHref(club.name, club.slug)} className="underline text-amber-800">Send the directory a source</Link>.</p>
+              </div>
+            )}
+            {!hasPath && contact.website && club.editorial?.changes.website && (
               <p className="my-4"><a href={contact.website} className="text-amber-800 font-semibold underline">Reviewed website ↗</a> · Confirm guest access before visiting.</p>
             )}
-            {comparisonRow?.facts.contactUrl && <Link href="/guides/can-i-ride-as-a-guest" className="inline-block text-sm text-amber-800 underline mb-3">What to confirm before a guest ride</Link>}
+            {!needsHelp && <Link href="/guides/can-i-ride-as-a-guest" className="inline-block text-sm text-amber-800 underline mb-3">What to confirm before a guest ride</Link>}
             {showDescription && (
               <p className="text-gray-700 text-lg leading-relaxed whitespace-pre-line">{club.description}</p>
             )}
@@ -304,7 +326,7 @@ export default async function ClubPage({ params }: PageProps) {
               {showAddress && (
                 <div>
                   <dt className="text-sm font-medium text-gray-500">{club.editorial?.changes.location?.address ? 'Address' : 'Address on file'}</dt>
-                  <dd className="text-gray-900 mt-1">{club.address}</dd>
+                  <dd className="text-gray-900 mt-1">{contact.address}</dd>
                 </div>
               )}
               {contact.phone && (
@@ -351,7 +373,7 @@ export default async function ClubPage({ params }: PageProps) {
               )}
             </dl>
 
-            {club.link && club.link !== comparisonRow?.facts.contactUrl && canOfferLink(club.link) && (
+            {club.link && (hasPath || linkLabel === 'View AMA source') && club.link !== comparisonRow?.facts.contactUrl && canOfferLink(club.link) && (
               <div className="mt-6">
                 <a
                   href={club.link}

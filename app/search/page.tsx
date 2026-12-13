@@ -1,3 +1,4 @@
+import { hasGuestInformation } from '@/lib/market-discovery';
 import SearchResults from '@/components/SearchResults';
 import { searchClubs, getAllStates, getIndexableClubs, isListableClub } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
@@ -40,7 +41,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const matches = candidates.filter(club => {
     const facts = reviewedFacts.get(club.slug);
     return (!activity || facts?.activities?.includes(activity))
-      && (!guest || (facts?.contactUrl && facts.guestParticipation));
+      && (!guest || hasGuestInformation(facts));
   });
   const reviewed = matches.filter(isListableClub);
   const promoted = new Set(reviewed);

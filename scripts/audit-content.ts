@@ -21,6 +21,10 @@ console.log(JSON.stringify({ ...summary, auditedRecords: records.length, candida
 const visits = visitorAudit(getAllClubs(), new Date());
 writeFileSync(resolve(directory, 'visitor-review.json'), JSON.stringify(visits, null, 2) + '\n');
 console.log('Profiles with an approved contact and visitor detail:', visits.filter(row => row.hasVisitorInformation).length);
+console.log('Profiles matching the guest filter:', visits.filter(row => row.guestSearchEligible).length);
+for (const check of ['verify-contact', 'verify-club-beyond-event', 'verify-participation', 'resolve-hold']) {
+  console.log(check, visits.filter(row => row.nextCheck === check).length);
+}
 console.log('Profiles with visitor sources due for review:', visits.filter(row => row.due.length).length);
 const domains = sharedProfileDomains(getAllClubs());
 writeFileSync(resolve(directory, 'shared-domains.json'), JSON.stringify(domains, null, 2) + '\n');
