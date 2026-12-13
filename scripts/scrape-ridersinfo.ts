@@ -65,11 +65,6 @@ async function fetchWithRetry(url: string, retries = MAX_RETRIES): Promise<strin
   return null;
 }
 
-function getStateCode(stateName: string): string {
-  const normalized = stateName.toLowerCase().trim();
-  return STATE_CODES[normalized] || normalized.substring(0, 2);
-}
-
 function extractClubsFromPage(html: string): RawClub[] {
   const $ = cheerio.load(html);
   const clubs: RawClub[] = [];
