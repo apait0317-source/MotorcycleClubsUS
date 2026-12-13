@@ -76,8 +76,13 @@ test('a reviewed profile needs published visiting details and a contact route to
     for (const key of keys) process.env[key] = '1234567890';
     for (const [slug, eligible] of [
       ['aztalan-cycle-club-janesville-wi', true],
-      ['raw-iron-brotherhood-mc-milwaukee-wi', false],
-      ['iron-order-mc-asheville-asheville-nc', false],
+      ['raw-iron-brotherhood-mc-milwaukee-wi', true],
+      ['one-blood-mc-jacksonville-fl', false],
+      ['iron-order-mc-asheville-asheville-nc', true], // National requirements and local form.
+      ['cross-mc-clubhouse-gilroy-ca', true],
+      ['motorcycle-charity-associates-inc-huntington-beach-ca', false], // Form and referral only.
+      ['asgard-mc-gulfport-ms', false], // Venue only.
+      ['association-motorcycle-club-jonesboro-ar', false], // Event partner only.
     ] as const) {
       const $ = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
       assert.equal($('section[data-visitor-details="published"]').length, Number(eligible), slug);

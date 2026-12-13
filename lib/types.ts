@@ -9,6 +9,8 @@ export interface ClubDiscovery {
   bikeRequirements?: string;
   guestParticipation?: string;
   contactUrl?: string;
+  /** A venue or co-host can answer event questions without speaking for the club. */
+  eventContactUrl?: string;
   contactGuidance?: string;
   calendarUrl?: string;
   ridingArea?: string;

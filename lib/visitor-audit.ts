@@ -1,6 +1,6 @@
 import { isListableClub } from './data';
 import { toPublicComparisonRow } from './market-projection';
-import { hasVisitorInformation } from './market-discovery';
+import { hasGuestInformation, hasVisitorInformation } from './market-discovery';
 import type { Club } from './types';
 
 // A work queue, never a publication decision. A missing fact needs research,
@@ -10,6 +10,11 @@ export function visitorAudit(clubs: Club[], today: Date) {
   return clubs.filter(isListableClub).map(club => {
     const row = toPublicComparisonRow(club);
     const facts = row?.facts ?? {};
+    // Keep the stricter contact + visitor detail measure independent from
+    // editorial follow-up. Neither an event partner nor advice counts as a club contact.
+    const nextCheck = !row ? 'resolve-hold' : hasVisitorInformation(facts) ? 'monitor'
+      : facts.contactUrl ? 'verify-participation' : facts.eventContactUrl ? 'verify-club-beyond-event'
+        : 'verify-contact';
     const missing = (['contactUrl', 'guestParticipation', 'activities'] as const).filter(field => !facts[field]);
     const sources = Object.entries(row?.sources ?? {}).flatMap(([field, evidence]) =>
       evidence.map(({ url, checkedAt }) => ({ field, url, checkedAt })));
@@ -17,6 +22,8 @@ export function visitorAudit(clubs: Club[], today: Date) {
     return {
       slug: club.slug, city: club.City, state: club.State, held: !row,
       hasVisitorInformation: hasVisitorInformation(facts),
+      guestSearchEligible: hasGuestInformation(facts),
+      nextCheck,
       missing, due, sources,
       reviewUrls: [...new Set(club.editorial!.evidence.map(source => source.url))],
     };

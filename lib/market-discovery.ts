@@ -19,6 +19,10 @@ export const ACTIVITY_LABELS: Record<RidingActivity, string> = {
   'road-social': 'Road / social riding', touring: 'Touring', 'adventure-dual-sport': 'Adventure / dual-sport',
   'trail-offroad': 'Trail / off-road', racing: 'Racing',
 };
+export function hasGuestInformation(facts?: ClubDiscovery): boolean {
+  return Boolean(facts?.contactUrl && facts.guestParticipation);
+}
+
 export function hasVisitorInformation(facts: ClubDiscovery): boolean {
   return Boolean(facts.contactUrl && (facts.guestParticipation || facts.membershipEligibility || facts.bikeRequirements));
 }
@@ -27,6 +31,14 @@ export function hasVisitorInformation(facts: ClubDiscovery): boolean {
 export function contactLabel(url: string) {
   const { hostname, pathname } = new URL(url);
   if (hostname === 'services.americanmotorcyclist.com') return 'Club contact via AMA';
+  if (hostname === 'www.ama-d36-road-rider.org') return 'Club contact via District 36';
+  if (hostname === 'results.ama-d36.org' && pathname.endsWith('.pdf')) return 'Race contact and rules (PDF)';
+  if (hostname === 'www.woodscyclecountry.com') return 'Ask the sponsoring dealer';
+  if (hostname === 'www.facebook.com' || hostname === 'facebook.com') {
+    return pathname.startsWith('/groups/') ? 'Find the club group (Facebook sign-in may be required)' : 'Club on Facebook (sign-in may be required)';
+  }
+  if (hostname === 'www.ppimrg.com') return 'Find the chapter group';
+  if (hostname === 'patriotsmcutah.org') return 'Find the Chapter IV phone line';
   if (hostname === 'ecea.org') return 'Club contact via ECEA';
   if (hostname === 'iera22.com') return 'Find the club in the IERA directory';
   if (hostname === 'anyflip.com') return 'Find contacts in the newsletter';
