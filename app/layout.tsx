@@ -8,18 +8,28 @@ import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL, SITE_TAGLINE } from "@/lib/utils";
 
+// Keep the first painted typeface if fonts arrive late. A mid-read swap
+// rewraps the navigation and the visitor instructions on narrow screens.
 const inter = localFont({
-  src: './fonts/Inter-Variable.woff2',
+  src: './fonts/Inter-Latin.woff2',
   weight: '100 900',
-  display: "swap",
+  display: 'optional',
+  adjustFontFallback: false,
+  // Cover the menu and external link glyphs even on a slow first visit.
+  fallback: ['InterExtended', 'Arial', 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', 'sans-serif'],
 });
 const display = localFont({
-  src: [
-    { path: './fonts/BarlowCondensed-Bold.woff2', weight: '700' },
-    { path: './fonts/BarlowCondensed-ExtraBold.woff2', weight: '800' },
-  ],
+  src: './fonts/BarlowCondensed-Bold.woff2',
+  weight: '700',
   variable: '--font-heading',
-  display: 'swap',
+  display: 'optional',
+  preload: false,
+});
+const displayHeavy = localFont({
+  src: './fonts/BarlowCondensed-ExtraBold.woff2',
+  weight: '800',
+  variable: '--font-heading-heavy',
+  display: 'optional',
 });
 
 export const metadata: Metadata = {
@@ -72,7 +82,7 @@ export default function RootLayout({
     <html lang="en">
       {/* React otherwise hoists async scripts ahead of inline head children. */}
       <head dangerouslySetInnerHTML={{ __html: googleConsentHead() }} />
-      <body className={`${inter.className} ${display.variable} bg-white text-gray-900 antialiased`}>
+      <body className={`${inter.className} ${display.variable} ${displayHeavy.variable} bg-white text-gray-900 antialiased`}>
         <a href="#main-content" className="skip-link">Skip to content</a>
         <GoogleAnalytics />
         <div className="min-h-screen flex flex-col">

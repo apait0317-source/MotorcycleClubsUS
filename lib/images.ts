@@ -40,5 +40,7 @@ export function countClubsWithImages(): number {
 export function getPrimaryImagePath(club: Club): string | undefined {
   const local = manifest[club.place_id]?.[0];
   if (local) return `/images/clubs/${local}`;
-  return club.featured_image || undefined;
+  // The imported Google photo URLs expired. Only advertise images we serve,
+  // including in social previews and the Organization schema.
+  return [club.featured_image, club.featured_image_original].find(path => path?.startsWith('/images/'));
 }

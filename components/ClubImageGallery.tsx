@@ -35,7 +35,7 @@ export default function ClubImageGallery({ images, clubName }: ClubImageGalleryP
           fill
           className="object-cover"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
-          priority={selectedImageIndex === 0}
+          loading="lazy"
         />
         {images.length > 1 && (
           <div className="absolute bottom-4 right-4 bg-black/50 text-white px-3 py-1 rounded-full text-sm">

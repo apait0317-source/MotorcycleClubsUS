@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+/* Keep extended Latin, Greek and Cyrillic available without preloading
+   the full variable font for the directory's English text and UI icons. */
+@font-face {
+  font-family: InterExtended;
+  src: url('./fonts/Inter-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: optional;
+  unicode-range: U+0100-1FFF, U+2C00-D7FF, U+FB00-FB06;
+}
+
 @theme inline {
   --color-asphalt: #17191a;
   --color-silver: #d9dbd8;
@@ -7,15 +17,16 @@
   --color-brand: #df5727;
   --color-brand-ink: #b83d12;
   --font-display: var(--font-heading), 'Arial Narrow', sans-serif;
+  --font-display-heavy: var(--font-heading-heavy), 'Arial Narrow', sans-serif;
 }
 
 @layer components {
   .site-container { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
-  .home-heading { @apply font-display text-4xl leading-none font-extrabold sm:text-5xl lg:text-6xl; }
+  .home-heading { @apply font-display-heavy text-4xl leading-none font-extrabold sm:text-5xl lg:text-6xl; }
   .section-marker { @apply mb-4 block h-1.5 w-12 bg-brand; }
   .home-link { @apply inline-flex min-h-11 items-center gap-3 font-semibold text-brand-ink hover:underline underline-offset-4; }
   .brand-button { @apply inline-flex min-h-12 items-center justify-center gap-4 rounded-sm bg-brand px-6 py-3 font-bold text-asphalt transition-colors hover:bg-orange-400; }
-  .wordmark { @apply font-display text-2xl font-extrabold uppercase leading-none tracking-tight sm:text-3xl; }
+  .wordmark { @apply font-display-heavy text-[clamp(1.25rem,6.5vw,1.5rem)] font-extrabold uppercase leading-none tracking-tight sm:text-3xl; }
   .skip-link { @apply fixed left-4 top-4 z-[100] -translate-y-24 bg-white px-5 py-3 text-asphalt focus:translate-y-0; }
 }
 

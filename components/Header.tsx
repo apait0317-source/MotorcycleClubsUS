@@ -34,7 +34,7 @@ export default function Header() {
       }
     }}>
       <div className="site-container">
-        <div className="flex min-h-20 flex-wrap items-center justify-between gap-x-4 gap-y-2 py-4">
+        <div className="flex min-h-20 items-center justify-between gap-4 py-4 xl:flex-wrap">
           <Link href="/" onClick={() => setIsMenuOpen(false)} className="wordmark flex min-h-11 min-w-0 max-w-full items-center gap-3">
             <span className="min-w-0 break-words">{SITE_NAME}</span><span className="hidden h-2.5 w-7 bg-brand sm:block" aria-hidden="true" />
           </Link>
@@ -43,7 +43,7 @@ export default function Header() {
             {links.map((link) => <Link key={link.href} href={link.href} className="inline-flex min-h-11 items-center text-sm font-medium text-gray-200 hover:text-orange-300">{link.label}</Link>)}
             <Link href="/submit" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-orange-300">Submit a club <span aria-hidden="true">↗</span></Link>
           </nav>
-          <button ref={menuButton} type="button" aria-expanded={isMenuOpen} aria-controls="site-menu" onClick={() => setIsMenuOpen(!isMenuOpen)} className="inline-flex min-h-11 items-center gap-2 border border-gray-500 px-3 text-sm font-semibold xl:hidden">
+          <button ref={menuButton} type="button" aria-expanded={isMenuOpen} aria-controls="site-menu" onClick={() => setIsMenuOpen(!isMenuOpen)} className="inline-flex min-h-11 shrink-0 items-center gap-2 border border-gray-500 px-3 text-sm font-semibold xl:hidden">
             {isMenuOpen ? 'Close' : 'Menu'} <span aria-hidden="true">{isMenuOpen ? '×' : '☰'}</span>
           </button>
         </div>

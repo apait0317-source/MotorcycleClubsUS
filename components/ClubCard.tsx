@@ -1,8 +1,7 @@
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import ClubImage from './ClubImage';
 import type { PublicClub } from '@/lib/public-clubs';
 import { formatRating, formatReviews, capitalizeCity } from '@/lib/utils';
 import Rating from './Rating';
@@ -15,18 +14,11 @@ interface ClubCardProps {
 }
 
 export default function ClubCard({ club, guestInformation, matchedArea }: ClubCardProps) {
-  const [imageError, setImageError] = useState(false);
-
-  // Get image from images array if available, otherwise use featured_image
+  // Prefer the attached gallery, then the local photo selected by the server.
   const primaryImage = club.images?.find(img => img.isPrimary);
   const imageSrc = primaryImage
     ? `/images/clubs/${primaryImage.filename}`
     : club.featured_image;
-
-  const hasImage = imageSrc && !imageError;
-
-  // Check if image is local
-  const isLocalImage = imageSrc?.startsWith('/images/');
 
   return (
     <Link href={club.directoryHref || `/state/${club.State}#${club.slug}`} onClick={() => {
@@ -34,16 +26,13 @@ export default function ClubCard({ club, guestInformation, matchedArea }: ClubCa
     }}>
       <article className="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow duration-300">
         {/* A card without a photo is text only. An empty image box adds nothing. */}
-        {hasImage && (
+        {imageSrc && (
           <div className="relative h-48 bg-gray-100">
-            <Image
+            {/* Keep the photo frame in place if a request fails after first paint. */}
+            <ClubImage
               src={imageSrc}
               alt={club.name}
-              fill
-              className="object-cover"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              onError={() => setImageError(true)}
-              unoptimized={!isLocalImage}
+              sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
             />
             {club.main_category && (
               <span className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-gray-700 text-xs font-medium px-2 py-1 rounded">
@@ -55,7 +44,7 @@ export default function ClubCard({ club, guestInformation, matchedArea }: ClubCa
 
         {/* Content */}
         <div className="p-4">
-          {!hasImage && club.main_category && (
+          {!imageSrc && club.main_category && (
             <p className="text-xs font-medium text-gray-500 mb-1">{club.main_category}</p>
           )}
           <h3 className="font-semibold text-lg text-gray-900 mb-1 break-words">

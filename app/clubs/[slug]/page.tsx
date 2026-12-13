@@ -22,7 +22,7 @@ import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { hasGuestInformation, hasVisitorInformation } from '@/lib/market-discovery';
 import { clubRoute, getListableClubsByState, getAllClubs, getClubBySlug, getRelatedClubs, hasStreetAddress, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
-import { attachImages, getClubImages } from '@/lib/images';
+import { attachImages, getClubImages, getPrimaryImagePath } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
 import { reviewedFieldsCheckedAt } from '@/lib/enrichment';
 import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
@@ -79,6 +79,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const indexable = isIndexableClub(club);
 
   const description = clubMetaDescription(profileContact(club));
+  const photo = getPrimaryImagePath(club);
 
   return {
     title: clubTitle(club),
@@ -90,7 +91,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: `${club.name} - Motorcycle Club in ${cityName}, ${club.stateName}`,
       description,
       url: `${SITE_URL}/clubs/${club.slug}`,
-      images: club.featured_image ? [{ url: club.featured_image }] : undefined,
+      images: photo ? [{ url: photo }] : undefined,
     },
   };
 }
@@ -137,7 +138,7 @@ export default async function ClubPage({ params }: PageProps) {
   const parent = getVerifiedChapterOrgs().find(org => org.chapters.some(chapter =>
     chapter.existingClubSlug && getVerifiedChapterProfile(chapter)?.slug === club.slug));
   const images = getClubImages(club.place_id);
-  const heroImage = club.featured_image || club.featured_image_original;
+  const heroImage = getPrimaryImagePath(club);
   const relatedClubs = attachImages(getRelatedClubs(club, 4));
   const cityRecord = getCityBySlug(club.State, club.citySlug);
   const cityHasPage = cityRecord ? isIndexableCity(cityRecord) : false;
@@ -310,7 +311,7 @@ export default async function ClubPage({ params }: PageProps) {
             </div>
           ) : heroImage ? (
             <div className="relative h-64 md:h-96 bg-gray-100 rounded-xl overflow-hidden mb-6">
-              <ClubImage src={heroImage} alt={club.name} priority />
+              <ClubImage src={heroImage} alt={club.name} sizes="(min-width: 1024px) 66vw, 100vw" />
               {club.main_category && (
                 <span className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-gray-700 text-sm font-medium px-3 py-1 rounded-full z-10">
                   {club.main_category}
