@@ -255,7 +255,7 @@ async function scrapeAllClubs(): Promise<void> {
   console.log(`Source: ${CLUBS_URL}\n`);
 
   // Load checkpoint or start fresh
-  let scrapedData = loadCheckpoint() || {
+  const scrapedData = loadCheckpoint() || {
     clubs: [],
     lastPage: 0,
     lastClubIndex: 0,

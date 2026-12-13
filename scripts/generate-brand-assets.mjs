@@ -1,5 +1,4 @@
 import sharp from 'sharp';
-import fs from 'fs';
 const out = process.argv[2];
 const wheel = (cx, cy) => `<circle cx="${cx}" cy="${cy}" r="86" fill="none" stroke="#F59E0B" stroke-width="26"/><circle cx="${cx}" cy="${cy}" r="30" fill="#F59E0B"/>`;
 const mark = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">${wheel(110, 300)}${wheel(410, 300)}<path d="M110 300 L200 150 L330 150 L410 300 Z" fill="none" stroke="#F59E0B" stroke-width="26" stroke-linejoin="round"/><path d="M200 150 L170 90 L250 90" fill="none" stroke="#F59E0B" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></g>`;

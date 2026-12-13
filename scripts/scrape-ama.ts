@@ -83,8 +83,7 @@ function parseClubsFromPage(html: string, state: string, pageUrl: string): RawCl
       const stateCode = locationParts[1] || state;
 
       // Skip non-club types (we want motorcycle clubs)
-      const clubTypes = ['Club Sanctioning', 'Club Non-Sanctioning', 'Club'];
-      const isClub = clubTypes.some(t => type.toLowerCase().includes('club'));
+      const isClub = type.toLowerCase().includes('club');
 
       if (name && city && isClub) {
         clubs.push({
@@ -111,7 +110,7 @@ function loadCheckpoint(): { stateIndex: number; clubs: RawClub[] } {
       console.log(`Resuming from checkpoint: state ${US_STATES[data.stateIndex]}, ${data.clubs.length} clubs`);
       return data;
     }
-  } catch (e) {
+  } catch {
     console.log('No valid checkpoint found, starting fresh');
   }
   return { stateIndex: 0, clubs: [] };
@@ -126,8 +125,8 @@ async function scrapeAMA(): Promise<void> {
   console.log(`Source: ${BASE_URL}\n`);
 
   const checkpoint = loadCheckpoint();
-  let allClubs = checkpoint.clubs;
-  let startIndex = checkpoint.stateIndex;
+  const allClubs = checkpoint.clubs;
+  const startIndex = checkpoint.stateIndex;
 
   for (let i = startIndex; i < US_STATES.length; i++) {
     const state = US_STATES[i];

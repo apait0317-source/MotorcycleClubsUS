@@ -4,7 +4,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { load } from 'cheerio';
 import SearchPage from '@/app/search/page';
 import { metadata } from '@/app/search/layout';
-import ClubPage from '@/app/clubs/[slug]/page';
+import ClubPage, { generateMetadata as clubMetadata } from '@/app/clubs/[slug]/page';
 import StatePage from '@/app/state/[code]/page';
 import CityPage, { generateMetadata } from '@/app/city/[state]/[city]/page';
 import sitemap from '@/app/sitemap';
@@ -246,6 +246,19 @@ test('Maryland and North Dakota compare two distinct first visits with direct ev
     assert.match(visits.text(), expected);
     assert.ok(visits.find('article time').length >= 2);
   }
+});
+
+test('a broken remote photo cannot collapse the Modesto result or leak into its preview', async () => {
+  const slug = 'soldiers-of-the-cross-motorcycle-ministry-modesto-ca';
+  const results = await search({ state: 'ca', q: 'Modesto', guest: '1' });
+  const card = results('a[href="/clubs/' + slug + '"] article');
+  assert.equal(card.length, 1);
+  assert.equal(card.find('img, .h-48').length, 0);
+  assert.ok(results('article img[src*="images"]').length, 'local photos still appear');
+  const metadata = await clubMetadata({ params: Promise.resolve({ slug }) });
+  assert.equal(metadata.openGraph?.images, undefined);
+  const $ = await profile(slug);
+  assert.doesNotMatch($.html(), /lh3\.ggpht\.com/);
 });
 
 test('the stray Bay Area import stays outside comparisons while Modesto has its own evidence', async () => {

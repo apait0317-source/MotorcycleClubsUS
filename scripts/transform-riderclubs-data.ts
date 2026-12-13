@@ -83,7 +83,7 @@ function generatePlaceId(name: string, city: string, state: string): string {
 
 const STATE_NAMES_SET = new Set(Object.values(STATE_NAMES).map(n => n.toLowerCase()));
 
-function transformClub(raw: RawClub, index: number): TransformedClub | null {
+function transformClub(raw: RawClub): TransformedClub | null {
   if (!raw.name || !raw.stateCode) {
     console.warn(`Skipping club with missing name or state:`, raw);
     return null;
@@ -178,8 +178,8 @@ async function transformData(): Promise<void> {
   const skipped: string[] = [];
   const stateCount: Record<string, number> = {};
 
-  rawData.forEach((raw, index) => {
-    const transformed = transformClub(raw, index);
+  rawData.forEach(raw => {
+    const transformed = transformClub(raw);
 
     if (transformed) {
       transformedClubs.push(transformed);

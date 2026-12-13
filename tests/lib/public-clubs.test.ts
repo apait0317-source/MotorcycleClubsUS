@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { getAllClubs, getMotorcycleClubs, searchClubs } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
+import { getPrimaryImagePath } from '@/lib/images';
 import { filterPublicClubs } from '@/lib/public-clubs';
 
 test('public projection serializes only public fields, without editorial evidence or notes', () => {
@@ -12,6 +13,16 @@ test('public projection serializes only public fields, without editorial evidenc
   assert.doesNotMatch(JSON.stringify(projected), /reviewNote|factNotes|listingStatus/);
   assert.equal(projected.name, enriched.name);
   assert.equal(projected.address, enriched.address);
+});
+
+test('search cards and profile metadata share local photos and omit expired imports', () => {
+  const club = { ...getAllClubs()[0], place_id: 'photo-test', featured_image: 'https://lh3.ggpht.com/p/expired',
+    featured_image_original: 'https://lh3.ggpht.com/p/old', images: [] };
+  assert.equal(getPrimaryImagePath(club), undefined);
+  assert.equal(toPublicClub(club).featured_image, '');
+  const local = { ...club, featured_image: '/images/clubs/fixture.webp' };
+  assert.equal(getPrimaryImagePath(local), local.featured_image);
+  assert.equal(toPublicClub(local).featured_image, local.featured_image);
 });
 
 test('cards expose an approved summary but never unreviewed or stale description text', () => {

@@ -17,22 +17,6 @@ interface RawChapter {
   sourceUrl: string;
 }
 
-const STATE_CODES: Record<string, string> = {
-  'alabama': 'al', 'alaska': 'ak', 'arizona': 'az', 'arkansas': 'ar',
-  'california': 'ca', 'colorado': 'co', 'connecticut': 'ct', 'delaware': 'de',
-  'florida': 'fl', 'georgia': 'ga', 'hawaii': 'hi', 'idaho': 'id',
-  'illinois': 'il', 'indiana': 'in', 'iowa': 'ia', 'kansas': 'ks',
-  'kentucky': 'ky', 'louisiana': 'la', 'maine': 'me', 'maryland': 'md',
-  'massachusetts': 'ma', 'michigan': 'mi', 'minnesota': 'mn', 'mississippi': 'ms',
-  'missouri': 'mo', 'montana': 'mt', 'nebraska': 'ne', 'nevada': 'nv',
-  'new hampshire': 'nh', 'new jersey': 'nj', 'new mexico': 'nm', 'new york': 'ny',
-  'north carolina': 'nc', 'north dakota': 'nd', 'ohio': 'oh', 'oklahoma': 'ok',
-  'oregon': 'or', 'pennsylvania': 'pa', 'rhode island': 'ri', 'south carolina': 'sc',
-  'south dakota': 'sd', 'tennessee': 'tn', 'texas': 'tx', 'utah': 'ut',
-  'vermont': 'vt', 'virginia': 'va', 'washington': 'wa', 'west virginia': 'wv',
-  'wisconsin': 'wi', 'wyoming': 'wy', 'district of columbia': 'dc'
-};
-
 const STATE_ABBREVS: Record<string, string> = {
   'al': 'alabama', 'ak': 'alaska', 'az': 'arizona', 'ar': 'arkansas',
   'ca': 'california', 'co': 'colorado', 'ct': 'connecticut', 'de': 'delaware',
@@ -81,31 +65,6 @@ async function fetchWithRetry(url: string, retries = MAX_RETRIES): Promise<strin
     }
   }
   return null;
-}
-
-function getStateCode(stateInput: string): string {
-  const normalized = stateInput.toLowerCase().trim();
-
-  // Check if it's already a code
-  if (STATE_ABBREVS[normalized]) {
-    return normalized;
-  }
-
-  // Check if it's a full name
-  if (STATE_CODES[normalized]) {
-    return STATE_CODES[normalized];
-  }
-
-  return '';
-}
-
-function getStateName(stateCode: string): string {
-  const code = stateCode.toLowerCase();
-  const name = STATE_ABBREVS[code];
-  if (name) {
-    return name.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-  }
-  return stateCode;
 }
 
 function parseChaptersFromPage(html: string, pageUrl: string): RawChapter[] {
@@ -159,7 +118,7 @@ function loadCheckpoint(): { page: number; chapters: RawChapter[] } {
       console.log(`Resuming from checkpoint: page ${data.page}, ${data.chapters.length} chapters`);
       return data;
     }
-  } catch (e) {
+  } catch {
     console.log('No valid checkpoint found, starting fresh');
   }
   return { page: 0, chapters: [] };
@@ -174,8 +133,8 @@ async function scrapeCVMA(): Promise<void> {
   console.log(`Source: ${BASE_URL}\n`);
 
   const checkpoint = loadCheckpoint();
-  let allChapters = checkpoint.chapters;
-  let startPage = checkpoint.page;
+  const allChapters = checkpoint.chapters;
+  const startPage = checkpoint.page;
 
   // Scrape pages (10 pages with 20 items each)
   const maxPages = 10;

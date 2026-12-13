@@ -1,6 +1,7 @@
 import type { Club } from './types';
 import type { PublicClub } from './public-clubs';
 import { isListableClub } from './data';
+import { getPrimaryImagePath } from './images';
 import { chapterOrgForId } from './chapter-orgs';
 
 // Called only by server pages. Client search receives this allowlist, never the review object.
@@ -12,7 +13,7 @@ export function toPublicClub(club: Club): PublicClub {
     name: club.name,
     reviews: club.reviews,
     rating: club.rating,
-    featured_image: club.featured_image,
+    featured_image: getPrimaryImagePath(club) ?? '',
     main_category: club.main_category,
     address: club.address,
     City: club.City,

@@ -17,4 +17,12 @@ Generated PNG masters remain in the workspace's generated_images folder; web ass
 
 Barlow Condensed Bold/ExtraBold and Inter Variable are distributed by Google Fonts under the SIL Open Font License. Source: https://github.com/google/fonts/tree/main/ofl/barlowcondensed and https://github.com/google/fonts/tree/main/ofl/inter . License files accompany the fonts in `app/fonts`.
 
-Fonts are hosted locally through next/font/local. This preserves Inter for body text and removes the existing build's reliance on fetching Google Fonts. WOFF2 encoding retains the original glyph coverage and variable axes; no proprietary fonts or new runtime font service is used.
+The header uses Barlow Condensed ExtraBold. The 700 weight loads on demand for subheadings. Body text uses a Latin subset of Inter with the optical size and weight axes preserved. Extended Latin, Greek and Cyrillic can still use the full local font. The three source files and their licenses remain in `app/fonts`.
+
+The browser preloads Inter Latin and Barlow ExtraBold. With `font-display: optional`, a slow first visit may keep the fallback typeface until the next navigation. This avoids shifting the menu and rewrapping the profile as a rider reads. To test, delay WOFF2 responses until after first paint. At 320, 360, 390 and 1440 CSS pixels, compare the header height and first heading position before and after releasing the requests. Check that the menu is reachable on narrow screens and that no content overflows.
+
+To regenerate the subset with FontTools and Brotli from the repository root, run
+
+```sh
+pyftsubset app/fonts/Inter-Variable.woff2 --unicodes='U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2215,U+2605-2606,U+2713,U+2717,U+FEFF,U+FFFD' --flavor=woff2 --output-file=app/fonts/Inter-Latin.woff2 --name-IDs='*'
+```

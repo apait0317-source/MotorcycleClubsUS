@@ -79,7 +79,7 @@ function generatePlaceId(name: string, city: string, state: string): string {
   return `ama_${hash}_${Date.now().toString(36)}`;
 }
 
-function determineCategory(name: string, type: string): string {
+function determineCategory(name: string): string {
   const lowerName = name.toLowerCase();
 
   if (lowerName.includes('hog') || lowerName.includes('harley')) {
@@ -132,7 +132,7 @@ function transformClub(raw: RawClub): TransformedClub | null {
   }
 
   const citySlug = generateCitySlug(city);
-  const category = determineCategory(raw.name, raw.type);
+  const category = determineCategory(raw.name);
 
   // Build description
   const description = `${raw.name} is an AMA-chartered motorcycle organization based in ${raw.city}, ${stateName}. ` +
