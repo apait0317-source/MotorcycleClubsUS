@@ -1,0 +1,708 @@
+{
+  "schema": "manual-editorial-handoff-v1",
+  "reviewedAt": "2026-12-17",
+  "repository": "apait0317-source/MotorcycleClubsUS",
+  "baseCommit": "7c4e239c0fde54a2e07a06943073144ef1633182",
+  "baseEnrichmentBlob": "b5dac89b8fc18481a3c6b47d9a832a645d7f4e1d",
+  "inputs": [
+    "docs/reports/2026-12-13-visitor-review.md",
+    "docs/reports/2026-12-13-visitor-decisions.tsv",
+    "data/club-enrichment.json"
+  ],
+  "scope": "Eight unresolved profiles only. This JSON is a review handoff, not an executable import. Proposed changes are field-level merge candidates for matching placeId/expectedName; they must not replace the entire discovery object. No contactUrl is authorized from conditionalChanges until the named verification step is passed.",
+  "method": "Cross-check exact chapter, location, current public source and dated eligibility. Primary organization pages/posts, official association and agency sources, organizer/participant notices, and named local reporting were preferred. Structured public social retrieval was used where normal page retrieval failed. No authenticated account, messages, contact tests, or permission to attend are inferred. Page identity is not proof of an operational direct-message action; past admission does not establish recurring visitor or riding permission. Search-index results are not proof an old website is still live.",
+  "summary": {
+    "reviewed": 8,
+    "chapterAnnouncementPagesAuthenticated": 4,
+    "nearResolution": 3,
+    "retainExclusion": 8,
+    "fullyCleared": 0,
+    "note": "One Blood, Scorpions and Second to None have both date-limited participation evidence and a credible chapter social destination, but the private/general inquiry mechanism was not independently confirmed. Bull City has a credible announcement page but not usable entry terms. No changes to automatic guest or fixed-ad eligibility are authorized."
+  },
+  "integration": [
+    "Review proposedChanges and field-level sources against current main and base enrichment SHA. Append evidence in the repository's existing evidence format using each checkedAt and fields; do not recertify older sources based solely on this handoff. Keep prior event contact fields, bike restrictions, unsupported website holds and unrelated fields intact.",
+    "Never import lead-only, prior-evidence, rejected or conditional sources as new verification. Where a proposed field combines current and previously reviewed evidence, retain its existing field evidence alongside newly accepted sources.",
+    "Before applying conditional contact changes, inspect the exact chapter page for a usable inquiry mechanism or obtain another authoritative source. No reply test is required by December 13 policy, but do not imply messages are enabled without evidence.",
+    "Run pnpm content:audit, inspect .content-reports/visitor-review.json, and check all eight guest-search and ad eligibility outcomes. Do not merge field changes that inadvertently lift an unresolved exclusion; preserve existing gating and all advertising and deployment settings. No release action is required.",
+    "Use historical date labels and explicit confirmation language; never publish private accounts, nonverified phones or unreviewed directions. Do not expose recovery details. Review the no-contact/visitor detail count only after actual approved field edits. Recheck in 90 days or before next advertised event, whichever comes first."
+  ],
+  "profiles": [
+    {
+      "slug": "asgard-mc-gulfport-ms",
+      "placeId": "ChIJ_YkXirk9nIgRJAy4S5m_omU",
+      "expectedName": "Asgard Mc",
+      "recordNamespace": "clubs.json",
+      "expectedSlug": "asgard-mc-gulfport-ms",
+      "expectedState": "ms",
+      "priorNextCheck": "verify-club-beyond-event",
+      "disposition": "retain-exclusion",
+      "verification": {
+        "chapterContact": "unverified",
+        "participation": "verified historical charity ride and separate drag race",
+        "confidence": "high for ride, low for current club inquiry"
+      },
+      "proposedChanges": {
+        "discovery": {
+          "guestParticipation": "Asgard’s November 2026 Toy Run accepted new toys or cash donations from riders. The May 2026 Blowout separately invited racers. Confirm the next Toy Run instructions with its organizer and race eligibility with Gulfport Dragway.",
+          "ridingArea": "Asgard’s November 2026 charity ride ran from Kiln to Bay St. Louis; its Memorial Day event features racing at Gulfport Dragway. Confirm the next route and registration separately."
+        }
+      },
+      "conditionalChanges": null,
+      "sources": [
+        {
+          "url": "https://www.gulfcoastweekend.com/2026/11/30/asgard-motorcycle-club-holds-annual-toy-run/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "local news with club-member interview",
+          "access": "article read",
+          "result": "accepted",
+          "fields": [
+            "discovery.guestParticipation",
+            "discovery.ridingArea"
+          ],
+          "factNotes": [
+            "WLOX reported a completed Nov 29, 2026 42nd Asgard Toy Run, from Kiln toward Bay St. Louis.",
+            "Riders could donate a new toy or money; participation is event-specific."
+          ]
+        },
+        {
+          "url": "https://www.wxxv25.com/39th-annual-asgard-toy-run-and-charity-motorcycle-ride/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "local news with event representative",
+          "access": "indexed article read",
+          "result": "lead-only",
+          "fields": [],
+          "factNotes": [
+            "2023 Toy Run promoted a telephone enquiry for its event, matching the number promoted for the 2026 Memorial Day event. This may be a track/event line and is not independently authenticated as a club membership line."
+          ]
+        },
+        {
+          "url": "https://www.wxxv25.com/asgard-motorcycle-club-takes-over-the-gulfport-dragway-for-annual-memorial-day-blowout/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "local news with event representative",
+          "access": "indexed article read",
+          "result": "accepted-event-only",
+          "fields": [],
+          "factNotes": [
+            "May 2026 event inquiry number is event-specific, not a membership contact."
+          ]
+        },
+        {
+          "url": "https://asgardmc.com/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "former club domain",
+          "access": "live retrieval; redirected to domain seller",
+          "result": "reject",
+          "fields": [],
+          "factNotes": [
+            "Former club domain is for sale; do not restore it or its historical asgardmc.com email."
+          ]
+        },
+        {
+          "url": "https://gulfportdragway.com/3rd-annual-mississippi-gulf-coast-memorial-day-blowout-may-22-24-adds-race-classes-to-race-line-up/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "venue organizer",
+          "access": "December 13 evidence retained; not newly audited",
+          "result": "prior-evidence",
+          "fields": [],
+          "factNotes": [
+            "Retain the existing separate race invitation and track route; do not treat the track as the club."
+          ]
+        }
+      ],
+      "nextCheck": "Ask the club to publish a general chapter inquiry route independent of the track, next Toy Run contact and next-event requirements. Do not reuse parked-domain email.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    },
+    {
+      "slug": "association-motorcycle-club-jonesboro-ar",
+      "placeId": "ChIJn6mpMEcp1IcRIV5at_98Amo",
+      "expectedName": "Association Motorcycle Club",
+      "recordNamespace": "clubs.json",
+      "expectedSlug": "association-motorcycle-club-jonesboro-ar",
+      "expectedState": "ar",
+      "priorNextCheck": "verify-club-beyond-event",
+      "disposition": "retain-exclusion",
+      "verification": {
+        "chapterContact": "unverified; current event partner only",
+        "participation": "verified event-specific donation and 21+ concert restriction",
+        "confidence": "high for event terms; dates conflict across postings"
+      },
+      "proposedChanges": {
+        "discovery": {
+          "guestParticipation": "In the 2025 Toy Run, riders brought a new unwrapped toy or gave $10. A separate November 2026 Toy Run benefit concert advertised admission for people aged 21 or older with one unwrapped toy or $10. The concert terms were not ride or club membership requirements. Ask A.B.A.T.E. District 2 about the next ride."
+        }
+      },
+      "conditionalChanges": null,
+      "sources": [
+        {
+          "url": "https://jonesbororightnow.com/news/268862-41st-toy-run-collects-toys-for-children/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "local news",
+          "access": "article read",
+          "result": "accepted",
+          "fields": [
+            "discovery.guestParticipation"
+          ],
+          "factNotes": [
+            "2025 Toy Run jointly hosted by Association Motorcycle Club and A.B.A.T.E. District 2; one unwrapped toy or $10 for ride."
+          ]
+        },
+        {
+          "url": "https://tourjonesboro.com/event/toy-run-party-featuring-jasmine-cain/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "local tourism authority calendar carrying participant announcement",
+          "access": "article read",
+          "result": "accepted historical event terms",
+          "fields": [
+            "discovery.guestParticipation"
+          ],
+          "factNotes": [
+            "November 2026 concert notice described one unwrapped toy for admission or $10 and ages 21+. Calendar header date/time conflicts with artist notice and its own showtime; do not publish precise date/time or infer attendance."
+          ]
+        },
+        {
+          "url": "https://stayhappening.com/e/the-association-mc-of-jonesboro-celebrates-20-years-of-jasmine-cain-for-toy-run-E2IT023BBQN",
+          "checkedAt": "2026-12-17",
+          "sourceType": "mirrored performer event notice",
+          "access": "indexed text read",
+          "result": "corroboration-only",
+          "fields": [],
+          "factNotes": [
+            "Names Association MC of Jonesboro and publisher Jasmine Cain; mirrors the admission rules, but lists Nov 21 whereas municipal calendar lists Nov 13. Use month/year only."
+          ]
+        },
+        {
+          "url": "https://www.associationmc.com/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "historically cited domain",
+          "access": "live retrieval",
+          "result": "reject",
+          "fields": [],
+          "factNotes": [
+            "Returned unrelated Chinese-language verification page, no authenticated club identity."
+          ]
+        },
+        {
+          "url": "https://www.eccuma.com/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "legacy listing domain",
+          "access": "live DNS retrieval failed",
+          "result": "reject",
+          "fields": [],
+          "factNotes": [
+            "Could not resolve domain; leave held."
+          ]
+        }
+      ],
+      "nextCheck": "Use the previously reviewed District 2 newsletter solely for Toy Run inquiries. Seek a direct club-published public contact for Jonesboro; ask for next ride versus concert conditions.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    },
+    {
+      "slug": "bull-city-riders-durhamnc-durham-nc",
+      "placeId": "ChIJ5fytSkfkrIkReeu8M02dTE0",
+      "expectedName": "Bull City Riders Durham.N.C",
+      "recordNamespace": "clubs.json",
+      "expectedSlug": "bull-city-riders-durhamnc-durham-nc",
+      "expectedState": "nc",
+      "priorNextCheck": "verify-contact",
+      "disposition": "retain-exclusion; verified chapter announcement page",
+      "verification": {
+        "chapterContact": "public chapter page authenticated; inquiry mechanism unverified",
+        "participation": "specific conditions not verified",
+        "confidence": "high identity, low visitor terms"
+      },
+      "proposedChanges": {
+        "discovery": {
+          "contactGuidance": "The Durham Bull City Riders publish announcements under RealBullBusiness on Facebook. Look for a new, chapter-issued invitation and confirm guest admission before attending. An exhibition or an address is not an invitation."
+        }
+      },
+      "conditionalChanges": {
+        "requires": "Evidence of a contact option or chapter invitation to inquire, plus a guest event admission condition.",
+        "discovery": {
+          "contactUrl": "https://www.facebook.com/RealBullBusiness/"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.facebook.com/RealBullBusiness/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter public Facebook Page",
+          "access": "public page/profile and contact lookup plus public post feed; search index included Durham street match",
+          "result": "accepted identity/announcement only",
+          "fields": [
+            "discovery.contactGuidance"
+          ],
+          "factNotes": [
+            "Page name Bull City Riders Motorcycle Club; Page ID 100070164711786; nonprofit category; indexed announcement shows Durham clubhouse address matching NC ABC record.",
+            "Public posts attributed to the same page were dated November 5, 2026 (text not returned); contact lookup returned no published email, telephone or external website. Message action not verified.",
+            "Indexed August event dates and third-party rally coverage do not establish admission rules."
+          ]
+        },
+        {
+          "url": "https://www.abc.nc.gov/legal/february-2026-meeting-agenda/open",
+          "checkedAt": "2026-12-17",
+          "sourceType": "state government filing",
+          "access": "document indexed and matched",
+          "result": "accepted identity only",
+          "fields": [],
+          "factNotes": [
+            "Exact name and Durham address match chapter-page indexed location. Does not establish visitor access."
+          ]
+        },
+        {
+          "url": "https://durhamarts.org/2023/09/20/bcr-portraits-of-a-brotherhood/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "public arts council",
+          "access": "article read",
+          "result": "accepted history only",
+          "fields": [],
+          "factNotes": [
+            "Identifies the Durham club founded in 1977; exhibition is not a club event."
+          ]
+        },
+        {
+          "url": "https://www.riderclubs.com/club/bull-city-riders-motorcycle-club",
+          "checkedAt": "2026-12-17",
+          "sourceType": "unclaimed third-party directory",
+          "access": "indexed article read",
+          "result": "reject as rider/contact rules",
+          "fields": [],
+          "factNotes": [
+            "Directory says activity unverified and claims rider experience requirements; no chapter-origin support. Do not use as fact or contact."
+          ]
+        }
+      ],
+      "nextCheck": "Verify Page Message button or another club-published inquiry mechanism; obtain original next public rally flyer specifying guest admission, fees or restrictions. Do not publish personal account contacts.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    },
+    {
+      "slug": "motorcycle-charity-associates-inc-huntington-beach-ca",
+      "placeId": "ChIJjz2aKsMl3YARVsLmfNmKnTw",
+      "expectedName": "Motorcycle Charity Associates Inc",
+      "priorNextCheck": "verify-participation",
+      "disposition": "retain-exclusion; contact revalidated",
+      "verification": {
+        "chapterContact": "verified organization email link (not reply-tested)",
+        "participation": "historical non-riding event conditions only; no current rider entry",
+        "confidence": "high contact page and historical event; low current participation"
+      },
+      "proposedChanges": null,
+      "conditionalChanges": null,
+      "sources": [
+        {
+          "url": "https://www.vipride.net/charity.html",
+          "checkedAt": "2026-12-17",
+          "sourceType": "organization-controlled charity page",
+          "access": "live retrieval HTTP 200",
+          "result": "accepted",
+          "fields": [
+            "discovery.contactUrl",
+            "discovery.contactGuidance"
+          ],
+          "factNotes": [
+            "Organization name and mission are present with a public mailto link info@motorcyclecharityassociates.org; leave existing contactUrl. No registration rule or upcoming event on page."
+          ]
+        },
+        {
+          "url": "https://www.prweb.com/releases/motorcycle_charity_associates_present_media_day_for_the_one_ride_benefit_dinner_and_def_leppard_concert_in_sturgis_south_dakota_august_7_2015/prweb12862972.htm",
+          "checkedAt": "2026-12-17",
+          "sourceType": "dated public release by event publicity representative quoting MCA executive director",
+          "access": "article read",
+          "result": "historical context only",
+          "fields": [],
+          "factNotes": [
+            "2015 ONE Ride was one rider's journey, not an open group ride. Public/media could attend Aug 5 presentation; Aug 7 benefit dinner and concert advertised $150 tickets.",
+            "Eleven-year-old spectator/benefit terms do not demonstrate current event enrollment or motorcycle rider participation. Do not add guestParticipation based on this."
+          ]
+        }
+      ],
+      "nextCheck": "Request a current MCA-organized fundraising event, registration link, eligible bikes/riders, fees, date and beneficiary via the published Charity page. Separate spectator access from motorcycle ride admission.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    },
+    {
+      "slug": "one-blood-mc-jacksonville-fl",
+      "placeId": "ChIJ33wTX1e35YgRXqiyRvd7CyE",
+      "expectedName": "One Blood MC",
+      "priorNextCheck": "verify-contact",
+      "disposition": "near-resolution; public social destination and dated nonmember event evidence",
+      "verification": {
+        "chapterContact": "authenticated public chapter social-account candidate; direct-message option not verified",
+        "participation": "vendor explicitly welcomed nonmembers to purchase food at October 2026 annual event; previous officer interview gives historical Harley requirement",
+        "confidence": "high identity and event terms; medium current inquiry path"
+      },
+      "proposedChanges": {
+        "discovery": {
+          "contactGuidance": "Jacksonville club officers previously directed inquiries to social media. The public OneBloodMC Jax Instagram profile uses the handle onebloodmcjax and identifies the club’s former website in its bio. Look for a recent chapter notice; the old website is unavailable.",
+          "guestParticipation": "A vendor at One Blood MC’s October 30, 2026 annual event advertised that people outside the club could attend for food. This did not establish permission to ride. Ask the Jacksonville chapter about the next event and its current entry rules."
+        }
+      },
+      "conditionalChanges": {
+        "requires": "Reviewer verifies the Instagram page has a usable private-message option or a current chapter announcement names this handle for inquiries. Officers' prior direction to social media plus exact handle/domain identity make this the best contact candidate.",
+        "discovery": {
+          "contactUrl": "https://www.instagram.com/onebloodmcjax/"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/onebloodmcjax/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter public Instagram profile",
+          "access": "structured public profile and contact lookups",
+          "result": "accepted identity / candidate contact",
+          "fields": [
+            "discovery.contactGuidance"
+          ],
+          "factNotes": [
+            "Two public profile lookups matched handle onebloodmcjax, display name OneBloodMC Jax, public visibility and bio containing www.onebloodmc35.com, the previous chapter domain. One public post reported; no public email or phone returned; message action not checked."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZdwP7CxC9Qg",
+          "checkedAt": "2026-12-17",
+          "sourceType": "published club officer interview",
+          "access": "prior December 13 field evidence; title/description matched on search",
+          "result": "prior-evidence",
+          "fields": [],
+          "factNotes": [
+            "Existing officer statements directed public inquiries to social media and described the Harley-Davidson requirement; do not claim current rule or standing bike night."
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/ck.onwheels/posts/bikes-wings-good-vibes-ck-on-wheels-is-pulling-up-today-for-the-one-blood-motorc/1672760460887210/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "participating food vendor public Facebook post",
+          "access": "public post description and creation time retrieved",
+          "result": "accepted event-specific visitor detail",
+          "fields": [
+            "discovery.guestParticipation"
+          ],
+          "factNotes": [
+            "October 30, 2026 vendor announcement describes One Blood Motorcycle Club 2026 Annual at matching Jacksonville venue and expressly welcomes people who are not club members to purchase food. This is vendor-stated food/event access only, not organizer-confirmed ride access."
+          ]
+        },
+        {
+          "url": "https://www.onebloodmc35.com/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "former official site",
+          "access": "live fetch failed; indexed historical version remains visible",
+          "result": "reject-current",
+          "fields": [],
+          "factNotes": [
+            "Cached official site had a club-domain contact page; live retrieval failed and cannot establish current ownership or contact functionality. Do not restore obsolete site or cached phone/email from it."
+          ]
+        }
+      ],
+      "nextCheck": "Check the public profile's private-message option without submitting anything; if usable, add chapter contact URL and audited event-only visitor description. Recheck actual current bike eligibility. Do not restore expired URL or label general guest riding.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    },
+    {
+      "slug": "scorpions-mc-oakland-county-south-lyon-mi",
+      "placeId": "ChIJraw-YA5XI4gRvZDKM4ILpYE",
+      "expectedName": "Scorpions MC Oakland County",
+      "recordNamespace": "clubs.json",
+      "expectedSlug": "scorpions-mc-oakland-county-south-lyon-mi",
+      "expectedState": "mi",
+      "priorNextCheck": "verify-contact",
+      "disposition": "near-resolution; authenticated current chapter page",
+      "verification": {
+        "chapterContact": "public chapter Page authenticated; direct inquiry mechanism unverified",
+        "participation": "chapter-authored November 2026 dinner/raffle and prior public 2025 event",
+        "confidence": "high page identity and dates; medium contact candidate"
+      },
+      "proposedChanges": {
+        "discovery": {
+          "contactGuidance": "Look for the chapter’s Scorpions M/C Oakland County Facebook Page, not the Detroit or another chapter’s page. Confirm the next guest invitation before traveling.",
+          "guestParticipation": "The Oakland County chapter advertised its September 2025 pig roast as public. In November 2026 it advertised a memorial wild-game dinner with raffle tickets at the door and subsequently thanked attendees and supporters. Confirm the next event’s invitation and entry terms separately; neither event grants clubhouse or riding access."
+        }
+      },
+      "conditionalChanges": {
+        "requires": "Confirm chapter Page Message button or an explicit general inquiry instruction; do not use numbers sourced only from directories.",
+        "discovery": {
+          "contactUrl": "https://www.facebook.com/people/Scorpions-MC-Oakland-County/100064485846130/"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.facebook.com/people/Scorpions-MC-Oakland-County/100064485846130/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter public Facebook Page",
+          "access": "public page and contact lookups; post author identity matched",
+          "result": "accepted identity/announcement only",
+          "fields": [
+            "discovery.contactGuidance"
+          ],
+          "factNotes": [
+            "Exact Oakland County chapter page name, Page ID 100064485846130 and nonprofit category; no published phone, email or external website returned. Direct-message action not confirmed."
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037czkqA7dJ6EhFHtNCP43KV6EPUYg4nRaeBqW9NyNd4jurYKNVmgtvvVckGG5yDfFl&id=100064485846130",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter-authored Facebook post",
+          "access": "public post feed",
+          "result": "accepted event-specific",
+          "fields": [
+            "discovery.guestParticipation"
+          ],
+          "factNotes": [
+            "November 26, 2026 post advertised dinner and raffle tickets at the door. Does not specify general eligibility."
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TSm8U4s4c2JUV4rhQWEp69QZhUqPBVtVt93j9xgeNNU7eVhNQtZHmZRu4q4Ro1nVl&id=100064485846130",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter-authored Facebook post",
+          "access": "public post feed",
+          "result": "accepted historical completion",
+          "fields": [
+            "discovery.guestParticipation"
+          ],
+          "factNotes": [
+            "November 29, 2026 follow-up thanked attendees, supporters and members at the Tom Reed memorial dinner."
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/events/scorpions-motorcycle-club/scorpions-mc-oakland-county-annual-pig-roast-and-bike-give-away/681137717779107/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter event listing",
+          "access": "prior December 13 evidence retained; current direct post lookup not found",
+          "result": "prior evidence only",
+          "fields": [],
+          "factNotes": [
+            "December 13 review had a public invitation for September 6, 2025. Do not generalize that historic invitation."
+          ]
+        },
+        {
+          "url": "https://abateofmichigan.org/sustaining-members",
+          "checkedAt": "2026-12-17",
+          "sourceType": "recognized motorcycle rights association",
+          "access": "page read",
+          "result": "accepted identity only",
+          "fields": [],
+          "factNotes": [
+            "ABATE identifies Oakland County in its recognition certificate description. Does not specify chapter inquiry route."
+          ]
+        }
+      ],
+      "nextCheck": "Confirm inquiry mechanism on the verified public page. Record the November 2026 event as historical only; preserve guest-search exclusion until contact threshold and guest classification are reviewed.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    },
+    {
+      "slug": "stnmc-anchorage-ak",
+      "placeId": "ChIJAQDHf4WXyFYRjcbwB1q0xVw",
+      "expectedName": "STNMC",
+      "priorNextCheck": "verify-contact",
+      "disposition": "near-resolution; authenticated public announcements, private inquiry unresolved",
+      "verification": {
+        "chapterContact": "chapter Page matched; private channel not verified",
+        "participation": "chapter-authored Aug 2026 invitation and event completion",
+        "confidence": "high identity and historical event; low private inquiry utility"
+      },
+      "proposedChanges": {
+        "discovery": {
+          "contactGuidance": "The Second to None M/C – Anchorage, Alaska Facebook Page posts chapter event announcements. If a private inquiry option is available, use it for general questions; do not share personal recovery information publicly or use merchandise checkout to inquire.",
+          "guestParticipation": "The Anchorage club invited supporters to its August 15, 2026 anniversary party and later thanked attendees. Ask about a new event and its guest conditions before visiting. Attendance at that party did not establish permission to ride."
+        }
+      },
+      "conditionalChanges": {
+        "requires": "A private chapter messaging option or organizational contact explicitly appropriate for general club enquiries, not the shop.",
+        "discovery": {
+          "contactUrl": "https://www.facebook.com/SecondToNoneMC/"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.facebook.com/SecondToNoneMC/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter public Facebook Page",
+          "access": "structured public profile/contact lookup and public feed",
+          "result": "accepted announcement identity",
+          "fields": [
+            "discovery.contactGuidance"
+          ],
+          "factNotes": [
+            "Exact Page name and Anchorage, Alaska location, Page ID 100070658422991, links previous reviewed organizational website, and matches stated fellowship purpose. No published phone/email was returned; private-message option not verified."
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/SecondToNoneMC/posts/we-here-second-to-none-mc-would-like-to-get-the-attention-of-our-faithful-follow/1066318282400109/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter-authored Facebook post",
+          "access": "public post text and timestamp retrieved",
+          "result": "accepted event-specific",
+          "fields": [
+            "discovery.guestParticipation"
+          ],
+          "factNotes": [
+            "August 1, 2026 post invited followers to the August 15 anniversary party."
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/SecondToNoneMC/posts/pfbid04Qgn95yYCfX2fGiVh9ZUFxYWHxdYUrzGNZqUqF3epwaAzo6LjMTNE7PKSJPkShPbl",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter-authored Facebook post",
+          "access": "public post feed",
+          "result": "accepted historical completion",
+          "fields": [
+            "discovery.guestParticipation"
+          ],
+          "factNotes": [
+            "August 19, 2026 post thanked supporters who had attended the 19th anniversary."
+          ]
+        },
+        {
+          "url": "https://www.mrf.org/sustaining-members/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "recognized motorcycle association",
+          "access": "page read",
+          "result": "accepted corroboration",
+          "fields": [],
+          "factNotes": [
+            "List dated Dec 1, 2026 includes Second To None MC in Alaska but provides no individual link."
+          ]
+        },
+        {
+          "url": "https://www.secondtononemcalaska.com/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "chapter merchandise website",
+          "access": "live page retrieved",
+          "result": "reject as inquiry",
+          "fields": [],
+          "factNotes": [
+            "Store offers merchandise and donations; did not expose a club inquiry route in the retrieved content. Not an appropriate way to disclose recovery information."
+          ]
+        }
+      ],
+      "nextCheck": "Verify private channel availability without messaging or disclosing personal information; ask for new event participation conditions separately.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    },
+    {
+      "slug": "tru-ryderz-motorcycle-club-columbus-ga",
+      "placeId": "ChIJVVVVVaXLjIgR7aAwcDTsqzg",
+      "expectedName": "Tru Ryderz Motorcycle Club",
+      "priorNextCheck": "verify-contact",
+      "disposition": "retain-exclusion; association referral lead",
+      "verification": {
+        "chapterContact": "recognized regional affiliation corroborated, no current chapter inquiry",
+        "participation": "current/dated visitor conditions unverified",
+        "confidence": "high association listing; low local contact and access"
+      },
+      "proposedChanges": {
+        "discovery": {
+          "contactGuidance": "The Georgia Council lists Tru Ryderz MC under the Columbus Bikers’ Alliance, in addition to the affiliated chapter history identifying Columbus as its founding city. The council’s contact is for administrative or scheduling questions, not a confirmed Columbus chapter invitation. Verify the chapter before planning a visit."
+        }
+      },
+      "conditionalChanges": null,
+      "sources": [
+        {
+          "url": "https://www.thegacouncil.com/clubhouse-respect",
+          "checkedAt": "2026-12-17",
+          "sourceType": "recognized Georgia motorcycle council",
+          "access": "page read",
+          "result": "accepted affiliation only",
+          "fields": [
+            "discovery.contactGuidance"
+          ],
+          "factNotes": [
+            "Lists Tru Ryderz MC in Columbus Bikers’ Alliance roll alongside several other clubs. Does not give direct chapter contact or participation conditions."
+          ]
+        },
+        {
+          "url": "https://www.thegacouncil.com/contact",
+          "checkedAt": "2026-12-17",
+          "sourceType": "council contact page",
+          "access": "page read",
+          "result": "referral lead only",
+          "fields": [
+            "discovery.contactGuidance"
+          ],
+          "factNotes": [
+            "Public council email is explicitly for web/calendar, board appointments, marketing and administrative questions. Editorial staff may ask for a chapter-published inquiry route; no guarantee it handles member inquiries."
+          ]
+        },
+        {
+          "url": "https://truryderzfayettevill.wixsite.com/trfnc/about",
+          "checkedAt": "2026-12-17",
+          "sourceType": "official affiliated chapter history",
+          "access": "page excerpt read",
+          "result": "accepted historical identity",
+          "fields": [],
+          "factNotes": [
+            "Fayetteville chapter history names Columbus as founding city. Do not use its contact or rules for Columbus."
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/296375627208283",
+          "checkedAt": "2026-12-17",
+          "sourceType": "candidate Columbus Facebook destination from mirrored listing",
+          "access": "public provider lookup",
+          "result": "reject-current",
+          "fields": [],
+          "factNotes": [
+            "Profile/contact lookups found no public page; post provider returned private. Do not link or identify private accounts."
+          ]
+        },
+        {
+          "url": "https://projects.propublica.org/nonprofits/organizations/273729708/202511059349303206/full/",
+          "checkedAt": "2026-12-17",
+          "sourceType": "IRS filing reproduction",
+          "access": "indexed filing read",
+          "result": "reject as chapter contact",
+          "fields": [],
+          "factNotes": [
+            "2024 tax-year filing identifies national entity in Glen Allen, Virginia; Columbus aggregator data is inconsistent. Do not publish national filing telephone or mailing address as a Columbus chapter route."
+          ]
+        }
+      ],
+      "nextCheck": "Ask Georgia Council for a Columbus Bikers' Alliance chapter-controlled public contact and current guest terms. Verify through local chapter material and do not infer permission from national filings or other cities.",
+      "exclusions": {
+        "guestSearch": "preserve-until-editorial-review",
+        "fixedAdPlacement": "preserve",
+        "streetDirections": "do-not-restore-unreviewed",
+        "phone": "do-not-restore-unreviewed",
+        "websiteHold": "preserve-existing-holds"
+      }
+    }
+  ]
+}
