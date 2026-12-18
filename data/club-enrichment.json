@@ -13355,6 +13355,15 @@
       "location": {
         "city": "Pembroke Pines",
         "state": "fl"
+      },
+      "description": "American Voyager Association uses Pembroke Pines as its headquarters in its bylaws. For a rider planning a trip, the annual rally location matters more. The association advertises its June 2027 rally in Mansfield, Pennsylvania. Compare membership and rally registration separately. The membership page allows a couple sharing an address to apply together, and the online process asks for the application details before payment.",
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "touring"
+        ],
+        "membershipEligibility": "The US membership page lists $25 for an individual or a couple at the same address. Check handling charges before paying.",
+        "ridingArea": "The association advertises Mansfield, Pennsylvania for its June 2027 international rally. Pembroke Pines is the headquarters listed in the bylaws."
       }
     },
     "evidence": [
@@ -13390,10 +13399,57 @@
         "factNotes": [
           "States its motorcycle focus and 2013 corporate headquarters in Pembroke Pines."
         ]
+      },
+      {
+        "url": "https://www.amervoyassoc.org/bylaws.php",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The restated bylaws place headquarters in Pembroke Pines.",
+          "They describe Florida incorporation.",
+          "Membership involves annual dues."
+        ]
+      },
+      {
+        "url": "https://www.amervoyassoc.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The association addresses motorcycle travelers and advertises the 2027 Mansfield rally."
+        ]
+      },
+      {
+        "url": "https://www.amervoyassoc.org/membership_overview.php",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "US membership covers a single rider or same-address couple for $25 plus handling."
+        ]
+      },
+      {
+        "url": "https://www.amervoyassoc.org/membership_temp.php",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The association asks applicants to complete the required form fields before payment."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -13516,11 +13572,8 @@
     "expectedSlug": "badd-miami-fl",
     "expectedState": "fl",
     "expectedName": "BADD",
-    "listingStatus": "confirmed-club",
-    "changes": {
-      "name": "Bikers Against Drunk Drivers (BADD)",
-      "website": "https://baddworldwide.org/"
-    },
+    "listingStatus": "excluded",
+    "changes": {},
     "evidence": [
       {
         "url": "https://baddworldwide.org/pages/contact",
@@ -13565,10 +13618,20 @@
         "factNotes": [
           "Describes drunk-driving awareness through public promotion and drawings."
         ]
+      },
+      {
+        "url": "https://baddworldwide.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "BADD describes a prevention campaign with tours and public outreach. The Miami office is not identified as a motorcycle club."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. BADD describes a prevention campaign with tours and public outreach. The Miami office is not identified as a motorcycle club. Remove from riding club results. No conclusion about closure."
   },
   {
     "recordNamespace": "clubs.json",
@@ -13698,7 +13761,14 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "name": "Buffalo Soldiers Motorcycle Club Orlando",
-      "website": "https://www.bsmcorlfl.com/"
+      "website": "https://www.bsmcorlfl.com/",
+      "description": "The Orlando Buffalo Soldiers chapter combines motorcycle history with local education work. Its history dates the chapter charter to 2007 and describes scholarships for high school seniors and returning recipients. The 2026 announcement separated academic and vocational applications. That deadline has passed. For a school partnership, ask which program fits the student and whether a new application cycle has opened before sending any materials.",
+      "discovery": {
+        "kind": "volunteer",
+        "contactUrl": "https://www.bsmcorlfl.com/contact-us/",
+        "contactGuidance": "Use the Orlando inquiry form for sponsorship or program questions. The post office box is for mail.",
+        "ridingArea": "The club lists an Orlando mailing address. Ask the chapter for an event location before traveling."
+      }
     },
     "evidence": [
       {
@@ -13744,10 +13814,46 @@
         "factNotes": [
           "Identifies the Orlando Buffalo Soldiers chapter, matching the proposed corrected name; original record says Dallas."
         ]
+      },
+      {
+        "url": "https://www.bsmcorlfl.com/history/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "listingStatus",
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The Orlando chapter dates its charter to 2007.",
+          "Its history discusses the 9th and 10th Cavalry.",
+          "Scholarships include new and continuing recipients."
+        ]
+      },
+      {
+        "url": "https://www.bsmcorlfl.com/bsmc-orlando-scholarship/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The academic and vocational applications had a January 25, 2026 deadline."
+        ]
+      },
+      {
+        "url": "https://www.bsmcorlfl.com/contact-us/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The chapter lists an Orlando PO box and a public inquiry form."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review. The legacy Dallas slug already has an approved Orlando identity. Retain the stable URL. Public guidance is limited to the cited sources. No imported street or phone verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -13757,7 +13863,8 @@
     "expectedName": "CVMA Chapter 20-1",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://cvmaflorida.org/"
+      "website": "https://cvmaflorida.org/",
+      "description": "Florida Chapter 20-1 helps veterans and veteran care facilities. The chapter invites prospective members to start a conversation at an event or meeting even without a motorcycle. Full membership has separate requirements, including verification of combat service and a motorcycle of at least 500 cc. Ask about supporter and auxiliary eligibility to compare the different roles."
     },
     "evidence": [
       {
@@ -13781,10 +13888,43 @@
         "factNotes": [
           "Identifies CVMA Florida chapter 20-1 in the site title and content."
         ]
+      },
+      {
+        "url": "https://cvmaflorida.org/fl-chapters/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "description"
+        ],
+        "factNotes": [
+          "The Florida roster identifies 20-1 in Rockledge."
+        ]
+      },
+      {
+        "url": "https://cvmaflorida.org/about/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The chapter includes military veterans and assists veterans and care facilities."
+        ]
+      },
+      {
+        "url": "https://cvmaflorida.org/join-cvma-20-1/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The chapter welcomes questions at meetings without a bike.",
+          "Full membership requires verified combat service.",
+          "Full membership requires a motorcycle of 500 cc or more."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. Both records identify 20-1 on the same domain. Retain Rockledge as listed by the state association and route the Palm Bay record here."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14011,7 +14151,19 @@
     "expectedName": "Central Florida Motorcycle Riders Headquarters",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://www.cfmrhq.com/"
+      "website": "https://www.cfmrhq.com/",
+      "description": "Central Florida Motorcycle Riders pairs social bike nights with scenic runs and charity rides. For a first ride, ask how the pace groups work and whether the group has a sweep rider. CFMR describes a briefing before every ride and sweep support on larger outings. Its restaurant tour moved between venues, including Orlando and Winter Park. Check for a new announcement before following directions from that tour.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "road-social"
+        ],
+        "membershipEligibility": "The free Rider tier includes public event RSVPs. Supporter adds priority for limited rides. Crew roles are by invitation.",
+        "bikeRequirements": "CFMR welcomes different makes and models and asks riders to bring a road-ready motorcycle.",
+        "ridingArea": "The December 2025 restaurant tour included Orlando and a one-night Winter Park listing. Confirm the current gathering point.",
+        "calendarUrl": "https://www.cfmrhq.com/events"
+      },
+      "name": "Central Florida Motorcycle Riders"
     },
     "evidence": [
       {
@@ -14035,10 +14187,61 @@
         "factNotes": [
           "Advertises Oct. 31–Nov. 1, 2026 Jennings track weekend under CFMR; contact matches the existing listing, but completion was not independently verified."
         ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/about",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "name",
+          "description",
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "CFMR identifies itself as Central Florida Motorcycle Riders.",
+          "Its programs include charity rides and bike nights.",
+          "Briefings precede rides and larger groups have sweep support."
+        ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/events",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The events page describes a December 2025 restaurant tour.",
+          "It names an Orlando stop.",
+          "Winter Park was advertised as a single evening."
+        ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/membership",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The free, supporter and invitation tiers have different RSVP and planning privileges."
+        ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements",
+          "description"
+        ],
+        "factNotes": [
+          "The FAQ describes groups by pace and accepts road-ready bikes across makes and models."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review. A past Orlando stop supports the area. Drop the headquarters claim and do not repurpose a sponsor email for visitors. Public guidance is limited to the cited sources. No imported street or phone verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14048,7 +14251,18 @@
     "expectedName": "Combat veterans motorcycle association",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://www.cvmafl2013.org/"
+      "website": "https://www.cvmafl2013.org/",
+      "description": "Combat Veterans Motorcycle Association Chapter 20-13 serves Volusia County. Its calendar distinguishes a general membership meeting in Port Orange from the wider Florida rally. Before applying, check the membership category first. The chapter separates veterans with verified combat service, supporters and auxiliary members. Its dues table also separates the patch cost from annual dues, a useful distinction when estimating what the first year will cost.",
+      "discovery": {
+        "kind": "volunteer",
+        "contactUrl": "https://www.cvmafl2013.org/contact.html",
+        "guestParticipation": "People and organizations interested in helping may attend the general meeting. Give advance notice to be added to the agenda.",
+        "calendarUrl": "https://www.cvmafl2013.org/events.html",
+        "membershipEligibility": "Full membership requires proof of combat service. The chapter lists $20 annual dues for full members and $10 for support and auxiliary members, with patch costs separate.",
+        "bikeRequirements": "The chapter’s FAQ specifies a motorcycle of at least 500 cc with registration and insurance in the applicant’s name. Confirm the rules for your category.",
+        "ridingArea": "Chapter 20-13 lists general membership meetings in Port Orange. Ask the chapter before attending."
+      },
+      "name": "Combat Veterans Motorcycle Association Chapter 20-13"
     },
     "evidence": [
       {
@@ -14072,10 +14286,59 @@
         "factNotes": [
           "Live page lists September 19, 2026 ninth annual poker run in DeLand among past events; listing alone does not prove completion."
         ]
+      },
+      {
+        "url": "https://www.cvmafl2013.org/contact.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The contact page invites interested visitors to the general meeting and requests notice for the agenda."
+        ]
+      },
+      {
+        "url": "https://cvmaflorida.org/fl-chapters/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "name",
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The state roster pairs 20-13 with Port Orange."
+        ]
+      },
+      {
+        "url": "https://www.cvmafl2013.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The chapter serves Volusia County veterans.",
+          "Its FAQ gives combat service, motorcycle size and insurance requirements.",
+          "The dues table separates full from support and auxiliary and excludes patch charges."
+        ]
+      },
+      {
+        "url": "https://www.cvmafl2013.org/events.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The calendar distinguishes meetings in Port Orange from the Florida rally."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14225,7 +14488,24 @@
     "expectedName": "Florida Trials Association Motorcycle Club, Inc.",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://floridatrialsassoc.com/"
+      "website": "https://floridatrialsassoc.com/",
+      "description": "Florida Trials Association gives newcomers a way to see observed trials before choosing a class. Watch how riders balance through a section and compare the different lines through the same terrain. The club invites spectators and lets competitors select a line by skill level. Its AMA charter lists Fort Myers, while the series moves between riding areas. Check both the site and the entry deadline for the chosen round.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing",
+          "trail-offroad"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc9d-81ef-0b404320c2d6",
+        "calendarUrl": "https://floridatrialsassoc.com/event-schedule/",
+        "guestParticipation": "The club invites first-time visitors to watch and meet riders. For competition, select a line suited to your experience.",
+        "ridingArea": "The 2026–27 schedule includes Croom, Bone Valley and Promise Ranch. Online entry closes at 7 p.m. the day before each event. Verify any on-site entry exception."
+      },
+      "name": "Florida Trials Association",
+      "location": {
+        "city": "Fort Myers",
+        "state": "fl"
+      }
     },
     "evidence": [
       {
@@ -14249,10 +14529,55 @@
         "factNotes": [
           "Identifies Florida Trials Association and its observed motorcycle trials activities."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc9d-81ef-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "location",
+          "listingStatus",
+          "discovery.contactUrl",
+          "description"
+        ],
+        "factNotes": [
+          "The AMA lists Fort Myers.",
+          "The charter names Florida Trials Association Motorcycle Club.",
+          "The charter links the association domain and lists email."
+        ]
+      },
+      {
+        "url": "https://floridatrialsassoc.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "name",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Observed motorcycle trials emphasize balance and control.",
+          "Riders choose difficulty lines.",
+          "Newcomers are invited to watch."
+        ]
+      },
+      {
+        "url": "https://floridatrialsassoc.com/event-schedule/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The season includes three named sites.",
+          "Registration closes at 7 p.m. the previous day.",
+          "Some past rounds listed on-site exceptions."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review. Replace Windermere with the charter locality. This is not a practice site. Public guidance is limited to the cited sources. No imported street or phone verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14307,6 +14632,12 @@
       "location": {
         "city": "Margate",
         "state": "fl"
+      },
+      "description": "Gideons Motorcycle Club brings Christian ministry into rides and service projects. Founded in Brazil in 2011, it now lists its international headquarters in Margate. Florida riders have a choice of contacts to investigate. Its directory lists Jacksonville and a Central Florida chapter in Orlando separately from headquarters. When asking about a gathering, include the chapter name to get directions for the right region.",
+      "discovery": {
+        "kind": "traditional-mc",
+        "membershipEligibility": "The club describes a Christian mission and welcomes men and women from different riding backgrounds. Ask about the process for a particular chapter.",
+        "ridingArea": "The club lists Margate for headquarters, Orlando for Central Florida and a separate Jacksonville chapter."
       }
     },
     "evidence": [
@@ -14342,10 +14673,38 @@
         "factNotes": [
           "Lists international headquarters in Margate at the location matching this directory record."
         ]
+      },
+      {
+        "url": "https://www.gideonsmcusa.com/blank",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "listingStatus"
+        ],
+        "factNotes": [
+          "International headquarters is in Margate.",
+          "Jacksonville has a separate listing.",
+          "The Central Florida entry names Orlando."
+        ]
+      },
+      {
+        "url": "https://www.gideonsmcusa.com/usa-1",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The club began in Brazil in 2011.",
+          "It identifies as a Christian motorcycle ministry.",
+          "It welcomes men and women from different riding backgrounds."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14382,10 +14741,20 @@
         "factNotes": [
           "Lists Edgewater clubhouse and the 2026 event; 2027 dates are not updated."
         ]
+      },
+      {
+        "url": "https://festivalnet.com/89507/Edgewater-Florida/Specialty-Theme-Events/Leather-Lace-MC-Open-House-Bike-Rodeo",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "FestivalNet links Leather & Lace MC with Edgewater and flags the March 2027 dates as not updated."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida identity check. FestivalNet links Leather & Lace MC with Edgewater and flags the March 2027 dates as not updated. No verified visitor or membership terms."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14831,7 +15200,14 @@
       "location": {
         "city": "Dunedin",
         "state": "fl"
-      }
+      },
+      "description": "Suncoast Brotherhood combines motorcycle rights advocacy with a community toy run. Its website header lists Palm Harbor, but the December 2026 calendar lists a general membership meeting and a separate board meeting in Dunedin. The city’s 2025 toy run notice gives another reason to check the schedule closely. Sign-up began three hours before the escorted ride departed.",
+      "discovery": {
+        "kind": "advocacy",
+        "calendarUrl": "https://suncoastbrotherhood.com/",
+        "ridingArea": "The December 2026 calendar places meetings in Dunedin. Use the calendar to distinguish a general meeting from a board session or an annual ride."
+      },
+      "website": "https://suncoastbrotherhood.com/"
     },
     "evidence": [
       {
@@ -14855,10 +15231,37 @@
         "factNotes": [
           "Advertises Suncoast Brotherhood’s 45th toy run in Dunedin for Pinellas children."
         ]
+      },
+      {
+        "url": "https://suncoastbrotherhood.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "website",
+          "discovery.kind",
+          "discovery.ridingArea",
+          "discovery.calendarUrl",
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The mission concerns motorcycle rights.",
+          "The header names Palm Harbor.",
+          "The December calendar lists separate general and board meetings in Dunedin."
+        ]
+      },
+      {
+        "url": "https://www.dunedin.gov/Events-directory/2025-Events-Meetings/2025-Special-Events/Suncoast-Brotherhoods-45th-Annual-Motorcycle-Toy-Run",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The 2025 city notice gives 9 a.m. signup and noon departure."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -37447,5 +37850,936 @@
     ],
     "verifiedAt": "2026-12-18",
     "reviewNote": "Identity match only. The archived application is dated 2019 and the pages are HTTP. Keep the phone, street address and application out of public contact fields."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amasarasotaareadirtr_mjrcua8r",
+    "expectedSlug": "sarasota-area-dirt-riders-association-arcadia-fl",
+    "expectedState": "fl",
+    "expectedName": "Sarasota Area Dirt Riders Association",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Sarasota Area Dirt Riders Association has three different place names to sort out before a race weekend. Its AMA charter lists Arcadia. The association’s 2025 hare scramble appears in the results at Bartow. The Florida Trail Riders calendar puts the next listed round in Ona and marks a November 2026 weekend there as canceled for rain. Check the status of the specific round before loading the trailer.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb9d-9265-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact for Sarasota Area Dirt Riders Association to confirm the host and the final rider instructions.",
+        "ridingArea": "Look for SADRA in the series schedule. It lists Ona for April 24 and 25, 2027. The November 2026 Ona listing is marked canceled.",
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb9d-9265-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "description"
+        ],
+        "factNotes": [
+          "Sarasota Area Dirt Riders Association has an AMA club charter.",
+          "Arcadia is its listed location.",
+          "The record supplies a public email route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cb9d-9265-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The 2012 event listing names Ona.",
+          "The 2013 listing names Myakka City.",
+          "The October 25, 2025 hare scramble listing names Bartow."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The April 2027 hare scramble is listed in Ona."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/hare-scrambles-live-scoring-and-race-results",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The April 2027 hare scramble is listed in Ona. The series result table also names the host."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The November 2026 SADRA round in Ona is marked canceled due to rain."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amabstrincarcherfl_mjrcua8r",
+    "expectedSlug": "bstr-inc-archer-fl",
+    "expectedState": "fl",
+    "expectedName": "BSTR, Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Big Scrub Trail Riders runs two different kinds of off-road competition around Lake Butler. The 2026 Fox Squirrel was a hare scramble. The Armadillo was a sprint enduro with its own sanctioning and membership instructions. When choosing a round, match the event name as well as the town. Ask which memberships are required for that format before paying for a series membership.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c82c-1c97-0b46079ae6ef",
+        "contactGuidance": "Use the AMA charter contact for BSTR, Inc. to confirm the host and the final rider instructions.",
+        "ridingArea": "The AMA lists BSTR in Archer. The 2027 calendar lists the February hare scramble and April Armadillo in Lake Butler.",
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule",
+        "membershipEligibility": "The April 2026 Armadillo required AMA membership plus either FTR or SE&TRA membership. Check the new flyer for current options."
+      },
+      "name": "Big Scrub Trail Riders (BSTR)"
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c82c-1c97-0b46079ae6ef",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "description"
+        ],
+        "factNotes": [
+          "BSTR, Inc. has an AMA club charter.",
+          "Archer is its listed location.",
+          "The record supplies a public email route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c82c-1c97-0b46079ae6ef",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The 2026 Fox Squirrel entry names Lake Butler.",
+          "The 2026 Armadillo entry is an enduro.",
+          "Both names also appear in earlier seasons."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The February 2027 hare scramble is in Lake Butler."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/hare-scrambles-live-scoring-and-race-results",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The February 2027 hare scramble is in Lake Butler. The series result table also names the host."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-armadillo",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "name",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Big Scrub Trail Riders presents Armadillo.",
+          "The 2026 format was sprint enduro.",
+          "The flyer specifies AMA plus FTR or SE&TRA."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/bstr-event",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "name",
+          "description"
+        ],
+        "factNotes": [
+          "Big Scrub presents Fox Squirrel on February 14 and 15, 2026."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "BSTR Armadillo is listed for April 18, 2027."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amatreasurecoasttrai_mjrcua8r",
+    "expectedSlug": "treasure-coast-trail-riders-inc-fort-pierce-fl",
+    "expectedState": "fl",
+    "expectedName": "Treasure Coast Trail Riders, Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Treasure Coast Trail Riders has conflicting venue listings before its May 2027 hare scramble. The AMA event record names Okeechobee. Florida Trail Riders lists Indiantown, also named on the 2026 Showdown flyer. Wait for the organizer’s final directions before booking lodging. When estimating costs, ask about the gate separately. The previous flyer priced weekend access and race entry on different lines.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cea8-95fa-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact for Treasure Coast Trail Riders, Inc. to confirm the host and the final rider instructions.",
+        "ridingArea": "For May 8, 2027, the AMA lists Okeechobee and the series lists Indiantown. Confirm the gate with the Fort Pierce charter contact.",
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cea8-95fa-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "description"
+        ],
+        "factNotes": [
+          "Treasure Coast Trail Riders, Inc. has an AMA club charter.",
+          "Fort Pierce is its listed location.",
+          "The record supplies a public email route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cea8-95fa-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "AMA lists Indiantown for January 2026.",
+          "The 2027 record names Okeechobee.",
+          "The AMA classifies it as hare scrambles and cross country."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The May 2027 TCTR round is listed at Indiantown."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/hare-scrambles-live-scoring-and-race-results",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The May 2027 TCTR round is listed at Indiantown. The series result table also names the host."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-treasure-coast-trail-riders-showdown-at-indiantown",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The January 2026 Showdown flyer identifies Treasure Coast Trail Riders.",
+          "The venue is Indiantown.",
+          "A weekend gate fee appears separately from entry fees."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amafloridasuncoasttr_mjrcua8r",
+    "expectedSlug": "florida-suncoast-trail-blazers-motorcycle-club-inc-lecanto-fl",
+    "expectedState": "fl",
+    "expectedName": "Florida Suncoast Trail Blazers Motorcycle Club, Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Florida Suncoast Trail Blazers lists Lecanto on its AMA charter, but the series lists Brooksville for its Coyote Hare Scrambles weekend. For January 2 and 3, 2027, the flyer lists a $30 weekend gate fee and separate race fees. Bike and quad entries rise from $70 in advance to $80 after pre-entry. Before adding those amounts to a family budget, check who needs a gate pass.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ccad-8678-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact for Florida Suncoast Trail Blazers Motorcycle Club, Inc. to confirm the host and the final rider instructions.",
+        "ridingArea": "Brooksville appears on the schedule for both the January 2027 hare scramble and September Croom enduro. Check the course entrance for each.",
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule",
+        "eventContactUrl": "https://floridatrailriders.com/pages/event-coyote-hare-scramble",
+        "bikeRequirements": "Florida Trail Riders requires chest and back protection for both hare scrambles and enduros in 2027."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ccad-8678-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "description"
+        ],
+        "factNotes": [
+          "Florida Suncoast Trail Blazers Motorcycle Club, Inc. has an AMA club charter.",
+          "Lecanto is its listed location.",
+          "The record supplies a public email route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-ccad-8678-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Brooksville appears in the 2002 enduro listing.",
+          "The January 2026 event was a hare scramble.",
+          "The January 2027 entry also names Brooksville."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The January 2027 race opens the hare scramble schedule in Brooksville."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/hare-scrambles-live-scoring-and-race-results",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The January 2027 race opens the hare scramble schedule in Brooksville. The series result table also names the host."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-coyote-hare-scramble",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.eventContactUrl"
+        ],
+        "factNotes": [
+          "The Coyote announcement names Suncoast Trail Blazers and an event contact.",
+          "January 2 and 3 are the advertised dates.",
+          "Weekend gate is $30. Bike and quad pre-entry is $70 and post-entry is $80."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/blogs/news/important-ftr-rule-changes-for-2027",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Both disciplines require chest and back protection from 2027."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The September Croom enduro is in Brooksville."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaoldschooldirtride_mjrcua8r",
+    "expectedSlug": "old-school-dirt-riders-inc-nokomis-fl",
+    "expectedState": "fl",
+    "expectedName": "Old School Dirt Riders, Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Old School Dirt Riders has a Nokomis charter and a history of organizing hare scrambles farther south in Punta Gorda. The series lists two separate Punta Gorda weekends in 2027. A rider comparing spring and fall should check the round number on the entry confirmation. The same host and town appear twice, and an older listing also uses a different spelling of the town.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ca35-8a47-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact for Old School Dirt Riders, Inc. to confirm the host and the final rider instructions.",
+        "ridingArea": "Florida Trail Riders lists Punta Gorda on April 10 and 11 and October 23 and 24, 2027. Look for rounds five and ten.",
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ca35-8a47-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "description"
+        ],
+        "factNotes": [
+          "Old School Dirt Riders, Inc. has an AMA club charter.",
+          "Nokomis is its listed location.",
+          "The record supplies a public email route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-ca35-8a47-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Myakka City appears on the 2007 record.",
+          "The December 2025 entry spells the town Ponte Gorda.",
+          "April 2026 lists Punta Gorda."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Old School Dirt Riders is listed for April and October at Punta Gorda in 2027."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/hare-scrambles-live-scoring-and-race-results",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Old School Dirt Riders is listed for April and October at Punta Gorda in 2027. The series result table also names the host."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amacentralfloridatra_mjrcua8r",
+    "expectedSlug": "central-florida-trail-riders-ocala-fl",
+    "expectedState": "fl",
+    "expectedName": "Central Florida Trail Riders",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Central Florida Trail Riders offers a choice between an enduro at Richloam and a hare scramble at Bartow on the 2027 calendar. The club’s AMA history pairs those same places with those formats in 2026. Before choosing the enduro, check whether the course crosses public land and whether the exhaust meets inspection requirements. The series makes spark arrestor rules depend on the venue.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c78c-808d-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact for Central Florida Trail Riders to confirm the host and the final rider instructions.",
+        "ridingArea": "The Ocala charter’s 2027 series dates are February 28 at Richloam for the enduro and October 9 and 10 in Bartow for the hare scramble.",
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule",
+        "bikeRequirements": "The 2027 FTR rule book requires a USFS-approved spark arrestor for enduros on public land. Ask whether the requirement applies to your event."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c78c-808d-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "description"
+        ],
+        "factNotes": [
+          "Central Florida Trail Riders has an AMA club charter.",
+          "Ocala is its listed location.",
+          "The record supplies a public email route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c78c-808d-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The March 2026 record names Richloam.",
+          "That event is an enduro.",
+          "The October 2026 Bartow entry is a hare scramble."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Bartow is scheduled for the October 2027 hare scramble."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/hare-scrambles-live-scoring-and-race-results",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Bartow is scheduled for the October 2027 hare scramble. The series result table also names the host."
+        ]
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0883/7978/5489/files/2027_Rule_Book_FINAL_110526.pdf?v=1794282230",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Spark arrestors may be required at particular events.",
+          "Enduros on public land require one.",
+          "Vehicles are inspected before affected events."
+        ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-scedule",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea",
+          "description"
+        ],
+        "factNotes": [
+          "February 28 is the CFTR Richloam enduro."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJoe5wlRTnnwwRUiv1aPj5kHk",
+    "expectedSlug": "southern-cruisers-riding-club-456-west-palm-beach-fl",
+    "expectedState": "fl",
+    "expectedName": "Southern Cruisers Riding Club - 456",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Southern Cruisers Chapter 456 organizes rides around West Palm Beach, from dinner outings to overnight trips. Its bike policy makes the chapter worth considering for riders with smaller motorcycles. The chapter accepts street-legal machines of any brand and sets no minimum displacement. Before committing to an overnight trip, ask an officer for the longest stretch between fuel stops and the expected cruising pace.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "road-social",
+          "touring"
+        ],
+        "contactUrl": "https://www.scrc456.com/",
+        "contactGuidance": "Scroll to Chapter 456 Officers for local questions. The join link takes you to the national club.",
+        "bikeRequirements": "Any street-legal motorcycle is welcome, with no brand or engine size restriction.",
+        "membershipEligibility": "Chapter 456 charges no dues. The national patch is optional.",
+        "ridingArea": "The chapter lists local routes in the Palm Beach area, longer trips and overnight rides."
+      },
+      "website": "https://www.scrc456.com/"
+    },
+    "evidence": [
+      {
+        "url": "https://www.scrc456.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "website",
+          "listingStatus",
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.bikeRequirements",
+          "discovery.membershipEligibility",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Chapter 456 names West Palm Beach and lists local officers.",
+          "The ride mix includes dinner outings and overnight trips.",
+          "It accepts any street-legal brand and engine size.",
+          "Membership is free and the national patch optional."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaamericangoldwinga_mjrcua8r",
+    "expectedSlug": "american-gold-wing-association-winter-haven-fl",
+    "expectedState": "fl",
+    "expectedName": "American Gold Wing Association",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "The American Gold Wing Association has an AMA charter in Winter Haven, but its Gold Classic has traveled across state lines. The AMA lists the 2022 ride in Carbondale, Illinois, the 2024 rally in La Vale, Maryland, and the 2025 ride in Winchester, Virginia. Riders looking for a local group can ask the charter contact about Florida outings before planning around the annual event.",
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "touring"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c466-7f72-0b404320c2d6",
+        "ridingArea": "Winter Haven is the charter city. Confirm the host town and overnight arrangements for the edition of the Gold Classic you plan to attend."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c466-7f72-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "description",
+          "discovery.contactUrl",
+          "discovery.ridingArea",
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The AMA identifies the American Gold Wing Association.",
+          "Winter Haven is the charter city.",
+          "The page gives an email inquiry route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c466-7f72-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "AMA lists the 2022 Gold Classic in Carbondale.",
+          "The 2024 rally listing names La Vale.",
+          "Winchester appears in the May 2025 road ride listing."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJk2gNj8jd2YgR9vX0WC0b04Y",
+    "expectedSlug": "homestead-driving-club-homestead-fl",
+    "expectedState": "fl",
+    "expectedName": "Homestead Driving Club",
+    "listingStatus": "excluded",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "http://www.homesteaddrivingclub.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The driving club asks drivers to bring cars to Homestead-Miami Speedway."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The driving club asks drivers to bring cars to Homestead-Miami Speedway. Remove from riding club results. No conclusion about closure."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJO2ybOMTM7wMRjVD47quOEZ0",
+    "expectedSlug": "level-up-moto-palm-bay-fl",
+    "expectedState": "fl",
+    "expectedName": "Level Up Moto",
+    "listingStatus": "excluded",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://www.levelupmoto.com/services",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "Level Up Moto advertises media, paid riding experiences and coaching. No club membership is identified."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Level Up Moto advertises media, paid riding experiences and coaching. No club membership is identified. Remove from riding club results. No conclusion about closure."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJb9k95v2R3ogRwFu-lrfl1Mk",
+    "expectedSlug": "p1-motor-club-port-st-lucie-fl",
+    "expectedState": "fl",
+    "expectedName": "P1 Motor Club",
+    "listingStatus": "excluded",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://p1motorclub.com/the-club/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "P1 markets private circuit driving and lifestyle amenities. No motorcycle club identity established."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "P1 markets private circuit driving and lifestyle amenities. No motorcycle club identity established. Remove from riding club results. No conclusion about closure."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaroadpiratesrcdayt_mjrcua8r",
+    "expectedSlug": "road-pirates-rc-daytona-beach-fl",
+    "expectedState": "fl",
+    "expectedName": "Road Pirates RC",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cf4a-7fba-0b43ca8524f3",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The AMA identifies a non-sanctioning Road Pirates RC charter in Daytona Beach."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida identity check. The AMA identifies a non-sanctioning Road Pirates RC charter in Daytona Beach. No verified visitor or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJ_bpZf2ux5YgRsyfC2KIpSeE",
+    "expectedSlug": "nolo-riders-of-jax-inc-jacksonville-fl",
+    "expectedState": "fl",
+    "expectedName": "Nolo Riders of Jax Inc",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://www.riderclubs.com/club/nolo-riders",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "RiderClubs names Nolo Riders in Jacksonville and describes weekend day rides. No scheduled event appeared."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida identity check. RiderClubs names Nolo Riders in Jacksonville and describes weekend day rides. No scheduled event appeared. No verified visitor or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJPbDiLhO5jkMRHwkP-_bXNEY",
+    "expectedSlug": "iron-legacy-motorcycle-miami-fl",
+    "expectedState": "fl",
+    "expectedName": "Iron Legacy Motorcycle",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://ironlegacymc.com/chapters/United-States",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The organization lists Miami and Aventura separately under Florida."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida identity check. The organization lists Miami and Aventura separately under Florida. No verified visitor or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amabikersagainstcopk_mjrcua8r",
+    "expectedSlug": "bikers-against-cop-killers-naples-fl",
+    "expectedState": "fl",
+    "expectedName": "Bikers Against Cop Killers",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c3f5-98ae-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The AMA lists Bikers Against Cop Killers in Naples with on-highway recreation."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida identity check. The AMA lists Bikers Against Cop Killers in Naples with on-highway recreation. No verified visitor or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amanorthfloridasouth_mjrcua8r",
+    "expectedSlug": "north-florida-south-alabama-motorcycle-club-inc-pensacola-fl",
+    "expectedState": "fl",
+    "expectedName": "North Florida South Alabama Motorcycle Club, Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c494-81ad-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "AMA names North Florida South Alabama Motorcycle Club in Pensacola."
+        ]
+      },
+      {
+        "url": "https://seraracing.com/the-clubs-of-sera",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The Clubs of SERA roster names North Florida South Alabama Motorcycle Club."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida identity check. AMA names North Florida South Alabama Motorcycle Club in Pensacola. No verified visitor or membership terms. SERA corroborates the name. The AMA history only shows two 2004 Ocala events."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_aman2deepryderzrctal_mjrcua8r",
+    "expectedSlug": "n2-deep-ryderz-rc-tallahassee-fl",
+    "expectedState": "fl",
+    "expectedName": "N2 Deep Ryderz RC",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c94a-99d3-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The N2 Deep Ryderz RC charter identifies Tallahassee and on-highway recreation."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida identity check. The N2 Deep Ryderz RC charter identifies Tallahassee and on-highway recreation. No verified visitor or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaghostryderzextrem_mjrcua8r",
+    "expectedSlug": "ghost-ryderz-extreme-motorcycle-club-tampa-fl",
+    "expectedState": "fl",
+    "expectedName": "Ghost Ryderz Extreme Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc92-8844-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "AMA lists Ghost Ryderz Extreme Motorcycle Club in Tampa. The imported site showed a construction notice."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "December 18 Florida identity check. AMA lists Ghost Ryderz Extreme Motorcycle Club in Tampa. The imported site showed a construction notice. No verified visitor or membership terms."
   }
 ]

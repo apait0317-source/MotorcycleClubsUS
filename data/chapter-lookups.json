@@ -95,5 +95,28 @@
       "vagos-mc-venice-venice-ca",
       "vagos-mc-victorville-victorville-ca"
     ]
+  },
+  {
+    "org": "outlaws-mc",
+    "state": "fl",
+    "slugs": [
+      "outlaws-mc-charlotte-county-charlotte-county-fl",
+      "outlaws-mc-cross-bayou-cross-bayou-fl",
+      "outlaws-mc-daytona-daytona-fl",
+      "outlaws-mc-gulf-coast-gulf-coast-fl",
+      "outlaws-mc-jacksonville-jacksonville-fl",
+      "outlaws-mc-lakeland-lakeland-fl",
+      "outlaws-mc-ocala-ocala-fl",
+      "outlaws-mc-orlando-orlando-fl",
+      "outlaws-mc-panama-city-panama-city-fl",
+      "outlaws-mc-pensacola-pensacola-fl",
+      "outlaws-mc-st-augustine-st-augustine-fl",
+      "outlaws-mc-st-pete-st-petersburg-fl",
+      "outlaws-mc-tampa-bay-tampa-bay-fl",
+      "outlaws-mc-treasure-coast-treasure-coast-fl",
+      "outlaws-mc-west-coast-west-coast-fl",
+      "outlaws-mc-west-palm-beach-west-palm-beach-fl"
+    ],
+    "note": "Florida names on the organization roster include Charlotte County, Gulf Coast and Tampa Bay. Regional names do not establish a city. The imported Treasure Coast label could not be matched to the roster. Use the city listings below only as chapter references."
   }
 ]

@@ -1,5 +1,5 @@
 import LegacyEntryLink from '@/components/LegacyEntryLink';
-import { californiaResources } from '@/lib/directory-lookups';
+import { regionalResources } from '@/lib/directory-lookups';
 import { basicLookup } from '@/lib/public-clubs';
 import { ACTIVITY_LABELS, hasGuestInformation } from '@/lib/market-discovery';
 import { RIDING_ACTIVITIES } from '@/lib/types';
@@ -79,7 +79,7 @@ export default async function StatePage({ params }: PageProps) {
   const intro = getStateIntro(code).map((paragraph, i) => ({
     paragraph, profile: clubs.find(club => club.slug === profiles?.[i]),
   })).filter(({ profile }) => !profiles || profile);
-  const resources = state.code === 'ca' ? californiaResources() : [];
+  const resources = regionalResources(state.code);
   const chapterOrgs = getVerifiedChapterOrgsForState(code);
   // Sparse reviewed coverage carries no ads.
   const indexable = isIndexableState(state);
@@ -138,7 +138,7 @@ export default async function StatePage({ params }: PageProps) {
 
       {resources.length > 0 && (
         <section id="regional" aria-labelledby="regional-title" className="mb-10 scroll-mt-24">
-          <h2 id="regional-title" className="text-2xl font-bold mb-2">Regional options in California</h2>
+          <h2 id="regional-title" className="text-2xl font-bold mb-2">Regional options in {state.name}</h2>
           <p className="text-gray-700 mb-3 max-w-3xl">Some groups rotate meeting places or cover several cities. Use these sources to check eligibility and where to start. Past events illustrate what to ask about before you travel.</p>
           <div className="grid gap-4 lg:grid-cols-2">
             {resources.map(item => (

@@ -1,11 +1,18 @@
-import lookupReviews from '@/data/california-lookup.json';
+import floridaReviews from '@/data/florida-lookup.json';
+import floridaResources from '@/data/florida-resources.json';
+import californiaReviews from '@/data/california-lookup.json';
 import groups from '@/data/chapter-lookups.json';
-import resources from '@/data/california-resources.json';
+import californiaResources from '@/data/california-resources.json';
 import registry from '@/data/verified-chapters.json';
 import { chapterOrgForId } from './chapter-orgs';
 import { matchesName } from './public-clubs';
 import { canOfferLink } from './link-review';
 import type { Club } from './types';
+
+export const resourceGroups = [
+  { state: 'ca', resources: californiaResources },
+  { state: 'fl', resources: floridaResources },
+];
 
 // An imported name can lead to coverage at a broader level. The imported
 // city never establishes a new chapter, meeting place or profile.
@@ -34,20 +41,27 @@ export function directoryLookups(clubs: Club[]) {
     }
     add(group.slugs, group.state, org.name, `/chapters/${org.slug}#state-${group.state}`, org.short);
   }
-  for (const resource of resources) {
-    add(resource.slugs, 'ca', resource.name, `/state/ca#resource-${resource.id}`);
+  for (const { state, resources } of resourceGroups) {
+    for (const resource of resources) {
+      add(resource.slugs, state, resource.name, `/state/${state}#resource-${resource.id}`);
+    }
   }
 
   // A duplicate of a chapter goes directly to its hub. Profile aliases
   // require an indexed target and would create an extra redirect here.
-  const duplicate = bySlug.get('combat-veterans-motorcycle-association-33-2-manteca-ca');
-  const chapter = bySlug.get('cvma-chapter-33-2-stockton-ca');
-  if (!duplicate || !chapter || chapterOrgForId(chapter.place_id)?.slug !== 'cvma'
-    || !chapter.editorial?.changes.description || !chapter.website
-    || new URL(duplicate.website).hostname !== new URL(chapter.website).hostname) {
-    throw new Error('Check the identity of California CVMA chapter 33-2');
+  for (const [state, original, target, prefix] of [
+    ['ca', 'combat-veterans-motorcycle-association-33-2-manteca-ca', 'cvma-chapter-33-2-stockton-ca', 'Combat Veterans Motorcycle Association 33-2'],
+    ['fl', 'cvmar-20-1-palm-bay-fl', 'cvma-chapter-20-1-rockledge-fl', 'CVMA(r) 20-1'],
+  ]) {
+    const duplicate = bySlug.get(original);
+    const chapter = bySlug.get(target);
+    if (!duplicate || !chapter || chapter.State !== state || chapterOrgForId(chapter.place_id)?.slug !== 'cvma'
+      || !chapter.editorial?.changes.description || !chapter.website
+      || new URL(duplicate.website).hostname !== new URL(chapter.website).hostname) {
+      throw new Error('Check the identity of ' + target);
+    }
+    add([original], state, chapter.name, `/chapters/cvma#${target}`, prefix);
   }
-  add([duplicate.slug], 'ca', chapter.name, `/chapters/cvma#${chapter.slug}`, 'Combat Veterans Motorcycle Association 33-2');
 
   function search(query: string, state: string) {
     if (!query) return [];
@@ -69,7 +83,8 @@ function usableSource(source: { url: string; checkedAt: string }) {
     && Number.isFinite(Date.parse(source.checkedAt)) && Date.parse(source.checkedAt) <= Date.now();
 }
 
-export function californiaResources() {
+export function regionalResources(state: string) {
+  const resources = resourceGroups.find(group => group.state === state)?.resources ?? [];
   return resources.map(({ id, name, body, sources }) => ({
     id, name, body: sources.every(usableSource) ? body : 'Some sources need another check. Confirm details with the organizer.',
     sources: sources.filter(usableSource),
@@ -78,7 +93,7 @@ export function californiaResources() {
 
 // Only specific, cited public instructions cross the client boundary.
 // Neither contact fields from the import nor internal review notes are used.
-const basicReviews = new Map(lookupReviews.map(review => [review.slug, review]));
+const basicReviews = new Map([...californiaReviews, ...floridaReviews].map(review => [review.slug, review]));
 export function lookupCity(club: Club) {
   return basicReviews.get(club.slug)?.withholdCity ? '' : club.City;
 }

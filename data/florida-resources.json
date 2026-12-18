@@ -1,0 +1,216 @@
+[
+  {
+    "id": "alternative",
+    "slugs": [
+      "alternative-mc-lehigh-acres-fl",
+      "alternative-clubhouse-port-st-lucie-fl"
+    ],
+    "name": "Alternative MC in Lee County and the Treasure Coast",
+    "body": "Alternative MC combines sober motorcycling with recovery support. Its Lee County page directs readers to a meeting in Fort Myers. The Treasure Coast page distinguishes a beginners meeting in Port St. Lucie from a book study and other meetings. Ask separately about motorcycle activities and about attending a meeting. A recovery schedule gives no permission to visit a clubhouse outside the listed gathering.",
+    "sources": [
+      {
+        "label": "Club purpose",
+        "url": "https://alternativemc.com/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Lee County",
+        "url": "https://alternativemc.com/lee-county-fl/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Treasure Coast",
+        "url": "https://alternativemc.com/treasure-coast-fl/",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "enforcers",
+    "slugs": [
+      "enforcers-motorcycle-club-alachua-gainesville-fl",
+      "enforcers-motorcycle-club-national-headquarters-port-orange-fl"
+    ],
+    "name": "Enforcers MC chapter inquiries",
+    "body": "Use the chapter list to find Alachua. The club describes its mother chapter as based in Palm Beach County. The old Port Orange headquarters label remains unconfirmed. The membership inquiry page asks for a cruiser and a motorcycle endorsement or willingness to obtain one. Ask which chapter covers your area and how the supporter provision applies before arranging a visit.",
+    "sources": [
+      {
+        "label": "Chapter list",
+        "url": "https://www.enforcers-mc.com/chapters",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Organization history",
+        "url": "https://www.enforcers-mc.com/about",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Membership inquiry",
+        "url": "https://www.enforcers-mc.com/contact",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "motor-maids",
+    "slugs": [
+      "motor-maids-florida-orlando-fl"
+    ],
+    "name": "Motor Maids in Florida",
+    "body": "Check motorcycle access and licensing before starting the application. The packet addresses women riding their own motorcycle or one belonging to an immediate family member and requires a motorcycle endorsement. For help finding a Florida contact, use the membership secretary or district directory. The Orlando label in the old directory gives no reliable meeting place.",
+    "sources": [
+      {
+        "label": "Application requirements (PDF)",
+        "url": "https://www.motormaidsinc.org/member/upload/documents/20024NewMemberPacketOnline.pdf?v=1713108439982503?v=2024041411",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Ways to apply",
+        "url": "https://www.motormaidsinc.org/join-today/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Membership secretary",
+        "url": "https://www.motormaidsinc.org/contact-us/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "District directors",
+        "url": "https://www.motormaidsinc.org/contact-us/contact-our-district-directors/",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "guard",
+    "slugs": [
+      "patriot-guard-riders-florida-northwest-pensacola-fl",
+      "florida-pgr-tallahassee-fl"
+    ],
+    "name": "Florida Patriot Guard Riders",
+    "body": "For a Northwest Florida mission, start with the Florida calendar and check the town on the individual notice. The state captain can help with questions about participation. You can volunteer without a motorcycle or veteran status. Wait for the instructions for a family invitation before traveling to a service.",
+    "sources": [
+      {
+        "label": "Florida captain and calendar",
+        "url": "https://patriotguard.org/FL/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Mission and participation",
+        "url": "https://patriotguard.org/about-us/",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "blue-knights",
+    "slugs": [
+      "blue-knights-international-law-enforcement-motorcycle-club-florida-ix-chapter-inc-port-orange-fl",
+      "blue-knights-florida-xxxiii-the-villages-fl"
+    ],
+    "name": "Blue Knights chapter locator",
+    "body": "The Blue Knights bring together active and retired law enforcement officers who ride. To check the Florida IX or XXXIII listings, keep the Roman numeral with your inquiry. The locator maps show charter locations. Request assistance from the conference if the chapter website is missing. Confirm the actual meeting town before choosing a route.",
+    "sources": [
+      {
+        "label": "Membership qualifications",
+        "url": "https://www.blueknights.org/membership.php",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Club and contacts",
+        "url": "https://www.blueknights.org/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Chapter directory",
+        "url": "https://blueknights.org/chapters.php",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "How to use the maps",
+        "url": "https://www.blueknights.org/chaptermaps.php",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "baca",
+    "slugs": [
+      "baca-florida-tampa-fl"
+    ],
+    "name": "Bikers Against Child Abuse in Florida",
+    "body": "Use the state page to identify the nearest chapter. Bay Bridges illustrates why the mailing town can be misleading. Its mail goes to Tarpon Springs, while the chapter lists its public meeting in New Port Richey. Check the December exception to the usual fourth Sunday and allow for the private session that follows the public meeting.",
+    "sources": [
+      {
+        "label": "Florida chapters",
+        "url": "https://bacaworld.org/florida/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Bay Bridges meeting details",
+        "url": "https://bacaworld.org/florida/bay-bridges-chapter/",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "four-kings",
+    "slugs": [
+      "four-kings-lemc-tampa-fl"
+    ],
+    "name": "Four Kings Florida chapters",
+    "body": "Four Kings lists a Gulf Coast chapter for St. Petersburg and an Alafia chapter for the Tampa Bay area. A Pinellas Park label alone cannot tell you which meeting to attend. The club describes members from a range of occupations including law enforcement. Ask the local chapter which membership requirements apply.",
+    "sources": [
+      {
+        "label": "Florida chapter names",
+        "url": "https://www.fourkingslemc.com/chapters",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Club background",
+        "url": "https://www.fourkingslemc.com/about",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "red-knights",
+    "slugs": [
+      "red-knights-motorcycle-club-west-palm-beach-fl"
+    ],
+    "name": "Red Knights firefighter motorcycle club",
+    "body": "The international club says current and former firefighters with a motorcycle and valid motorcycle license can join. It also describes family participation. Use its chapter map and ask the international secretary for help if the listing nearest West Palm Beach is unclear. Confirm the chapter number before using a local email address.",
+    "sources": [
+      {
+        "label": "Who can join",
+        "url": "https://www.redknightsmc.com/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Map and chapter contacts",
+        "url": "https://www.redknightsmc.com/chapter-locations-and-map",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "council",
+    "slugs": [
+      "florida-council-of-clubs-north-jacksonville-fl"
+    ],
+    "name": "North Florida Council of Clubs",
+    "body": "The council shares political information affecting motorcycle clubs. Its January 2027 notice gives separate times for board officers and state members in Titusville. Check the new notice before traveling from Jacksonville. Ask whether a delegate must represent a member club and which session applies to you.",
+    "sources": [
+      {
+        "label": "Council notices",
+        "url": "https://nflcoc.org/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "label": "Council directory",
+        "url": "https://councilofclubs.org/directory/",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  }
+]

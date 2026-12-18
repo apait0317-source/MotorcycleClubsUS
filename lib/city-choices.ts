@@ -10,6 +10,14 @@ interface Choice {
 }
 
 export const cityChoices: Record<string, Choice> = {
+  'fl/orlando': {
+    heading: 'Looking for a group ride or a school partnership?',
+    advice: 'For a first outing with Central Florida Motorcycle Riders, ask about the pace group and confirm the venue before leaving. The restaurant tour changed stops. For an education project, use the Buffalo Soldiers chapter form to ask about the next scholarship cycle. Its Orlando post office box is for mail.',
+    requires: [
+      ['central-florida-motorcycle-riders-headquarters-orlando-fl', 'membershipEligibility', 'ridingArea'],
+      ['buffalo-soldiers-motorcycle-club-dallastexas-orlando-fl', 'contactUrl', 'contactGuidance'],
+    ],
+  },
   'az/phoenix': {
     heading: 'How often can you get to a meeting?',
     advice: 'Fast’R expects monthly attendance. Ask for the next two dates and compare both with your work schedule. Eternal Kings describes the brotherhood it wants to build but gives less detail on attendance. Ask for a typical month before choosing between them.',

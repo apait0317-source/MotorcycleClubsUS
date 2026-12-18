@@ -7,13 +7,14 @@ import ClubPage from '@/app/clubs/[slug]/page';
 import StatePage from '@/app/state/[code]/page';
 import SearchPage from '@/app/search/page';
 import sitemap from '@/app/sitemap';
-import groups from '@/data/chapter-lookups.json';
+import chapterGroups from '@/data/chapter-lookups.json';
 import resources from '@/data/california-resources.json';
 import reviews from '@/data/california-lookup.json';
 import { clubRoute, getClubBySlug, getLegacyEntryTargets, isThinClub, isListableClub, searchClubs } from '@/lib/data';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 import { canOfferLink } from '@/lib/link-review';
 
+const groups = chapterGroups.filter(group => group.state === 'ca');
 const search = async (params: Record<string, string | undefined>) => load(renderToStaticMarkup(await SearchPage({
   searchParams: Promise.resolve({ state: 'ca', ...params }),
 })));
