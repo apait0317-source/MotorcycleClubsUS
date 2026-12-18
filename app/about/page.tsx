@@ -91,6 +91,13 @@ export default function AboutPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
         <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-18">December 18, 2026</time>. We checked the remaining California imports,
+          moved older chapter names to their organization directories and withheld conflicting city labels.
+          The <Link className="underline" href="/state/ca#regional">regional guide</Link> explains where meetings rotate
+          and how to check a race location. The <Link className="underline" href="/search?state=ca&basic=1">basic lookup</Link>{' '}
+          identifies questions that still need a local source.
+        </p>
+        <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-18">December 18, 2026</time>. We combined the Central Coast Motorcycle Association listing
           with <Link className="underline" href="/clubs/central-coast-trail-riders-association-san-luis-obispo-ca">Pozo Riders</Link>{' '}
           after the group confirmed both names on its website. We also flagged the canceled 2026{' '}

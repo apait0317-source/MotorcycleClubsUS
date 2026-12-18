@@ -31,8 +31,17 @@ test('each basic redirect reaches the exact correction row, even past the normal
     const $ = await search({ state: code, basic: '1' });
     const entries = $('li[id]');
     assert.equal(entries.length, records.length);
-    assert.equal($('article, a[href^="tel:"], a[href^="http"], ins, script').length, 0);
-    const links = new Map(entries.toArray().map(entry => [$(entry).attr('id'), $(entry).find('a').attr('href')]));
+    assert.equal($('article, a[href^="tel:"], a[href^="mailto:"], ins, script').length, 0);
+    // Only allow reviewed source links on the applicable row. Imported
+    // phone numbers, directions and unaudited websites remain private.
+    for (const link of $('a[href^="http"]').toArray()) {
+      const url = $(link).attr('href')!;
+      const slug = $(link).closest('li[id]').attr('id');
+      const record = records.find(item => item.slug === slug);
+      assert.ok(url.startsWith('https://') && canOfferLink(url));
+      assert.ok(record?.editorial?.evidence.some(item => item.url === url));
+    }
+    const links = new Map(entries.toArray().map(entry => [$(entry).attr('id'), $(entry).find('a[href^="/contact?"]').attr('href')]));
     for (const club of records) {
       const route = clubRoute(club);
       assert.ok(route.kind === 'redirect');
@@ -65,7 +74,7 @@ test('state activity counts lead to the matching reviewed results, with unreview
     assert.equal(result('a[href*="basic=1"]').length, 0);
     assert.equal(result('form[action="/compare"] input[name="club"]').length, result('article').length);
   }
-  const onlyBasic = getThinClubsByState('ca').find(c => c.slug.includes('norton-owners-club-san-francisco'))!;
+  const onlyBasic = getThinClubsByState('ca').find(c => c.slug.includes('golden-gate-bmw-riders-san-francisco'))!;
   const result = await search({ state: 'ca', q: onlyBasic.name });
   assert.equal(result('article').length, 0);
   assert.equal(result('a[href*="basic=1"]').length, 1);

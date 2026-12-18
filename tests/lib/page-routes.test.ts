@@ -26,7 +26,7 @@ test('a basic entry redirects to its anchored entry in the unreviewed lookup', (
 });
 
 test('a national chapter row redirects to its anchored entry on the organization hub', () => {
-  const chapters = routes.filter(({ route }) => route.kind === 'redirect' && route.href.startsWith('/chapters/'));
+  const chapters = routes.filter(({ club }) => CHAPTER_ORGS.some(org => club.place_id.startsWith(org.idPrefix)));
   assert.ok(chapters.length > 0);
   for (const { club, route } of chapters) {
     const org = CHAPTER_ORGS.find((entry) => club.place_id.startsWith(entry.idPrefix));

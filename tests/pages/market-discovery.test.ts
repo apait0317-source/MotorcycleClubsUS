@@ -51,7 +51,7 @@ test('a basic pilot entry has no page and a full profile needs an inline unit as
   delete process.env.NEXT_PUBLIC_AD_SLOT_INLINE;
   process.env.NEXT_PUBLIC_ADSENSE_ID = 'pub-0000000000000000';
   try {
-    const basicSlug = 'it-was-the-first-american-branch-of-the-norton-owners-club-san-francisco-ca';
+    const basicSlug = 'golden-gate-bmw-riders-san-francisco-ca';
     await assert.rejects(() => ClubPage({ params: Promise.resolve({ slug: basicSlug }) }), redirectsTo(`/search?state=ca&basic=1#${basicSlug}`));
     const full = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: 'ghostriders-mc-san-jose-ca' }) }));
     assert.doesNotMatch(full, /pagead2\.googlesyndication\.com/);

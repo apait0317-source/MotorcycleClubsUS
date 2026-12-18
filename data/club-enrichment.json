@@ -36833,5 +36833,594 @@
     ],
     "verifiedAt": "2026-12-18",
     "reviewNote": "Correct the basic entry to the AMA charter city. A past District 37 event does not establish a California base or a current riding program. No meeting address, guest terms or profile added."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJId7Kg7jZgoARwVMjMafqZ7c",
+    "expectedSlug": "old-crows-chico-ca",
+    "expectedState": "ca",
+    "expectedName": "Old Crows",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "website": "https://old-crows.ueniweb.com/",
+      "description": "Old Crows in Chico pairs a monthly hamburger run with local fundraising. There are two separate questions to settle before planning a first ride. The club limits membership by age and motorcycle make, and describes applications as limited. Its notice about a show and swap meet welcomes other clubs, but gives no firm date. Ask separately about the next run and whether visitors can attend the monthly meeting before applying.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "road-social"
+        ],
+        "contactUrl": "https://old-crows.ueniweb.com/",
+        "contactGuidance": "Use “Send a Message” on the Chico page to confirm the first Friday meeting and ask whether applications are open. The listing gives inconsistent phone details.",
+        "membershipEligibility": "Members must be at least 40. Ask about space before planning to apply.",
+        "bikeRequirements": "The club describes itself as Harley-Davidson only."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://old-crows.ueniweb.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "website",
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The club gives Chico as its locality and provides a message form.",
+          "Members must be at least 40 and the club identifies as Harley only.",
+          "The group organizes monthly hamburger runs and fundraisers.",
+          "The first Friday meeting and the proposed show are separate notices. The show has no firm date.",
+          "The phone in the invitation differs in length from the contact block."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Match by exact imported website and Chico contact location. Keep the partial telephone number, application availability and possible guest access out of contact fields."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "csv_harleyownersgrouplos_mjrbpnz8",
+    "expectedSlug": "los-angeles-hog-los-angeles-ca",
+    "expectedState": "ca",
+    "expectedName": "Los Angeles HOG",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "name": "Los Angeles H.O.G. Area #1 Chapter 0210",
+      "website": "https://la1hog.com/code/Home.aspx?Str=Y",
+      "location": {
+        "city": "El Segundo",
+        "state": "ca"
+      },
+      "description": "Los Angeles Area #1 is the Harley Owners Group chapter sponsored by Bartels’ Harley-Davidson. The name, sponsor and meeting place point to different places on a map. The chapter lists a Marina del Rey address and gives El Segundo for its general meeting. For a ride, check the calendar separately. The time in a ride listing is the departure time, so a rider who arrives then can miss the briefing.",
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "road-social"
+        ],
+        "contactUrl": "https://la1hog.com/code/AboutUs.aspx",
+        "calendarUrl": "https://la1hog.com/code/Calendar.aspx",
+        "contactGuidance": "Use the membership link on About Us. Ask whether a first visit is possible at the second Tuesday general meeting in El Segundo before arranging a ride.",
+        "ridingArea": "The website header lists Marina del Rey. The chapter lists El Segundo for its meeting. For a ride, confirm the departure point and arrive at least 15 minutes early with a full tank.",
+        "membershipEligibility": "For a local application, send both the chapter enrollment and release form and the LA1 supplemental form to the membership officer. Ask which national membership details to include."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://la1hog.com/code/Home.aspx?Str=Y",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "website",
+          "name",
+          "location",
+          "description",
+          "discovery.ridingArea",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The site identifies Los Angeles Area #1 Chapter #0210.",
+          "The page header lists Marina del Rey.",
+          "The general meeting announcement specifies El Segundo on the second Tuesday."
+        ]
+      },
+      {
+        "url": "https://la1hog.com/code/AboutUs.aspx",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Bartels’ Harley-Davidson sponsors the chapter.",
+          "The chapter organizes motorcycle rides and social gatherings for owners and families.",
+          "The membership officer handles inquiries via the About page."
+        ]
+      },
+      {
+        "url": "https://la1hog.com/code/UdpDisplay.aspx?UID=6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Calendar times are departures.",
+          "Riders are asked to arrive at least 15 minutes early for pre-ride information.",
+          "The ride instructions ask for a full tank."
+        ]
+      },
+      {
+        "url": "https://la1hog.com/code/UdpDisplay.aspx?UID=10",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The chapter asks for two named forms emailed to its membership officer."
+        ]
+      },
+      {
+        "url": "https://la1hog.com/code/Calendar.aspx",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The chapter calendar distinguishes board meetings, rides and general meetings."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Replace the generic Los Angeles HOG import with the specifically documented Los Angeles Area #1 chapter. The import has no chapter number. Use its own meeting city and make no claim about other Los Angeles area chapters."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "cvma_cvma332ca_mjrcfy9q",
+    "expectedSlug": "cvma-chapter-33-2-stockton-ca",
+    "expectedState": "ca",
+    "expectedName": "CVMA Chapter 33-2",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "website": "https://www.combatvets332.com/",
+      "description": "Chapter 33-2 supports veterans through work that goes beyond group rides. Its event archive includes a community cleanup and a holiday gift delivery alongside poker runs. A prospective volunteer can ask about helping at an event separately from applying for membership. The joining page separates full, support and auxiliary inquiries. Stockton is the chapter listing, so ask for the location of the particular activity before traveling."
+    },
+    "evidence": [
+      {
+        "url": "https://www.combatvets332.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "website",
+          "description"
+        ],
+        "factNotes": [
+          "The California chapter identifies itself as 33-2.",
+          "The association describes its work supporting veterans and care facilities.",
+          "It distinguishes members with combat service from supporters with noncombat service."
+        ]
+      },
+      {
+        "url": "https://www.combatvets332.com/upcoming-past-events",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The chapter links its Stockton social account.",
+          "The event history lists a 2019 community cleanup and an Adopt a Family delivery.",
+          "Multiple poker runs appear as past events."
+        ]
+      },
+      {
+        "url": "https://www.combatvets332.com/want-to-join",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "Full, support and auxiliary categories are shown separately on the chapter joining page."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Stockton is the existing directory label and appears in the chapter’s linked account. Neither Stockton nor Manteca is verified as a recurring meeting place. Keep this on the CVMA hub."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJ10DdBIvKwoARUtV4RXZBUTU",
+    "expectedSlug": "rare-breed-mc-clubhouse-los-angeles-ca",
+    "expectedState": "ca",
+    "expectedName": "Rare Breed MC Clubhouse",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "Gardena",
+        "state": "ca"
+      },
+      "website": "https://rarebreedmc.com/"
+    },
+    "evidence": [
+      {
+        "url": "https://rarebreedmc.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "website",
+          "location"
+        ],
+        "factNotes": [
+          "The club domain and the Gardena address match the imported record.",
+          "The site shows two different hours tables and a contact form."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Correct the city only. Do not publish the address or choose between conflicting hours. Keep the Lancaster lead separate."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJca1lOwDFmoARZKA-rnlnkPs",
+    "expectedSlug": "hellbent-mc-clubhouse-sacramento-ca",
+    "expectedState": "ca",
+    "expectedName": "HELLBENT MC CLUBHOUSE",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://www.sbfreaks.org/event/violators-hellbent-mc-present-double-trouble/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The 2024 event host lists Hellbent MC as an organizer and the Sacramento clubhouse as the venue at the imported address."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The event confirms a historical connection only. No current club contact or visitor policy was established."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amamodocmotorcyclecl_mjrcua8r",
+    "expectedSlug": "modoc-motorcycle-club-alturas-ca",
+    "expectedState": "ca",
+    "expectedName": "Modoc Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "alturas",
+        "state": "ca"
+      },
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c0f2-9883-0b46e6711626",
+        "contactGuidance": "Use the AMA charter contact to ask about the next public activity."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c0f2-9883-0b46e6711626",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "location",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA lists Modoc Motorcycle Club in alturas and provides a charter contact."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Verify the charter city and inquiry link only. The AMA details alone do not establish an active ride, visitor permission or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaorangecountymotor_mjrcua8r",
+    "expectedSlug": "orange-county-motorcycle-club-garden-grove-ca",
+    "expectedState": "ca",
+    "expectedName": "Orange County Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "garden grove",
+        "state": "ca"
+      },
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c926-81c4-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact to ask about the next public activity."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c926-81c4-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "location",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA lists Orange County Motorcycle Club in garden grove and provides a charter contact."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Verify the charter city and inquiry link only. The AMA details alone do not establish an active ride, visitor permission or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amagripstersmotorcyc_mjrcua8r",
+    "expectedSlug": "gripsters-motorcycle-club-long-beach-ca",
+    "expectedState": "ca",
+    "expectedName": "Gripsters Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "long beach",
+        "state": "ca"
+      },
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c11a-99c7-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact to ask about the next public activity."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c11a-99c7-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "location",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA lists Gripsters Motorcycle Club in long beach and provides a charter contact."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Verify the charter city and inquiry link only. The AMA details alone do not establish an active ride, visitor permission or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaferalhogsridingcl_mjrcua8r",
+    "expectedSlug": "feral-hogs-riding-club-san-marcos-ca",
+    "expectedState": "ca",
+    "expectedName": "Feral Hogs Riding Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "san marcos",
+        "state": "ca"
+      },
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c2d2-d948-a4dd421d2e42",
+        "contactGuidance": "Use the AMA charter contact to ask about the next public activity."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c2d2-d948-a4dd421d2e42",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "location",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA lists Feral Hogs Riding Club in san marcos and provides a charter contact."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Verify the charter city and inquiry link only. The AMA details alone do not establish an active ride, visitor permission or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amasantabarbaramotor_mjrcua8r",
+    "expectedSlug": "santa-barbara-motorcycle-club-santa-barbara-ca",
+    "expectedState": "ca",
+    "expectedName": "Santa Barbara Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "santa barbara",
+        "state": "ca"
+      },
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb4c-ffff-0b45b39e649e",
+        "contactGuidance": "Use the AMA charter contact to ask about the next public activity."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb4c-ffff-0b45b39e649e",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "location",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA lists Santa Barbara Motorcycle Club in santa barbara and provides a charter contact."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Verify the charter city and inquiry link only. The AMA details alone do not establish an active ride, visitor permission or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaracersundertheson_mjrcua8r",
+    "expectedSlug": "racers-under-the-son-north-ruts-north-sutter-creek-ca",
+    "expectedState": "ca",
+    "expectedName": "Racers Under the Son North (RUTS-North)",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "sutter creek",
+        "state": "ca"
+      },
+      "discovery": {
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c98c-84d8-0b404320c2d6",
+        "contactGuidance": "Use the AMA charter contact to ask about the next public activity.",
+        "activities": [
+          "adventure-dual-sport"
+        ],
+        "ridingArea": "The 2019 Family Fun Run was in Wilseyville. Ask the Sutter Creek charter about a new date before using the old route."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c98c-84d8-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "location",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA lists Racers Under the Son North (RUTS-North) in sutter creek and provides a charter contact."
+        ]
+      },
+      {
+        "url": "https://ama-d36.org/d36-clubs-promoters/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "District 36 lists Racers Under the Son for dual sport and links the RUTS North account."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/Details/ccc12f28-00e0-c053-bc49-0b40457a6fae",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The North charter ran a recreational motorcycle event at Wilseyville in June 2019."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c98c-84d8-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The AMA history includes dual sport rides and ends with the 2019 Family Fun Run."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The historical series and current charter identify RUTS North independently. No new event packet or guest rules were established."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJA4f03hT7jYAR7NM3Q-7VJeY",
+    "expectedSlug": "msf-course-monterey-seaside-ca",
+    "expectedState": "ca",
+    "expectedName": "MSF Course Monterey",
+    "listingStatus": "excluded",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://msf-usa.org/start-your-ride/basic-ridercourse/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The Motorcycle Safety Foundation identifies its Basic RiderCourse as rider instruction."
+        ]
+      },
+      {
+        "url": "https://www.chp.ca.gov/programs-services/programs/california-motorcyclist-safety",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "California Highway Patrol describes motorcycle safety instruction as a training program."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The import is explicitly named MSF Course Monterey and identifies a course, with no club identity. Exclusion is by type only. Neither source verifies a Seaside operator, training address or current schedule."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJmxvnsHxT2YARE8t1pOikuro",
+    "expectedSlug": "san-diego-deuces-motorcycle-club-san-diego-ca",
+    "expectedState": "ca",
+    "expectedName": "San Diego Deuces Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://fox5sandiego.com/news/local-news/motorcycle-clubs-give-thanksgiving-meals/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "Local reporting identifies the San Diego Deuces as the host of a Thanksgiving food giveaway in 2025.",
+          "The event location on Market Street agrees with the imported locality."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Confirm the past event and the organizer. No current public schedule, visitor access or direct contact inferred."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJIVXiSutT2YARNTKmH3mvKmo",
+    "expectedSlug": "black-sabbath-motorcycle-club-san-diego-ca",
+    "expectedState": "ca",
+    "expectedName": "Black Sabbath Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "http://s297721360.initial-website.com/club-life/black-sabbath-history/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The chapter history identifies the San Diego group and the same Market Street building as the import."
+        ]
+      },
+      {
+        "url": "http://s297721360.initial-website.com/contact/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The national contact page identifies San Diego as the mother chapter."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Identity match only. The archived application is dated 2019 and the pages are HTTP. Keep the phone, street address and application out of public contact fields."
   }
 ]

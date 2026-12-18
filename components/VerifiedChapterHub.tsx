@@ -1,3 +1,4 @@
+import { chapterCoverageNote } from '@/lib/directory-lookups';
 import Link from 'next/link';
 import Breadcrumbs from './Breadcrumbs';
 import { getAllStates, getIndexableStates } from '@/lib/data';
@@ -51,6 +52,7 @@ export default function VerifiedChapterHub({ org }: { org: VerifiedChapterOrg })
         {groups.map((group) => (
           <section key={group.code} aria-labelledby={`state-${group.code}`}>
             <h2 id={`state-${group.code}`} className="text-xl font-bold text-gray-900 mb-3">{group.name}</h2>
+            <p className="text-gray-700 mb-2 empty:hidden">{chapterCoverageNote(org.slug, group.code)}</p>
             {indexableStates.has(group.code) && <Link href={`/state/${group.code}`} className="inline-block text-sm text-amber-700 hover:underline mb-3">All {group.name} clubs</Link>}
             <ul className="divide-y divide-gray-200 border-y border-gray-200">
               {group.chapters.map((chapter) => {
@@ -100,6 +102,7 @@ export default function VerifiedChapterHub({ org }: { org: VerifiedChapterOrg })
                   {' '}<a href={source.url} rel="noopener noreferrer" className="text-amber-700 hover:underline">State source</a>
                   <span className="text-gray-500">; checked <time dateTime={source.checkedAt}>{source.checkedAt}</time></span>
                   {indexableStates.has(entry.state) && <> · <Link href={`/state/${entry.state}`} className="text-amber-700 hover:underline">All {state.name} clubs</Link></>}
+                  <p className="text-gray-700 empty:hidden">{chapterCoverageNote(org.slug, entry.state)}</p>
                 </li>
               );
             })}

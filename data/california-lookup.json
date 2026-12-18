@@ -1,0 +1,299 @@
+[
+  {
+    "slug": "modoc-motorcycle-club-alturas-ca",
+    "detail": "Ask the Alturas charter about club activities. A similarly named motorsports group could be a different organization.",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c0f2-9883-0b46e6711626",
+        "label": "AMA charter and contact",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "fellas-chico-chico-ca",
+    "detail": "A Chico club page or a dated ride notice naming Fellas would help distinguish the group from other local nonprofits."
+  },
+  {
+    "slug": "desert-daisies-mc-ca",
+    "withholdCity": true,
+    "detail": "The old forum address is parked. The imported city repeats the club name. A district roster or a new club page could establish a location."
+  },
+  {
+    "slug": "silver-stars-east-los-angeles-ca",
+    "withholdCity": true,
+    "detail": "Both the riding group’s identity and its city need confirmation. The imported location fields disagree."
+  },
+  {
+    "slug": "silver-fox-bikers-florence-graham-ca",
+    "withholdCity": true,
+    "detail": "The listed domain could not be reached. A local source is needed to connect this name to a California riding group."
+  },
+  {
+    "slug": "5-diamonds-mc-fresno-fresno-ca",
+    "detail": "Look for a Fresno chapter announcement that identifies the organizer. A name in a business directory alone gives no visitor details."
+  },
+  {
+    "slug": "los-dorados-mc-fresno-ca",
+    "detail": "A club-run page identifying the Fresno group and a recent ride would help distinguish clubs using the same name."
+  },
+  {
+    "slug": "the-wickyd-mc-clubhouse-fresno-ca",
+    "detail": "This is a clubhouse listing. Check for a public event notice from the Fresno organizers before planning a visit."
+  },
+  {
+    "slug": "underlords-mcfresno-fresno-ca",
+    "detail": "The name includes Fresno. A current club source is needed for meetings or public events."
+  },
+  {
+    "slug": "orange-county-motorcycle-club-garden-grove-ca",
+    "detail": "This charter lists Garden Grove. Use the charter contact to check which club an older Orange County notice refers to.",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c926-81c4-0b404320c2d6",
+        "label": "AMA charter and contact",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "ghetto-girlz-mc-ca",
+    "withholdCity": true,
+    "detail": "The old site could not be reached. The location field repeats the group name. Please include the chapter and city with any correction."
+  },
+  {
+    "slug": "la-defiant-huntington-beach-ca",
+    "withholdCity": true,
+    "detail": "The imported city and address point to different places. A chapter source would help distinguish similarly named clubs."
+  },
+  {
+    "slug": "rare-breed-mc-av-lancaster-ca",
+    "detail": "The AV name needs its own chapter source. The Gardena contact page does not establish Lancaster activities."
+  },
+  {
+    "slug": "brother-of-the-sun-long-beach-ca",
+    "withholdCity": true,
+    "detail": "The city label and address disagree. Please confirm the exact club name and locality together."
+  },
+  {
+    "slug": "gripsters-motorcycle-club-long-beach-ca",
+    "detail": "Use the Long Beach charter contact to check the club’s current program before relying on historical race listings.",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c11a-99c7-0b404320c2d6",
+        "label": "AMA charter and contact",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "california-confederation-of-clubs-los-angeles-ca",
+    "withholdCity": true,
+    "detail": "A regional council name and a current representative page would help identify which organization this entry covers."
+  },
+  {
+    "slug": "christian-motorcycle-club-los-angeles-ca",
+    "withholdCity": true,
+    "detail": "This could describe several faith-based riding groups. A full club name or chapter number is needed."
+  },
+  {
+    "slug": "fifth-chapter-mc-los-angeles-ca",
+    "withholdCity": true,
+    "detail": "The club’s history alone does not establish a current Los Angeles charter. Please include a local charter page."
+  },
+  {
+    "slug": "law-enforcement-motorcycle-club-los-angeles-ca",
+    "withholdCity": true,
+    "detail": "This is a general description. Please include the organization name and chapter number to identify a local group."
+  },
+  {
+    "slug": "rare-breed-mc-clubhouse-los-angeles-ca",
+    "detail": "The club lists Gardena. Its two sets of hours disagree. Use the club’s message form to confirm access before traveling.",
+    "sources": [
+      {
+        "url": "https://rarebreedmc.com/",
+        "label": "Club contact form",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "undisputed-mc-los-angeles-los-angeles-ca",
+    "detail": "A dated public notice from the Los Angeles group would help confirm activities and a route for inquiries."
+  },
+  {
+    "slug": "blackjack-motorcycle-merced-ca",
+    "detail": "The listing needs a source distinguishing a Merced riding group from other uses of the Blackjack name."
+  },
+  {
+    "slug": "soul-brothers-mc-merced-ca",
+    "detail": "Check for a Merced chapter notice before relying on an event attributed to Soul Brothers elsewhere."
+  },
+  {
+    "slug": "top-hatters-mc-modesto-ca",
+    "withholdCity": true,
+    "detail": "The city and address differ. A chapter identifier would help separate this listing from other Top Hatters groups."
+  },
+  {
+    "slug": "goldwing-road-riders-association-palm-desert-ca",
+    "withholdCity": true,
+    "detail": "The city and address disagree and the former chapter link returns an error. Please include a current group name and chapter number."
+  },
+  {
+    "slug": "empire-motorcycle-travels-llc-pomona-ca",
+    "detail": "An organizer page is needed to establish whether this business name refers to a riding club."
+  },
+  {
+    "slug": "sinnister-mc-porterville-ca",
+    "detail": "A Porterville club source confirming the spelling and a public event would help identify this group."
+  },
+  {
+    "slug": "renegade-bandits-mc-ca",
+    "withholdCity": true,
+    "detail": "The old website could not be reached. The club name was copied into the city field."
+  },
+  {
+    "slug": "orange-county-motorcycle-club-riverside-ca",
+    "withholdCity": true,
+    "detail": "This older listing may overlap the Garden Grove charter. A charter number tied to both records would help resolve it."
+  },
+  {
+    "slug": "boozefighters-mc-southern-california-sacramento-ca",
+    "withholdCity": true,
+    "detail": "The label covers Southern California. A chapter number and published city are needed before assigning a local group."
+  },
+  {
+    "slug": "hellbent-mc-clubhouse-sacramento-ca",
+    "detail": "An organizer listed a 2024 event here. Check for a new event and visitor instructions before traveling.",
+    "sources": [
+      {
+        "url": "https://www.sbfreaks.org/event/violators-hellbent-mc-present-double-trouble/",
+        "label": "Past event notice",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "ie-buffalo-soldiers-motorcycle-club-san-bernardino-ca",
+    "detail": "A local chapter listing is needed to establish which Inland Empire group this represents."
+  },
+  {
+    "slug": "saxon-motorcycle-club-san-bernardino-ca",
+    "detail": "A club source identifying the San Bernardino group would help distinguish other clubs using similar names."
+  },
+  {
+    "slug": "4-horsemen-mc-san-diego-ca",
+    "detail": "Please include a San Diego chapter source. The Bay Area listing is a separate lead."
+  },
+  {
+    "slug": "antique-motorcycle-club-san-diego-ca",
+    "withholdCity": true,
+    "detail": "A full chapter name would help distinguish this listing from local vintage bike groups and national associations."
+  },
+  {
+    "slug": "black-sabbath-motorcycle-club-san-diego-ca",
+    "detail": "The San Diego group has a historical website. A current, secure route for membership inquiries is still needed."
+  },
+  {
+    "slug": "leathernecks-mc-national-san-diego-ca",
+    "withholdCity": true,
+    "detail": "The name refers to a national group. A local chapter roster is needed to establish a San Diego connection."
+  },
+  {
+    "slug": "local-community-and-local-motorcycle-club-san-diego-ca",
+    "withholdCity": true,
+    "detail": "This appears to be a generic label. Include the actual club name and an organizer’s public page with a correction."
+  },
+  {
+    "slug": "san-diego-deuces-motorcycle-club-san-diego-ca",
+    "detail": "The Deuces hosted a Thanksgiving food giveaway in 2025. Check for a new volunteer announcement before making plans.",
+    "sources": [
+      {
+        "url": "https://fox5sandiego.com/news/local-news/motorcycle-clubs-give-thanksgiving-meals/",
+        "label": "FOX 5 San Diego report",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "straight-hoggin-mc-san-diego-ca",
+    "detail": "Check for a local chapter source before applying information from other groups with a similar name."
+  },
+  {
+    "slug": "4-horsemen-mc-bay-area-san-francisco-ca",
+    "withholdCity": true,
+    "detail": "The Bay Area label and imported address do not establish a San Francisco base. A local chapter page would help."
+  },
+  {
+    "slug": "golden-gate-bmw-riders-san-francisco-ca",
+    "detail": "A BMW club charter number would help distinguish Golden Gate from other Northern California BMW groups."
+  },
+  {
+    "slug": "san-francisco-cobras-san-francisco-ca",
+    "detail": "Please include a Cobras notice naming the local organizers. Other San Francisco riding groups have separate programs."
+  },
+  {
+    "slug": "top-hatters-mc-clubhouse-san-jose-ca",
+    "detail": "A club page tying this clubhouse to a specific Top Hatters chapter would help distinguish similarly named groups."
+  },
+  {
+    "slug": "biker-dogs-motorcycle-club-san-leandro-ca",
+    "withholdCity": true,
+    "detail": "The imported locations disagree. A new local event page would help confirm the city."
+  },
+  {
+    "slug": "feral-hogs-riding-club-san-marcos-ca",
+    "detail": "Ask the San Marcos charter about motorcycle requirements. The club name alone does not establish a brand restriction.",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c2d2-d948-a4dd421d2e42",
+        "label": "AMA charter and contact",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "santa-barbara-motorcycle-club-santa-barbara-ca",
+    "detail": "The old website field was a placeholder. The Santa Barbara charter provides an inquiry route.",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb4c-ffff-0b45b39e649e",
+        "label": "AMA charter and contact",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "gage-heibeck-motorcycle-club-santa-monica-ca",
+    "detail": "A local source is needed to distinguish a riding organization from a community center listing."
+  },
+  {
+    "slug": "racers-under-the-son-north-ruts-north-sutter-creek-ca",
+    "detail": "District 36 lists the group for dual sport. The Wilseyville Family Fun Run was in 2019. Ask the North charter about a current ride.",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c98c-84d8-0b404320c2d6",
+        "label": "AMA charter and contact",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://ama-d36.org/d36-clubs-promoters/",
+        "label": "District 36 roster",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/Details/ccc12f28-00e0-c053-bc49-0b40457a6fae",
+        "label": "2019 ride record",
+        "checkedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "slug": "desert-brothers-clubhouse-victorville-ca",
+    "detail": "Check for an event explicitly open to visitors. A clubhouse listing alone gives no arrival instructions."
+  },
+  {
+    "slug": "river-city-harley-riders-inc-west-sacramento-ca",
+    "detail": "The former website now shows unrelated content. A new official page is needed before listing a calendar or contact."
+  }
+]

@@ -1,6 +1,7 @@
+import { basicEntry, lookupCity } from '@/lib/directory-lookups';
 import { hasGuestInformation } from '@/lib/market-discovery';
 import SearchResults from '@/components/SearchResults';
-import { searchClubs, getAllStates, getIndexableClubs, getLegacyEntryTargets, clubs, clubAliases, isListableClub, isThinClub, isChapterListing } from '@/lib/data';
+import { searchDirectoryLookups, searchClubs, getAllStates, getIndexableClubs, getLegacyEntryTargets, clubs, clubAliases, isListableClub, isThinClub, isChapterListing } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 import { RIDING_ACTIVITIES } from '@/lib/types';
 import { toPublicComparisonRow } from '@/lib/market-projection';
@@ -53,7 +54,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   });
   const basic = first(params.basic) === '1' && !activity && !guest;
   const unreviewed = matches.filter(isThinClub).sort((a, b) =>
-    a.City.localeCompare(b.City) || a.name.localeCompare(b.name));
+    Number(!lookupCity(a)) - Number(!lookupCity(b)) || lookupCity(a).localeCompare(lookupCity(b)) || a.name.localeCompare(b.name));
   const reviewed = matches.filter(isListableClub);
   const results = basic ? unreviewed : [...reviewed, ...matches.filter(isChapterListing)];
   const limit = basic && state ? Math.max(1, results.length) : pageSize;
@@ -64,9 +65,10 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const shown = results.slice((page - 1) * limit, page * limit);
   return <SearchResults
     query={query} states={states} state={state} activity={activity} guest={guest} error={error}
+    directories={!activity && !guest && !error ? searchDirectoryLookups(query, code) : []}
     unreviewedCount={unreviewed.length}
     legacyTargets={basic && state ? getLegacyEntryTargets(state.code, 'lookup') : undefined}
-    entries={basic ? shown.map(({ slug, name, City, stateName }) => ({ slug, name, City, stateName })) : undefined}
+    entries={basic ? shown.map(basicEntry) : undefined}
     clubs={basic ? [] : shown.map(club => {
       const facts = reviewedFacts.get(club.slug);
       const area = facts?.ridingArea;

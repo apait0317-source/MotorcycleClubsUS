@@ -10,9 +10,13 @@ import { ACTIVITY_LABELS } from '@/lib/market-discovery';
 import { RIDING_ACTIVITIES, type RidingActivity, type State } from '@/lib/types';
 
 interface Props {
+  directories: { label: string; href: string }[];
   legacyTargets?: [string, string][];
   clubs: (PublicClub & { comparable: boolean; guestInformation?: string; matchedArea?: string })[];
-  entries?: Pick<PublicClub, 'slug' | 'name' | 'City' | 'stateName'>[];
+  entries?: (Pick<PublicClub, 'slug' | 'name' | 'City' | 'stateName'> & {
+    detail?: string;
+    sources?: { url: string; label: string; checkedAt: string }[];
+  })[];
   unreviewedCount: number;
   states: State[];
   state?: State;
@@ -26,7 +30,7 @@ interface Props {
   pages: number;
 }
 
-export default function SearchResults({ clubs, entries, legacyTargets, unreviewedCount, states, state, error, activity, guest, query, total, reviewed, page, pages }: Props) {
+export default function SearchResults({ clubs, entries, directories, legacyTargets, unreviewedCount, states, state, error, activity, guest, query, total, reviewed, page, pages }: Props) {
   const filters = { q: query, ...(entries ? { basic: '1' } : {}), ...(activity ? { activity } : {}), ...(guest ? { guest: '1' } : {}) };
   const pageLink = (n: number) => ({
     pathname: '/search', query: { ...filters, state: state?.code ?? '', page: n },
@@ -37,7 +41,7 @@ export default function SearchResults({ clubs, entries, legacyTargets, unreviewe
       {legacyTargets && <LegacyEntryLink targets={legacyTargets} />}
       <h1 className="text-3xl md:text-4xl font-bold mb-4">{entries ? 'Basic directory entries' : 'Search results'}</h1>
       {entries && <p className="mb-4 max-w-3xl text-gray-700">
-        These names and cities come from older records. They can be wrong or refer to the same group.
+        These older records can be wrong or refer to the same group. A charter city can differ from a meeting place.
         We withhold unverified contacts and directions. To correct an entry, include a public club source and explain what changed.
       </p>}
       <form action="/search" method="get" role="search" aria-label="Find a motorcycle club"
@@ -73,7 +77,9 @@ export default function SearchResults({ clubs, entries, legacyTargets, unreviewe
       </form>
       {state && query && <p className="mb-2 text-sm text-gray-700">The state filter uses the club’s listed location. Search all states to include organizers based across a state line.</p>}
       <p className="mb-3 break-words">
-        {error ? error : query || state || guest || activity ? (
+        {error ? error : !total && directories.length ? (
+          <>See the regional matches below for “{query}”.</>
+        ) : query || state || guest || activity ? (
           <>{total} {total === 1 ? 'result' : 'results'}{query && <> for “{query}”</>}{state && <> in {state.name}</>}.
             {!entries && total > 0 && <> {reviewed} with source-reviewed summaries. {total > reviewed && <>{total - reviewed} chapter {total - reviewed === 1 ? 'listing' : 'listings'}.</>}</>}
           </>
@@ -89,11 +95,28 @@ export default function SearchResults({ clubs, entries, legacyTargets, unreviewe
         {state && <Link className="py-3" href={`/state/${state.code}`}>Browse {state.name}</Link>}
         <Link className="py-3" href="/states">Browse by state</Link>
       </div>
+      {directories.length > 0 && (
+        <section aria-label="Related directories and regional information" className="mb-6 max-w-3xl">
+          <h2 className="font-bold">Related California resources</h2>
+          <p>An older name can lead to a regional organization or chapter directory even when the city is unconfirmed.</p>
+          {directories.map(({ label, href }) => (
+            <Link key={href} href={href} className="block py-2 text-amber-800 underline">{label}</Link>
+          ))}
+        </section>
+      )}
       {entries && <ul className="divide-y divide-gray-200 max-w-4xl">
         {entries.map(entry => (
           <li key={entry.slug} id={entry.slug} className="scroll-mt-16 p-3 target:bg-amber-50 target:ring-2 target:ring-amber-700 sm:flex sm:justify-between sm:items-center gap-4">
             <div className="break-words"><strong>{entry.name}</strong>
-              <p className="text-sm text-gray-600">{capitalizeCity(entry.City)}, {entry.stateName} · Awaiting full review</p>
+              <p className="text-sm text-gray-600">{entry.City ? capitalizeCity(entry.City) + ', ' : ''}{entry.stateName}
+                {entry.City ? ' · Awaiting full review' : ' · City unconfirmed'}</p>
+              {entry.detail && <p className="text-sm mt-1 max-w-2xl">{entry.detail}</p>}
+              {entry.sources?.map(source => (
+                <p key={source.url} className="text-sm mt-2 text-gray-600">
+                  <a className="text-amber-800 underline" rel="noopener noreferrer" href={source.url}>{source.label}</a>
+                  {' · Checked '}<time dateTime={source.checkedAt}>{source.checkedAt}</time>
+                </p>
+              ))}
             </div>
             <Link prefetch={false} className="inline-block shrink-0 py-3 text-amber-800 underline" href={correctionHref(entry.name, entry.slug)}>
               Send a correction<span className="sr-only"> for {entry.name}</span>

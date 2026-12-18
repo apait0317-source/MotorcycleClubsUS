@@ -1,3 +1,4 @@
+import { directoryLookups, lookupCity } from './directory-lookups';
 import { basicLookup, matchesName } from './public-clubs';
 import { Club, State, City } from './types';
 import clubsData from '@/data/clubs.json';
@@ -13,11 +14,14 @@ import aliasData from '@/data/club-aliases.json';
 import { validateClubAliases, resolveClubSlug, type ClubAlias } from './club-aliases';
 
 export const clubs: Club[] = applyApprovedEnrichments(canonicalClubRecords(clubsData as Club[]), approvedEnrichments);
+const { destinations: lookupDestinations, search: searchDirectoryLookups } = directoryLookups(clubs);
+export { searchDirectoryLookups };
 const aliasErrors = validateClubAliases(clubs, aliasData);
 if (aliasErrors.length) throw new Error(`Invalid club aliases: ${aliasErrors.join('; ')}`);
 export const clubAliases: ClubAlias[] = aliasData as ClubAlias[];
 export const states: State[] = statesData as State[];
-export const cities: City[] = deriveDirectoryCities(clubs.filter(club => !clubAliases.some(alias => alias.aliasSlug === club.slug)), citiesData as City[]);
+export const cities: City[] = deriveDirectoryCities(clubs.filter(club =>
+  !lookupDestinations.has(club.slug) && !clubAliases.some(alias => alias.aliasSlug === club.slug)), citiesData as City[]);
 
 // Cities below this threshold redirect to their state and stay out of the sitemap.
 export const MIN_CITY_CLUBS_FOR_INDEX = 2;
@@ -74,6 +78,7 @@ const EXCLUDED_CATEGORIES = new Set([
 
 // Check if a club is actually a motorcycle club (not a bar, school, etc.)
 export function isMotorcycleClub(club: Club): boolean {
+  if (lookupDestinations.has(club.slug)) return false;
   if (clubAliases.some(alias => alias.aliasSlug === club.slug)) return false;
   if (club.editorial?.listingStatus === 'excluded') return false;
   const category = club.main_category?.trim() || '';
@@ -168,6 +173,8 @@ export type ClubRoute =
 
 export function clubRoute(club: Club): ClubRoute {
   if (club.editorial?.listingStatus === 'excluded') return { kind: 'unavailable' };
+  const directory = lookupDestinations.get(club.slug);
+  if (directory) return { kind: 'redirect', href: directory };
   if (isIndexableClub(club)) return { kind: 'profile' };
   const org = chapterOrgForId(club.place_id);
   if (org && isMotorcycleClub(club)) return { kind: 'redirect', href: `/chapters/${org.slug}#${club.slug}` };
@@ -269,6 +276,8 @@ export function getLegacyEntryTargets(stateCode: string, page: 'state' | 'lookup
   const targets: [string, string][] = getProfileFragments(stateCode)
     .map(([slug, canonical]) => [slug, `/clubs/${canonical}?from=lookup`]);
   for (const club of clubs) {
+    const directory = lookupDestinations.get(club.slug);
+    if (directory && club.State === stateCode) targets.push([club.slug, directory]);
     const local = page === 'state' && club.State === stateCode;
     const moved = club.editorial?.expectedState === stateCode && club.State !== stateCode;
     if ((local || moved) && isThinClub(club)) targets.push([club.slug, basicLookup(club.State, club.slug)]);
@@ -339,7 +348,7 @@ export function searchClubs(query: string, stateCode?: string): Club[] {
     .filter(club => !state || club.State === state)
     .filter(club =>
       matchesName(club.name, q) ||
-      club.City.toLowerCase().includes(q) ||
+      lookupCity(club).toLowerCase().includes(q) ||
       club.stateName.toLowerCase().includes(q) ||
       club.editorial?.changes.location?.address?.toLowerCase().includes(q)
     );

@@ -1,4 +1,5 @@
 import LegacyEntryLink from '@/components/LegacyEntryLink';
+import { californiaResources } from '@/lib/directory-lookups';
 import { basicLookup } from '@/lib/public-clubs';
 import { ACTIVITY_LABELS, hasGuestInformation } from '@/lib/market-discovery';
 import { RIDING_ACTIVITIES } from '@/lib/types';
@@ -78,6 +79,7 @@ export default async function StatePage({ params }: PageProps) {
   const intro = getStateIntro(code).map((paragraph, i) => ({
     paragraph, profile: clubs.find(club => club.slug === profiles?.[i]),
   })).filter(({ profile }) => !profiles || profile);
+  const resources = state.code === 'ca' ? californiaResources() : [];
   const chapterOrgs = getVerifiedChapterOrgsForState(code);
   // Sparse reviewed coverage carries no ads.
   const indexable = isIndexableState(state);
@@ -107,6 +109,7 @@ export default async function StatePage({ params }: PageProps) {
           {guestCount > 0 && <Link className="py-3" href={`/search?state=${state.code}&guest=1`}>Guest and event rules ({guestCount})</Link>}
           <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name}</Link>
           {clubs.length > 0 && <Link className="py-3" href={`/compare?state=${state.code}`}>Compare costs and time</Link>}
+          {resources.length > 0 && <a className="py-3" href="#regional">Regional options</a>}
           {thinClubs.length > 0 && <a className="py-3" href="#basic">Missing a club?</a>}
         </div>
         {clubs.length > 0 && intro.map(({ paragraph, profile }, i) => (
@@ -132,6 +135,29 @@ export default async function StatePage({ params }: PageProps) {
         </section>
       )}
       <FirstVisits clubs={clubs} />
+
+      {resources.length > 0 && (
+        <section id="regional" aria-labelledby="regional-title" className="mb-10 scroll-mt-24">
+          <h2 id="regional-title" className="text-2xl font-bold mb-2">Regional options in California</h2>
+          <p className="text-gray-700 mb-3 max-w-3xl">Some groups rotate meeting places or cover several cities. Use these sources to check eligibility and where to start. Past events illustrate what to ask about before you travel.</p>
+          <div className="grid gap-4 lg:grid-cols-2">
+            {resources.map(item => (
+              <section key={item.id} id={`resource-${item.id}`} className="rounded-lg border p-4 scroll-mt-24 target:ring-2 target:ring-amber-700">
+                <h3 className="font-bold text-lg">{item.name}</h3>
+                <p className="text-gray-700 mt-2">{item.body}</p>
+                <ul className="flex flex-wrap gap-x-4 mt-2 text-sm">
+                  {item.sources.map(source => (
+                    <li key={source.url}><a className="inline-block py-2 underline text-amber-800" rel="noopener noreferrer" href={source.url}>{source.label}</a></li>
+                  ))}
+                </ul>
+                {item.sources.length > 0 && <p className="text-sm text-gray-600">
+                  Sources checked <time dateTime={item.sources[0].checkedAt}>{item.sources[0].checkedAt}</time>
+                </p>}
+              </section>
+            ))}
+          </div>
+        </section>
+      )}
 
       {chapterOrgs.length > 0 && (
         <section className="mb-10">

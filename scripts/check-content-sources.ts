@@ -1,4 +1,5 @@
 import { guides } from '../lib/guides';
+import regionalResources from '../data/california-resources.json';
 import aliasData from '../data/club-aliases.json';
 import { withheldUrls } from '../lib/link-review';
 import { readFileSync, mkdirSync, writeFileSync, appendFileSync } from 'node:fs';
@@ -26,7 +27,10 @@ async function main() {
   const baselines = new Map((input as SourceBaseline[]).map(value => [value.url, value]));
   const guideUrls = guides.flatMap(guide => guide.sections.flatMap(section =>
     (section.references ?? []).map(ref => ref.url).filter(validUrl)));
-  const urls = [...new Set([...collectReviewedSourceUrls(approved as ClubEnrichment[], aliasData), ...guideUrls, ...withheldUrls])].sort();
+  const regionalUrls = regionalResources.flatMap(item => item.sources.map(source => source.url).filter(validUrl));
+  const urls = [...new Set([
+    ...collectReviewedSourceUrls(approved as ClubEnrichment[], aliasData), ...guideUrls, ...regionalUrls, ...withheldUrls,
+  ])].sort();
   const entries = (await observeByHost(urls)).map(observation =>
     sourceReportEntry(baselines.get(observation.url), observation));
   mkdirSync('.content-reports', { recursive: true });

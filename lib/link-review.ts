@@ -8,6 +8,16 @@ export const withheldUrls: readonly string[] = [
   // CERA could not be reached. The Black Widows hosts failed HTTPS checks.
   'https://cera.org/',
   'http://www.blackwidowspokerrun.org',
+  // California lookup review. Parked, unrelated, inaccessible or placeholder domains.
+  'http://desertdaisies.forumland.com/',
+  'http://rchri09.com/',
+  'http://gwrra-ca1c.org/',
+  'http://www.silverfoxbikers.it/',
+  'http://www.badgersmc.org/',
+  'http://www.ghettogirlzmc.org/',
+  'http://www.renegadebanditsmc.com/',
+  'http://viewfindersmc.com/',
+  'http://www.rutsnorth.org/',
   // December 12 review.
   'http://borinqueneersmc.org/',
   'http://gktrailriders.com',
@@ -35,5 +45,5 @@ export const withheldUrls: readonly string[] = [
 const unavailable = new Set(withheldUrls);
 
 export function canOfferLink(url: string): boolean {
-  return !unavailable.has(url);
+  return url !== 'http://n/a' && !unavailable.has(url);
 }

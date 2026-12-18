@@ -87,7 +87,10 @@ test('real Google Places rows for a chapter are not caught by the rule', () => {
   assert.ok(places.every((c) => !isChapterListing(c)));
   // Places provenance does not confer editorial approval. With reviewed prose,
   // an otherwise eligible Places row can still qualify despite its chapter name.
-  assert.equal(isIndexableClub(reviewed(places[0])), true);
+  const independent = places.find(c => c.slug !== 'combat-veterans-motorcycle-association-33-2-manteca-ca')!;
+  assert.equal(isIndexableClub(reviewed(independent)), true);
+  const duplicate = places.find(c => c.slug === 'combat-veterans-motorcycle-association-33-2-manteca-ca')!;
+  assert.equal(isIndexableClub(reviewed(duplicate)), false);
 });
 
 test('getChapterListings returns every row for the organization, ordered by state then city', () => {

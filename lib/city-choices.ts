@@ -25,6 +25,11 @@ export const cityChoices: Record<string, Choice> = {
     advice: 'Anaheim is the charter city for both clubs. For a Hilltoppers weekend, check the drive to Twentynine Palms and budget separately for gate and race entry. For Prairie Dogs at Glen Helen, work backward from the earliest rider’s start. In 2026, sign-ups closed half an hour before the event.',
     requires: [['hilltoppers-mc-inc-anaheim-ca', 'ridingArea', 'guestParticipation'], ['prairie-dogs-mc-anaheim-ca', 'ridingArea', 'guestParticipation']],
   },
+  'ca/chico': {
+    heading: 'A trail work day or a road ride?',
+    advice: 'Paradise Ridge Riders welcomes visitors at the first Wednesday meeting. Ask about trail tools and the next work day. For an Old Crows hamburger run, check the Harley-Davidson and age rules for membership, then ask separately about riding as a guest.',
+    requires: [['paradise-ridge-riders-chico-ca', 'guestParticipation', 'activities'], ['old-crows-chico-ca', 'bikeRequirements', 'membershipEligibility']],
+  },
   'ca/cypress': {
     heading: 'Which commitments fit your riding?',
     advice: 'For Marine Riders, check Marine or Fleet Marine Force corpsman eligibility and whether your bike can maintain highway speed. For Racers Under the Son, read the statement of faith and ask about the annual race volunteer shift. A first Monday meeting lets you do that before applying.',
