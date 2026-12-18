@@ -8,6 +8,7 @@ import { SITE_NAME } from '@/lib/utils';
 const links = [
   { href: '/states', label: 'States' },
   { href: '/cities', label: 'Cities' },
+  { href: '/compare', label: 'Compare' },
   { href: '/guides', label: 'Rider guides' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },

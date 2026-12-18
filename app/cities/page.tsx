@@ -7,7 +7,7 @@ import { capitalizeCity, SITE_URL } from '@/lib/utils';
 export const metadata: Metadata = {
   alternates: { canonical: '/cities' },
   title: 'Browse Motorcycle Clubs by City',
-  description: 'Find motorcycle clubs by city. Every city listed has two or more clubs, with websites and phone numbers where clubs publish them.',
+  description: 'Compare club requirements, riding areas and options for a first visit by city. Each comparison links to reviewed profiles and sources.',
   openGraph: {
     title: 'Browse Motorcycle Clubs by City',
     description: 'Find motorcycle clubs in cities across the United States.',
@@ -34,8 +34,8 @@ export default function CitiesPage() {
           Motorcycle Clubs by City
         </h1>
         <p className="text-lg text-gray-600 max-w-3xl">
-          {cities.length} cities with two or more source-reviewed profiles. Compare their summaries of activities and
-          published membership information. Other entries remain available on state pages while their information awaits review.
+          {cities.length} cities with two or more source-reviewed profiles. Compare local options for a first visit and see where rides take place.
+          For places with less coverage, <Link className="underline" href="/search">search by town or riding area</Link>.
         </p>
       </div>
 

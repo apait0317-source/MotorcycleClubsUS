@@ -91,9 +91,13 @@ for (const url of sample) {
   }
 }
 
-// 4. Dead-end screens must not load the ad script: Google bans ads on error pages,
-// and /search is a noindex results screen with no canonical.
-for (const [path, expected, label] of [['/search', 200, '/search'], ['/health-check-404-probe', 404, '404 page']]) {
+// 4. Search, corrections lookup, comparison worksheets and errors have no ad units.
+for (const [path, expected, label] of [
+  ['/search', 200, '/search'],
+  ['/search?state=ca&basic=1', 200, 'basic lookup'],
+  ['/compare', 200, '/compare'],
+  ['/health-check-404-probe', 404, '404 page'],
+]) {
   const probe = await getSafe(path);
   if (probe.status === expected && !hasAdScript(probe.text)) pass(`${label} carries no ad script`);
   else fail(`${label}: status ${probe.status}${hasAdScript(probe.text) ? ', ad script present' : ''}`);

@@ -1,3 +1,4 @@
+import { basicLookup, matchesName } from './public-clubs';
 import { Club, State, City } from './types';
 import clubsData from '@/data/clubs.json';
 import approvedEnrichments from '@/data/club-enrichment.json';
@@ -19,8 +20,7 @@ export const clubAliases: ClubAlias[] = aliasData as ClubAlias[];
 export const states: State[] = statesData as State[];
 export const cities: City[] = deriveDirectoryCities(clubs.filter(club => !clubAliases.some(alias => alias.aliasSlug === club.slug)), citiesData as City[]);
 
-// City pages with fewer clubs than this are served but marked noindex and
-// left out of the sitemap. They duplicate the single club page beneath them.
+// Cities below this threshold redirect to their state and stay out of the sitemap.
 export const MIN_CITY_CLUBS_FOR_INDEX = 2;
 
 // Categories to EXCLUDE - these are NOT motorcycle clubs
@@ -160,8 +160,8 @@ export function isThinClub(club: Club): boolean {
 
 // Where a club URL leads. Only a source-reviewed profile has a page of its
 // own. A basic entry or a national chapter row would be a thin page that
-// repeats one line of its state page or organization hub, so its URL redirects
-// to that anchored entry instead.
+// repeats one line of a lookup or organization hub, so its URL redirects
+// to that anchored lookup or chapter entry.
 export type ClubRoute =
   | { kind: 'profile' }
   | { kind: 'unavailable' }
@@ -173,7 +173,7 @@ export function clubRoute(club: Club): ClubRoute {
   if (isIndexableClub(club)) return { kind: 'profile' };
   const org = chapterOrgForId(club.place_id);
   if (org && isMotorcycleClub(club)) return { kind: 'redirect', href: `/chapters/${org.slug}#${club.slug}` };
-  if (isThinClub(club)) return { kind: 'redirect', href: `/state/${club.State}#${club.slug}` };
+  if (isThinClub(club)) return { kind: 'redirect', href: basicLookup(club.State, club.slug) };
   // Bars, dealers, venues, and other non-club rows are listed nowhere.
   return { kind: 'not-found' };
 }
@@ -316,10 +316,10 @@ export function searchClubs(query: string, stateCode?: string): Club[] {
     .filter(isMotorcycleClub) // Only search actual motorcycle clubs
     .filter(club => !state || club.State === state)
     .filter(club =>
-      club.name.toLowerCase().includes(q) ||
+      matchesName(club.name, q) ||
       club.City.toLowerCase().includes(q) ||
       club.stateName.toLowerCase().includes(q) ||
-      club.address.toLowerCase().includes(q)
+      club.editorial?.changes.location?.address?.toLowerCase().includes(q)
     );
 }
 

@@ -34,7 +34,7 @@ export function fitTitle(candidates: TitleCandidate[]): NonNullable<Metadata['ti
 }
 
 export function stateTitle(stateName: string, clubCount: number): NonNullable<Metadata['title']> {
-  return fitTitle([`Motorcycle Clubs in ${stateName} (${clubCount} Clubs)`, `Motorcycle Clubs in ${stateName}`]);
+  return fitTitle([`Motorcycle Clubs in ${stateName} (${clubCount} reviewed)`, `Motorcycle Clubs in ${stateName}`]);
 }
 
 export function cityTitle(cityName: string, stateName: string, stateCode: string): NonNullable<Metadata['title']> {

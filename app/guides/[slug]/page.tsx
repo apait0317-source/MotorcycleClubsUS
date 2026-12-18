@@ -91,7 +91,7 @@ export default async function GuidePage({ params }: PageProps) {
           </header>
 
           {guide.sections.map((section, i) => (
-            <section key={i} className="mb-8">
+            <section key={i} id={section.heading === 'A club comparison worksheet' ? 'worksheet' : undefined} className="mb-8">
               {section.heading && <h2 className="text-2xl font-bold text-gray-900 mb-3">{section.heading}</h2>}
               {section.paragraphs?.map((p, j) => (
                 <p key={j} className="text-gray-700 text-lg leading-relaxed mb-4">{p}</p>
@@ -100,6 +100,9 @@ export default async function GuidePage({ params }: PageProps) {
                 <ul className="list-disc pl-6 space-y-2 text-gray-700 text-lg">
                   {section.list.map((item, j) => <li key={j}>{item}</li>)}
                 </ul>
+              )}
+              {section.heading === 'A club comparison worksheet' && (
+                <Link href="/compare" className="home-link">Fill in a printable worksheet with reviewed club details →</Link>
               )}
               {section.references && (
                 <ul className="flex flex-wrap gap-x-5 gap-y-3 text-sm text-amber-800 underline">

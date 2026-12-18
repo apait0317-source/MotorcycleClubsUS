@@ -32,6 +32,7 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
   const calendarLabel = calendarHost === 'www.bayarearidersforum.com' ? 'Scheduled group rides'
     : calendarHost === 'www.amadistrict37.org' ? 'District 37 calendar' : 'Club calendar';
   const checkedContact = sources.contactUrl?.find(source => source.url === facts.contactUrl);
+  const checkedCalendar = sources.calendarUrl?.find(source => source.url === facts.calendarUrl);
   const items = [
     ['How to follow up', facts.contactGuidance, 'contactGuidance'],
     ['Guests and event entry', facts.guestParticipation, 'guestParticipation'],
@@ -60,6 +61,9 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
       </div>}
       {checkedContact && <p className="mb-4 text-sm text-gray-600">
         Contact page checked <time dateTime={checkedContact.checkedAt}>{checkedContact.checkedAt}</time>
+      </p>}
+      {checkedCalendar && <p className="mb-4 text-sm text-gray-600">
+        Calendar checked <time dateTime={checkedCalendar.checkedAt}>{checkedCalendar.checkedAt}</time>. Check for changes before traveling.
       </p>}
       <dl className="space-y-4">
         {items.map(([label, value, field]) => value && (

@@ -61,7 +61,7 @@ test('evidence is escaped and internal notes and inferred status badges are abse
 });
 
 test('a profile without an approved, attributed summary redirects to its state entry', async () => {
-  const entry = `/state/${club.State}#${club.slug}`;
+  const entry = `/search?state=${club.State}&basic=1#${club.slug}`;
   await assert.rejects(() => renderProfile(), redirectsTo(entry));
   // Identity review alone, or a summary without attributed evidence, is not enough for a page.
   await assert.rejects(() => renderProfile({ ...editorial, changes: {} }), redirectsTo(entry));

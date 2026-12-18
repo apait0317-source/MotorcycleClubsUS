@@ -8,15 +8,16 @@ import { ACTIVITY_LABELS, KIND_LABELS, UNKNOWN_FACT, contactLabel, comparisonCov
 import { getStateName } from '@/lib/utils';
 import type { ClubKind, RidingActivity } from '@/lib/types';
 
-export default function ClubComparison({ rows, marketId, heading }: { rows: PublicComparisonRow[]; marketId: string; heading: string }) {
+export default function ClubComparison({ rows, marketId, heading }: { rows: PublicComparisonRow[]; marketId?: string; heading: string }) {
   const id = useId();
   const state = rows[0]?.state;
-  const trackingMarket = isMarketId(marketId) ? marketId : undefined;
+  const trackingMarket = marketId && isMarketId(marketId) ? marketId : undefined;
   const [filters, setFilters] = useState<{ kind?: ClubKind; activity?: RidingActivity }>({});
   const shown = filterComparisonRows(rows, filters);
   const coverage = comparisonCoverage(rows);
   const kinds = Object.entries(KIND_LABELS).filter(([kind]) => rows.some(row => row.facts.kind === kind));
   const activities = Object.entries(ACTIVITY_LABELS).filter(([activity]) => rows.some(row => row.facts.activities?.includes(activity as RidingActivity)));
+  const canFilter = kinds.length > 1 || activities.length > 1;
   const changeFilters = (next: typeof filters) => {
     if (next.kind === filters.kind && next.activity === filters.activity) return;
     setFilters(next);
@@ -32,25 +33,27 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
         <h2 id={`${id}-heading`} className="text-2xl font-bold text-gray-900">{heading}</h2>
         <p className="text-sm text-gray-600 mt-2 max-w-3xl">Compare the activities, requirements and guest rules published by these clubs. Each row links to the sources behind it.</p>
         {state && <Link href={`/state/${state}#directory`} className="inline-block text-sm font-medium text-amber-700 hover:underline mt-2">Browse all {getStateName(state)} listings →</Link>}
-        <div className="flex flex-wrap items-end gap-4 mt-5">
-          <div>
-            <label htmlFor={`${id}-kind`} className="block text-sm font-medium text-gray-700 mb-1">Club type</label>
-            <select id={`${id}-kind`} value={filters.kind ?? ''} onChange={event => changeFilters({ ...filters, kind: event.target.value as ClubKind || undefined })} className="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 focus-visible:outline-amber-600">
-              <option value="">All published types</option>
-              {kinds.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-            </select>
+        {canFilter && <>
+          <div className="flex flex-wrap items-end gap-4 mt-5">
+            {kinds.length > 0 && <div>
+              <label htmlFor={`${id}-kind`} className="block text-sm font-medium text-gray-700 mb-1">Club type</label>
+              <select id={`${id}-kind`} value={filters.kind ?? ''} onChange={event => changeFilters({ ...filters, kind: event.target.value as ClubKind || undefined })} className="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 focus-visible:outline-amber-600">
+                <option value="">All published types</option>
+                {kinds.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+              </select>
+            </div>}
+            {activities.length > 0 && <div>
+              <label htmlFor={`${id}-activity`} className="block text-sm font-medium text-gray-700 mb-1">Riding activity</label>
+              <select id={`${id}-activity`} value={filters.activity ?? ''} onChange={event => changeFilters({ ...filters, activity: event.target.value as RidingActivity || undefined })} className="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 focus-visible:outline-amber-600">
+                <option value="">All published activities</option>
+                {activities.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+              </select>
+            </div>}
+            <button type="button" onClick={() => changeFilters({})} className="rounded-lg border border-gray-300 px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 focus-visible:outline-amber-600">Reset filters</button>
           </div>
-          <div>
-            <label htmlFor={`${id}-activity`} className="block text-sm font-medium text-gray-700 mb-1">Riding activity</label>
-            <select id={`${id}-activity`} value={filters.activity ?? ''} onChange={event => changeFilters({ ...filters, activity: event.target.value as RidingActivity || undefined })} className="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 focus-visible:outline-amber-600">
-              <option value="">All published activities</option>
-              {activities.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-            </select>
-          </div>
-          <button type="button" onClick={() => changeFilters({})} className="rounded-lg border border-gray-300 px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 focus-visible:outline-amber-600">Reset filters</button>
-        </div>
-        <p aria-live="polite" className="mt-4 text-sm font-semibold text-gray-800">{shown.length} of {rows.length} reviewed clubs shown</p>
-        <p className="mt-1 text-xs text-gray-600">{coverage.missingKind} profiles have no published club type; {coverage.missingActivities} have no published riding activities. Unknown facts do not match a selected filter.</p>
+          <p aria-live="polite" className="mt-4 text-sm font-semibold text-gray-800">{shown.length} of {rows.length} reviewed clubs shown</p>
+          {(coverage.missingKind > 0 || coverage.missingActivities > 0) && <p className="mt-1 text-xs text-gray-600">Filters use published details only. A missing detail leaves that option unconfirmed.</p>}
+        </>}
       </div>
       {shown.length ? (
         <div role="region" aria-label={`${heading} comparison table`} tabIndex={0} className="overflow-x-auto focus-visible:outline-amber-600">
@@ -61,25 +64,30 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
             </thead>
             <tbody className="max-lg:block divide-y divide-gray-200">
               {shown.map(row => {
-                const sources = [...new Map(Object.values(row.sources).flat().map(source => [source.url, source])).values()];
+                const sources = [...new Map(Object.values(row.sources).flat().map(source => [source.url + source.checkedAt, source])).values()];
                 return (
                   <tr key={row.slug} className="align-top max-lg:block max-lg:p-5">
                     <th scope="row" className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 font-normal">
                       <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-semibold text-gray-900 hover:text-amber-700 hover:underline">{row.name}</TrackedClubLink>
                       <p className="text-gray-500 mt-1">{row.city}, {row.state.toUpperCase()}</p>
-                      <p className="text-xs text-gray-600 mt-2">{row.facts.kind ? KIND_LABELS[row.facts.kind] : UNKNOWN_FACT}</p>
+                      <p className="text-xs text-gray-600 mt-2">{row.facts.kind && KIND_LABELS[row.facts.kind]}</p>
                     </th>
-                    <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 text-gray-700"><span className="font-semibold lg:hidden">Riding</span>{row.facts.activities?.length ? <ul className="space-y-1">{row.facts.activities.map(activity => <li key={activity}>{ACTIVITY_LABELS[activity]}</li>)}</ul> : UNKNOWN_FACT}</td>
-                    <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700"><span className="font-semibold lg:hidden">Membership</span><p>{row.facts.membershipEligibility ?? UNKNOWN_FACT}</p><p className="mt-3"><span className="font-medium text-gray-900">Bike requirements: </span>{row.facts.bikeRequirements ?? UNKNOWN_FACT}</p></td>
+                    <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 text-gray-700"><span className="block font-semibold lg:hidden">Riding</span>{row.facts.activities?.length ? <ul className="space-y-1">{row.facts.activities.map(activity => <li key={activity}>{ACTIVITY_LABELS[activity]}</li>)}</ul> : UNKNOWN_FACT}
+                      {row.facts.ridingArea && <p className="mt-2">{row.facts.ridingArea}</p>}
+                    </td>
+                    <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700"><span className="block font-semibold lg:hidden">Membership</span><p>{row.facts.membershipEligibility ?? (!row.facts.bikeRequirements && UNKNOWN_FACT)}</p>
+                      {row.facts.bikeRequirements && <p className="mt-3"><span className="font-medium text-gray-900">Bike requirements · </span>{row.facts.bikeRequirements}</p>}</td>
                     <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700">
-                      <span className="font-semibold lg:hidden">Guests</span>
-                      <p>{row.facts.guestParticipation ?? UNKNOWN_FACT}</p>
+                      <span className="block font-semibold lg:hidden">Guests</span>
+                      <p>{row.facts.guestParticipation ?? 'Guest access is unconfirmed. Ask before attending.'}</p>
                       {row.facts.contactGuidance && <p className="mt-2">{row.facts.contactGuidance}</p>}
                       <div className="flex flex-wrap gap-x-4 gap-y-2 mt-3">
                         <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-medium text-amber-700 hover:underline">Full profile</TrackedClubLink>
+                        {row.facts.calendarUrl && <a className="font-medium text-amber-800 underline" href={row.facts.calendarUrl}>Calendar ↗</a>}
+                        {row.facts.eventContactUrl && <a className="font-medium text-amber-800 underline" href={row.facts.eventContactUrl}>Event contact ↗</a>}
                         {row.facts.contactUrl && <TrackedClubLink href={row.facts.contactUrl} interaction={{ name: 'club_official_contact', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} target="_blank" rel="noopener noreferrer" className="font-medium text-amber-700 hover:underline">{contactLabel(row.facts.contactUrl)} ↗</TrackedClubLink>}
                       </div>
-                      {sources.length > 0 && <details className="mt-4 text-xs text-gray-500"><summary className="cursor-pointer hover:text-gray-900">Sources and review dates</summary><ul className="mt-2 space-y-2">{sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer nofollow external" className="break-all hover:underline">{source.url}</a><br />Checked <time dateTime={source.checkedAt}>{source.checkedAt}</time></li>)}</ul></details>}
+                      {sources.length > 0 && <details className="mt-4 text-xs text-gray-500"><summary className="cursor-pointer hover:text-gray-900">Sources and review dates</summary><ul className="mt-2 space-y-2">{sources.map(source => <li key={source.url + source.checkedAt}><a href={source.url} target="_blank" rel="noopener noreferrer nofollow external" className="break-all hover:underline">{source.url}</a><br />Checked <time dateTime={source.checkedAt}>{source.checkedAt}</time></li>)}</ul></details>}
                     </td>
                   </tr>
                 );

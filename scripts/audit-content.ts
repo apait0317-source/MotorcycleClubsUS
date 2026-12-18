@@ -1,5 +1,6 @@
+import { freshnessQueue } from '../lib/freshness';
 import { sharedProfileDomains, visitorAudit } from '../lib/visitor-audit';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { appendFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { auditContent } from '../lib/content-audit';
 import { getClubImages } from '../lib/images';
@@ -18,7 +19,17 @@ writeFileSync(resolve(directory, 'content-candidates.csv'), [
 const { records, candidates, ...summary } = report;
 console.log(JSON.stringify({ ...summary, auditedRecords: records.length, candidateCount: candidates.length, reports: directory }, null, 2));
 
-const visits = visitorAudit(getAllClubs(), new Date());
+const now = new Date();
+const reminders = freshnessQueue(getAllClubs(), now);
+const due = reminders.filter(item => item.due);
+writeFileSync(resolve(directory, 'freshness.json'), JSON.stringify(reminders, null, 2) + '\n');
+const horizon = new Date(now.getTime() + 31 * 86400000).toISOString().slice(0, 10);
+const upcoming = reminders.filter(item => !item.due && item.reviewOn <= horizon);
+const update = `${due.length} field and source checks due across ${new Set(due.map(item => item.slug)).size} profiles. `
+  + `${new Set(upcoming.map(item => item.slug)).size} profiles have checks coming up through ${horizon}. See freshness.json for dates and URLs.`;
+console.log(update);
+if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, update + '\n\n');
+const visits = visitorAudit(getAllClubs(), now);
 writeFileSync(resolve(directory, 'visitor-review.json'), JSON.stringify(visits, null, 2) + '\n');
 console.log('Profiles with an approved contact and visitor detail:', visits.filter(row => row.hasVisitorInformation).length);
 console.log('Profiles matching the guest filter:', visits.filter(row => row.guestSearchEligible).length);

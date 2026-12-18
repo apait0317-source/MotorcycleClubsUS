@@ -2,7 +2,6 @@ import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { googleConsentHead } from '@/lib/consent';
 import AdSenseLoader from '@/components/AdSenseLoader';
 
 beforeEach(() => {
@@ -22,10 +21,12 @@ test('renders the async AdSense loader with the publisher id', () => {
   assert.match(html, /crossorigin="anonymous"/);
 });
 
-test('React cannot hoist a publisher script ahead of denied defaults on a document load', () => {
+test('React cannot hoist a publisher script ahead of denied defaults on a document load', async () => {
   process.env.NEXT_PUBLIC_ADSENSE_ID = 'offline-test';
+  const { default: ConsentHead } = await import('@/app/ConsentHead');
+  assert.equal(ConsentHead().props.dangerouslySetInnerHTML, ConsentHead().props.dangerouslySetInnerHTML);
   const html = renderToStaticMarkup(createElement('html', null,
-    createElement('head', { dangerouslySetInnerHTML: { __html: googleConsentHead() } }),
+    createElement(ConsentHead),
     createElement('body', null, createElement(AdSenseLoader))));
   assert.ok(html.indexOf('ad_storage') >= 0);
   assert.ok(html.indexOf('googlesyndication') > html.indexOf('ad_storage'));

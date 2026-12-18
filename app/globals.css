@@ -101,3 +101,11 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .home-club-row { animation: none; }
 }
+
+@media print {
+  body:has(.club-worksheet) :is(header, footer, .skip-link) { display: none; }
+  .club-worksheet article { font-size: 10pt; padding: 0.5rem; }
+  .club-worksheet article + article { break-before: page; }
+  .club-worksheet input { padding: 0.25rem; }
+  .club-worksheet label { margin-bottom: 0.35rem; }
+}

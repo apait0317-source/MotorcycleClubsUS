@@ -1,3 +1,7 @@
+import LegacyEntryLink from '@/components/LegacyEntryLink';
+import { basicLookup } from '@/lib/public-clubs';
+import { ACTIVITY_LABELS, hasGuestInformation } from '@/lib/market-discovery';
+import { RIDING_ACTIVITIES } from '@/lib/types';
 import FirstVisits from '@/components/FirstVisits';
 import { getGuide } from '@/lib/guides';
 import ClubComparison from '@/components/ClubComparison';
@@ -12,10 +16,10 @@ import ClubCard from '@/components/ClubCard';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
-import { getClubsByState, isMotorcycleClub, isChapterListing, getAllStates, getStateByCode, getCitiesByState, getStateSummary, getCityClubCount, getListableClubsByState, getThinClubsByState, isIndexableCity, isIndexableState } from '@/lib/data';
+import { getClubsByState, isMotorcycleClub, isChapterListing, getAllStates, getStateByCode, getCitiesByState, getCityClubCount, getListableClubsByState, getThinClubsByState, isIndexableCity, isIndexableState } from '@/lib/data';
 import { getStateIntro, stateIntroProfiles } from '@/lib/state-intros';
 import { attachImages, sortForDisplay } from '@/lib/images';
-import { capitalizeCity, joinNames, lowerFirst, SITE_URL } from '@/lib/utils';
+import { capitalizeCity, SITE_URL } from '@/lib/utils';
 import { stateTitle } from '@/lib/seo';
 import { getVerifiedChapterOrgsForState } from '@/lib/verified-chapters';
 
@@ -32,16 +36,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const state = getStateByCode(code);
   if (!state) return { title: 'State Not Found' };
 
-  const summary = getStateSummary(code);
+  const count = getListableClubsByState(state.code).length;
   return {
-    title: stateTitle(state.name, summary.clubCount),
+    title: stateTitle(state.name, count),
     description: `Browse motorcycle club listings in ${state.name}. Check coverage, club sources and guest arrangements before you visit.`,
     alternates: { canonical: `/state/${state.code}` },
     // Sparse reviewed coverage remains usable without index or ad eligibility.
     ...(isIndexableState(state) ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `Motorcycle Clubs in ${state.name}`,
-      description: `Find ${summary.clubCount} motorcycle clubs in ${state.name}.`,
+      description: `Check directory coverage in ${state.name}. ${count} source-reviewed ${count === 1 ? "profile" : "profiles"}.`,
       url: `${SITE_URL}/state/${state.code}`,
     },
   };
@@ -55,21 +59,21 @@ export default async function StatePage({ params }: PageProps) {
   const clubs = attachImages(sortForDisplay(getListableClubsByState(code)));
   const chapters = getClubsByState(code).filter(club => isMotorcycleClub(club) && isChapterListing(club))
     .sort((a, b) => a.City.localeCompare(b.City) || a.name.localeCompare(b.name)).map(toPublicClub);
-  const hasGuestDetails = clubs.some(club => {
-    const facts = toPublicComparisonRow(club)?.facts;
-    return facts?.guestParticipation && facts.contactUrl;
-  });
-  const market = markets.find(entry => entry.state === code);
+  const facts = clubs.map(club => toPublicComparisonRow(club)?.facts);
+  const guestCount = facts.filter(hasGuestInformation).length;
+  const activities = RIDING_ACTIVITIES.map(activity => ({
+    activity, count: facts.filter(row => row?.activities?.includes(activity)).length,
+  })).filter(item => item.count);
+  const market = markets.find(entry => entry.state === state.code);
   const regionalGuide = market ? getGuide(market.guideSlug) : undefined;
   const comparisonRows = market ? getMarketClubs(market.id)
     .map(toPublicComparisonRow).filter(row => row !== undefined) : [];
-  const thinClubs = getThinClubsByState(code).sort((a, b) => a.City.localeCompare(b.City) || a.name.localeCompare(b.name));
+  const thinClubs = getThinClubsByState(code);
   // Only cities with their own indexable page are linked from the grid.
   const cities = getCitiesByState(code)
     .filter(isIndexableCity)
     .map((city) => ({ ...city, clubCount: getCityClubCount(city) }))
     .sort((a, b) => b.clubCount - a.clubCount || a.name.localeCompare(b.name));
-  const summary = getStateSummary(code);
   const profiles = stateIntroProfiles[state.code];
   const intro = getStateIntro(code).map((paragraph, i) => ({
     paragraph, profile: clubs.find(club => club.slug === profiles?.[i]),
@@ -77,24 +81,6 @@ export default async function StatePage({ params }: PageProps) {
   const chapterOrgs = getVerifiedChapterOrgsForState(code);
   // Sparse reviewed coverage carries no ads.
   const indexable = isIndexableState(state);
-
-  const topGroups = summary.groups.slice(0, 3);
-  const faq = [
-    {
-      question: `How many motorcycle clubs are in ${state.name}?`,
-      answer: `This directory lists ${summary.clubCount} motorcycle clubs in ${state.name} across ${summary.cityCount} cities. ${summary.withWebsite} have a website on file and ${summary.withPhone} list a phone number.`,
-    },
-    {
-      question: `What kinds of motorcycle clubs are in ${state.name}?`,
-      answer: topGroups.length
-        ? `The largest groups are ${joinNames(topGroups.map((g) => `${lowerFirst(g.group)} (${g.count})`))}. These estimates use imported names and categories. Confirm how each club describes itself.`
-        : `There are no categorized entries here yet.`,
-    },
-    {
-      question: `How do I join a motorcycle club in ${state.name}?`,
-      answer: `Pick clubs whose riding style and time commitment match yours, look for an advertised public ride or event, and ask a member how the club brings in new people. Check whether you need a member invitation or advance registration before attending. See our guide on how to join a motorcycle club.`,
-    },
-  ];
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -109,7 +95,7 @@ export default async function StatePage({ params }: PageProps) {
           { name: state.name, url: `/state/${state.code}` },
         ]}
       />
-      {summary.clubCount > 0 && <SchemaMarkup type="faq" items={faq} />}
+
 
       <div className="mb-8 max-w-4xl">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -117,12 +103,13 @@ export default async function StatePage({ params }: PageProps) {
         </h1>
         <div className="flex flex-wrap gap-x-5 mb-3 text-amber-800 underline">
           {clubs.length > 0 && <a className="py-3" href="#directory">{clubs.length} reviewed {clubs.length === 1 ? 'profile' : 'profiles'}</a>}
-          {thinClubs.length > 0 && <a className="py-3" href="#basic">{thinClubs.length} basic entries</a>}
           {chapters.length > 0 && <a className="py-3" href="#chapters">{chapters.length} chapter {chapters.length === 1 ? 'listing' : 'listings'}</a>}
-          {hasGuestDetails && <Link className="py-3" href={`/search?state=${state.code}&guest=1`}>Clubs with guest information</Link>}
+          {guestCount > 0 && <Link className="py-3" href={`/search?state=${state.code}&guest=1`}>Guest and event rules ({guestCount})</Link>}
           <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name}</Link>
+          {clubs.length > 0 && <Link className="py-3" href={`/compare?state=${state.code}`}>Compare costs and time</Link>}
+          {thinClubs.length > 0 && <a className="py-3" href="#basic">Missing a club?</a>}
         </div>
-        {summary.clubCount > 0 && intro.map(({ paragraph, profile }, i) => (
+        {clubs.length > 0 && intro.map(({ paragraph, profile }, i) => (
           <p key={i} className={i === 0 ? 'text-lg text-gray-700 mb-4 leading-relaxed' : 'text-gray-700 mb-4 leading-relaxed'}>
             {paragraph}{' '}
             {profile && profile.slug !== intro[i + 1]?.profile?.slug && (
@@ -131,6 +118,19 @@ export default async function StatePage({ params }: PageProps) {
           </p>
         ))}
       </div>
+      {activities.length > 0 && (
+        <section className="mb-8 rounded-xl bg-paper p-5" aria-label="Riding activities">
+          <h2 className="text-xl font-bold">Find a ride in {state.name}</h2>
+          <p className="mt-1 text-sm text-gray-700">Each link counts profiles with a source for that activity. A club can appear in several groups.</p>
+          <div className="flex flex-wrap gap-x-5">
+            {activities.map(({ activity, count }) => (
+              <Link key={activity} className="py-3 text-amber-800 font-semibold underline" href={`/search?state=${state.code}&activity=${activity}`}>
+                {ACTIVITY_LABELS[activity]} ({count})
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
       <FirstVisits clubs={clubs} />
 
       {chapterOrgs.length > 0 && (
@@ -198,52 +198,15 @@ export default async function StatePage({ params }: PageProps) {
       </section>
 
       {thinClubs.length > 0 && (
-        <section id="basic" className="mt-12 scroll-mt-24">
-          <h2 className="text-xl font-bold text-gray-900 mb-2">Basic directory entries in {state.name}</h2>
-          <p className="text-sm text-gray-500 mb-4">
-            These entries have not completed the source review needed for a full profile. Names and locations may be
-            outdated. Links are recorded contacts, not confirmation that a club is active or accepting members.
-            Club officers can <Link href="/contact" className="text-amber-700 hover:underline">send details</Link> to expand or correct an entry.
-          </p>
-          <ul className="columns-1 sm:columns-2 lg:columns-3 gap-6 text-sm text-gray-700">
-            {thinClubs.map((club) => (
-              <li key={club.slug} id={club.slug} className="mb-1 break-inside-avoid scroll-mt-24">
-                {club.website ? (
-                  <a href={club.website} target="_blank" rel="noopener noreferrer nofollow" className="hover:text-amber-700">{club.name}</a>
-                ) : (
-                  <span>{club.name}</span>
-                )}
-                <span className="text-gray-600"> · {capitalizeCity(club.City)}</span>
-                {(club.phone || club.address) && (
-                  <details className="text-xs text-gray-600 mb-3 mt-1">
-                    <summary className="cursor-pointer hover:text-amber-700">Recorded contact details</summary>
-                    {club.phone && <p className="mt-1">Phone on file: <a href={`tel:${club.phone}`} className="text-amber-700 hover:underline">{club.phone}</a></p>}
-                    {club.address && <p className="mt-1">Address on file: {club.address}</p>}
-                    <p className="mt-1">Unreviewed details. Confirm the club and location before visiting.</p>
-                  </details>
-                )}
-              </li>
-            ))}
-          </ul>
+        <section id="basic" className="mt-10 border-t border-gray-200 pt-6">
+          <LegacyEntryLink state={state.code} slugs={thinClubs.map(club => club.slug)} />
+          <h2 className="text-xl font-bold">Looking for another name?</h2>
+          <p className="mt-2 text-gray-700">Older records can help identify a missing club or report a correction. Names and cities may be outdated.</p>
+          <Link className="inline-block py-3 underline text-amber-800" href={basicLookup(state.code)}>
+            Look up {thinClubs.length} basic {thinClubs.length === 1 ? 'entry' : 'entries'} in {state.name}
+          </Link>
         </section>
       )}
-
-      {summary.clubCount > 0 && <section className="mt-12 max-w-4xl">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">Motorcycle Clubs in {state.name}: Questions</h2>
-        <dl className="space-y-6">
-          {faq.map((item) => (
-            <div key={item.question}>
-              <dt className="font-semibold text-gray-900">{item.question}</dt>
-              <dd className="text-gray-600 mt-1">
-                {item.answer}
-                {item.question.startsWith('How do I join') && (
-                  <> <Link href="/guides/how-to-join-a-motorcycle-club" className="text-amber-700 hover:underline">Read the guide</Link>.</>
-                )}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      </section>}
       {indexable && <AdSlot placement="inline" className="mt-16 mb-10" />}
     </div>
   );

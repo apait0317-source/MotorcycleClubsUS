@@ -1,4 +1,4 @@
-import FirstVisits from '@/components/FirstVisits';
+import { cityChoice } from '@/lib/city-choices';
 import { getGuide } from '@/lib/guides';
 import ClubComparison from '@/components/ClubComparison';
 import { getMarketClubs, markets } from '@/lib/markets';
@@ -8,12 +8,10 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import ClubCard from '@/components/ClubCard';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { cityRoute, getClubsByCity, isMotorcycleClub, isChapterListing, getAllCities, getIndexableCities, getCityClubCount, getCityBySlug, getStateByCode, isIndexableCity, getListableClubsByCity, getThinClubsByCity } from '@/lib/data';
-import { attachImages, sortForDisplay } from '@/lib/images';
 import { capitalizeCity, SITE_URL } from '@/lib/utils';
 import { cityTitle } from '@/lib/seo';
 
@@ -60,16 +58,17 @@ export default async function CityPage({ params }: PageProps) {
   const route = cityRoute(city);
   if (route.kind === 'redirect') permanentRedirect(route.href);
 
-  const clubs = attachImages(sortForDisplay(getListableClubsByCity(stateCode, citySlug)));
+  const clubs = getListableClubsByCity(state.code, citySlug);
   const chapters = getClubsByCity(stateCode, citySlug)
     .filter(club => isMotorcycleClub(club) && isChapterListing(club)).map(toPublicClub);
   const thinClubs = getThinClubsByCity(stateCode, citySlug);
-  const market = markets.find(entry => entry.state === stateCode);
+  const comparisonRows = clubs.map(toPublicComparisonRow).filter(row => row !== undefined);
+  const choice = cityChoice(state.code, city.slug, comparisonRows);
+  const market = markets.find(entry => entry.state === state.code &&
+    getMarketClubs(entry.id).some(club => club.citySlug === citySlug));
   const regionalGuide = market ? getGuide(market.guideSlug) : undefined;
-  const comparisonRows = market ? getMarketClubs(market.id).filter(club => club.citySlug === citySlug)
-    .map(toPublicComparisonRow).filter(row => row !== undefined) : [];
   const cityName = capitalizeCity(city.name);
-  const nearbyCities = getIndexableCities().filter((c) => c.state === stateCode && c.slug !== citySlug)
+  const nearbyCities = getIndexableCities().filter((c) => c.state === state.code && c.slug !== citySlug)
     .map((c) => ({ ...c, clubCount: getCityClubCount(c) })).slice(0, 4);
   // Keep ad eligibility tied to the same reviewed coverage gate as routing.
   const indexable = isIndexableCity(city);
@@ -101,7 +100,6 @@ export default async function CityPage({ params }: PageProps) {
         </h1>
         <p className="text-lg text-gray-700">
           {clubs.length ? <>{clubs.length} source-reviewed {clubs.length === 1 ? 'profile' : 'profiles'}</> : <>No reviewed profiles in {cityName} yet</>}
-          {thinClubs.length > 0 && <> · {thinClubs.length} basic {thinClubs.length === 1 ? 'entry' : 'entries'}</>}
         </p>
         <div className="flex flex-wrap gap-x-6 text-amber-800 underline">
           <Link className="py-3" href={`/state/${state.code}`}>Browse all of {state.name}</Link>
@@ -109,18 +107,25 @@ export default async function CityPage({ params }: PageProps) {
         </div>
       </div>
 
-      <FirstVisits clubs={clubs} />
-      {indexable && regionalGuide && comparisonRows.length > 0 && <p className="mt-8"><Link href={`/guides/${regionalGuide.slug}`} className="font-semibold text-amber-700 hover:underline">{regionalGuide.shortTitle} →</Link></p>}
-      {indexable && market && comparisonRows.length > 0 && <ClubComparison rows={comparisonRows} marketId={market.id} heading={`Compare reviewed clubs in ${cityName}`} />}
+      {choice && (
+        <section className="max-w-3xl border-l-4 border-brand pl-5" aria-label="Local riding choices">
+          <h2 className="font-display text-3xl font-bold">{choice.heading}</h2>
+          <p className="mt-2 leading-relaxed">{choice.advice}</p>
+        </section>
+      )}
+      {comparisonRows.length > 1 && (
+        <Link className="home-link mt-3" href={{ pathname: '/compare', query: { club: comparisonRows.slice(0, 3).map(row => row.slug) } }}>
+          Plan time and costs for these clubs →
+        </Link>
+      )}
+      {regionalGuide && <p className="mt-8"><Link href={`/guides/${regionalGuide.slug}`} className="font-semibold text-amber-700 hover:underline">{regionalGuide.shortTitle} →</Link></p>}
+      {comparisonRows.length > 0 && <ClubComparison rows={comparisonRows} marketId={market?.id} heading={`Compare reviewed clubs in ${cityName}`} />}
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
         <div className="lg:col-span-3">
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
-            {clubs.map(club => (
-              <ClubCard key={club.slug} club={toPublicClub(club)} />
-            ))}
-          </div>
-
+          {clubs.filter(club => !comparisonRows.some(row => row.slug === club.slug)).map(club => (
+            <Link className="block py-3 underline" key={club.slug} href={`/clubs/${club.slug}`}>{club.name} profile</Link>
+          ))}
           {chapters.length > 0 && (
             <section className="my-6">
               <h2 className="text-xl font-bold">Chapter listings for {cityName}</h2>
@@ -135,22 +140,9 @@ export default async function CityPage({ params }: PageProps) {
             </section>
           )}
           {thinClubs.length > 0 && (
-            <section className="mt-10">
-              <h2 className="text-xl font-bold text-gray-900 mb-2">Basic entries in {cityName}</h2>
-              <p className="text-sm text-gray-500 mb-3">Names, locations and links may be out of date. Check the organization’s identity before sharing information.</p>
-              <ul className="text-sm text-gray-700 space-y-1">
-                {thinClubs.map((club) => (
-                  <li key={club.slug}>
-                    {club.website ? (
-                      <a href={club.website} target="_blank" rel="noopener noreferrer nofollow" className="hover:text-amber-700">{club.name}</a>
-                    ) : (
-                      <span>{club.name}</span>
-                    )}
-                    {club.main_category && <span className="text-gray-600"> · {club.main_category}</span>}
-                  </li>
-                ))}
-              </ul>
-            </section>
+            <Link className="home-link mt-6" href={{ pathname: '/search', query: { state: state.code, q: cityName, basic: '1' } }}>
+              Look up basic entries matching {cityName}
+            </Link>
           )}
 
           {nearbyCities.length > 0 && (

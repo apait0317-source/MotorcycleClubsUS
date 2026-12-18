@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createElement, isValidElement, type ReactNode } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
+import SearchPage from '@/app/search/page';
 import HomePage from '@/app/page';
 import StatesPage from '@/app/states/page';
 import ClubPage from '@/app/clubs/[slug]/page';
@@ -61,11 +62,12 @@ test('states without a full comparison remain discoverable as limited coverage',
   for (const state of basic) assert.ok(html.includes(`/state/${state.code}`), state.name);
 });
 
-test('basic state entries preserve recorded phone and address access', async () => {
+test('unreviewed names remain correctable without publishing phone numbers or directions', async () => {
   const html = renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'al' }) }));
-  assert.ok(html.includes('href="tel:+1 256-536-1426"'));
-  assert.match(html, /Recorded contact details/);
-  assert.match(html, /Address on file/);
+  const lookup = renderToStaticMarkup(await SearchPage({ searchParams: Promise.resolve({ state: 'al', basic: '1' }) }));
+  assert.match(html, /href="\/search\?state=al&amp;basic=1"/);
+  assert.match(lookup, /Send a correction/);
+  assert.doesNotMatch(html + lookup, /256-536-1426|Recorded contact details|Address on file/);
 });
 
 test('a reviewed profile needs published visiting details and a contact route to render a fixed ad', async () => {

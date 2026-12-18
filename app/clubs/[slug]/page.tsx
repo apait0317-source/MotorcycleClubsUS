@@ -21,22 +21,24 @@ import { isAdEnabled } from '@/lib/ads';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { hasGuestInformation, hasVisitorInformation } from '@/lib/market-discovery';
-import { clubRoute, getListableClubsByState, getAllClubs, getClubBySlug, getRelatedClubs, hasStreetAddress, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
+import { clubRoute, getListableClubsByState, getAllClubs, getClubBySlug, getRelatedClubs, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
 import { attachImages, getClubImages, getPrimaryImagePath } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
 import { reviewedFieldsCheckedAt } from '@/lib/enrichment';
 import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
 import { clubMetaDescription, clubTitle } from '@/lib/seo';
 
-// Keep unreviewed phone numbers out of the profile, snippet and schema.
-function profileContact(club: Club, row = toPublicComparisonRow(club)) {
+// A contact form is no evidence for a street address or a map pin.
+// Use the same reviewed fields for human readers, previews and JSON-LD.
+function profileContact(club: Club) {
+  const review = club.editorial;
+  const website = review?.changes.website === club.website ||
+    review?.evidence.some(source => source.url === club.website);
   return {
     ...club,
-    // An imported phone number is especially risky when there is no way
-    // for a visitor to validate the club's identity or location.
-    phone: club.editorial?.changes.phone || '',
-    address: row?.facts.contactUrl || club.editorial?.changes.location?.address ? club.address : '',
-    website: canOfferLink(club.website) ? club.website : '',
+    phone: review?.changes.phone || '',
+    address: review?.changes.location?.address || '',
+    website: website && canOfferLink(club.website) ? club.website : '',
   };
 }
 
@@ -107,8 +109,7 @@ export default async function ClubPage({ params }: PageProps) {
 
   const route = clubRoute(club);
   if (route.kind === 'not-found') notFound();
-  // A basic entry has no page of its own. Its URL leads to the entry on the
-  // state page or organization hub, which shows the same recorded details.
+  // Basic entries and chapter rows have anchored destinations in separate lists.
   if (route.kind === 'redirect') permanentRedirect(route.href);
 
   if (route.kind === 'unavailable') {
@@ -128,7 +129,7 @@ export default async function ClubPage({ params }: PageProps) {
   }
 
   const comparisonRow = toPublicComparisonRow(club);
-  const contact = profileContact(club, comparisonRow);
+  const contact = profileContact(club);
   const hasPath = Boolean(comparisonRow?.facts.contactUrl);
   const needsHelp = !comparisonRow || !hasVisitorInformation(comparisonRow.facts);
   const guestAlternative = needsHelp && getListableClubsByState(club.State).some(other =>
@@ -149,15 +150,12 @@ export default async function ClubPage({ params }: PageProps) {
   const showAds = isAdEnabled('inline') && Boolean(comparisonRow && hasVisitorInformation(comparisonRow.facts));
   const showDescription = Boolean(club.description) && !amaChartered;
   const cityName = capitalizeCity(club.City);
-  // A city-and-state address repeats the location line under the name.
-  const showAddress = Boolean(club.editorial?.changes.location?.address) || hasStreetAddress(contact);
   // A source used only to remove an unrelated website should not offer that
   // domain to visitors again as a reference link.
   const publicSourceUrls = club.editorial ? [...new Set(club.editorial.evidence
     .filter(source => !(club.editorial!.changes.website === '' && source.fields.every(field => field === 'website')))
     .map(source => source.url).filter(canOfferLink))] : [];
-  // Most links are Google Maps listings, but AMA chapters link to the association's charter search.
-  const linkLabel = /americanmotorcyclist\.com/i.test(club.link) ? 'View AMA source' : 'View on Google Maps';
+  const amaSource = publicSourceUrls.includes(club.link) && /americanmotorcyclist\.com/i.test(club.link);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -216,7 +214,7 @@ export default async function ClubPage({ params }: PageProps) {
               </span>
             </div>
 
-            {club.website && !contact.website && (
+            {club.website && !canOfferLink(club.website) && (
               <p className="my-4 text-amber-900">The listed website was unavailable at our last check.
                 Confirm this club’s current activity and visitor arrangements before traveling.</p>
             )}
@@ -250,6 +248,11 @@ export default async function ClubPage({ params }: PageProps) {
               <p className="my-4"><a href={contact.website} className="text-amber-800 font-semibold underline">Reviewed website ↗</a> · Confirm guest access before visiting.</p>
             )}
             {!needsHelp && <Link href="/guides/can-i-ride-as-a-guest" className="inline-block text-sm text-amber-800 underline mb-3">What to confirm before a guest ride</Link>}
+            {comparisonRow && <div className="mb-4">
+              <Link href={{ pathname: '/compare', query: { club: club.slug } }} className="home-link">
+                Compare this club’s time and costs →
+              </Link>
+            </div>}
             {showDescription && (
               <p className="text-gray-700 text-lg leading-relaxed whitespace-pre-line">{club.description}</p>
             )}
@@ -268,7 +271,7 @@ export default async function ClubPage({ params }: PageProps) {
                     {new Date(`${reviewedFieldsCheckedAt(club.editorial)}T00:00:00Z`).toLocaleDateString('en-US', {
                       year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
                     })}
-                  </time>
+                  </time> (latest profile review)
                 </p>
                 <p>
                   Reviewed: {['organization identity', 'listing classification',
@@ -283,6 +286,14 @@ export default async function ClubPage({ params }: PageProps) {
                       <a href={url} target="_blank" rel="noopener noreferrer nofollow external" className="text-amber-800 underline break-all">
                         {url}
                       </a>
+                      {club.editorial!.evidence.filter(source => source.url === url && source.fields.some(field => !field.startsWith('discovery.')))
+                        .map((source, index) => (
+                          <span key={index} className="block">
+                            {source.fields.filter(field => !field.startsWith('discovery.'))
+                              .map(field => field === 'listingStatus' ? 'identity' : field === 'description' ? 'summary' : field).join(', ')}
+                            {' · '}<time dateTime={source.checkedAt}>{source.checkedAt}</time>
+                          </span>
+                        ))}
                     </li>
                   ))}
                 </ul>
@@ -324,15 +335,15 @@ export default async function ClubPage({ params }: PageProps) {
           <div className="bg-gray-50 rounded-xl p-6 mb-8">
             <h2 className="text-xl font-semibold text-gray-900 mb-4">Club Details</h2>
             <dl className="space-y-4">
-              {showAddress && (
+              {contact.address && (
                 <div>
-                  <dt className="text-sm font-medium text-gray-500">{club.editorial?.changes.location?.address ? 'Address' : 'Address on file'}</dt>
+                  <dt className="text-sm font-medium text-gray-500">Reviewed address</dt>
                   <dd className="text-gray-900 mt-1">{contact.address}</dd>
                 </div>
               )}
               {contact.phone && (
                 <div>
-                  <dt className="text-sm font-medium text-gray-500">{club.editorial?.changes.phone ? 'Phone' : 'Phone on file'}</dt>
+                  <dt className="text-sm font-medium text-gray-500">Phone</dt>
                   <dd className="mt-1">
                     <a href={`tel:${contact.phone}`} className="text-blue-600 hover:underline">{contact.phone}</a>
                   </dd>
@@ -366,15 +377,9 @@ export default async function ClubPage({ params }: PageProps) {
                   <dd className="text-gray-900 mt-1">American Motorcyclist Association chartered club</dd>
                 </div>
               )}
-              {club.closed_on && club.closed_on.trim().toLowerCase() !== 'open all days' && (
-                <div>
-                  <dt className="text-sm font-medium text-gray-500">Listed closed days</dt>
-                  <dd className="text-gray-900 mt-1">{club.closed_on}</dd>
-                </div>
-              )}
             </dl>
 
-            {club.link && (hasPath || linkLabel === 'View AMA source') && club.link !== comparisonRow?.facts.contactUrl && canOfferLink(club.link) && (
+            {amaSource && club.link !== comparisonRow?.facts.contactUrl && (
               <div className="mt-6">
                 <a
                   href={club.link}
@@ -385,7 +390,7 @@ export default async function ClubPage({ params }: PageProps) {
                   <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
                   </svg>
-                  {linkLabel}
+                  View AMA source
                 </a>
               </div>
             )}

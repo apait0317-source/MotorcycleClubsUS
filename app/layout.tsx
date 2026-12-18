@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { googleConsentHead } from "@/lib/consent";
+import ConsentHead from "@/app/ConsentHead";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL, SITE_TAGLINE } from "@/lib/utils";
@@ -80,8 +80,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      {/* React otherwise hoists async scripts ahead of inline head children. */}
-      <head dangerouslySetInnerHTML={{ __html: googleConsentHead() }} />
+      <ConsentHead />
       <body className={`${inter.className} ${display.variable} ${displayHeavy.variable} bg-white text-gray-900 antialiased`}>
         <a href="#main-content" className="skip-link">Skip to content</a>
         <GoogleAnalytics />

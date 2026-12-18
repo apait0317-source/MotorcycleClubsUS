@@ -38,6 +38,7 @@ const NON_CONTENT = [
   'contact/layout.tsx',
   'submit/page.tsx',
   'search/page.tsx',
+  'compare/page.tsx',
   'search/layout.tsx',
   'privacy/page.tsx',
   'terms/page.tsx',

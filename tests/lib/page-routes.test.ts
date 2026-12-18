@@ -15,11 +15,11 @@ test('only source-reviewed profiles keep a page of their own', () => {
   assert.ok(routes.some(({ route }) => route.kind === 'profile'));
 });
 
-test('a basic entry redirects to its anchored entry on the state page', () => {
-  const basic = routes.filter(({ route }) => route.kind === 'redirect' && route.href.startsWith('/state/'));
+test('a basic entry redirects to its anchored entry in the unreviewed lookup', () => {
+  const basic = routes.filter(({ route }) => route.kind === 'redirect' && route.href.startsWith('/search?'));
   assert.ok(basic.length > 0);
   for (const { club, route } of basic) {
-    assert.equal(route.kind === 'redirect' && route.href, `/state/${club.State}#${club.slug}`);
+    assert.equal(route.kind === 'redirect' && route.href, `/search?state=${club.State}&basic=1#${club.slug}`);
     assert.ok(getStateByCode(club.State), `no state page for ${club.slug}`);
     assert.ok(getThinClubsByState(club.State).some((entry) => entry.slug === club.slug), `${club.slug} is not on its state page`);
   }

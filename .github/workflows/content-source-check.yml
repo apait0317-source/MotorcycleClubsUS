@@ -19,12 +19,15 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm content:audit
       - run: pnpm content:check-sources
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: content-source-review
           path: |
+            .content-reports/freshness.json
+            .content-reports/visitor-review.json
             .content-reports/source-check.json
             .content-reports/source-check.csv
             .content-reports/summary.md

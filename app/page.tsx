@@ -47,10 +47,13 @@ export default function HomePage() {
       <HomeHero>
         <HeroSearch states={searchStates} />
         <p className="mt-4 text-sm leading-relaxed text-gray-700">
-          {reviewed.length} source-reviewed profiles. Basic directory entries across {stats.stateCount} states and territories.
+          {reviewed.length} source-reviewed profiles. Check the riding area and visitor rules before you travel.
         </p>
-        <Link className="inline-block py-3 font-semibold text-amber-800 underline" href="/search?guest=1">
+        <Link className="inline-block mr-6 py-3 font-semibold text-amber-800 underline" href="/search?guest=1">
           Find clubs with guest information by riding activity
+        </Link>
+        <Link className="inline-block py-3 font-semibold text-amber-800 underline" href="/compare">
+          Compare clubs, time and costs
         </Link>
       </HomeHero>
 
@@ -136,7 +139,7 @@ export default function HomePage() {
             <h2 className="font-display text-3xl font-bold sm:text-4xl">Your club belongs here.</h2>
             <p className="mt-4 text-base leading-relaxed text-gray-700">Know a club that&apos;s not listed? Send its name, city, and a website or contact. We review every submission before it goes live. Corrections and basic listings are free.</p>
             <Link href="/submit" className="brand-button mt-6">Submit a club <span aria-hidden="true">↗</span></Link>
-            <p className="mt-6 text-sm leading-relaxed text-gray-600">{stats.clubCount.toLocaleString()} directory entries · {stats.cityCount.toLocaleString()} cities on file</p>
+            <p className="mt-6 text-sm leading-relaxed text-gray-600">{stats.clubCount.toLocaleString()} records including chapters and basic entries · {stats.cityCount.toLocaleString()} cities on file</p>
           </div>
         </div>
       </section>

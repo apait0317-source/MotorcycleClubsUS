@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { AFFILIATE_DISCLOSURE } from '@/lib/affiliates';
-import { getSiteStats, getIndexableClubs } from '@/lib/data';
+import { getSiteStats, getIndexableClubs, getMotorcycleClubs, isChapterListing } from '@/lib/data';
 import { guides } from '@/lib/guides';
 import { SITE_NAME } from '@/lib/utils';
 
@@ -21,6 +21,8 @@ export default function AboutPage() {
   // Every figure on this page comes from the data files.
   const stats = getSiteStats();
   const reviewedCount = getIndexableClubs().length;
+  const chapterCount = getMotorcycleClubs().filter(isChapterListing).length;
+  const basicCount = stats.clubCount - reviewedCount - chapterCount;
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -28,17 +30,17 @@ export default function AboutPage() {
 
       <div className="prose prose-lg max-w-none">
         <p className="text-xl text-gray-600 mb-8">
-          {SITE_NAME} is a directory of motorcycle clubs, riding clubs, and veteran MCs. It lists{' '}
-          {stats.clubCount.toLocaleString()} directory entries in {stats.cityCount.toLocaleString()} cities across{' '}
-          {stats.stateCount} states and territories, including chapter-source records. {reviewedCount} have
-          source-reviewed profiles. It helps riders find possible clubs and learn how to approach them.
+          {SITE_NAME} helps riders compare {reviewedCount} source-reviewed profiles. We also list{' '}
+          <Link className="underline" href="/chapters">{chapterCount} chapter records</Link> and keep{' '}
+          {basicCount.toLocaleString()} basic records in a separate lookup. The {stats.clubCount.toLocaleString()} total
+          counts records, including possible duplicates. We can’t tell how many groups are active from that number.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">What the directory offers</h2>
         <ul className="space-y-3 text-gray-600 mb-6">
           <li className="flex items-start gap-2">
             {check}
-            <span>Club type and city, with links to official contacts where available. Basic entries can include unverified directory information.</span>
+            <span>Club type and city, with links to official contacts where available. Use the <Link href="/compare" className="underline">comparison worksheet</Link> to estimate costs and time for up to three profiles.</span>
           </li>
           <li className="flex items-start gap-2">
             {check}
@@ -65,16 +67,16 @@ export default function AboutPage() {
         </p>
         <p className="text-gray-600 mb-6">
           Full profiles need an original description supported by a recorded source review. Photos, ratings and contact
-          fields alone do not qualify an entry. Basic entries remain separately listed on state pages while awaiting
-          review. Within reviewed grids, photos and Google ratings determine display order. No club pays for a profile
+          fields alone do not qualify an entry. State pages link to a separate list of basic entries for corrections.
+          We withhold unverified contact details and street directions in that list. In the state profile grid,
+          photos and Google ratings determine display order. No club pays for a profile
           or to move up, and a Google rating is not a membership or safety assessment.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How information is checked</h2>
         <p className="text-gray-600 mb-4">
           Profiles with an Information checked date include links to the sources used and name the fields reviewed.
-          A checked description or website does not mean that every address, phone number, rating, or other legacy detail
-          on the page has been checked. Profiles without that date have not completed this source review.
+          Dates beside individual sources show when we checked each detail. A calendar check covers the published schedule at that time. Plans may change, and a contact city can be far from a ride’s starting point.
         </p>
         <p className="text-gray-600 mb-6">
           Club activity, membership requirements, and contact details can change after a review. Confirm current information
@@ -83,6 +85,12 @@ export default function AboutPage() {
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
+        <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-18">December 18, 2026</time>. We checked the
+          {' '}<Link className="underline" href="/city/ca/san-luis-obispo">San Luis Obispo options</Link> against club pages.
+          Coast Riders publishes a per-ride fee for mailing-list riders. The open Pozo Riders board meeting notice was for October.
+          We also clarified which <Link className="underline" href="/clubs/big-bear-trail-riders-inc-south-el-monte-ca">Big Bear</Link> invitations apply to meetings.
+        </p>
         <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-12">December 12, 2026</time>. We combined duplicate listings for{' '}
           <Link className="underline" href="/clubs/meriden-motorcycle-club-inc-norwalk-ct">Meriden Motorcycle Club</Link> in

@@ -12,7 +12,7 @@ test('public projection serializes only public fields, without editorial evidenc
   assert.equal('editorial' in projected, false);
   assert.doesNotMatch(JSON.stringify(projected), /reviewNote|factNotes|listingStatus/);
   assert.equal(projected.name, enriched.name);
-  assert.equal(projected.address, enriched.address);
+  assert.equal(projected.address, enriched.editorial.changes.location?.address ?? '');
 });
 
 test('search cards and profile metadata share local photos and omit expired imports', () => {
@@ -43,7 +43,7 @@ test('a supported summary below the detail floor cannot create a promoted profil
   const reviewed = getAllClubs().find((club) => club.editorial?.changes.description)!;
   const lowDetail = { ...reviewed, place_id: 'projection-no-photo', website: '', phone: '', address: '', reviews: 0 };
   assert.equal(toPublicClub(lowDetail).summary, undefined);
-  assert.equal(toPublicClub(lowDetail).directoryHref, `/state/${lowDetail.State}#${lowDetail.slug}`);
+  assert.equal(toPublicClub(lowDetail).directoryHref, `/search?state=${lowDetail.State}&basic=1#${lowDetail.slug}`);
 });
 
 test('public search matches private search for name, city, state, address and state filters', () => {

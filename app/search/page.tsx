@@ -1,6 +1,6 @@
 import { hasGuestInformation } from '@/lib/market-discovery';
 import SearchResults from '@/components/SearchResults';
-import { searchClubs, getAllStates, getIndexableClubs, isListableClub } from '@/lib/data';
+import { searchClubs, getAllStates, getIndexableClubs, isListableClub, isThinClub, isChapterListing } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 import { RIDING_ACTIVITIES } from '@/lib/types';
 import { toPublicComparisonRow } from '@/lib/market-projection';
@@ -43,20 +43,27 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
     return (!activity || facts?.activities?.includes(activity))
       && (!guest || hasGuestInformation(facts));
   });
+  const basic = first(params.basic) === '1' && !activity && !guest;
+  const unreviewed = matches.filter(isThinClub).sort((a, b) =>
+    a.City.localeCompare(b.City) || a.name.localeCompare(b.name));
   const reviewed = matches.filter(isListableClub);
-  const promoted = new Set(reviewed);
-  const results = [...reviewed, ...matches.filter(club => !promoted.has(club))];
-  const pages = Math.ceil(results.length / pageSize);
+  const results = basic ? unreviewed : [...reviewed, ...matches.filter(isChapterListing)];
+  const limit = basic && state ? Math.max(1, results.length) : pageSize;
+  const pages = Math.ceil(results.length / limit);
   const requested = Number(first(params.page));
   const page = Number.isSafeInteger(requested) && requested > 0 && requested <= pages ? requested : 1;
 
+  const shown = results.slice((page - 1) * limit, page * limit);
   return <SearchResults
     query={query} states={states} state={state} activity={activity} guest={guest} error={error}
-    clubs={results.slice((page - 1) * pageSize, page * pageSize).map(club => {
+    unreviewedCount={unreviewed.length}
+    entries={basic ? shown.map(({ slug, name, City, stateName }) => ({ slug, name, City, stateName })) : undefined}
+    clubs={basic ? [] : shown.map(club => {
       const facts = reviewedFacts.get(club.slug);
       const area = facts?.ridingArea;
       return {
         ...toPublicClub(club),
+        comparable: Boolean(facts),
         guestInformation: guest ? facts?.guestParticipation : undefined,
         matchedArea: query && area?.toLowerCase().includes(query.toLowerCase()) ? area : undefined,
       };

@@ -3218,12 +3218,15 @@
     "expectedName": "Port Stockton Motorcycle Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Port Stockton Motorcycle Club traces its beginnings to 1937, when sailors formed a club called the Vagabonds. The Port Stockton name followed the opening of its clubhouse in 1947. The club promotes safe riding and family participation across Northern California and Gold Country. It is affiliated with the American Motorcyclist Association and organizes the Gold Rush Poker Run.",
+      "description": "Two Stockton road clubs appear in AMA District 36. The Port Stockton Motorcycle Club entry uses 1937 as its founding year and welcomes people interested in motorcycle events. The Wednesday night meeting and first-Wednesday club ride appear under Stockton Motorcycle Club, founded in 1924. Checking the year alongside the name can prevent a trip to the wrong gathering.",
       "website": "https://www.portstocktonmc.com/",
       "discovery": {
         "contactUrl": "https://www.ama-d36-road-rider.org/d36-clubs",
         "guestParticipation": "Port Stockton welcomes people interested in motorcycles and motorcycle events. Ask which gathering you can attend first.",
-        "contactGuidance": "Look for Port Stockton Motorcycle Club, founded in 1937, in the District 36 directory. The 1924 Stockton club is a separate organization."
+        "contactGuidance": "Look for Port Stockton Motorcycle Club, founded in 1937, in the District 36 directory. The 1924 Stockton club is a separate organization.",
+        "activities": [
+          "road-social"
+        ]
       }
     },
     "evidence": [
@@ -3231,7 +3234,6 @@
         "url": "https://www.portstocktonmc.com/",
         "checkedAt": "2026-11-01",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -3254,19 +3256,25 @@
       },
       {
         "url": "https://www.ama-d36-road-rider.org/d36-clubs",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
-          "discovery.contactUrl",
+          "description",
+          "listingStatus",
+          "discovery.activities",
           "discovery.guestParticipation",
-          "discovery.contactGuidance"
+          "discovery.contactGuidance",
+          "discovery.contactUrl"
         ],
         "factNotes": [
-          "The Port Stockton Motorcycle Club entry in District 36's Road Rider Division lists the 1937 club's phone and email and expressly welcomes everyone interested in motorcycling and motorcycle functions."
+          "District 36 lists separate road clubs for Port Stockton (1937) and Stockton (1924).",
+          "Port Stockton welcomes people interested in motorcycles and motorcycle functions.",
+          "Wednesday night meetings and first-Wednesday rides belong to the 1924 Stockton entry.",
+          "Directory provides separate contact information for both."
         ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Original summary reviewed against live official source capture 43. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. December 13 follow-up. New rider guidance is limited to the dated sources for contactUrl, guestParticipation, contactGuidance.",
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Original summary reviewed against live official source capture 43. Identity follows the supplied record; no location correction or unsupported chapter contact substitution. December 13 follow-up. New rider guidance is limited to the dated sources for contactUrl, guestParticipation, contactGuidance. December 18 follow-up. The earlier summary relied entirely on a withheld site. Replaced it with the distinction documented in District 36. No contact details or meeting attendance inferred.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "port-stockton-motorcycle-club-stockton-ca",
     "expectedState": "ca"
@@ -7806,14 +7814,14 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://www.bigbeartrailriders.com/",
-      "description": "Big Bear Trail Riders takes dual-sport motorcycles onto dirt roads and mountain trails near Big Bear Lake. Its second Saturday meeting is open to the public. A group ride often follows the meeting. The club calendar lists changes and cancellations for the breakfast gathering and the ride.",
+      "description": "Big Bear Trail Riders explores dirt roads and single-track trails near Big Bear Lake. The club welcomes every skill level, yet describes the A-loop of its summer Big Bear Run as especially challenging. A rider choosing a loop can ask the leader about single-track sections, an easier return route and where the group regathers.",
       "discovery": {
         "activities": [
           "adventure-dual-sport",
           "trail-offroad"
         ],
-        "membershipEligibility": "Anyone with an interest in recreational trail riding or organized dual-sport events can join. The club accepts riders of every ability level.",
-        "guestParticipation": "Monthly meetings on the second Saturday are open to the public and are usually followed by a group ride. Confirm current arrangements with the club before visiting.",
+        "membershipEligibility": "Recreational trail riders and dual-sport enthusiasts of all abilities can join. The club lists $25 solo or $45 for a family per calendar year. If joining late in the year, ask when renewal falls.",
+        "guestParticipation": "The second Saturday meeting is public. A ride often follows, and the club also runs members-only rides. Confirm guest eligibility for the specific ride and check the calendar for cancellations before you leave.",
         "contactUrl": "https://www.bigbeartrailriders.com/content.aspx?page_id=4&club_id=849383",
         "calendarUrl": "https://www.bigbeartrailriders.com/content.aspx?page_id=4001&club_id=849383",
         "ridingArea": "Around Big Bear Lake in the San Bernardino National Forest. Use the event listing for directions. South El Monte is the club contact city."
@@ -7857,9 +7865,7 @@
         "url": "https://www.bigbeartrailriders.com/content.aspx?club_id=849383&page_id=9",
         "checkedAt": "2026-11-28",
         "fields": [
-          "discovery.activities",
-          "discovery.membershipEligibility",
-          "discovery.guestParticipation"
+          "discovery.activities"
         ],
         "factNotes": [
           "activities: page text reads \"Membership is open to anyone interested in recreational trail-riding or participating in organized dual-sport events\"",
@@ -7881,8 +7887,7 @@
         "url": "https://www.bigbeartrailriders.com/content.aspx?club_id=849383&page_id=9",
         "checkedAt": "2026-12-12",
         "fields": [
-          "discovery.ridingArea",
-          "description"
+          "discovery.ridingArea"
         ],
         "factNotes": [
           "The club places its base near Big Bear Lake in the San Bernardino National Forest.",
@@ -7912,18 +7917,23 @@
         ]
       },
       {
-        "url": "https://www.bigbeartrailriders.com/content.aspx?page_id=4001&club_id=849383",
-        "checkedAt": "2026-12-12",
+        "url": "https://www.bigbeartrailriders.com/content.aspx?club_id=849383&page_id=9",
+        "checkedAt": "2026-12-18",
         "fields": [
-          "description"
+          "description",
+          "discovery.membershipEligibility",
+          "discovery.guestParticipation"
         ],
         "factNotes": [
-          "The December calendar shows a joint cancellation of the meeting and ride."
+          "The club rides dirt roads and single-track trails near Big Bear Lake.",
+          "All abilities are welcome while the summer Big Bear Run A-loop is described as challenging.",
+          "Public second Saturday meetings usually precede a group ride. Some special rides are for members only.",
+          "Calendar year membership is listed at $25 solo and $45 family."
         ]
       }
     ],
-    "verifiedAt": "2026-12-12",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, ridingArea, description against the linked club material."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, ridingArea, description against the linked club material. December 18 follow-up. Rechecked benefits and separated public meeting access, ride permission and route difficulty. Calendar and location retain their earlier source dates."
   },
   {
     "recordNamespace": "clubs.json",
@@ -8361,24 +8371,25 @@
     "expectedName": "Central Coast Trail Riders Association",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Central Coast Trail Riders Association is associated with off-highway riding in California’s Central Coast. A California state environmental filing names the association as the applicant for a 2025 ground-operations project in the Los Padres National Forest’s Santa Lucia Ranger District. The project covers trail and facility maintenance, signage, barriers and outreach. The American Motorcyclist Association listed a 2022 off-road poker run in Pozo under the association’s name.",
+      "description": "Pozo Riders and CCMA are two names riders may encounter when looking for the Central Coast Trail Riders Association. It does business as the Central Coast Motorcycle Association and maintains the Pozo OHV trail system. For its New Year’s Day ride, sign-up closes as the riders’ meeting starts. Arriving in time for the ride itself could mean missing registration.",
       "discovery": {
         "kind": "offroad-racing",
         "activities": [
           "trail-offroad"
         ],
-        "guestParticipation": "The club's monthly board meeting is listed on its calendar as open to all. Confirm current arrangements with the club before visiting.",
+        "guestParticipation": "The October 1, 2026 board meeting in Atascadero welcomed everyone. Ask about the next meeting separately. The weather-dependent January 1, 2027 Hangover Ride notice lists on-site sign-up from 8 to 10:30 a.m. and includes CCMA membership in the $60 fee. Check the current event notice before traveling.",
         "contactUrl": "https://www.pozoriders.com/contact",
         "calendarUrl": "https://www.pozoriders.com/events-1-1-1",
         "ridingArea": "Pozo OHV trails on the Central Coast. Ask the association which trailhead to use for a volunteer day."
-      }
+      },
+      "website": "https://www.pozoriders.com/",
+      "name": "Central Coast Trail Riders Association (Pozo Riders / CCMA)"
     },
     "evidence": [
       {
         "url": "https://ceqanet.lci.ca.gov/2025020622",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -8392,7 +8403,6 @@
         "url": "https://embed-rech-01.dialog.cm/americanmotorcyclist/docs/oct_digital_issue",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -8412,16 +8422,6 @@
         ]
       },
       {
-        "url": "https://www.pozoriders.com/events-1-1-1",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.guestParticipation"
-        ],
-        "factNotes": [
-          "guestParticipation: page text reads \"Monthly Board Meeting. La Mexicana Restaurant 7495 El Camino Real Atascadero, CA. All are welcome.\""
-        ]
-      },
-      {
         "url": "https://www.pozoriders.com/contact",
         "checkedAt": "2026-12-12",
         "fields": [
@@ -8429,16 +8429,6 @@
         ],
         "factNotes": [
           "The Pozo Riders site accepts messages for the trail association."
-        ]
-      },
-      {
-        "url": "https://www.pozoriders.com/events-1-1-1",
-        "checkedAt": "2026-12-12",
-        "fields": [
-          "discovery.calendarUrl"
-        ],
-        "factNotes": [
-          "The association publishes its meeting and event listings on the Pozo Riders site."
         ]
       },
       {
@@ -8450,10 +8440,38 @@
         "factNotes": [
           "The trail group identifies the Pozo OHV trail system as its main maintenance area."
         ]
+      },
+      {
+        "url": "https://www.pozoriders.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "website",
+          "name"
+        ],
+        "factNotes": [
+          "Pozo Riders identifies itself as the online home of Central Coast Trail Riders Association.",
+          "Association does business as Central Coast Motorcycle Association (CCMA).",
+          "Maintains the Pozo OHV trail system and organizes the Hangover Ride."
+        ]
+      },
+      {
+        "url": "https://www.pozoriders.com/events-1-1-1",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation",
+          "description",
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Open board meeting listing is dated October 1, 2026 and names Atascadero.",
+          "Weather permitting, January 1 event lists $60 including CCMA membership.",
+          "Sign-up runs 8 to 10:30 a.m. with the riders’ meeting at 10:30."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-12",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, ridingArea against the linked club material."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, ridingArea against the linked club material. December 18 follow-up. Scoped the meeting invitation to its dated notice. Check the Hangover Ride notice after January 1."
   },
   {
     "recordNamespace": "clubs.json",
@@ -8567,16 +8585,17 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://coast-riders.org/",
-      "description": "Coast Riders Motorcycle Club is a Central Coast riding club formed in January 2002. Its constitution describes organized motorcycle rides, motorcycle shows and charity rides as club activities, including support for local causes. The club’s calendar lists activities in the San Luis Obispo area, including a scheduled October 2026 club gathering.",
+      "description": "Coast Riders lists its own road rides alongside other groups’ events. For example, the January 2027 garage tour names Pismo Derelicts as host. For Coast Riders outings, six rides at the posted rate cost $60. A seventh brings that to $70, above the $65 annual fee, if all seven qualify.",
       "discovery": {
         "kind": "riding-club",
         "activities": [
           "road-social",
           "touring"
         ],
-        "membershipEligibility": "Full membership carries an annual fee. If you want ride news before deciding, choose the mailing list option on How to Join.",
+        "membershipEligibility": "Annual membership costs $65 and includes AMA-sanctioned organized rides. AMA membership is optional. The annual checkout renews automatically and links to a one-time payment option.",
         "contactUrl": "https://coast-riders.org/about-us/how-to-join/",
-        "calendarUrl": "https://coast-riders.org/calender/"
+        "calendarUrl": "https://coast-riders.org/calender/",
+        "guestParticipation": "Riders on the mailing list who skip full membership can pay $10 per ride for insurance. Ask which dates qualify and whether you need to register in advance."
       }
     },
     "evidence": [
@@ -8595,7 +8614,6 @@
         "url": "https://coast-riders.org/wp-content/uploads/2024/11/CoastRidersConstitutionBylawsApril2024.pdf",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -8608,7 +8626,6 @@
         "url": "https://coast-riders.org/calender/",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -8630,37 +8647,53 @@
       },
       {
         "url": "https://coast-riders.org/about-us/how-to-join/",
-        "checkedAt": "2026-12-12",
+        "checkedAt": "2026-12-18",
         "fields": [
+          "description",
+          "discovery.membershipEligibility",
+          "discovery.guestParticipation",
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "How to Join separates paid membership from signing up for news."
+          "Full membership costs $65 a year.",
+          "It includes AMA-sanctioned organized rides.",
+          "Mailing-list-only riders can pay $10 per ride for insurance. The six and seven ride figures are directory calculations."
         ]
       },
       {
-        "url": "https://coast-riders.org/calender/",
-        "checkedAt": "2026-12-12",
-        "fields": [
-          "discovery.calendarUrl"
-        ],
-        "factNotes": [
-          "Coast Riders provides the ride and event calendar under Events."
-        ]
-      },
-      {
-        "url": "https://coast-riders.org/about-us/how-to-join/",
-        "checkedAt": "2026-12-12",
+        "url": "https://coast-riders.org/product/annual-membership/",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.membershipEligibility"
         ],
         "factNotes": [
-          "The club offers an annual paid membership and a separate mailing list for riders who only want updates."
+          "Annual checkout specifies recurring renewal and links to non-recurring membership."
+        ]
+      },
+      {
+        "url": "https://coast-riders.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Club recommends AMA membership but explicitly makes it optional."
+        ]
+      },
+      {
+        "url": "https://coast-riders.org/calender/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "Calendar includes a January 2027 road ride and separately identifies the garage tour as a Pismo Derelicts ride outside Coast Riders AMA sanction."
         ]
       }
     ],
-    "verifiedAt": "2026-12-12",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, membershipEligibility against the linked club material."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, membershipEligibility against the linked club material. December 18 follow-up. Replaced the old calendar example with a comparison of published options. The fee calculation assumes eligible rides only."
   },
   {
     "recordNamespace": "clubs.json",
@@ -9965,13 +9998,13 @@
     "listingStatus": "confirmed-club",
     "changes": {
       "website": "https://www.penguinsds.com/",
-      "description": "The Penguins Motorcycle Club is Cal Poly’s motorcycle club in San Luis Obispo, California. The club traces its history to 1947 and says its riders enjoy both street and dirt riding. Its activities include group rides and trips to riding areas. The Penguins advertised an adventure ride in Pozo for April 2026.",
+      "description": "The Penguins have brought Cal Poly motorcyclists together since 1947. Alongside street and dirt rides, the club describes trips to watch Supercross. A spectator trip could suit a student between bikes. For riders bringing a motorcycle to campus, the listed storage fee leaves two questions open. How long does it cover, and is space available?",
       "discovery": {
         "activities": [
           "road-social",
           "trail-offroad"
         ],
-        "membershipEligibility": "The club is a group of street and dirt riders of all skill levels. Meetings are every other Thursday on campus, and interested people are asked to reach out. Confirm current arrangements with the club.",
+        "membershipEligibility": "The club describes riders of all skill levels and meetings on campus every other Thursday. It lists $60 for a full year and $20 for bike storage. Ask who qualifies, how long storage lasts and when the next meeting falls.",
         "contactUrl": "https://www.penguinsds.com/contact-us"
       }
     },
@@ -9991,7 +10024,6 @@
         "url": "https://www.penguinsds.com/about",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -10004,7 +10036,6 @@
         "url": "https://www.penguinsds.com/adventure-ride",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -10015,8 +10046,7 @@
         "url": "https://www.penguinsds.com/about",
         "checkedAt": "2026-11-28",
         "fields": [
-          "discovery.activities",
-          "discovery.membershipEligibility"
+          "discovery.activities"
         ],
         "factNotes": [
           "activities: page text reads \"Club activities include dirt and street rides, bimonthly meetings, trips to riding spots\"",
@@ -10032,10 +10062,24 @@
         "factNotes": [
           "contactUrl: page text reads \"Feel free to contact us with any questions you have about the ride or any other concerns.\""
         ]
+      },
+      {
+        "url": "https://www.penguinsds.com/about",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Identifies the official Cal Poly club and 1947 beginnings.",
+          "Members take street and dirt rides as well as non-riding trips to Supercross.",
+          "Lists alternate Thursday meetings on campus and asks interested riders to reach out.",
+          "Full-year dues are $60 and storage is listed at $20 without a duration."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 18 follow-up. Replaced the past adventure ride with options for people without a bike. No inference about eligibility off campus."
   },
   {
     "recordNamespace": "clubs.json",
@@ -30147,7 +30191,7 @@
         "calendarUrl": "https://motorcyclemissions.org/pages/ride-track",
         "membershipEligibility": "Track days are for veterans and first responders with post-traumatic stress.",
         "bikeRequirements": "On regular track days the program provides a Kawasaki Ninja 400, a suit, boots, helmet and gloves.",
-        "guestParticipation": "Apply online for a 2027 track day. Accepted riders pay a deposit that is refunded after attendance. All riders start in the novice group.",
+        "guestParticipation": "Budget for a Friday night arrival and a 6 a.m. Saturday check-in for bike inspection. Confirm timing for the chosen 2027 date. Accepted riders reserve a place with $50. The program returns the deposit after attendance and keeps it as a donation for a no-show. All riders start in the novice group.",
         "ridingArea": "The 2027 track schedule includes Motorsports Ranch Houston, Motorsports Ranch Cresson and Eagles Canyon Raceway."
       }
     },
@@ -30199,7 +30243,7 @@
       },
       {
         "url": "https://motorcyclemissions.org/pages/ride-track",
-        "checkedAt": "2026-12-12",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.calendarUrl",
           "discovery.membershipEligibility",
@@ -30208,12 +30252,15 @@
           "discovery.ridingArea"
         ],
         "factNotes": [
-          "“TRACK DAYS 2027” lists eight dates and an application. WHO states “Veterans and First Responders with PTS(D)”. Equipment includes the Ninja 400 for regular track days. A $50 deposit is returned at day’s end and forfeited for no-shows. All riders start in Novice."
+          "The 2027 dates cover Houston, Cresson and Eagles Canyon. The program specifies veterans and first responders with post-traumatic stress.",
+          "Regular track days supply a Kawasaki Ninja 400, suit, boots, helmet and gloves.",
+          "The refundable $50 deposit is forfeited for no-shows.",
+          "The general arrival guidance says Friday night, 6 a.m. Saturday registration and inspection, and novice starts. Check the selected dates individually."
         ]
       }
     ],
-    "verifiedAt": "2026-12-12",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The dedicated Contact Us page includes a public inquiry form."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The dedicated Contact Us page includes a public inquiry form. December 18 follow-up. Rechecked the track page only. The fundraising figure describes a historical event, separate from the reservation deposit."
   },
   {
     "recordNamespace": "clubs.json",

@@ -1,0 +1,112 @@
+import type { PublicComparisonRow } from './market-discovery';
+import type { ClubDiscovery } from './types';
+
+// Each comparison depends on specific local evidence. A move, hold or removed
+// fact must also take the associated advice out of the city page.
+interface Choice {
+  heading: string;
+  advice: string;
+  requires: [string, ...Array<keyof ClubDiscovery>][];
+}
+
+export const cityChoices: Record<string, Choice> = {
+  'az/phoenix': {
+    heading: 'How often can you get to a meeting?',
+    advice: 'Fast’R expects monthly attendance. Ask for the next two dates and compare both with your work schedule. Eternal Kings describes the brotherhood it wants to build but gives less detail on attendance. Ask for a typical month before choosing between them.',
+    requires: [['fastr-mc-phoenix-az', 'membershipEligibility'], ['eternal-kings-motorcycle-society-phoenix-az', 'membershipEligibility']],
+  },
+  'az/tucson': {
+    heading: 'A Sunday social or a trail meeting?',
+    advice: 'For a first introduction without choosing a route, Old Pueblo welcomes visitors at its Sunday meeting. If your goal is dual-sport riding, contact Trail Riders before the second Tuesday. Ask where that month’s meeting will be and whether you can sit in.',
+    requires: [['old-pueblo-riders-tucson-az', 'guestParticipation'], ['trail-riders-of-southern-arizona-tucson-az', 'activities', 'membershipEligibility']],
+  },
+  'ca/huntington-beach': {
+    heading: 'Where will you actually start?',
+    advice: 'A Huntington Beach search can turn up a desert race and a past fundraiser on the coast. For the race, secure a pit spot and get camp directions. For the fundraiser, ask for a current registration page and start city before arranging a rental.',
+    requires: [['huntington-beach-mc-ca', 'ridingArea', 'guestParticipation'], ['motorcycle-charity-associates-inc-huntington-beach-ca', 'ridingArea', 'contactGuidance']],
+  },
+  'ca/modesto': {
+    heading: 'What happens after the first evening?',
+    advice: 'A Wednesday chapter meeting and a Thursday ministry dinner offer different introductions. If you want to join, check your national H.O.G. status before applying locally. For the ministry, ask how to meet a sponsor and read the statement of faith before committing.',
+    requires: [['modesto-hog-chapter-257-modesto-ca', 'guestParticipation', 'membershipEligibility'], ['soldiers-of-the-cross-motorcycle-ministry-modesto-ca', 'guestParticipation', 'membershipEligibility']],
+  },
+  'ca/petaluma': {
+    heading: 'Can you attend before joining?',
+    advice: 'Start with a Rip City notice explicitly marked public if you want a date you can plan around. At Marin County Motorcycle Association, first ask how to find a sponsor. Even a place on the waitlist leaves you dependent on an invitation for an occasional ride.',
+    requires: [['rip-city-riders-clubhouse-petaluma-ca', 'guestParticipation'], ['marin-county-motorcycle-association-san-rafael-ca', 'guestParticipation', 'membershipEligibility']],
+  },
+  'ca/san-luis-obispo': {
+    heading: 'Which Central Coast outing fits your plans?',
+    advice: 'For a road day without annual dues, ask Coast Riders which outings accept the per-ride payment. For dirt, decide whether you want a campus group or a Pozo trail event. Ask the Penguins about campus eligibility and storage, or check the Pozo sign-up window before you load a trailer. A board meeting invitation alone tells you little about ride entry.',
+    requires: [['coast-riders-motorcycle-club-inc-san-luis-obispo-ca', 'guestParticipation'], ['penguins-motorcycle-club-at-cal-poly-san-luis-obispo-ca', 'membershipEligibility'], ['central-coast-trail-riders-association-san-luis-obispo-ca', 'ridingArea', 'guestParticipation']],
+  },
+  'ca/stockton': {
+    heading: 'Which Stockton club do you mean?',
+    advice: 'Use the founding year when asking District 36 for an introduction. The Wednesday meeting lead belongs to Stockton Motorcycle Club (1924). If you mean Port Stockton (1937), ask its contact which gathering to try. Include “Port” in the subject line.',
+    requires: [['port-stockton-motorcycle-club-stockton-ca', 'contactGuidance', 'guestParticipation'], ['stockton-motorcycle-club-inc-stockton-ca', 'membershipEligibility']],
+  },
+  'co/colorado-springs': {
+    heading: 'Local departure or an overnight trip?',
+    advice: 'Pikes Peak has documented a lunch ride out of Colorado Springs. Ask the chapter about the next local departure. For the Colorado 600, budget travel to South Fork separately and check which track suits your bike before you register. The alliance’s mailing city can be misleading for travel planning.',
+    requires: [['pikes-peak-imrg-2049-colorado-springs-co', 'ridingArea', 'guestParticipation'], ['trails-preservation-alliance-colorado-springs-co', 'ridingArea', 'guestParticipation']],
+  },
+  'ct/hartford': {
+    heading: 'Should you bring a motorcycle?',
+    advice: 'Leave the bike at home for a first look at Milford’s track unless you already have riding privileges. Ask about the waiting list while you’re there. For a Borinqueneers application, check the Connecticut displacement rule and have your endorsement, registration and insurance details ready.',
+    requires: [['milford-riders-motorcycle-club-hartford-ct', 'guestParticipation', 'membershipEligibility'], ['borinqueneers-mc-motorcycle-club-hartford-ct', 'bikeRequirements', 'membershipEligibility']],
+  },
+  'id/boise': {
+    heading: 'One race or a household membership?',
+    advice: 'Owyhee gives nonmembers a race registration path. Check whether you need the track or meeting venue before setting your destination. If the whole household wants to get involved in trail riding, compare Treasure Valley’s family option and ask what a non-riding family member can do.',
+    requires: [['owyhee-motorcycle-club-boise-id', 'guestParticipation', 'ridingArea'], ['treasure-valley-trail-machine-association-tvtma-boise-id', 'activities', 'membershipEligibility']],
+  },
+  'in/indianapolis': {
+    heading: 'Entering a timed run or supporting veterans?',
+    advice: 'For a Mid-West run with a passenger, check which class takes pairs and who must sign a release. If your goal is veterans’ advocacy, a Rolling Thunder meeting lets you ask about the chapter’s POW and MIA work and pick up an application.',
+    requires: [['midwest-mc-indianapolis-in', 'guestParticipation'], ['rolling-thunder-chapter-1-indiana-indianapolis-in', 'guestParticipation', 'membershipEligibility']],
+  },
+  'nm/albuquerque': {
+    heading: 'What needs to happen before you ride?',
+    advice: 'For a first Sandia track day, ask about novice preparation. Check AMA requirements separately if you move into racing. For a Turquoise Trail road ride, work backward from departure time to allow for a guest release and briefing.',
+    requires: [['sandia-motorcycle-roadracing-inc-albuquerque-nm', 'membershipEligibility', 'guestParticipation'], ['turquoise-trail-hog-albuquerque-nm', 'guestParticipation']],
+  },
+  'or/portland': {
+    heading: 'How much notice can you give?',
+    advice: 'If your schedule opens up late, check Rose City’s breakfast calendar. Decide whether the visit is worth it even if weather cancels the ride. For a camping weekend with Border Riders, allow time to meet a member, get invited and register before booking travel.',
+    requires: [['rose-city-motorcycle-club-portland-or', 'guestParticipation'], ['border-riders-motorcycle-club-portland-or', 'guestParticipation']],
+  },
+  'tx/dallas': {
+    heading: 'Which membership comes first?',
+    advice: 'Check whether you already qualify through the Eagles or its Ladies Auxiliary before pursuing Eagle Riders. For L.A.M.A., email ahead for the monthly meeting details and ask which touring event would give you a chance to meet members.',
+    requires: [['dallas-eagle-riders-dallas-tx', 'membershipEligibility'], ['lama-of-dallas-dallas-tx', 'membershipEligibility', 'activities']],
+  },
+  'ut/helper': {
+    heading: 'Who handles race entry, points and club membership?',
+    advice: 'Start with UMORA if season points matter. Check the individual promoter’s notice for equipment and staging. Firebirds’ Jericho instructions show how a single race can add requirements. A Sage Riders application is a separate step for someone looking to join a club.',
+    requires: [['utah-motorcycle-off-road-racing-association-helper-ut', 'membershipEligibility'], ['firebirds-mc-helper-ut', 'bikeRequirements', 'ridingArea'], ['sage-riders-mc-helper-ut', 'membershipEligibility']],
+  },
+  'wa/seattle': {
+    heading: 'Meeting people or planning a route?',
+    advice: 'For a conversation with classic bike owners, check the Vintage Motorcycle Enthusiasts meeting venue. A Backcountry Discovery Routes search points to a Seattle office. Choose a route first, then measure the longest gap between fuel stops against your loaded bike’s range.',
+    requires: [['vintage-motorcycle-enthusiasts-vashon-wa', 'guestParticipation'], ['backcountry-discovery-routes-seattle-wa', 'bikeRequirements', 'ridingArea']],
+  },
+  'wa/tacoma': {
+    heading: 'Would you rather start on the road or with a work party?',
+    advice: 'If you’re ready for a road outing, look for a Seattle-Tacoma chapter ride marked open and ask about guest terms. If you want to maintain trails, ask Tacoma Trail Cruisers where the next work crew meets. Get directions for that day separately from the clubhouse address.',
+    requires: [['seattle-hog-seattle-wa', 'guestParticipation', 'activities'], ['tacoma-trail-cruisers-tacoma-wa', 'membershipEligibility', 'guestParticipation']],
+  },
+  'ca/campbell': {
+    heading: 'How much race-day work can you take on?',
+    advice: 'Ghostriders spells out an annual work commitment at the Phantom Harescramble. If your weekends are limited, check that date first. Ask Timekeepers how many work days it expects so you can compare two similar riding programs on time away from home.',
+    requires: [['ghostriders-mc-san-jose-ca', 'membershipEligibility'], ['timekeepers-motorcycle-club-san-jose-ca', 'membershipEligibility', 'activities']],
+  },
+};
+
+export function cityChoice(state: string, slug: string, rows: PublicComparisonRow[]) {
+  const choice = cityChoices[`${state}/${slug}`];
+  if (!choice?.requires.every(([profile, ...fields]) => {
+    const row = rows.find(item => item.slug === profile);
+    return row && fields.every(field => row.facts[field] && row.sources[field]?.length);
+  })) return undefined;
+  return choice;
+}

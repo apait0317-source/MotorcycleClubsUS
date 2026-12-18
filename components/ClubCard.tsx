@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import ClubImage from './ClubImage';
-import type { PublicClub } from '@/lib/public-clubs';
+import { basicLookup, type PublicClub } from '@/lib/public-clubs';
 import { formatRating, formatReviews, capitalizeCity } from '@/lib/utils';
 import Rating from './Rating';
 import { emitClubInteraction } from '@/lib/analytics';
@@ -21,7 +21,7 @@ export default function ClubCard({ club, guestInformation, matchedArea }: ClubCa
     : club.featured_image;
 
   return (
-    <Link href={club.directoryHref || `/state/${club.State}#${club.slug}`} onClick={() => {
+    <Link href={club.directoryHref || basicLookup(club.State, club.slug)} onClick={() => {
       if (club.directoryHref?.startsWith('/clubs/')) emitClubInteraction({ name: 'club_profile_open', clubId: club.place_id, surface: 'card' });
     }}>
       <article className="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow duration-300">
@@ -64,7 +64,7 @@ export default function ClubCard({ club, guestInformation, matchedArea }: ClubCa
               <p className="text-sm text-gray-700 leading-relaxed line-clamp-4">{club.summary}</p>
             </div>
           )}
-          {!club.summary && <p className="text-xs text-gray-500 mb-3">Basic entry · View directory details</p>}
+          {!club.summary && <p className="text-xs text-gray-500 mb-3">{club.directoryHref?.startsWith('/chapters/') ? 'View chapter directory' : 'Basic entry · Check or correct the listing'}</p>}
 
           {/* Rating. Ratings and review counts come from Google. */}
           <div className="flex items-center gap-2">

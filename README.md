@@ -7,7 +7,7 @@ Directory of motorcycle clubs across the United States. Next.js 16 on Vercel, bu
 ## How it works
 
 - **Data:** `data/clubs.json`, `data/cities.json`, `data/states.json`, `data/images.json`. Bundled with the site.
-- **Rendering:** profiles, guides and hubs are prerendered. /search filters the bundled records by location, activity and published guest information on the server per request and sends at most 24 cards. No database call is required.
+- **Rendering:** Profiles, guides and hubs are prerendered. `/search` filters the bundled records per request and sends up to 24 reviewed or chapter cards. A state lookup with `basic=1` renders every matching basic name and city so old links can reach their row. `/compare` accepts up to three distinct reviewed slugs as repeated `club` parameters. Estimates and notes stay in page memory. Search and worksheets are noindex and carry no ad units.
 - **Forms:** `/contact` and `/submit` post to `POST /api/contact`, which validates, drops honeypot hits, and emails the owner through Resend. Nothing is stored.
 - **Ads:** The templates use one reserved inline placement at the end of eligible content. `components/AdSlot.tsx` renders it. `components/AdSenseLoader.tsx` loads the AdSense script, and only content pages render it (never the 404 page, forms, search, or legal pages). Club profiles can carry one fixed unit when they publish both an official contact route and a sourced guest, membership or motorcycle requirement. Club profiles and city pages carry no shopping blocks. The state, city and guide indexes carry no ad loader. Full profile promotion requires approved, source-backed prose; a minimum score also applies. Verify Auto ads and exclusions in the account. See the [rider review](docs/reports/2026-12-12-rider-directory.md).
 - **Affiliate links:** `lib/affiliates.ts` holds the Amazon tag, product list, and link builder. `components/AffiliateSection.tsx` only renders it.
@@ -21,9 +21,11 @@ Directory of motorcycle clubs across the United States. Next.js 16 on Vercel, bu
 app/
   page.tsx                      Home
   states/page.tsx               All states
-  state/[code]/page.tsx         State hub (intro, cities, clubs, FAQ)
+  state/[code]/page.tsx         State hub (intro, activities, cities, clubs)
   cities/page.tsx               All indexable cities
-  city/[state]/[city]/page.tsx  City listing
+  city/[state]/[city]/page.tsx  Local choices and sourced comparisons
+  compare/page.tsx              Printable time and cost worksheet
+  search/page.tsx               Reviewed profiles, chapters and separate basic lookup
   clubs/[slug]/page.tsx         Reviewed profile or redirect to the directory
   guides/                       Rider guides
   contact/, submit/             Forms and public correction instructions
@@ -93,9 +95,11 @@ The [November 1 readiness review](docs/reports/2026-11-01-adsense-readiness.md) 
 
 Monthly source monitoring in `.github/workflows/content-source-check.yml` is configured for day 1 at 13:23 UTC and manual dispatch, with 90-day report artifacts. The workflow was verified active on November 2, 2026. A successful source-check run establishes that observations were collected, not that every source was available or that club facts stayed unchanged. JavaScript-only policy pages and empty/challenged responses require manual review; do not approve a footer-only hash as policy monitoring. See the [pilot source baseline review](docs/reports/2026-11-02-pilot-source-baselines.md).
 
+The monthly workflow also runs `pnpm content:audit`. Read `.content-reports/freshness.json` in due-date order alongside `visitor-review.json`. Prices and calendars get a 30-day reminder. Other fields get 90 days. Explicit upcoming dates in full English month, day and year format can trigger an earlier check the day after the event. These rules help prioritize research. Confirm the actual source before editing any fact or date. Review affected advice in `lib/city-choices.ts` and `lib/state-intros.ts` when changing fields.
+
 ## Health check
 
-`pnpm health` runs the same script the weekly workflow runs: it fetches `/ads.txt`, `/robots.txt`, `/sitemap.xml`, and about thirty pages (an even spread plus fixed hub and legal pages), and asserts status 200, canonical host, a sitemap count within 10% of the previous run, the ad script on content pages, and no ad script on `/search`, the legal pages, or the 404 page. Pass `SITE_URL=https://preview-url` to check a preview deployment and `EXPECT_AD_SCRIPT=false` when the preview has no AdSense ID.
+`pnpm health` runs the same script the weekly workflow runs: it fetches `/ads.txt`, `/robots.txt`, `/sitemap.xml`, and about thirty pages (an even spread plus fixed hub and legal pages), and asserts status 200, canonical host, a sitemap count within 10% of the previous run, the ad script on content pages, and no ad script on search results, the basic lookup, `/compare`, the legal pages or the 404 page. Pass `SITE_URL=https://preview-url` to check a preview deployment and `EXPECT_AD_SCRIPT=false` when the preview has no AdSense ID.
 
 ## License
 
@@ -103,7 +107,7 @@ Unlicense. See [LICENSE](LICENSE).
 
 ## Curation review (November 1, 2026)
 
-The local curation change reserves promoted profiles for approved, attributed descriptions. Basic entries stay available on state pages and search links lead to those entries. See [the curation and monetization review](docs/reports/2026-11-01-curation-and-monetization-review.md) for measured population changes, practical guide additions, revenue priorities and release limits. This is a publication rule, not an AdSense approval guarantee.
+The local curation change reserves promoted profiles for approved, attributed descriptions. State pages now link to a separate lookup for basic records. See the [December directory audit](docs/reports/2026-12-18-directory-audit.md) for the current approach. See [the curation and monetization review](docs/reports/2026-11-01-curation-and-monetization-review.md) for measured population changes, practical guide additions, revenue priorities and release limits. This is a publication rule, not an AdSense approval guarantee.
 
 ## Local discovery pilot
 
