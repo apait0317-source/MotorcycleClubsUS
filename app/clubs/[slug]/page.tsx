@@ -4,7 +4,7 @@ import { getMarketClubs, markets } from '@/lib/markets';
 import { isMarketId } from '@/lib/analytics';
 import { getGuide } from '@/lib/guides';
 import { getVerifiedChapterOrgs, getVerifiedChapterProfile } from '@/lib/verified-chapters';
-import { toPublicClub } from '@/lib/club-projection';
+import { displayCategory, toPublicClub } from '@/lib/club-projection';
 import type { Club } from '@/lib/types';
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -13,7 +13,6 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import Rating from '@/components/Rating';
 import ClubCard from '@/components/ClubCard';
 import { chapterOrgForId } from '@/lib/chapter-orgs';
-import ClubImage from '@/components/ClubImage';
 import ClubImageGallery from '@/components/ClubImageGallery';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { canOfferLink } from '@/lib/link-review';
@@ -22,7 +21,7 @@ import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { hasGuestInformation, hasVisitorInformation } from '@/lib/market-discovery';
 import { clubRoute, getListableClubsByState, getAllClubs, getClubBySlug, getRelatedClubs, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
-import { attachImages, getClubImages, getPrimaryImagePath } from '@/lib/images';
+import { getClubImages, getPrimaryImagePath } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
 import { reviewedFieldsCheckedAt } from '@/lib/enrichment';
 import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
@@ -90,7 +89,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     ...(indexable ? {} : { robots: { index: false, follow: true } }),
     description,
     openGraph: {
-      title: `${club.name} - Motorcycle Club in ${cityName}, ${club.stateName}`,
+      title: `${club.name} - ${cityName}, ${club.stateName}`,
       description,
       url: `${SITE_URL}/clubs/${club.slug}`,
       images: photo ? [{ url: photo }] : undefined,
@@ -139,8 +138,8 @@ export default async function ClubPage({ params }: PageProps) {
   const parent = getVerifiedChapterOrgs().find(org => org.chapters.some(chapter =>
     chapter.existingClubSlug && getVerifiedChapterProfile(chapter)?.slug === club.slug));
   const images = getClubImages(club.place_id);
-  const heroImage = getPrimaryImagePath(club);
-  const relatedClubs = attachImages(getRelatedClubs(club, 4));
+  const category = displayCategory(club);
+  const relatedClubs = getRelatedClubs(club, 4);
   const cityRecord = getCityBySlug(club.State, club.citySlug);
   const cityHasPage = cityRecord ? isIndexableCity(cityRecord) : false;
   const amaChartered = isTemplateDescription(club.description);
@@ -186,8 +185,8 @@ export default async function ClubPage({ params }: PageProps) {
         {/* Main Content */}
         <div className="lg:col-span-2 min-w-0">
           <div className="mb-8">
-            {images.length === 0 && !heroImage && club.main_category && (
-              <p className="text-sm font-medium text-amber-700 mb-2">{club.main_category}</p>
+            {images.length === 0 && category && (
+              <p className="text-sm font-medium text-amber-700 mb-2">{category}</p>
             )}
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">{club.name}</h1>
 
@@ -222,8 +221,8 @@ export default async function ClubPage({ params }: PageProps) {
               <p className="text-gray-800">
                 <strong>Riding area</strong> · {comparisonRow.facts.ridingArea}{' '}
                 {comparisonRow.sources.ridingArea?.map(source => (
-                  <a className="inline-block mr-3 py-2 underline text-sm text-amber-800" key={source.url + source.checkedAt} href={source.url}>
-                    {source.url === comparisonRow.facts.contactUrl ? 'Contact location' : 'Area source'} · {source.checkedAt}
+                  <a className="inline-block max-w-full break-words mr-3 py-2 underline text-sm text-amber-800" key={source.url + source.checkedAt} href={source.url}>
+                    {source.url === comparisonRow.facts.contactUrl ? 'Contact location' : new URL(source.url).hostname.replace(/^www\./, '')} · {source.checkedAt}
                   </a>
                 ))}
               </p>
@@ -241,7 +240,13 @@ export default async function ClubPage({ params }: PageProps) {
                     How to check an invitation before you go
                   </Link>
                 )}
-                <p className="text-sm">Have an official notice? <Link href={correctionHref(club.name, club.slug)} className="underline text-amber-800">Send the directory a source</Link>.</p>
+                <p className="text-sm">
+                  {hasPath ? 'Have a rider registration page or guest policy?'
+                    : comparisonRow?.facts.eventContactUrl ? 'Know a club contact for questions beyond this event?'
+                      : 'Have a public chapter link for inquiries?'}{' '}
+                  <Link href={correctionHref(club.name, club.slug)} className="underline text-amber-800">Send the directory a source</Link>.
+                  {' '}Share a public link and leave out personal details.
+                </p>
               </div>
             )}
             {!hasPath && contact.website && club.editorial?.changes.website && (
@@ -316,20 +321,11 @@ export default async function ClubPage({ params }: PageProps) {
           {parent && <p className="mb-6 text-sm text-gray-600">A source-listed chapter of {parent.name}. <Link href={`/chapters/${parent.slug}`} className="text-amber-700 hover:underline">View the chapter directory and sources</Link>.</p>}
           {regionalGuide && <p className="mb-8 text-sm"><Link href={`/guides/${regionalGuide.slug}`} className="font-medium text-amber-700 hover:underline">{regionalGuide.shortTitle} →</Link></p>}
 
-          {images.length > 0 ? (
+          {images.length > 0 && (
             <div className="mb-6">
               <ClubImageGallery images={images} clubName={club.name} />
             </div>
-          ) : heroImage ? (
-            <div className="relative h-64 md:h-96 bg-gray-100 rounded-xl overflow-hidden mb-6">
-              <ClubImage src={heroImage} alt={club.name} sizes="(min-width: 1024px) 66vw, 100vw" />
-              {club.main_category && (
-                <span className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-gray-700 text-sm font-medium px-3 py-1 rounded-full z-10">
-                  {club.main_category}
-                </span>
-              )}
-            </div>
-          ) : null}
+          )}
 
           {/* Details */}
           <div className="bg-gray-50 rounded-xl p-6 mb-8">

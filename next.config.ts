@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { checkClubPhotos } from './scripts/check-club-photos';
 import aliases from './data/club-aliases.json';
 import { buildAliasRedirects } from './lib/club-aliases';
 
@@ -14,14 +15,9 @@ const SECONDARY_HOSTS = [
   'motorcycle-clubs-us.vercel.app',
 ].filter((host) => host !== PRIMARY_HOST);
 
+checkClubPhotos(process.cwd());
+
 const nextConfig: NextConfig = {
-  images: {
-    remotePatterns: [
-      { protocol: 'https', hostname: 'lh3.ggpht.com', pathname: '/**' },
-      { protocol: 'https', hostname: 'lh3.googleusercontent.com', pathname: '/**' },
-      { protocol: 'https', hostname: 'streetviewpixels-pa.googleapis.com', pathname: '/**' },
-    ],
-  },
   async redirects() {
     return [...SECONDARY_HOSTS.map((host) => ({
       source: '/:path*',

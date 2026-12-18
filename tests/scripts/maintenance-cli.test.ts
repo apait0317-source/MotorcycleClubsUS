@@ -4,7 +4,7 @@ import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSy
 import { join } from 'node:path';
 import { test } from 'node:test';
 
-test('original CSV and image CLI paths still work from a different working directory', t => {
+test('CSV conversion and image reset work outside the root and legacy downloads cannot republish photos', t => {
   // Keep the CLI and its relative data paths together in a disposable fixture.
   // The parent supplies the installed sharp package. No network downloads.
   const root = mkdtempSync(join(process.cwd(), '.cli-test-'));
@@ -16,7 +16,7 @@ test('original CSV and image CLI paths still work from a different working direc
       const relative = join('scripts', name + '.' + extension);
       copyFileSync(relative, join(root, relative));
     }
-    execFileSync(process.execPath, [join(root, 'scripts', name + '.js')], { cwd: join(root, 'data') });
+    execFileSync(process.execPath, [join(root, 'scripts', name + '.js')], { cwd: join(root, 'data'), stdio: 'pipe' });
   };
   const read = (file: string) => JSON.parse(readFileSync(join(root, 'data', file + '.json'), 'utf8'));
 
@@ -30,8 +30,9 @@ test('original CSV and image CLI paths still work from a different working direc
   const images = join(root, 'public', 'images', 'clubs');
   mkdirSync(images, { recursive: true });
   writeFileSync(join(images, 'fixture.webp'), Buffer.alloc(2048));
-  run('download-images');
-  assert.equal(read('clubs')[0].featured_image, '/images/clubs/fixture.webp');
+  assert.throws(() => run('download-images'), /downloads are disabled/);
+  assert.ok(!read('clubs')[0].featured_image);
+  writeFileSync(join(root, 'data', 'clubs.json'), JSON.stringify([{ featured_image: '/images/clubs/fixture.webp' }]));
   run('reset-images');
   assert.equal(read('clubs')[0].featured_image, '');
 });

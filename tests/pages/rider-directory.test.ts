@@ -234,6 +234,7 @@ test('Cessna shows both issues and keeps the uncertain Wednesday schedule out of
   for (const month of ['11', '12']) {
     assert.ok($('a[href$="2026-' + month + '-motorcycle-club.pdf"]').length > 0);
   }
+  assert.match($.text(), /January 1, 2027 Frostbite Ride.*11 a.m.*February 6, 2027 Groundhog Ride.*10 a.m./);
   assert.match($.text(), /regular Wednesday rides had stopped.*possible return in April/);
   assert.equal((await search({ state: 'ks', guest: '1', q: 'Cessna' }))('article').length, 0);
 });
@@ -254,7 +255,7 @@ test('a broken remote photo cannot collapse the Modesto result or leak into its 
   const card = results('a[href="/clubs/' + slug + '"] article');
   assert.equal(card.length, 1);
   assert.equal(card.find('img, .h-48').length, 0);
-  assert.ok(results('article img[src*="images"]').length, 'local photos still appear');
+  assert.equal(results('article img, article .h-48').length, 0, 'held galleries leave no empty frames');
   const metadata = await clubMetadata({ params: Promise.resolve({ slug }) });
   assert.equal(metadata.openGraph?.images, undefined);
   const $ = await profile(slug);
@@ -324,4 +325,66 @@ test('historical flyers retain the entry terms, date caveat and sign-in warning'
     assert.equal(facts.find('a').filter((_, a) => /Club calendar/.test($(a).text())).length, 0);
     assert.ok(facts.find('time[datetime="2026-12-13"]').length);
   }
+});
+
+test('dated evidence for the eight follow-ups stays visible without implying guest access', async () => {
+  for (const [slug, expected] of [
+    ['asgard-mc-gulfport-ms', /Kiln to Bay St. Louis.*November 2026 Toy Run/],
+    ['association-motorcycle-club-jonesboro-ar', /2025 Jonesboro Toy Run.*November 2026 benefit concert.*21\+/],
+    ['bull-city-riders-durhamnc-durham-nc', /RealBullBusiness.*2023 portrait exhibition/],
+    ['motorcycle-charity-associates-inc-huntington-beach-ca', /rider registration link.*beneficiary.*Guest access is unconfirmed/],
+    ['one-blood-mc-jacksonville-fl', /onebloodmcjax.*CK On Wheels.*food only.*Harley-Davidson/],
+    ['scorpions-mc-oakland-county-south-lyon-mi', /September 2025 pig roast.*November 2026.*raffle tickets/],
+    ['stnmc-anchorage-ak', /personal recovery information.*August 15, 2026/],
+    ['tru-ryderz-motorcycle-club-columbus-ga', /Columbus Bikers’ Alliance.*Atlanta and Fort Valley/],
+  ] as const) {
+    const club = getClubBySlug(slug)!;
+    const [audit] = visitorAudit([club], new Date());
+    assert.equal(audit.guestSearchEligible, false, slug);
+    assert.equal(audit.hasVisitorInformation, false, slug);
+    const $ = await profile(slug);
+    assert.equal($('[data-visitor-details]').length, 0, slug);
+    assert.match($.text(), expected, slug);
+    const prompt = audit.nextCheck === 'verify-participation' ? /rider registration page or guest policy/
+      : audit.nextCheck === 'verify-club-beyond-event' ? /beyond this event/ : /public chapter link for inquiries/;
+    assert.match($.text(), prompt, slug);
+    const latest = audit.sources.filter(source => source.checkedAt === '2026-12-18');
+    assert.ok(latest.length, slug);
+    for (const source of latest) assert.ok($('a').toArray().some(a => $(a).attr('href') === source.url), source.url);
+    assert.doesNotMatch($.html(), /reviewNote|factNotes|onebloodmc35\.com|eccuma\.com/);
+  }
+});
+
+test('service profiles distinguish volunteer registration, mailing locations and event entry', async () => {
+  const indiana = 'baca-indiana-indianapolis-in';
+  const texas = 'patriot-guard-riders-texas-north-dallas-tx';
+  const $ = await profile(indiana);
+  assert.equal(getClubBySlug(indiana)?.City, 'Ferdinand');
+  assert.match($.text(), /Ferdinand is the state mailing city.*Boonville/);
+  assert.match($('[data-visitor-details]').text(), /second Saturday.*18 or older.*background checks.*unanimous/);
+  assert.equal($('[data-visitor-details] a').first().attr('href'), 'https://bacaworld.org/indiana/contact-indiana-state-president/');
+  assert.equal($('a[href*="google.com/maps"], a[href^="tel:"]').length, 0);
+  const tx = await profile(texas);
+  assert.match(tx('[data-visitor-details]').text(), /family permission.*staging time.*red or maroon.*national Patriot Guard Riders first.*arrive by car/);
+  assert.equal(tx('[data-visitor-details] a').first().attr('href'), 'https://northtxpgr.org/contact-us/');
+  assert.match(tx('[data-visitor-details] a[href="https://northtxpgr.org/event/"]').text(), /Mission calendar/);
+  assert.match(tx('a[href="https://northtxpgr.org/event/"]').text(), /northtxpgr.org/);
+  assert.match(tx('a[href*="wfaa.com"]').text(), /wfaa.com/);
+  for (const slug of [indiana, texas]) {
+    const club = getClubBySlug(slug)!;
+    const guest = await search({ q: club.name, state: club.State, guest: '1' });
+    assert.match(guest('a[href="/clubs/' + slug + '"]').text(), /Volunteer organization/);
+  }
+});
+
+test('an archived Alaska gallery is absent from the page, preview, schema, search and state cards', async () => {
+  const slug = 'stnmc-anchorage-ak';
+  const $ = await profile(slug);
+  const metadata = await clubMetadata({ params: Promise.resolve({ slug }) });
+  const results = await search({ state: 'ak', q: 'STNMC' });
+  const state = renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'ak' }) }));
+  assert.match($.text(), /Second to None/);
+  assert.ok(results('a[href="/clubs/' + slug + '"]').length);
+  assert.equal(metadata.openGraph?.images, undefined);
+  assert.doesNotMatch($.html() + results.html() + state, /stnmc_wB1q0xVw|streetviewpixels|ggpht\.com|permissionRef|archive\/club-images/);
 });

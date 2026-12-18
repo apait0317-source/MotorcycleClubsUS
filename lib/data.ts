@@ -5,7 +5,6 @@ import approvedEnrichments from '@/data/club-enrichment.json';
 import { applyApprovedEnrichments } from './enrichment';
 import statesData from '@/data/states.json';
 import citiesData from '@/data/cities.json';
-import { clubHasImages } from './images';
 import { CHAPTER_ORGS, chapterOrgForId } from './chapter-orgs';
 
 import { canonicalClubRecords } from './canonical-clubs';
@@ -118,7 +117,6 @@ export function clubContentScore(club: Club): number {
   else if (d && !isTemplateDescription(d)) score += 1;
   if (club.website) score += 1;
   if (club.phone) score += 1;
-  if (clubHasImages(club.place_id)) score += 1;
   if (club.reviews > 0) score += 1;
   if (hasStreetAddress(club)) score += 1;
   return score;

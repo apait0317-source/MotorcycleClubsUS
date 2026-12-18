@@ -1,4 +1,4 @@
-export const CLUB_KINDS = ['traditional-mc', 'riding-club', 'brand-owners', 'offroad-racing', 'advocacy', 'other'] as const;
+export const CLUB_KINDS = ['traditional-mc', 'riding-club', 'brand-owners', 'offroad-racing', 'advocacy', 'volunteer', 'other'] as const;
 export const RIDING_ACTIVITIES = ['road-social', 'touring', 'adventure-dual-sport', 'trail-offroad', 'racing'] as const;
 export type ClubKind = typeof CLUB_KINDS[number];
 export type RidingActivity = typeof RIDING_ACTIVITIES[number];

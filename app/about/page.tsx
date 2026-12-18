@@ -69,8 +69,13 @@ export default function AboutPage() {
           Full profiles need an original description supported by a recorded source review. Photos, ratings and contact
           fields alone do not qualify an entry. State pages link to a separate list of basic entries for corrections.
           We withhold unverified contact details and street directions in that list. In the state profile grid,
-          photos and Google ratings determine display order. No club pays for a profile
+          approved photos, Google ratings and review counts determine display order. No club pays for a profile
           or to move up, and a Google rating is not a membership or safety assessment.
+        </p>
+
+        <p className="text-gray-600 mb-6">
+          We withhold club photos when we cannot match the file to permission for use on this site and in shared previews.
+          To report an image issue, <Link className="underline" href="/contact">send the page link and the name of the club</Link>.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How information is checked</h2>
@@ -85,6 +90,15 @@ export default function AboutPage() {
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
+        <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-18">December 18, 2026</time>. We separated the{' '}
+          <Link className="underline" href="/clubs/asgard-mc-gulfport-ms">Asgard charity ride</Link> from track registration and
+          checked which <Link className="underline" href="/clubs/association-motorcycle-club-jonesboro-ar">Jonesboro Toy Run</Link>{' '}
+          events had age limits. We also added volunteer instructions for{' '}
+          <Link className="underline" href="/clubs/patriot-guard-riders-texas-north-dallas-tx">North Texas Patriot Guard Riders</Link>{' '}
+          and distinguished <Link className="underline" href="/clubs/baca-indiana-indianapolis-in">B.A.C.A. Indiana’s</Link>{' '}
+          state mailing city from its Southern Crossroads meeting in Boonville.
+        </p>
         <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-18">December 18, 2026</time>. We checked the
           {' '}<Link className="underline" href="/city/ca/san-luis-obispo">San Luis Obispo options</Link> against club pages.

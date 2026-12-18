@@ -18,7 +18,7 @@ import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
 import { getClubsByState, isMotorcycleClub, isChapterListing, getAllStates, getStateByCode, getCitiesByState, getCityClubCount, getListableClubsByState, getThinClubsByState, isIndexableCity, isIndexableState } from '@/lib/data';
 import { getStateIntro, stateIntroProfiles } from '@/lib/state-intros';
-import { attachImages, sortForDisplay } from '@/lib/images';
+import { sortForDisplay } from '@/lib/images';
 import { capitalizeCity, SITE_URL } from '@/lib/utils';
 import { stateTitle } from '@/lib/seo';
 import { getVerifiedChapterOrgsForState } from '@/lib/verified-chapters';
@@ -56,7 +56,7 @@ export default async function StatePage({ params }: PageProps) {
   const state = getStateByCode(code);
   if (!state) notFound();
 
-  const clubs = attachImages(sortForDisplay(getListableClubsByState(code)));
+  const clubs = sortForDisplay(getListableClubsByState(code));
   const chapters = getClubsByState(code).filter(club => isMotorcycleClub(club) && isChapterListing(club))
     .sort((a, b) => a.City.localeCompare(b.City) || a.name.localeCompare(b.name)).map(toPublicClub);
   const facts = clubs.map(club => toPublicComparisonRow(club)?.facts);

@@ -110,7 +110,7 @@ The monthly source workflow (`.github/workflows/content-source-check.yml`) runs 
 
 ## 10. Open items
 
-- 340 image files in `public/images/clubs` belong to clubs no longer in `data/clubs.json`. Safe to delete after confirming with `pnpm images:manifest` output.
+- The [December 18 review](docs/reports/2026-12-18-editorial-follow-up.md) accounted for all 1,164 imported photos. The site withholds the entire set. Follow the [photo review process](README.md#club-photo-permissions) before publishing any replacement. Check cached image URLs separately after an authorized release.
 
 ## 11. Additional monetization priorities from the curation review
 

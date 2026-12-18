@@ -15,14 +15,15 @@ test('public projection serializes only public fields, without editorial evidenc
   assert.equal(projected.address, enriched.editorial.changes.location?.address ?? '');
 });
 
-test('search cards and profile metadata share local photos and omit expired imports', () => {
+test('search cards and metadata reject unapproved local paths, attached galleries and remote imports', () => {
   const club = { ...getAllClubs()[0], place_id: 'photo-test', featured_image: 'https://lh3.ggpht.com/p/expired',
     featured_image_original: 'https://lh3.ggpht.com/p/old', images: [] };
   assert.equal(getPrimaryImagePath(club), undefined);
   assert.equal(toPublicClub(club).featured_image, '');
-  const local = { ...club, featured_image: '/images/clubs/fixture.webp' };
-  assert.equal(getPrimaryImagePath(local), local.featured_image);
-  assert.equal(toPublicClub(local).featured_image, local.featured_image);
+  const local = { ...club, featured_image: '/images/clubs/fixture.webp', images: [{ filename: 'fixture.webp', isPrimary: true, displayOrder: 0 }] };
+  assert.equal(getPrimaryImagePath(local), undefined);
+  assert.equal(toPublicClub(local).featured_image, '');
+  assert.deepEqual(toPublicClub(local).images, []);
 });
 
 test('cards expose an approved summary but never unreviewed or stale description text', () => {

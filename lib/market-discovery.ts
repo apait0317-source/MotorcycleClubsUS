@@ -13,7 +13,7 @@ export interface PublicComparisonRow {
 
 export const KIND_LABELS: Record<ClubKind, string> = {
   'traditional-mc': 'Motorcycle club (MC)', 'riding-club': 'Riding club', 'brand-owners': 'Brand / owners group',
-  'offroad-racing': 'Off-road / racing club', advocacy: 'Rider advocacy', other: 'Other published kind',
+  'offroad-racing': 'Off-road / racing club', advocacy: 'Rider advocacy', volunteer: 'Volunteer organization', other: 'Other published kind',
 };
 export const ACTIVITY_LABELS: Record<RidingActivity, string> = {
   'road-social': 'Road / social riding', touring: 'Touring', 'adventure-dual-sport': 'Adventure / dual-sport',
@@ -30,6 +30,8 @@ export function hasVisitorInformation(facts: ClubDiscovery): boolean {
 // Describe the destination accurately when the path goes through an association or a form.
 export function contactLabel(url: string) {
   const { hostname, pathname } = new URL(url);
+  if (hostname === 'northtxpgr.org' && pathname === '/contact-us/') return 'General volunteer inquiries';
+  if (hostname === 'bacaworld.org' && pathname === '/indiana/contact-indiana-state-president/') return 'Ask the Indiana state president';
   if (hostname === 'services.americanmotorcyclist.com') return 'Club contact via AMA';
   if (hostname === 'www.ama-d36-road-rider.org') return 'Club contact via District 36';
   if (hostname === 'results.ama-d36.org' && pathname.endsWith('.pdf')) return 'Race contact and rules (PDF)';

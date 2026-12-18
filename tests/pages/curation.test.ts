@@ -80,6 +80,10 @@ test('a reviewed profile needs published visiting details and a contact route to
       ['aztalan-cycle-club-janesville-wi', true],
       ['raw-iron-brotherhood-mc-milwaukee-wi', true],
       ['one-blood-mc-jacksonville-fl', false],
+      ['bull-city-riders-durhamnc-durham-nc', false],
+      ['scorpions-mc-oakland-county-south-lyon-mi', false],
+      ['stnmc-anchorage-ak', false],
+      ['tru-ryderz-motorcycle-club-columbus-ga', false],
       ['iron-order-mc-asheville-asheville-nc', true], // National requirements and local form.
       ['cross-mc-clubhouse-gilroy-ca', true],
       ['motorcycle-charity-associates-inc-huntington-beach-ca', false], // Form and referral only.

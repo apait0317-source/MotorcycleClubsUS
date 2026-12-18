@@ -97,13 +97,23 @@ Monthly source monitoring in `.github/workflows/content-source-check.yml` is con
 
 The monthly workflow also runs `pnpm content:audit`. Read `.content-reports/freshness.json` in due-date order alongside `visitor-review.json`. Prices and calendars get a 30-day reminder. Other fields get 90 days. Explicit upcoming dates in full English month, day and year format can trigger an earlier check the day after the event. These rules help prioritize research. Confirm the actual source before editing any fact or date. Review affected advice in `lib/city-choices.ts` and `lib/state-intros.ts` when changing fields.
 
+## Club photo permissions
+
+The [December 18 review](docs/reports/2026-12-18-editorial-follow-up.md) includes [the decisions for 99 profiles](docs/reports/2026-12-18-photo-decisions.tsv). The archived manifest in `archive/club-images.json` records old associations. The original files remain in `archive/club-images/` for reconciliation. They are outside the public tree and excluded from Vercel uploads. A checkout with the archive is needed for the full content audit.
+
+1. Check the exact work, club identity, rights holder and written grant. Keep private correspondence off the site and out of Git. A Google thumbnail, public post or directory import supplies no file-specific clearance. The legacy download commands are disabled.
+2. Check that the grant covers the directory, commercial use, conversion and resizing, galleries, cards and social previews. The current renderer supports perpetual grants requiring no credit. Leave other material offline until the relevant credit, expiry or placement controls are in place.
+3. For a cleared image, place the reviewed WebP under `public/images/clubs/` and add one record to the array in `data/images.json`. Use the exact `placeId`, `slug` and `filename`, the final file’s lowercase `sha256`, a public HTTPS `sourceUrl`, a non-sensitive `permissionRef` identifying the grant, the actual `checkedAt` date and `perpetualCommercialWebAndSocialWithoutCredit` set to true. Order the records by gallery preference. Only the filenames and display order reach gallery props.
+4. Run `pnpm images:manifest`, `pnpm content:audit`, `pnpm test` and `pnpm build`. The manifest command validates the reviewed records and files without rewriting them. The build rejects extra, missing, changed or ambiguously matched files. An editor still has to verify the grant. Review `.content-reports/profile-photos.tsv` and `.content-reports/photo-inventory.json` in the monthly artifacts.
+5. When permission is withdrawn, remove the file from the public tree and the corresponding record together. After an authorized release, verify both the direct URL and cached optimized variants.
+
 ## Health check
 
 `pnpm health` runs the same script the weekly workflow runs: it fetches `/ads.txt`, `/robots.txt`, `/sitemap.xml`, and about thirty pages (an even spread plus fixed hub and legal pages), and asserts status 200, canonical host, a sitemap count within 10% of the previous run, the ad script on content pages, and no ad script on search results, the basic lookup, `/compare`, the legal pages or the 404 page. Pass `SITE_URL=https://preview-url` to check a preview deployment and `EXPECT_AD_SCRIPT=false` when the preview has no AdSense ID.
 
 ## License
 
-Unlicense. See [LICENSE](LICENSE).
+The software is under the [Unlicense](LICENSE). Third-party photographs require their own permission.
 
 ## Curation review (November 1, 2026)
 

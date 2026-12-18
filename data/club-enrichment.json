@@ -4807,8 +4807,8 @@
       "description": "Second to None MC is an Anchorage motorcycle club focused on sobriety and recovery. Its stated purpose draws on principles used in 12-step programs. The club offers fellowship to motorcyclists working toward a clean and sober life, and describes members as supporting and encouraging others in recovery through the example of their own daily conduct.",
       "website": "https://www.secondtononemcalaska.com/",
       "discovery": {
-        "contactGuidance": "Second to None describes fellowship for motorcyclists working toward sobriety. Look for a dated Anchorage announcement before planning a visit. Keep personal recovery information out of public comments.",
-        "guestParticipation": "The Anchorage club invited followers to its August 2026 anniversary party. Check for a new event invitation before visiting or planning to ride with members."
+        "contactGuidance": "Look for Second to None M/C – Anchorage, Alaska on Facebook for chapter notices. The website sells merchandise. Keep personal recovery information out of public comments and order forms.",
+        "guestParticipation": "The Anchorage chapter invited followers to its 19th anniversary party on August 15, 2026 and later thanked attendees. Look for a new invitation that specifies whether guests can join a ride or attend a gathering."
       }
     },
     "evidence": [
@@ -4829,27 +4829,47 @@
       },
       {
         "url": "https://www.secondtononemcalaska.com/",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.contactGuidance"
         ],
         "factNotes": [
-          "The Alaska organization describes its fellowship as supporting motorcyclists pursuing a clean and sober life. Its site links the matching Anchorage Facebook page."
+          "The Alaska website offers merchandise and donations. No general club inquiry invitation was identified there."
         ]
       },
       {
         "url": "https://www.facebook.com/SecondToNoneMC/posts/we-here-second-to-none-mc-would-like-to-get-the-attention-of-our-faithful-follow/1066318282400109/",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "The Anchorage chapter invited followers in its August 1, 2026 notice to the August 15 anniversary party."
+          "In August 2026 the Anchorage chapter invited followers to its 19th anniversary party on August 15."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/SecondToNoneMC/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The Anchorage chapter page names Second to None M/C, describes its recovery focus and links to its Alaska store."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/SecondToNoneMC/posts/pfbid04Qgn95yYCfX2fGiVh9ZUFxYWHxdYUrzGNZqUqF3epwaAzo6LjMTNE7PKSJPkShPbl",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The chapter thanked supporters and attendees after the party on August 19, 2026."
         ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Official replacement site matches full club name, Alaska/Anchorage location and acronym. Description is limited to the published mission and purpose; no clinical claims, sobriety duration, eligibility restrictions, contact details or meeting schedule are inferred. The old domain returned INVALID_ARGUMENT through Firecrawl. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, guestParticipation."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Official replacement site matches full club name, Alaska/Anchorage location and acronym. Description is limited to the published mission and purpose; no clinical claims, sobriety duration, eligibility restrictions, contact details or meeting schedule are inferred. The old domain returned INVALID_ARGUMENT through Firecrawl. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, guestParticipation. December 18 follow-up. Confirmed chapter announcements and the anniversary recap. No general inquiry channel verified. The shop and comments are unsuitable for private information."
   },
   {
     "placeId": "ChIJ91UXFuaAa4cR7rmTf_E6DeQ",
@@ -5104,8 +5124,8 @@
       "description": "Motorcycle Charity Associates is a Huntington Beach organization that produces and promotes events supporting charitable causes. Its stated mission supports charities working in research, education, community programs and advocacy. The group's website documents motorcycle rides through Hollywood, Beverly Hills and Malibu, including routes along Pacific Coast Highway. Its published ride material also connects those events with supporters of the armed forces.",
       "discovery": {
         "contactUrl": "https://www.vipride.net/charity.html",
-        "contactGuidance": "Use the email link on the Charity page to ask which fundraiser is accepting riders. Request the beneficiary’s name and the organizer’s current registration link before paying.",
-        "ridingArea": "MCA’s Hollywood ride passed through Beverly Hills and followed Pacific Coast Highway toward Malibu. The recap describes a past fundraiser. Confirm the start city and route before booking a rental."
+        "contactGuidance": "Use the email link on MCA’s Charity page to ask for a current rider registration link, the beneficiary and the departure city. Before paying, check whether a ticket covers a spot on the ride, admission to a benefit or both.",
+        "ridingArea": "MCA’s ride recap follows a route through Hollywood and Beverly Hills, then up Pacific Coast Highway to Malibu. Confirm the start point before arranging a rental in Huntington Beach."
       }
     },
     "evidence": [
@@ -5125,37 +5145,37 @@
       },
       {
         "url": "https://www.vipride.net/charity.html",
-        "checkedAt": "2026-12-12",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.contactUrl"
         ],
         "factNotes": [
-          "The dedicated Charity page displays Motorcycle Charity Associates Inc., “please contact us” and a club mail link."
+          "The MCA Charity page publishes an organizational mail link under its invitation to contact the charity."
         ]
       },
       {
         "url": "https://www.vipride.net/charity.html",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.contactGuidance"
         ],
         "factNotes": [
-          "The charity page lists the organization and a direct inquiry link alongside its charitable mission."
+          "MCA describes its role producing charitable events and offers an email for questions. The page gives no rider registration terms."
         ]
       },
       {
         "url": "https://www.vipride.net/",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.ridingArea"
         ],
         "factNotes": [
-          "The charity’s ride recap traces Hollywood, Beverly Hills, Pacific Coast Highway and Malibu."
+          "The VIP Ride home page describes a past MCA ride through Hollywood, Beverly Hills, Pacific Coast Highway and Malibu."
         ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Supplied organization website redirects to its own VIP Ride site, which repeats the exact organization name and Huntington Beach address. Summary describes a motorcycle charity event organization, with no unsupported club membership claims. December 12 follow-up. The dedicated Charity page displays Motorcycle Charity Associates Inc., “please contact us” and a club mail link. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, ridingArea."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Supplied organization website redirects to its own VIP Ride site, which repeats the exact organization name and Huntington Beach address. Summary describes a motorcycle charity event organization, with no unsupported club membership claims. December 12 follow-up. The dedicated Charity page displays Motorcycle Charity Associates Inc., “please contact us” and a club mail link. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, ridingArea. December 18 follow-up. The live mail link is for inquiries. The Hollywood recap gives a route only. The 2015 Sturgis benefit was a different event and supplies no current rider terms."
   },
   {
     "placeId": "ChIJ33wTX1e35YgRXqiyRvd7CyE",
@@ -5165,7 +5185,8 @@
       "description": "One Blood MC is a Jacksonville motorcycle club. In an interview, club officers described a Harley-Davidson requirement for prospective members and a fourth-Friday bike night. They directed inquiries to social media. Check for a recent announcement from the Jacksonville club before relying on that schedule.",
       "discovery": {
         "bikeRequirements": "In an interview, Jacksonville club officers said prospective members needed a Harley-Davidson. Ask whether that rule is still in effect.",
-        "contactGuidance": "The officers directed inquiries to social media. Check for a recent notice from the Jacksonville chapter with the date and venue before visiting."
+        "contactGuidance": "Jacksonville officers directed inquiries to social media. On Instagram, look for OneBloodMC Jax (@onebloodmcjax). Check for a dated chapter notice before counting on a fourth-Friday bike night.",
+        "guestParticipation": "Food vendor CK On Wheels welcomed nonmembers to get food at the Jacksonville annual event on October 30, 2026. That invitation covered food only. Check separately for a guest ride or bike night."
       }
     },
     "evidence": [
@@ -5195,10 +5216,31 @@
           "Officers described a Harley-Davidson requirement for potential members.",
           "They described fourth-Friday bike nights and directed inquiries to social media."
         ]
+      },
+      {
+        "url": "https://www.instagram.com/onebloodmcjax/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "OneBloodMC Jax uses the onebloodmcjax Instagram handle and lists the previously recorded club domain. Its public profile does not establish a usable inquiry option."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/ck.onwheels/posts/bikes-wings-good-vibes-ck-on-wheels-is-pulling-up-today-for-the-one-blood-motorc/1672760460887210/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "CK On Wheels identified the One Blood Motorcycle Club annual event in Jacksonville on October 30, 2026.",
+          "The vendor explicitly invited nonmembers to get food."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Official One Blood MC homepage metadata identifies the exact Jacksonville street address and supports the club-specific summary. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements, contactGuidance."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Official One Blood MC homepage metadata identifies the exact Jacksonville street address and supports the club-specific summary. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements, contactGuidance. December 18 follow-up. Matched the Jacksonville social identity. No general messaging option verified. Keep the old domain on hold and retain the officer interview for prospective members."
   },
   {
     "placeId": "ChIJjbOSele-Z0gR1dkBVwPfUzM",
@@ -5789,7 +5831,7 @@
     "changes": {
       "description": "Tru Ryderz Motorcycle Club began in Columbus in September 2002. An official chapter history describes nine founding men and says women began joining later that year. It also records the Columbus group's support for civic organizations through donated time and money. The same history describes the club's later expansion to chapters in other states, placing the Columbus organization at the start of that development.",
       "discovery": {
-        "contactGuidance": "Look for the Columbus founding chapter in District 1 when checking a Tru Ryderz notice. Atlanta and Fort Valley also have Georgia chapters. Confirm the host city before traveling."
+        "contactGuidance": "Look for Tru Ryderz MC under Columbus Bikers’ Alliance on the Georgia Council list. The chapter history also names Atlanta and Fort Valley. Check who is hosting before traveling. The council handles scheduling and administration, so seek a Columbus chapter notice for guest terms."
       }
     },
     "evidence": [
@@ -5810,17 +5852,37 @@
       },
       {
         "url": "https://truryderzfayettevill.wixsite.com/trfnc/about",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.contactGuidance"
         ],
         "factNotes": [
-          "The organizational history identifies Columbus as the founding city and places Georgia in District 1. Fayetteville belongs to a different district."
+          "The Fayetteville chapter history gives Columbus as the founding city and also names Atlanta and Ft Valley in Georgia."
+        ]
+      },
+      {
+        "url": "https://www.thegacouncil.com/clubhouse-respect",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The Georgia Council lists Tru Ryderz MC under Columbus Bikers’ Alliance."
+        ]
+      },
+      {
+        "url": "https://www.thegacouncil.com/contact",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The council describes its contact as covering calendar, website, scheduling, promotions and administration."
         ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Source is an official affiliated chapter's account of the Columbus mother organization, not facts from a different local chapter transferred by name. All facts are historical and attributed as such. No personal names, military credentials, current roster, district count, unsupported superlatives or phone change added. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Source is an official affiliated chapter's account of the Columbus mother organization, not facts from a different local chapter transferred by name. All facts are historical and attributed as such. No personal names, military credentials, current roster, district count, unsupported superlatives or phone change added. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance. December 18 follow-up. A council listing confirms the Columbus affiliation. The administrative inbox and other chapters do not establish a local inquiry route."
   },
   {
     "placeId": "ChIJj85T5rZx2EcRs3nlGv4cyaQ",
@@ -6612,7 +6674,7 @@
     "changes": {
       "description": "Association Motorcycle Club is a Jonesboro-area club associated with the community’s annual toy run. In 2025, it joined District 2 A.B.A.T.E. of Arkansas for the 41st event. More than 100 motorcycles took part, and riders brought new toys or contributed cash. The donated toys were taken to Southwest Church for distribution to children at Christmas.",
       "discovery": {
-        "guestParticipation": "According to Jonesboro Right Now, riders in the 2025 Toy Run brought an unwrapped toy or gave $10. Confirm the next starting point and donation request with co-organizer A.B.A.T.E. District 2.",
+        "guestParticipation": "For the 2025 Jonesboro Toy Run, riders brought a new unwrapped toy or $10 cash. The November 2026 benefit concert also offered entry for an unwrapped toy or $10, with a 21+ limit for the show. Ask A.B.A.T.E. District 2 about age and donation rules for the next ride.",
         "ridingArea": "The 2025 Toy Run went from the Harley-Davidson dealership in Jonesboro to Clopton Clinic. Organizers took donations to Southwest Church after the ride.",
         "contactGuidance": "Look up “District 2 Jonesboro” in the December 2026 A.B.A.T.E. newsletter for Toy Run questions. The district holds its own meetings at the Association clubhouse. Check separately before visiting the club.",
         "eventContactUrl": "http://www.arkansasabate.org/Newsletter/December%202026.pdf"
@@ -6635,13 +6697,14 @@
       },
       {
         "url": "https://jonesbororightnow.com/news/268862-41st-toy-run-collects-toys-for-children/",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.guestParticipation",
           "discovery.ridingArea"
         ],
         "factNotes": [
-          "Local coverage of the 41st Toy Run specifies its admission alternatives, departure venue and finish."
+          "Jonesboro Right Now reports the November 2025 ride from the Harley-Davidson dealership to Clopton Clinic and toy delivery at Southwest Church.",
+          "The Association Motorcycle Club and District 2 ride accepted a new unwrapped toy or $10 cash."
         ]
       },
       {
@@ -6654,10 +6717,21 @@
         "factNotes": [
           "The December 2026 newsletter’s District 2 Jonesboro section provides contact numbers for district officers and identifies Association Clubhouse as the district meeting venue."
         ]
+      },
+      {
+        "url": "https://tourjonesboro.com/event/toy-run-party-featuring-jasmine-cain/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Jonesboro event listing dates the Jasmine Cain Toy Run party to November 13, 2026.",
+          "The 21-and-over show offered admission for one unwrapped toy or $10."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred. December 18 follow-up. The show and ride had similar donation amounts. No ride age limit inferred from the concert and no direct chapter contact confirmed."
   },
   {
     "recordNamespace": "clubs.json",
@@ -15962,7 +16036,21 @@
     "expectedName": "BACA Indiana",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Bikers Against Child Abuse's Indiana state organization supports children affected by abuse. Its state page lists Northwest Indiana, Blue River and Southern Crossroads chapters and gives a state mailing location in Ferdinand."
+      "description": "Bikers Against Child Abuse's Indiana state organization supports children affected by abuse. Its state page lists Northwest Indiana, Blue River and Southern Crossroads chapters and gives a state mailing location in Ferdinand.",
+      "website": "https://bacaworld.org/indiana/",
+      "location": {
+        "city": "Ferdinand",
+        "state": "in"
+      },
+      "discovery": {
+        "kind": "volunteer",
+        "contactUrl": "https://bacaworld.org/indiana/contact-indiana-state-president/",
+        "contactGuidance": "Use the Indiana state president’s form to ask which chapter covers your area and when to attend a first meeting. Keep questions about volunteering separate from requests for help. Leave personal case details out of membership inquiries.",
+        "ridingArea": "Ferdinand is the state mailing city. Southern Crossroads holds its chapter meeting in Boonville. Check the local chapter before choosing a destination.",
+        "guestParticipation": "Southern Crossroads lists a public meeting on the second Saturday of the month at the American Legion in Boonville. Confirm the time with the chapter. The invitation covers that meeting only.",
+        "membershipEligibility": "For full membership, B.A.C.A. requires age 18 or older, approved background checks, participation in meetings and other chapter duties, at least a year riding with the chapter and a unanimous board vote.",
+        "bikeRequirements": "Full members need regular access to a motorcycle capable of keeping up with the posted speed limit."
+      }
     },
     "evidence": [
       {
@@ -15977,10 +16065,69 @@
           "Its state roster lists Northwest Indiana, Blue River and Southern Crossroads chapters.",
           "The state organization gives Ferdinand as its mailing locality, rather than identifying an Indianapolis chapter."
         ]
+      },
+      {
+        "url": "https://bacaworld.org/indiana/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "website",
+          "location",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The state roster points general inquiries to the Indiana state president.",
+          "Ferdinand is the state mailing city. The page lists Blue River, Northwest Indiana and Southern Crossroads."
+        ]
+      },
+      {
+        "url": "https://bacaworld.org/indiana/contact-indiana-state-president/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The Indiana State President page presents a name, email and message form. It was inspected without submission."
+        ]
+      },
+      {
+        "url": "https://bacaworld.org/indiana/southern-crossroads-indiana-chapter/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Southern Crossroads identifies its monthly public meeting on the second Saturday at the American Legion in Boonville, Indiana."
+        ]
+      },
+      {
+        "url": "https://bacaworld.org/faqs/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.kind",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The international organization describes service to children and screens applicants.",
+          "The full membership standard includes age 18, approved background checks, regular motorcycle access and participation for at least a year before unanimous board approval."
+        ]
+      },
+      {
+        "url": "https://bacaworld.org/indiana/northwest-indiana-chapter/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The Northwest Indiana page distinguishes the organization’s service from recreational riding."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 follow-up. State organization, mailing city only. The public meeting belongs specifically to Southern Crossroads. No private activity, helpline, case information, street directions or Indianapolis chapter inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -16681,7 +16828,7 @@
     "changes": {
       "description": "Cessna Motorcycle Club’s winter plans include the January 1, 2027 Frostbite Ride to Derby and the February 6 Groundhog Ride to Whitewater. The November newsletter reported that regular Wednesday rides had stopped. The December issue mentions a possible return in April 2027. Confirm the schedule and guest arrangements with the club before traveling.",
       "discovery": {
-        "ridingArea": "The Frostbite Ride heads to Derby and the Groundhog Ride to Whitewater, Kansas. The December newsletter gives a different meeting point for each ride.",
+        "ridingArea": "The January 1, 2027 Frostbite Ride to Derby lists an 11 a.m. departure. For the February 6, 2027 Groundhog Ride to Whitewater, riders should be ready by 10 a.m. The breakfast starts earlier. Check the December newsletter for each ride’s separate meeting point.",
         "activities": [
           "road-social"
         ],
@@ -16707,7 +16854,6 @@
         "checkedAt": "2026-12-12",
         "fields": [
           "description",
-          "discovery.ridingArea",
           "discovery.activities"
         ],
         "factNotes": [
@@ -16728,7 +16874,7 @@
       },
       {
         "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c803-8097-0b404320c2d6",
-        "checkedAt": "2026-12-12",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.contactUrl"
         ],
@@ -16738,17 +16884,28 @@
       },
       {
         "url": "https://txtavec.org/wp-content/uploads/2026/12/2026-12-motorcycle-club.pdf",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.bikeRequirements"
         ],
         "factNotes": [
           "The club’s December issue specifically allows an alternative vehicle for the February 6 ride to Whitewater when motorcycle travel would be unsafe."
         ]
+      },
+      {
+        "url": "https://txtavec.org/wp-content/uploads/2026/12/2026-12-motorcycle-club.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The January 1 Frostbite Ride to Derby leaves at 11 a.m. after a group photo.",
+          "The February 6 ride to Whitewater has a different staging point with a 10 a.m. ready time. The meal starts at 8 a.m."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Compare the November and December schedule notices before recommending a ride. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Compare the November and December schedule notices before recommending a ride. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements. December 18 follow-up. Rechecked the winter ride times and vehicle exception in the December newsletter, plus the AMA organization contact. No guest invitation inferred."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20000,7 +20157,8 @@
     "changes": {
       "description": "Scorpions MC Oakland County is listed in South Lyon, Michigan. A motorcycle calendar advertised the chapter’s 2025 pig roast and motorcycle giveaway there, and a music listing advertised another pig roast in 2026. ABATE of Michigan recognizes the chapter as a sustaining member. The Motorcycle Riders Foundation also listed it as a Michigan sustaining member in October 2026.",
       "discovery": {
-        "guestParticipation": "The Oakland County chapter listed its September 2025 pig roast as a public event in South Lyon with music and vendors. Check for a new invitation before visiting the clubhouse."
+        "guestParticipation": "The September 2025 pig roast in South Lyon was public. In November 2026 the chapter offered bike lift raffle tickets at the door of its memorial wild game dinner and later thanked attendees. Check guest entry for each new event separately.",
+        "contactGuidance": "Check the chapter name on the notice. ABATE of Michigan lists Scorpions MC in Oakland County, and the chapter posts as Scorpions M/C Oakland County on Facebook. Look for the South Lyon event location and a new invitation before traveling."
       }
     },
     "evidence": [
@@ -20059,10 +20217,50 @@
         "factNotes": [
           "The September 6, 2025 event by Scorpions M/C Oakland County in South Lyon was marked public and invited visitors to hear music and visit vendors."
         ]
+      },
+      {
+        "url": "https://www.facebook.com/people/Scorpions-MC-Oakland-County/100064485846130/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The chapter page uses the name Scorpions M/C Oakland County."
+        ]
+      },
+      {
+        "url": "https://abateofmichigan.org/sustaining-members",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "ABATE of Michigan identifies Oakland County as the Scorpions MC chapter on its sustaining member list."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037czkqA7dJ6EhFHtNCP43KV6EPUYg4nRaeBqW9NyNd4jurYKNVmgtvvVckGG5yDfFl&id=100064485846130",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The November 2026 Oakland County dinner notice advertised bike lift raffle tickets at the door."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TSm8U4s4c2JUV4rhQWEp69QZhUqPBVtVt93j9xgeNNU7eVhNQtZHmZRu4q4Ro1nVl&id=100064485846130",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Oakland County chapter thanked attendees, members and supporters of the November memorial wild game dinner."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for guestParticipation."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for guestParticipation. December 18 follow-up. The chapter’s invitation and recap establish past activity. Neither establishes standing clubhouse access or a general inquiry route."
   },
   {
     "recordNamespace": "clubs.json",
@@ -20985,14 +21183,14 @@
     "changes": {
       "description": "Asgard Motorcycle Club organizes community events on Mississippi’s Gulf Coast. Local television reported that it was behind the 2026 Memorial Day Blowout at Gulfport Dragway, raising funds for the Boys and Girls Club of Biloxi.",
       "discovery": {
-        "ridingArea": "Asgard MC’s 2025 Memorial Day Blowout featured motorcycle drag racing at Gulfport Dragway, Mississippi.",
+        "ridingArea": "The November 2026 Toy Run went from Kiln to Bay St. Louis. The Memorial Day Blowout is a separate drag race at Gulfport Dragway.",
         "activities": [
           "racing"
         ],
         "bikeRequirements": "For the 2025 Blowout, racers needed a helmet, jacket, boots, full-finger gloves and eye protection. Check the current class rules with the track.",
         "contactGuidance": "Gulfport Dragway handles race decisions for the Memorial Day Blowout. Ask the track about class eligibility and race registration. The track contact is for the event only.",
         "eventContactUrl": "https://gulfportdragway.com/contact-us/",
-        "guestParticipation": "Gulfport Dragway invited all racers to its May 2026 Memorial Day Blowout. Check directly with the track for the next race classes and sign-up times before bringing a bike."
+        "guestParticipation": "Riders in the November 2026 Toy Run could give a new toy or money. Gulfport Dragway invited racers to the May 2026 Blowout. Ask the track about race classes and sign-up times. Look for a separate donation notice for the next Toy Run."
       }
     },
     "evidence": [
@@ -21045,17 +21243,29 @@
       },
       {
         "url": "https://gulfportdragway.com/3rd-annual-mississippi-gulf-coast-memorial-day-blowout-may-22-24-adds-race-classes-to-race-line-up/",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "Gulfport Dragway invited all racers to the 2026 Memorial Day Blowout and listed class entry terms."
+          "The Gulfport Dragway notice invited all racers to the May 2026 Memorial Day Blowout and listed class entry terms."
+        ]
+      },
+      {
+        "url": "https://www.gulfcoastweekend.com/2026/11/30/asgard-motorcycle-club-holds-annual-toy-run/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "WLOX reports Asgard’s 42nd Toy Run in November 2026, starting in Kiln and heading to Bay St. Louis.",
+          "Riders could contribute a new toy or money."
         ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The official venue’s flyers identify Asgard M.C., Gulfport Dragway and the motorcycle drag race schedule for the 2025 event. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The official venue’s flyers identify Asgard M.C., Gulfport Dragway and the motorcycle drag race schedule for the 2025 event. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred. December 18 follow-up. WLOX identifies the charity route. The track remains a race contact only. No current general inquiry route verified."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21317,7 +21527,7 @@
       "name": "Bull City Riders Motorcycle Club",
       "description": "Bull City Riders Motorcycle Club is a Durham, North Carolina club founded in 1977. The Durham Arts Council highlighted its history and community role in the 2023 exhibition “Portraits of a Brotherhood.” A 2024 arts grant supported a documentary project about its founders.",
       "discovery": {
-        "contactGuidance": "Look for the Durham motorcycle club founded in 1977. The Arts Council’s “Portraits of a Brotherhood” was an exhibition. Check for an invitation from the riders themselves before planning a clubhouse visit."
+        "contactGuidance": "Look for announcements from Bull City Riders Motorcycle Club under RealBullBusiness on Facebook. The Durham Arts Council listing was for a 2023 portrait exhibition. Before traveling, check that the riders themselves have invited guests and listed an entry time."
       }
     },
     "evidence": [
@@ -21369,17 +21579,27 @@
       },
       {
         "url": "https://durhamarts.org/2023/09/20/bcr-portraits-of-a-brotherhood/",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "fields": [
           "discovery.contactGuidance"
         ],
         "factNotes": [
-          "The Durham Arts Council identifies the motorcycle club in its 2023 exhibition notice and gives the founding year."
+          "Durham Arts Council dates the gallery exhibition to September through November 2023 and identifies the club founded in 1977."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/RealBullBusiness/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The RealBullBusiness page identifies Bull City Riders Motorcycle Club and carries posts under that name."
         ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance. December 18 follow-up. Matched the Durham club page. Public posts did not establish a working inquiry route or guest admission rules."
   },
   {
     "recordNamespace": "clubs.json",
@@ -30393,7 +30613,19 @@
     "expectedName": "Patriot Guard Riders Texas North",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "North Texas Patriot Guard Riders is a volunteer group that honors military members, veterans and first responders across the region. At families’ invitation, its volunteers participate in memorial honors, including flag lines. A 2026 Congressional Record tribute recognized the group’s service across North Texas."
+      "description": "North Texas Patriot Guard Riders is a volunteer group that honors military members, veterans and first responders across the region. At families’ invitation, its volunteers participate in memorial honors, including flag lines. A 2026 Congressional Record tribute recognized the group’s service across North Texas.",
+      "name": "North Texas Patriot Guard Riders",
+      "website": "https://northtxpgr.org/",
+      "discovery": {
+        "kind": "volunteer",
+        "contactUrl": "https://northtxpgr.org/contact-us/",
+        "calendarUrl": "https://northtxpgr.org/event/",
+        "contactGuidance": "Choose General Inquiries for volunteer questions. Use Request Us only to arrange honors with family permission. A ride captain coordinates volunteers at each mission.",
+        "ridingArea": "Missions take place across North Texas. A Dallas listing does not identify a meeting point. Open the mission on the calendar and check the final itinerary for staging.",
+        "membershipEligibility": "Military service is optional. The group asks volunteers to register with the national Patriot Guard Riders first, then sign up with North Texas for local mission emails.",
+        "bikeRequirements": "Volunteers can arrive by car. The group welcomes people who do not ride motorcycles.",
+        "guestParticipation": "For a first mission after joining, choose a posted mission and arrive at the staging time. No separate RSVP is required. Look for a ride captain in a red or maroon cap and say it is your first time."
+      }
     },
     "evidence": [
       {
@@ -30409,10 +30641,72 @@
           "Volunteer participation in memorial honors is invited by families.",
           "The account describes flag lines as a form of memorial service."
         ]
+      },
+      {
+        "url": "https://northtxpgr.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "name",
+          "website",
+          "discovery.kind",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "North Texas Patriot Guard Riders describes volunteer service, including funeral honors.",
+          "A request requires family permission, and a family invitation is required for the mission."
+        ]
+      },
+      {
+        "url": "https://northtxpgr.org/contact-us/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The regional contact page has an organizational email link under General Inquiries."
+        ]
+      },
+      {
+        "url": "https://northtxpgr.org/join-us/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Neither military service nor motorcycle riding is required. Participants also arrive by car.",
+          "Join Us gives a national then regional sign-up sequence for local notifications.",
+          "The mission instructions specify no separate sign-up, staging time and locating the captain wearing a red or maroon cap."
+        ]
+      },
+      {
+        "url": "https://northtxpgr.org/event/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The regional calendar directs readers to open a mission for its final itinerary."
+        ]
+      },
+      {
+        "url": "https://www.wfaa.com/article/entertainment/events/america-250/volunteers-honors-fallen-veterans-but-needs-new-members-signups-have-dropped-off/287-1aaf7351-8db1-46f2-8783-2efc49db2e91",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.kind",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "WFAA identifies the North Texas group as volunteers, links the regional site and describes an invited mission at DFW National Cemetery."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 follow-up. The North Texas group distinguishes joining from requesting honors. Preserve the regional label and use the mission itinerary for staging, without surfacing personal service details."
   },
   {
     "recordNamespace": "clubs.json",

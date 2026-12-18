@@ -77,8 +77,8 @@ export const cityChoices: Record<string, Choice> = {
   },
   'tx/dallas': {
     heading: 'Which membership comes first?',
-    advice: 'Check whether you already qualify through the Eagles or its Ladies Auxiliary before pursuing Eagle Riders. For L.A.M.A., email ahead for the monthly meeting details and ask which touring event would give you a chance to meet members.',
-    requires: [['dallas-eagle-riders-dallas-tx', 'membershipEligibility'], ['lama-of-dallas-dallas-tx', 'membershipEligibility', 'activities']],
+    advice: 'Check whether you already qualify through the Eagles or its Ladies Auxiliary before pursuing Eagle Riders. For L.A.M.A., email ahead for the monthly meeting details and ask which touring event would give you a chance to meet members. For a Patriot Guard flag line, start with national registration, then sign up for North Texas mission emails. A car is fine.',
+    requires: [['patriot-guard-riders-texas-north-dallas-tx', 'membershipEligibility', 'bikeRequirements'], ['dallas-eagle-riders-dallas-tx', 'membershipEligibility'], ['lama-of-dallas-dallas-tx', 'membershipEligibility', 'activities']],
   },
   'ut/helper': {
     heading: 'Who handles race entry, points and club membership?',

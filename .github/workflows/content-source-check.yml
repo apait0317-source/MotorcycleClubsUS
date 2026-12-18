@@ -28,6 +28,8 @@ jobs:
           path: |
             .content-reports/freshness.json
             .content-reports/visitor-review.json
+            .content-reports/profile-photos.tsv
+            .content-reports/photo-inventory.json
             .content-reports/source-check.json
             .content-reports/source-check.csv
             .content-reports/summary.md

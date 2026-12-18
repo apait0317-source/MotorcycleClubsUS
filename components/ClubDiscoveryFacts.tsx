@@ -6,6 +6,7 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (url === facts.calendarUrl) return 'Event information';
   if (url === facts.contactUrl) return contactLabel(url);
   if (url === facts.eventContactUrl) return 'Event organizer';
+  if (new URL(url).hostname === 'www.instagram.com') return 'Instagram profile (sign-in may be required)';
   if (new URL(url).hostname === 'www.facebook.com') return 'Facebook notice (sign-in may be required)';
   if (new URL(url).hostname === 'www.youtube.com') return 'Officer interview';
   const path = new URL(url).pathname;
@@ -30,7 +31,8 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
   const eventContact = facts.eventContactUrl;
   const calendarHost = facts.calendarUrl && new URL(facts.calendarUrl).hostname;
   const calendarLabel = calendarHost === 'www.bayarearidersforum.com' ? 'Scheduled group rides'
-    : calendarHost === 'www.amadistrict37.org' ? 'District 37 calendar' : 'Club calendar';
+    : calendarHost === 'northtxpgr.org' ? 'Mission calendar'
+      : calendarHost === 'www.amadistrict37.org' ? 'District 37 calendar' : 'Club calendar';
   const checkedContact = sources.contactUrl?.find(source => source.url === facts.contactUrl);
   const checkedCalendar = sources.calendarUrl?.find(source => source.url === facts.calendarUrl);
   const items = [
