@@ -57,7 +57,6 @@ export const withheldUrls: readonly string[] = [
   'https://www.lamaqueens.com/membership',
   'https://www.onebloodmc35.com/',
   'https://www.onebloodmc35.com/blank-1',
-  'https://www.portstocktonmc.com/',
   'https://www.visitmtsthelens.com/event/dino-daze-at-toutle-motorsports-park/',
 ];
 const unavailable = new Set(withheldUrls.map(url => new URL(url).href));

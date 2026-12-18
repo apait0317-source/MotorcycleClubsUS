@@ -1,5 +1,6 @@
 'use client';
 
+import { visitorQuestions } from '@/lib/visitor-questions';
 import { useId, useState } from 'react';
 import Link from 'next/link';
 import TrackedClubLink from './TrackedClubLink';
@@ -21,7 +22,6 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
   const changeFilters = (next: typeof filters) => {
     if (next.kind === filters.kind && next.activity === filters.activity) return;
     setFilters(next);
-    if (!trackingMarket) return;
     const resultCount = filterComparisonRows(rows, next).length;
     emitClubInteraction({ name: 'club_filter_change', marketId: trackingMarket, surface: 'comparison', ...next, resultCount });
     if (resultCount === 0) emitClubInteraction({ name: 'club_filter_empty', marketId: trackingMarket, surface: 'comparison', ...next, resultCount: 0 });
@@ -64,6 +64,7 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
             </thead>
             <tbody className="max-lg:block divide-y divide-gray-200">
               {shown.map(row => {
+                const questions = visitorQuestions(row.slug);
                 const sources = [...new Map(Object.values(row.sources).flat().map(source => [source.url + source.checkedAt, source])).values()];
                 return (
                   <tr key={row.slug} className="align-top max-lg:block max-lg:p-5">
@@ -73,9 +74,11 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
                       <p className="text-xs text-gray-600 mt-2">{row.facts.kind && KIND_LABELS[row.facts.kind]}</p>
                     </th>
                     <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 text-gray-700"><span className="block font-semibold lg:hidden">Riding</span>{row.facts.activities?.length ? <ul className="space-y-1">{row.facts.activities.map(activity => <li key={activity}>{ACTIVITY_LABELS[activity]}</li>)}</ul> : UNKNOWN_FACT}
+                      {!row.facts.activities?.length && questions?.riding && <p className="mt-2">Ask “{questions.riding}”</p>}
                       {row.facts.ridingArea && <p className="mt-2">{row.facts.ridingArea}</p>}
                     </td>
                     <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700"><span className="block font-semibold lg:hidden">Membership</span><p>{row.facts.membershipEligibility ?? (!row.facts.bikeRequirements && UNKNOWN_FACT)}</p>
+                      {!row.facts.membershipEligibility && !row.facts.bikeRequirements && questions?.joining && <p className="mt-2">Ask “{questions.joining}”</p>}
                       {row.facts.bikeRequirements && <p className="mt-3"><span className="font-medium text-gray-900">Bike requirements · </span>{row.facts.bikeRequirements}</p>}</td>
                     <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700">
                       <span className="block font-semibold lg:hidden">Guests</span>

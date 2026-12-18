@@ -1,6 +1,7 @@
 'use client';
 
-import { useState } from 'react';
+import { measure } from '@/lib/measurement';
+import { useRef, useState } from 'react';
 import { estimateYear, type VisitPlan } from '@/lib/visit-plan';
 
 const fields = [
@@ -15,6 +16,7 @@ const empty: VisitPlan = { fixed: '', visits: '', perVisit: '', hours: '' };
 export default function VisitBudget({ name }: { name: string }) {
   const [plan, setPlan] = useState(empty);
   const [notes, setNotes] = useState('');
+  const started = useRef(false);
   const totals = estimateYear(plan);
   return (
     <fieldset className="mt-5 min-w-0 border-t border-gray-300 pt-3">
@@ -26,7 +28,13 @@ export default function VisitBudget({ name }: { name: string }) {
             min={key === 'visits' ? 1 : key === 'hours' ? 0.01 : 0}
             max={key === 'visits' ? 9999 : key === 'hours' ? 9999.99 : 9999999.99}
             step={key === 'visits' ? 1 : 0.01} value={plan[key]}
-            onChange={event => setPlan({ ...plan, [key]: event.target.value })}
+            onChange={event => {
+              setPlan({ ...plan, [key]: event.target.value });
+              if (!started.current && event.target.value) {
+                started.current = true;
+                measure('worksheet_started', { surface: 'compare' });
+              }
+            }}
             className="w-28 shrink-0 rounded border border-gray-400 bg-white px-2 py-2 invalid:border-red-700" />
         </label>
       ))}

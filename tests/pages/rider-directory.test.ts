@@ -172,13 +172,20 @@ test('directions use the corrected town and a closed trip cannot be a contact ac
 });
 
 test('unreachable sites stay in the audit trail and out of links and organization markup', async () => {
-  for (const slug of ['one-blood-mc-jacksonville-fl', 'port-stockton-motorcycle-club-stockton-ca']) {
-    const club = getClubBySlug(slug)!;
-    assert.ok(club.editorial?.evidence.length);
-    const html = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) }));
-    assert.match(html, /withheld the website link/);
-    assert.doesNotMatch(html, /onebloodmc35\.com|portstocktonmc\.com/);
-  }
+  const slug = 'one-blood-mc-jacksonville-fl';
+  assert.ok(getClubBySlug(slug)!.editorial?.evidence.length);
+  const html = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) }));
+  assert.match(html, /withheld the website link/);
+  assert.doesNotMatch(html, /onebloodmc35\.com/);
+});
+
+test('restored Port Stockton source supports bike eligibility without merging the two Stockton clubs', async () => {
+  const slug = 'port-stockton-motorcycle-club-stockton-ca';
+  const page = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
+  assert.ok(page('section[data-visitor-details] a[href="https://www.portstocktonmc.com/"]').length);
+  assert.match(page('body').text(), /welcomes all kinds of bikes/);
+  assert.doesNotMatch(page('body').text(), /withheld the website link|7:30 p.m./);
+  assert.match(page('body').text(), /1924 Stockton club is a separate organization/);
 });
 
 test('a published restriction is visible alongside the guest filter contact', async () => {

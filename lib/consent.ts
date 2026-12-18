@@ -26,8 +26,15 @@ export function googleAnalyticsInitialization(measurementId: string): string {
   const id = JSON.stringify(measurementId).replace(/</g, '\\u003c');
   return `
     ${googleConsentDefaults()}
-    window.gtag('js', new Date());
-    window.gtag('config', ${id});
+    if (!window.mcusAnalyticsInitialized) {
+      window.mcusAnalyticsInitialized = true;
+      window.gtag('js', new Date());
+      if (window.location) {
+        window.gtag('set', { page_location: window.location.origin + window.location.pathname,
+          page_referrer: document.referrer.split(/[?#]/)[0] });
+      }
+      window.gtag('config', ${id});
+    }
   `;
 }
 

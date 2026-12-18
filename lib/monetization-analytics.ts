@@ -1,3 +1,4 @@
+import { measure } from './measurement';
 import { AFFILIATE_PLACEMENTS, AFFILIATE_PRODUCTS, type AffiliateCategory, type AffiliatePlacement } from './affiliates';
 
 export type MonetizationInteraction =
@@ -20,9 +21,6 @@ export function emitMonetizationInteraction(event: MonetizationInteraction, send
 
   try {
     if (send) send(event.name, params);
-    else if (typeof window !== 'undefined' && process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID) {
-      const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
-      if (typeof gtag === 'function') gtag('event', event.name, params);
-    }
+    else measure(event.name, params);
   } catch { /* Analytics must never prevent following a shopping or sponsor link. */ }
 }

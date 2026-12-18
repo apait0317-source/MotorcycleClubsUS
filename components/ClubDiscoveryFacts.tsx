@@ -1,3 +1,4 @@
+import { visitorQuestions } from '@/lib/visitor-questions';
 import { ACTIVITY_LABELS, KIND_LABELS, contactLabel, hasVisitorInformation, type PublicComparisonRow } from '@/lib/market-discovery';
 import type { MarketId } from '@/lib/analytics';
 import TrackedClubLink from './TrackedClubLink';
@@ -45,6 +46,7 @@ function calendarTitle(url: string) {
 
 export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicComparisonRow; marketId?: MarketId }) {
   const { facts, sources } = row;
+  const questions = visitorQuestions(row.slug);
   if (!Object.keys(facts).length) return null;
   const eventContact = facts.eventContactUrl;
   const calendarLabel = facts.calendarUrl && calendarTitle(facts.calendarUrl);
@@ -98,6 +100,8 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
           </div>
         ))}
       </dl>
+      {!facts.activities?.length && questions?.riding && <p className="mt-4">Riding details unconfirmed. Ask “{questions.riding}”</p>}
+      {!facts.membershipEligibility && !facts.bikeRequirements && questions?.joining && <p className="mt-4">Joining requirements unconfirmed. Ask “{questions.joining}”</p>}
       {!facts.guestParticipation && facts.contactUrl && <p className="mt-4 text-gray-700">Guest access is unconfirmed. Ask before attending.</p>}
     </section>
   );

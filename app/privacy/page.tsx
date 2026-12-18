@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: `Privacy Policy for ${SITE_NAME}: what we collect, how advertising cookies work on this site, and how to opt out.`,
 };
 
-const UPDATED = 'December 12, 2026';
+const UPDATED = 'December 18, 2026';
 
 export default function PrivacyPage() {
   return (
@@ -80,7 +80,9 @@ export default function PrivacyPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">5. Analytics</h2>
         <p>
-          We use Vercel Web Analytics to measure page views and referrals. See the{' '}
+          We use Vercel Web Analytics to measure page views and referrals. We also count directory searches,
+          worksheet starts, filter changes and clicks on club, affiliate and sponsor links through Google Analytics
+          when configured or Vercel Web Analytics otherwise. These events omit search text, budget amounts and notes. See the{' '}
           <a href="https://vercel.com/docs/analytics/privacy-policy" className="underline">Vercel Web Analytics privacy documentation</a>.
           Where configured, we use Google Analytics to understand how the site is used. Google Analytics sets cookies and collects usage data
           in aggregate. Where analytics storage is denied, Google may still receive cookieless measurement requests.

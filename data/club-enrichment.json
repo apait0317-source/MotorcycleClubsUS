@@ -180,7 +180,11 @@
       "discovery": {
         "bikeRequirements": "The club says it does not discriminate by motorcycle brand.",
         "guestParticipation": "The club says its rides are free to join, with no obligation to join the club. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://www.capitalcitymc.com/contact-us.html"
+        "contactUrl": "https://www.capitalcitymc.com/contact-us.html",
+        "activities": [
+          "road-social"
+        ],
+        "membershipEligibility": "Find two members in good standing to sponsor you. The usual path to a vote includes six official rides and four business meetings within a year of applying. Ask about exceptions before planning your attendance."
       }
     },
     "evidence": [
@@ -237,9 +241,20 @@
         "factNotes": [
           "contactUrl: page markup carries a contact form"
         ]
+      },
+      {
+        "url": "https://www.capitalcitymc.com/uploads/3/4/7/4/34744248/constitution.docx",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Constitution, Article I sections 3 and 4, covers road riding rules, two sponsors, six rides and four business meetings ahead of a vote."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
@@ -1253,7 +1268,8 @@
       "discovery": {
         "membershipEligibility": "The published waitlist process requires a sponsor who is a current member in good standing and an application at a general meeting. Its five-to-six-year wait estimate is dated April 2025; confirm the current wait directly with the club.",
         "guestParticipation": "All events are private. The membership page describes occasional riding events for people on the waitlist; check arrangements with the club before attending.",
-        "contactUrl": "https://mcmadirt.com/become-a-member"
+        "contactUrl": "https://mcmadirt.com/become-a-member",
+        "contactGuidance": "Before paying the listed $25 waitlist fee, ask your sponsor which riding areas open for waitlist events, what bike setup is allowed and how invitations arrive."
       }
     },
     "evidence": [
@@ -1290,9 +1306,19 @@
           "General meetings are listed for the second Wednesday at 6:30pm at the clubhouse.",
           "The page describes a few waitlist events each year that allow riding access at the club."
         ]
+      },
+      {
+        "url": "https://mcmadirt.com/become-a-member",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The waitlist page gives a $25 waitlist application fee, a sponsor requirement and separate invitations to ride."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Official membership page resolves the former San Rafael/Novato imports to the published Petaluma clubhouse. Original homepage evidence retained. Private-event rule and sponsor-backed waitlist remain explicit, and the older wait estimate keeps its April 2025 qualification. No individual waitlist names retained or published. No inferred riding discipline, bike eligibility or club-kind tag."
   },
   {
@@ -1305,7 +1331,12 @@
         "kind": "offroad-racing",
         "membershipEligibility": "New members are placed on a waiting list. The club suggests attending a meeting and speaking with a board member to be added.",
         "guestParticipation": "Spectators are welcome. Only club members may ride on the track. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "http://www.milfordridersclub.com/index.php/contact-us"
+        "contactUrl": "http://www.milfordridersclub.com/index.php/contact-us",
+        "activities": [
+          "trail-offroad",
+          "racing"
+        ],
+        "bikeRequirements": "Have each bike sound-tested. Check the session before loading up. The club sets aside separate evenings for PeeWee bikes and for 85 A/B riders and big bikes."
       }
     },
     "evidence": [
@@ -1354,9 +1385,29 @@
         "factNotes": [
           "contactUrl: page markup carries an email link"
         ]
+      },
+      {
+        "url": "http://www.milfordridersclub.com/index.php/about-us",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The club identifies its motocross roots, Friday series and member-only track access."
+        ]
+      },
+      {
+        "url": "http://www.milfordridersclub.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The home page requires sound tests and separates PeeWee bikes from the Tuesday 85 A/B and big bike session."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
@@ -1370,7 +1421,11 @@
         "kind": "brand-owners",
         "membershipEligibility": "People must be national H.O.G. members to join the chapter. Interested riders can contact the chapter.",
         "guestParticipation": "People curious about the chapter can come to a monthly meeting and say hello. Meetings are on the first Wednesday of the month. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://modestohog.com/new-members-gallery"
+        "contactUrl": "https://modestohog.com/new-members-gallery",
+        "activities": [
+          "road-social"
+        ],
+        "contactGuidance": "Ask for the ride level before picking a date. The chapter uses a five-level scale and recommends Level 1 for newer riders."
       }
     },
     "evidence": [
@@ -1412,9 +1467,29 @@
           "membershipEligibility: page text reads \"Please note you must be a National H.O.G. member to join Modesto H.O.G.\"",
           "contactUrl: page text reads \"Want to Become a New Member? Contact Us!\""
         ]
+      },
+      {
+        "url": "https://modestohog.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "Modesto welcomes Harley riders to enjoy the open road together."
+        ]
+      },
+      {
+        "url": "https://modestohog.com/upcoming-events",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The ride difficulty guide assigns levels one through five and recommends Level 1 for developing riders."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
@@ -2172,7 +2247,8 @@
         ],
         "guestParticipation": "You can try a meeting or a ride. For a ride, look up the departure point and time on the calendar. Arrive early enough to sign the guest release and hear the road captain explain the route and group riding procedures.",
         "contactUrl": "https://www.turquoisetrailhog.org/join",
-        "calendarUrl": "https://www.turquoisetrailhog.org/calendar"
+        "calendarUrl": "https://www.turquoisetrailhog.org/calendar",
+        "membershipEligibility": "Start with current national H.O.G. membership. Then submit the signed chapter enrollment and release with separate local dues. The chapter accepts applications by mail or through the dealership."
       }
     },
     "evidence": [
@@ -2240,9 +2316,19 @@
         "factNotes": [
           "Guests may attend a meeting or ride. The chapter requires a signed guest ride release and describes a Road Captain briefing."
         ]
+      },
+      {
+        "url": "https://www.turquoisetrailhog.org/sign",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Sign-Up requires national H.O.G. membership and separate local enrollment, release and payment."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Identity matched to supplied official site. Original factual summary reviewed against retained live source captures. No current membership, dues, hours, ranking or unsupported activity assertions added. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. Checked contactUrl, calendarUrl, guestParticipation against the linked club material."
   },
   {
@@ -3226,7 +3312,8 @@
         "contactGuidance": "Look for Port Stockton Motorcycle Club, founded in 1937, in the District 36 directory. The 1924 Stockton club is a separate organization.",
         "activities": [
           "road-social"
-        ]
+        ],
+        "bikeRequirements": "Port Stockton welcomes all kinds of bikes. Check the route and fuel stops with the ride organizer if your range is limited."
       }
     },
     "evidence": [
@@ -3270,6 +3357,16 @@
           "Port Stockton welcomes people interested in motorcycles and motorcycle functions.",
           "Wednesday night meetings and first-Wednesday rides belong to the 1924 Stockton entry.",
           "Directory provides separate contact information for both."
+        ]
+      },
+      {
+        "url": "https://www.portstocktonmc.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The calendar invitation welcomes all types of bikes and riders."
         ]
       }
     ],
@@ -3350,7 +3447,11 @@
       "discovery": {
         "kind": "traditional-mc",
         "guestParticipation": "The club distinguishes public events from private events. Check the individual event notice.",
-        "contactUrl": "https://ripcityriders.org/contact/"
+        "contactUrl": "https://ripcityriders.org/contact/",
+        "activities": [
+          "road-social"
+        ],
+        "contactGuidance": "Tell a member whether you want to ride, help at a fundraiser or exhibit a vehicle. Ask which event form applies before registering."
       }
     },
     "evidence": [
@@ -3403,9 +3504,20 @@
           "Official contact page gives clubhouse at 4001 Roblar Road in Petaluma",
           "Official organizational contact form is published"
         ]
+      },
+      {
+        "url": "https://ripcityriders.org/rcr/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The club describes its charitable work through sponsored rides and invites prospective participants to approach members."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-01",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Bay Area pilot: current official sources checked for each changed field; unchanged legacy details are outside this review."
   },
   {
@@ -3614,7 +3726,11 @@
       "description": "Dallas Eagle Riders is the motorcycle riding group associated with Fraternal Order of Eagles Aerie 3108 in Dallas. Its charitable work includes a local Toys for Tots collection and a bike and Jeep show supporting diabetes research. The group also describes fundraising for Dallas Children's Advocacy Center. Its published contact address is the aerie's home on Arturo Drive.",
       "discovery": {
         "membershipEligibility": "Only members of the Fraternal Order of Eagles and its Ladies Auxiliary can become Eagle Riders.",
-        "contactUrl": "http://dallaseagleriders.com/home-clone/"
+        "contactUrl": "http://dallaseagleriders.com/home-clone/",
+        "activities": [
+          "road-social"
+        ],
+        "contactGuidance": "Name the officer you want in the email subject. Ask the road captain about passenger arrangements and which rides you can attend before becoming an Eagle Rider."
       }
     },
     "evidence": [
@@ -3662,9 +3778,29 @@
         "factNotes": [
           "contactUrl: page text reads \"Email is the preferred method of contact for the Dallas Eagle Riders communications\""
         ]
+      },
+      {
+        "url": "http://dallaseagleriders.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "Dallas describes open-air rides and road travel by riders and passengers on two and three wheels."
+        ]
+      },
+      {
+        "url": "http://dallaseagleriders.com/home-clone1",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The officers page asks correspondents to identify the desired officer in the subject line."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
@@ -3675,7 +3811,8 @@
       "description": "Mid-West Motorcycle Club of Indiana advertised the Hangover Rally in Indianapolis. The New Year’s Day 2026 announcement listed a 9 a.m. start on South Harding Street and mentioned raffles and invited donations. Before planning a trip, look for a new announcement with the current start location and registration rules.",
       "name": "Mid-West Motorcycle Club of Indiana",
       "discovery": {
-        "ridingArea": "The 2026 Hangover Rally announcement named South Harding Street in Indianapolis as the event location."
+        "ridingArea": "The 2026 Hangover Rally announcement named South Harding Street in Indianapolis as the event location.",
+        "contactGuidance": "For another Hangover Rally, look for a new organizer notice giving the year, staging time and whether there is a ride. The old donation invitation does not establish admission or membership rules."
       }
     },
     "evidence": [
@@ -3758,6 +3895,16 @@
           "The event listing identifies Midwest Motorcycle Club as host.",
           "It advertises a January 1, 2026 start at 9 a.m. on South Harding Street in Indianapolis.",
           "The organizer describes raffles and asks interested donors to send a private message."
+        ]
+      },
+      {
+        "url": "https://happeningnext.com/event/hangover-rally-2026-eid3a0d3f46ki",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The January 2026 listing advertises raffles and invites donation inquiries. Its time and address apply only to that rally."
         ]
       }
     ],
@@ -4591,7 +4738,8 @@
         "ridingArea": "The chapter documents a lunch ride from Colorado Springs to Colorado City via Highway 115.",
         "contactUrl": "https://www.ppimrg.com/",
         "contactGuidance": "Use the Facebook group linked from the Pikes Peak chapter’s site to ask about the next ride. You may need to sign in. Check the date before using a past event listing.",
-        "guestParticipation": "Pikes Peak IMRG 2049 welcomes motorcycle riders of all types to ride with the chapter. Ask which upcoming outing suits your experience and where to meet."
+        "guestParticipation": "Pikes Peak IMRG 2049 welcomes motorcycle riders of all types to ride with the chapter. Ask which upcoming outing suits your experience and where to meet.",
+        "membershipEligibility": "The fee page asks you to create a login and still labels the dues option 2024. Check the current enrollment year, rate and eligibility with the chapter before paying."
       }
     },
     "evidence": [
@@ -4683,9 +4831,19 @@
         "factNotes": [
           "The chapter introduction graphic labeled IMRG Blurb on the homepage invites riders of all types to ride with Chapter 2049. The Facebook icon links a group. No upcoming date or bike ownership rule was inferred."
         ]
+      },
+      {
+        "url": "https://www.ppimrg.com/pricing-plans/membership",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The chapter payment page asks users to log in and labels its dues product 2024."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-13",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Summarize archived activity types without presenting the stale upcoming-events label as a current schedule. Manufacturer directory was retrieved during the New Braunfels research and also includes the exact Pikes Peak entry. No outdated dues prices or named individuals are published. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12. Removed the contact action for a closed June 2025 registration. The event remains historical evidence only. The membership page advertised 2024 dues. December 12 follow-up. The homepage video caption describes the Pikes Peak Indian Motorcycle Rider Group ride from Colorado Springs down 115 to Colorado City. December 13 follow-up. New rider guidance is limited to the dated sources for contactUrl, contactGuidance, guestParticipation."
   },
   {
@@ -5137,7 +5295,10 @@
       "discovery": {
         "contactUrl": "https://www.vipride.net/charity.html",
         "contactGuidance": "Use the email link on MCA’s Charity page to ask for a current rider registration link, the beneficiary and the departure city. Before paying, check whether a ticket covers a spot on the ride, admission to a benefit or both.",
-        "ridingArea": "MCA’s ride recap follows a route through Hollywood and Beverly Hills, then up Pacific Coast Highway to Malibu. Confirm the start point before arranging a rental in Huntington Beach."
+        "ridingArea": "MCA’s ride recap follows a route through Hollywood and Beverly Hills, then up Pacific Coast Highway to Malibu. Confirm the start point before arranging a rental in Huntington Beach.",
+        "activities": [
+          "road-social"
+        ]
       }
     },
     "evidence": [
@@ -5183,6 +5344,16 @@
         ],
         "factNotes": [
           "The VIP Ride home page describes a past MCA ride through Hollywood, Beverly Hills, Pacific Coast Highway and Malibu."
+        ]
+      },
+      {
+        "url": "https://www.vipride.net/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "MCA describes the Hollywood and Beverly Hills ride continuing along Pacific Coast Highway."
         ]
       }
     ],
@@ -5475,7 +5646,8 @@
       "discovery": {
         "membershipEligibility": "Prospects need an active member as sponsor, consent from at least one officer and a valid license with a motorcycle endorsement. Members and prospects must agree to the Statement of Faith.",
         "guestParticipation": "Men interested in the ministry can visit the Thursday Bible study and dinner in Modesto from 6:30 to 8:30 p.m. Ask separately about participating in a ride.",
-        "contactUrl": "https://sotc.faith/become-a-member"
+        "contactUrl": "https://sotc.faith/become-a-member",
+        "bikeRequirements": "Members and prospects must hold a current motorcycle endorsement and be able to show it to an officer. Rides are optional even though monthly meetings are required."
       }
     },
     "evidence": [
@@ -5546,9 +5718,19 @@
         "factNotes": [
           "The ministry invites prospective members to use its inquiry form."
         ]
+      },
+      {
+        "url": "https://sotc.faith/sotc-by-laws",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Article 3 requires members and prospects to maintain a motorcycle endorsement. Monthly meetings are mandatory while rides are voluntary."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-13",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Official source retrieved and manually reviewed on 2026-11-01. Name and exact local address matched; original prose omits private member contacts and avoids inferring current activity beyond the published program. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 13 follow-up. The mislocated Bay Area import resolves to this Modesto ministry. Verified its local meeting and inquiry process separately.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "soldiers-of-the-cross-motorcycle-ministry-modesto-ca",
@@ -6015,7 +6197,11 @@
       "discovery": {
         "membershipEligibility": "Members are United States Marines and Fleet Marine Force corpsmen. People of all races, religions and genders are welcome.",
         "bikeRequirements": "Motorcycles of any make or style are welcome if they can safely operate and keep up highway speeds.",
-        "contactUrl": "https://marineriders-th.com/contact"
+        "contactUrl": "https://marineriders-th.com/contact",
+        "activities": [
+          "road-social"
+        ],
+        "guestParticipation": "The chapter offers breakfast tickets in advance. Confirm the date and venue before buying, and ask separately about joining any ride."
       }
     },
     "evidence": [
@@ -6088,9 +6274,29 @@
         "factNotes": [
           "contactUrl: page markup carries a contact form and a phone link"
         ]
+      },
+      {
+        "url": "https://marineriders-th.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The chapter labels its 2026 national ride on Pacific Coast Highway toward Huntington Beach."
+        ]
+      },
+      {
+        "url": "https://marineriders-th.com/marine-riders-breakfast",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The breakfast page offers advance purchases without providing a standing ride invitation."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Official About/contact pages and visually reviewed official 2026 event flyer confirm the Cypress organization, exact street address and existing phone. Contact extraction via Firecrawl main-content mode was sparse; ordinary public HTML GET supplied the actual contact content. No claim of club membership rules beyond the source or current/future event schedule. Preserve stored spelling/name, location, ratings and phone. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "marine-riders-teuful-hunden-cypress-ca",
@@ -7060,7 +7266,9 @@
       "description": "Eternal Kings Motorcycle Society brings together motorcycle enthusiasts and says it serves Phoenix and other Arizona communities. Its programs include Fresh Start Youth for young adults transitioning from juvenile corrections, foster care or group homes, as well as holiday assistance and outreach to people experiencing homelessness. A Phoenix-area motorcycle dealer named the society as a beneficiary of a 2023 Bike Week event.",
       "discovery": {
         "membershipEligibility": "The society describes itself as a brotherhood of men with a shared interest in motorcycle culture. It asks interested people to get in touch.",
-        "contactUrl": "https://www.eternalkingsms.com/"
+        "contactUrl": "https://www.eternalkingsms.com/",
+        "bikeRequirements": "You can inquire while planning to buy a motorcycle. The FAQ addresses men over 19 who own or intend to own one. Ask when you must have the bike and review the statement of faith before applying.",
+        "guestParticipation": "The society invites visitors to ask about game nights, motorcycle and car shows, and barbecues. Request the Phoenix location and date from the event contact. A show invitation does not confirm a group ride."
       }
     },
     "evidence": [
@@ -7111,9 +7319,29 @@
           "membershipEligibility: page text reads \"we are a brotherhood of men that share a common interest in motorcycle culture\"",
           "contactUrl: page text reads \"Get in touch with us to learn more about our society, events, and culture.\""
         ]
+      },
+      {
+        "url": "https://www.eternalkingsms.com/faq",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The society FAQ addresses men over 19 who own or plan to own a motorcycle, its statement of faith and additional requirements."
+        ]
+      },
+      {
+        "url": "https://www.eternalkingsms.com/events",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Our Events invites participation in shows, game nights and barbecues and directs visitors to the event contact."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
@@ -8603,7 +8831,8 @@
         "guestParticipation": "The October 1, 2026 board meeting in Atascadero welcomed everyone. Ask about the next meeting separately. The weather-dependent January 1, 2027 Hangover Ride notice lists on-site sign-up from 8 to 10:30 a.m. and includes CCMA membership in the $60 fee. Check the current event notice before traveling.",
         "contactUrl": "https://www.pozoriders.com/contact",
         "calendarUrl": "https://www.pozoriders.com/events-1-1-1",
-        "ridingArea": "Pozo OHV trails on the Central Coast. Ask the association which trailhead to use for a volunteer day."
+        "ridingArea": "Pozo OHV trails on the Central Coast. Ask the association which trailhead to use for a volunteer day.",
+        "membershipEligibility": "The January 2027 Hangover Ride lists CCMA membership with the adult entry. If bringing a young rider, ask whether the separate free youth ride carries any membership benefits."
       },
       "website": "https://www.pozoriders.com/",
       "name": "Central Coast Trail Riders Association (Pozo Riders / CCMA)"
@@ -8690,6 +8919,16 @@
           "Open board meeting listing is dated October 1, 2026 and names Atascadero.",
           "Weather permitting, January 1 event lists $60 including CCMA membership.",
           "Sign-up runs 8 to 10:30 a.m. with the riders’ meeting at 10:30."
+        ]
+      },
+      {
+        "url": "https://www.pozoriders.com/events-1-1-1",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The January 1, 2027 Hangover Ride listing includes CCMA membership in the adult entry fee and lists a separate free youth ride."
         ]
       }
     ],
@@ -12243,7 +12482,8 @@
           "adventure-dual-sport",
           "trail-offroad"
         ],
-        "contactUrl": "https://coloradotpa.org/pages/contact"
+        "contactUrl": "https://coloradotpa.org/pages/contact",
+        "bikeRequirements": "For the Colorado 600, rental motorcycles are available in limited numbers. Check availability and match the bike to your chosen singletrack, dual-sport or adventure route before booking."
       }
     },
     "evidence": [
@@ -12315,9 +12555,19 @@
         "factNotes": [
           "The inquiry form lists a Colorado Springs postal box."
         ]
+      },
+      {
+        "url": "https://coloradotpa.org/pages/colorado-600",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The Colorado 600 page describes rentals subject to availability and separate GPS tracks by discipline."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. The organizer lists South Fork, registration and three GPS route options for the September 2027 Colorado 600."
   },
   {
@@ -12473,7 +12723,8 @@
       "discovery": {
         "contactUrl": "http://borinqueneersmc.com/chapters-capitolos/ct/",
         "membershipEligibility": "Applicants must be at least 18 and hold a motorcycle endorsement. Joining includes a probationary period.",
-        "bikeRequirements": "Connecticut applicants need a registered, insured, roadworthy motorcycle of at least 600 cc. A chapter president may waive the displacement minimum for advanced riders."
+        "bikeRequirements": "Connecticut applicants need a registered, insured, roadworthy motorcycle of at least 600 cc. A chapter president may waive the displacement minimum for advanced riders.",
+        "contactGuidance": "Choose Contact This Chapter under Connecticut. Ask which events let you meet members before beginning probation and whether you can attend without bringing your motorcycle."
       }
     },
     "evidence": [
@@ -12521,9 +12772,19 @@
         "factNotes": [
           "The requirements apply to members and prospects. The 550cc exception is for Puerto Rico only. Presidents can waive the minimum for advanced riding ability."
         ]
+      },
+      {
+        "url": "http://borinqueneersmc.com/chapters-capitolos/ct/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Connecticut identifies itself as the mother chapter and provides a dedicated chapter inquiry route."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Connecticut page identifies the mother chapter founded in May 2005 and gives a dedicated chapter contact."
   },
   {
@@ -13767,7 +14028,11 @@
         "kind": "volunteer",
         "contactUrl": "https://www.bsmcorlfl.com/contact-us/",
         "contactGuidance": "Use the Orlando inquiry form for sponsorship or program questions. The post office box is for mail.",
-        "ridingArea": "The club lists an Orlando mailing address. Ask the chapter for an event location before traveling."
+        "ridingArea": "The club lists an Orlando mailing address. Ask the chapter for an event location before traveling.",
+        "membershipEligibility": "Orlando asks applicants to mail its form. Prepare a short account of why you want to join and your riding background. The form includes a non-rider option. Ask which membership category applies before mailing personal information.",
+        "activities": [
+          "road-social"
+        ]
       }
     },
     "evidence": [
@@ -13849,6 +14114,26 @@
         ],
         "factNotes": [
           "The chapter lists an Orlando PO box and a public inquiry form."
+        ]
+      },
+      {
+        "url": "https://www.bsmcorlfl.com/members/membership-application/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Membership Application links a Word form asking for riding experience, Florida endorsement status and a personal history. The chapter specifies postal submission."
+        ]
+      },
+      {
+        "url": "https://www.bsmcorlfl.com/bsmc-orlando-objective-and-purpose/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The Orlando chapter lists All Female Ride and National Ride for Justice in its completed events archive."
         ]
       }
     ],
@@ -17514,7 +17799,11 @@
         "kind": "advocacy",
         "membershipEligibility": "Members are asked to believe in the POW and MIA mission and to support veterans. Membership applications are given out at chapter meetings.",
         "guestParticipation": "Chapter meetings are listed as open to everyone. Confirm current arrangements with the club before visiting.",
-        "contactUrl": "https://www.indianarollingthunder.com/membership.html"
+        "contactUrl": "https://www.indianarollingthunder.com/membership.html",
+        "activities": [
+          "road-social"
+        ],
+        "bikeRequirements": "You can join without riding a motorcycle. If you plan to drive to a chapter event, ask where to meet the group."
       },
       "website": "https://www.indianarollingthunder.com/",
       "description": "Rolling Thunder, Inc. Indiana Chapter 1 is an Indianapolis-based veterans advocacy organization. Its work focuses on public awareness of prisoners of war and those missing in action, as well as helping veterans. Its website lists POW/MIA Chairs of Honor. In 2025 the chapter took part in a Memorial Day ceremony at the Veterans National Memorial Shrine and Museum in Fort Wayne, where a POW/MIA bench was dedicated."
@@ -17578,9 +17867,29 @@
         "factNotes": [
           "guestParticipation: page text reads \"Chapter Meeting (Everyone Welcome)\""
         ]
+      },
+      {
+        "url": "https://www.indianarollingthunder.com/eventriderules.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "Chapter rules cover staggered formation and highway entrances and exits."
+        ]
+      },
+      {
+        "url": "https://www.indianarollingthunder.com/membership.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Chapter membership FAQ explicitly removes a riding requirement."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
+    "verifiedAt": "2026-12-18",
     "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. Final review ruling: motorcycle-oriented advocacy associations remain in the existing directory scope. A not-a-motorcycle-club self-label alone does not establish an exclusion; show the directly sourced advocacy kind. No provisional prose/contact is promoted. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
   },
   {
@@ -31435,7 +31744,7 @@
         "kind": "volunteer",
         "contactUrl": "https://northtxpgr.org/contact-us/",
         "calendarUrl": "https://northtxpgr.org/event/",
-        "contactGuidance": "Choose General Inquiries for volunteer questions. Use Request Us only to arrange honors with family permission. A ride captain coordinates volunteers at each mission.",
+        "contactGuidance": "Choose General Inquiries for volunteer questions. Use Request Us only to arrange honors with family permission. A ride captain coordinates volunteers at each mission. Ask which assignments involve a stationary flag line and which involve a procession.",
         "ridingArea": "Missions take place across North Texas. A Dallas listing does not identify a meeting point. Open the mission on the calendar and check the final itinerary for staging.",
         "membershipEligibility": "Military service is optional. The group asks volunteers to register with the national Patriot Guard Riders first, then sign up with North Texas for local mission emails.",
         "bikeRequirements": "Volunteers can arrive by car. The group welcomes people who do not ride motorcycles.",
@@ -31517,6 +31826,16 @@
         ],
         "factNotes": [
           "WFAA identifies the North Texas group as volunteers, links the regional site and describes an invited mission at DFW National Cemetery."
+        ]
+      },
+      {
+        "url": "https://northtxpgr.org/join-us/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Join Us distinguishes stationary flag lines and processions, with the Mission Ride Captain responsible for operational decisions."
         ]
       }
     ],
@@ -35465,7 +35784,8 @@
         "contactGuidance": "Ask the AMA charter contact which event fits your class and when that group gets a chance to see the course.",
         "ridingArea": "The AMA lists Anaheim. The March 2026 races were at 29 Palms Motorsports Arena in Twentynine Palms.",
         "guestParticipation": "The March 2026 notice listed gate fees separately from race entries, required everyone to sign a gate release and required AMA membership for riders. Check weekend pass availability for the next race.",
-        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c726-7fb5-0b404320c2d6"
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c726-7fb5-0b404320c2d6",
+        "membershipEligibility": "The March 2026 Grand Prix required AMA membership and offered a weekend pass. That pass covered race eligibility. Ask the club separately about joining Hilltoppers."
       }
     },
     "evidence": [
@@ -35520,6 +35840,16 @@
           "The hare scrambles used an approximately 8.2-mile course.",
           "The schedule includes a 2.5-hour race and class-specific sight laps."
         ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/hilltoppers_mc_grand_prix_2026_-_final.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The March 2026 Grand Prix flyer requires AMA membership and offers a weekend pass. This is race entry information only."
+        ]
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -35543,7 +35873,8 @@
         "contactGuidance": "Ask the Prairie Dogs charter contact to confirm the first sign-up window and briefing for each rider in your group.",
         "ridingArea": "The charter is in Anaheim. District 37 lists Glen Helen Raceway in San Bernardino for the 2026 Grand Prix.",
         "guestParticipation": "The 2026 Glen Helen program closed sign-ups 30 minutes before the event and listed a mandatory riders meeting. Allow extra time for arrival at the gate.",
-        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c214-7ef1-0b404320c2d6"
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c214-7ef1-0b404320c2d6",
+        "membershipEligibility": "For the 2026 Glen Helen round, racers needed AMA membership, with a weekend pass available. District 37 points required separate district membership. Neither is an application to Prairie Dogs."
       }
     },
     "evidence": [
@@ -35595,6 +35926,16 @@
           "The program separates Friday unclassified sessions from weekend racing.",
           "It gives youth classes their own start slots.",
           "Sign-ups closed 30 minutes before the event and a riders meeting was mandatory."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_ngpc_flyer_rules_odd.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "District 37 links its odd-round event rules for round three. AMA membership was required, with weekend passes available. District points required District membership."
         ]
       }
     ],
@@ -37019,7 +37360,8 @@
         "contactGuidance": "Use the AMA charter contact to request a current ride packet and a secure registration route. Confirm the start independently of the charity’s location.",
         "ridingArea": "The AMA listed Ryde for the 2026 poker run. The dealer listed the start at Folsom Harley-Davidson. The Sacramento hospital was the beneficiary.",
         "guestParticipation": "The October 3, 2026 dealer notice listed a 9 am start in Folsom. A sponsorship was a separate donation option. Ask about the next ride before sending money.",
-        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c4a3-85bf-0b404320c2d6"
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c4a3-85bf-0b404320c2d6",
+        "bikeRequirements": "For the October 2026 poker run, all motorcycle makes were welcome and people could take part without a bike. Check the next run’s notice before arranging transport."
       }
     },
     "evidence": [
@@ -37063,6 +37405,16 @@
           "The host dealer advertised the October 3 poker run.",
           "The event benefited Shriners Children’s Northern California in Sacramento.",
           "The listing gave a 9 am start at Folsom Harley-Davidson and separate sponsorship and donation instructions."
+        ]
+      },
+      {
+        "url": "https://www.folsomhd.com/default.asp?page=xcalendar&CalendarIDs=670&id=610340",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Folsom Harley-Davidson lists all motorcycles and expressly welcomes non-riders at the October 3, 2026 poker run."
         ]
       }
     ],

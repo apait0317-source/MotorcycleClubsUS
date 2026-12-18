@@ -1,3 +1,4 @@
+import { SearchMeasurement } from './DirectoryAnalytics';
 import Link from 'next/link';
 import { capitalizeCity } from '@/lib/utils';
 import { correctionHref } from '@/lib/contact';
@@ -37,6 +38,8 @@ export default function SearchResults({ clubs, entries, directories, legacyTarge
   });
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      {!error && page === 1 && (query || state || guest || activity || entries) &&
+        <SearchMeasurement total={total} basic={Boolean(entries)} />}
       <Breadcrumbs items={[{ label: 'Search results' }]} />
       {legacyTargets && <LegacyEntryLink targets={legacyTargets} />}
       <h1 className="text-3xl md:text-4xl font-bold mb-4">{entries ? 'Basic directory entries' : 'Search results'}</h1>

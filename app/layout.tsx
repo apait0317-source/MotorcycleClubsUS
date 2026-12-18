@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ConsentHead from "@/app/ConsentHead";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
-import { Analytics } from "@vercel/analytics/next";
+import { DirectoryAnalytics } from "@/components/DirectoryAnalytics";
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL, SITE_TAGLINE } from "@/lib/utils";
 
 // Keep the first painted typeface if fonts arrive late. A mid-read swap
@@ -84,12 +84,12 @@ export default function RootLayout({
       <body className={`${inter.className} ${display.variable} ${displayHeavy.variable} bg-white text-gray-900 antialiased`}>
         <a href="#main-content" className="skip-link">Skip to content</a>
         <GoogleAnalytics />
+        <DirectoryAnalytics />
         <div className="min-h-screen flex flex-col">
           <Header />
           <main id="main-content" className="flex-grow">{children}</main>
           <Footer />
         </div>
-        <Analytics />
       </body>
     </html>
   );

@@ -2,8 +2,9 @@
 
 import Script from 'next/script';
 import { googleAnalyticsInitialization } from '@/lib/consent';
+import { measurementId } from '@/lib/measurement';
 
-const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+const GA_MEASUREMENT_ID = measurementId();
 
 export default function GoogleAnalytics() {
   if (!GA_MEASUREMENT_ID) {
