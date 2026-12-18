@@ -10,7 +10,7 @@ import { ACTIVITY_LABELS } from '@/lib/market-discovery';
 import { RIDING_ACTIVITIES, type RidingActivity, type State } from '@/lib/types';
 
 interface Props {
-  profiles?: [string, string][];
+  legacyTargets?: [string, string][];
   clubs: (PublicClub & { comparable: boolean; guestInformation?: string; matchedArea?: string })[];
   entries?: Pick<PublicClub, 'slug' | 'name' | 'City' | 'stateName'>[];
   unreviewedCount: number;
@@ -26,7 +26,7 @@ interface Props {
   pages: number;
 }
 
-export default function SearchResults({ clubs, entries, profiles, unreviewedCount, states, state, error, activity, guest, query, total, reviewed, page, pages }: Props) {
+export default function SearchResults({ clubs, entries, legacyTargets, unreviewedCount, states, state, error, activity, guest, query, total, reviewed, page, pages }: Props) {
   const filters = { q: query, ...(entries ? { basic: '1' } : {}), ...(activity ? { activity } : {}), ...(guest ? { guest: '1' } : {}) };
   const pageLink = (n: number) => ({
     pathname: '/search', query: { ...filters, state: state?.code ?? '', page: n },
@@ -34,7 +34,7 @@ export default function SearchResults({ clubs, entries, profiles, unreviewedCoun
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <Breadcrumbs items={[{ label: 'Search results' }]} />
-      {profiles && state && <LegacyEntryLink state={state.code} profiles={profiles} />}
+      {legacyTargets && <LegacyEntryLink targets={legacyTargets} />}
       <h1 className="text-3xl md:text-4xl font-bold mb-4">{entries ? 'Basic directory entries' : 'Search results'}</h1>
       {entries && <p className="mb-4 max-w-3xl text-gray-700">
         These names and cities come from older records. They can be wrong or refer to the same group.

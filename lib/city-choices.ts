@@ -30,6 +30,11 @@ export const cityChoices: Record<string, Choice> = {
     advice: 'For Marine Riders, check Marine or Fleet Marine Force corpsman eligibility and whether your bike can maintain highway speed. For Racers Under the Son, read the statement of faith and ask about the annual race volunteer shift. A first Monday meeting lets you do that before applying.',
     requires: [['marine-riders-teuful-hunden-cypress-ca', 'membershipEligibility', 'bikeRequirements'], ['racers-under-the-son-inc-cypress-ca', 'guestParticipation', 'membershipEligibility']],
   },
+  'ca/folsom': {
+    heading: 'Where can a family watch or enter a race?',
+    advice: 'The Polka Dots welcomed spectators at Bear Mountain in 2026. For the Trailblazer Grand Prix at Prairie City, families needed a parent or guardian at sign-up and a place for children to wait outside the pits. Ask for the new spectator map before choosing a spot to watch.',
+    requires: [['polka-dots-motorcycle-club-folsom-ca', 'guestParticipation'], ['womens-dirt-bike-racing-association-folsom-ca', 'ridingArea', 'guestParticipation']],
+  },
   'ca/huntington-beach': {
     heading: 'Where will you actually start?',
     advice: 'A Huntington Beach search can turn up a desert race and a past fundraiser on the coast. For the race, secure a pit spot and get camp directions. For the fundraiser, ask for a current registration page and start city before arranging a rental.',
@@ -37,8 +42,8 @@ export const cityChoices: Record<string, Choice> = {
   },
   'ca/los-angeles': {
     heading: 'Do you need a British classic to get started?',
-    advice: 'The Norton club accepts other makes. Ask about the pace of a back-road ride and check its departure city before setting out. If you’re interested in an antique motorcycle road run, ask SoCal AMCA which model years qualify before submitting the online form or mailing dues.',
-    requires: [['southern-california-norton-owners-club-los-angeles-ca', 'bikeRequirements', 'ridingArea'], ['classic-and-antique-motorcycle-club-los-angeles-ca', 'membershipEligibility', 'activities']],
+    advice: 'BSA opens street rides to nonmembers on any make. Its dual-sport events require both a British bike and club membership. Norton also accepts other makes, so check the route and pace. If you’re interested in an antique motorcycle road run, ask SoCal AMCA which model years qualify before submitting the online form or mailing dues.',
+    requires: [['the-bsa-owners-club-los-angeles-ca', 'guestParticipation'], ['southern-california-norton-owners-club-los-angeles-ca', 'bikeRequirements', 'ridingArea'], ['classic-and-antique-motorcycle-club-los-angeles-ca', 'membershipEligibility', 'activities']],
   },
   'ca/modesto': {
     heading: 'What happens after the first evening?',
@@ -50,10 +55,20 @@ export const cityChoices: Record<string, Choice> = {
     advice: 'Start with a Rip City notice explicitly marked public if you want a date you can plan around. At Marin County Motorcycle Association, first ask how to find a sponsor. Even a place on the waitlist leaves you dependent on an invitation for an occasional ride.',
     requires: [['rip-city-riders-clubhouse-petaluma-ca', 'guestParticipation'], ['marin-county-motorcycle-association-san-rafael-ca', 'guestParticipation', 'membershipEligibility']],
   },
+  'ca/sacramento': {
+    heading: 'A first club ride or a charity poker run?',
+    advice: 'Capital City offers rides without a membership commitment. Ask which one fits your experience. For the Black Widows poker run, check the start separately from the place named on the calendar. In 2026 the dealer listed a Folsom start while the AMA listed Ryde.',
+    requires: [['capital-city-motorcycle-club-sacramento-ca', 'guestParticipation'], ['black-widows-inc-sacramento-ca', 'ridingArea', 'guestParticipation']],
+  },
   'ca/san-luis-obispo': {
     heading: 'Which Central Coast outing fits your plans?',
     advice: 'For a road day without annual dues, ask Coast Riders which outings accept the per-ride payment. For dirt, decide whether you want a campus group or a Pozo trail event. Ask the Penguins about campus eligibility and storage, or check the Pozo sign-up window before you load a trailer. A board meeting invitation alone tells you little about ride entry.',
     requires: [['coast-riders-motorcycle-club-inc-san-luis-obispo-ca', 'guestParticipation'], ['penguins-motorcycle-club-at-cal-poly-san-luis-obispo-ca', 'membershipEligibility'], ['central-coast-trail-riders-association-san-luis-obispo-ca', 'ridingArea', 'guestParticipation']],
+  },
+  'ca/south-el-monte': {
+    heading: 'A meeting first or a two-day ride?',
+    advice: 'Big Bear Trail Riders opens the second Saturday meeting to visitors. Check access to the ride separately. For LA-Barstow-to-Vegas, compare fuel range on both days before choosing a route. In 2026 the easy option had the longer stretch between fuel stops on day two.',
+    requires: [['big-bear-trail-riders-inc-south-el-monte-ca', 'guestParticipation'], ['ama-district-37-dual-sport-south-el-monte-ca', 'ridingArea', 'bikeRequirements']],
   },
   'ca/stockton': {
     heading: 'Which Stockton club do you mean?',

@@ -7654,6 +7654,14 @@
       "location": {
         "city": "rio linda",
         "state": "ca"
+      },
+      "description": "American Legion Riders Chapter 521 meets in Rio Linda and receives chapter mail in Elverta. That distinction matters when arranging a visit or sending paperwork. The American Legion’s account of a member moving across the country describes a connection that outlasted the move. After a motorcycle crash, California Riders traveled to visit their former chapter member in North Carolina. Someone considering joining can start by checking Legion family eligibility and then speaking with the local chapter.",
+      "discovery": {
+        "kind": "volunteer",
+        "contactUrl": "https://www.alrdoc.org/alr_chapterView.php?chapter_id=68",
+        "contactGuidance": "Use the Chapter Phone or Chapter Email on the California listing. Ask before visiting the first Thursday meeting at 6:30 pm in Rio Linda. The listing gives Elverta for chapter mail.",
+        "membershipEligibility": "National rules require good standing in The American Legion, the American Legion Auxiliary or Sons of The American Legion. Ask Chapter 521 how it verifies membership.",
+        "bikeRequirements": "National rules cover registered motorcycle owners and their spouses. Operators must meet state licensing and insurance requirements."
       }
     },
     "evidence": [
@@ -7678,10 +7686,50 @@
         "factNotes": [
           "Reports on named members and director of Chapter 521 in Rio Linda in 2025."
         ]
+      },
+      {
+        "url": "https://www.alrdoc.org/alr_chapterView.php?chapter_id=68",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "description",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The department identifies Chapter 521 and provides a separate chapter phone and email.",
+          "The first Thursday meeting is in Rio Linda at 6:30 pm.",
+          "Chapter mail goes to Elverta."
+        ]
+      },
+      {
+        "url": "https://www.legion.org/information-center/news/riders/2025/december/riders-brotherhood-spans-thousands-of-miles",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The American Legion identifies the California connection to Rio Linda’s Chapter 521.",
+          "A former member moved to North Carolina.",
+          "California Riders traveled to visit after a motorcycle accident."
+        ]
+      },
+      {
+        "url": "https://www.legion.org/get-involved/community-programs/american-legion-riders",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The Legion lists qualifying organizations and good standing.",
+          "National requirements cover registered owners or spouses and operator licensing and insurance."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Keep the earlier Rio Linda correction. The state directory supplies a chapter contact and schedule. The national organization supplies eligibility. Meeting access for visitors remains unconfirmed."
   },
   {
     "recordNamespace": "clubs.json",
@@ -8435,7 +8483,20 @@
     "expectedName": "California Enduro Riders Association",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://cera.org/"
+      "website": "https://cera.org/",
+      "name": "California Enduro Riders Association (CERA)",
+      "description": "The California Enduro Riders Association has a long connection to the Fools Gold Enduro around Georgetown. The AMA record lists a 50th edition in 2024 and another date in 2025. Anyone planning a return to Mace Mill needs to check the event status before using old directions. The District 36 results page still shows a staging area and a date for the 2026 sprint, but the organizer’s entry on that page explicitly says the event was canceled.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing",
+          "adventure-dual-sport"
+        ],
+        "contactGuidance": "Ask the Benicia charter contact whether Fools Gold has a new date and which rulebook applies. Request the current rider packet before traveling.",
+        "ridingArea": "District 36 marked the May 2026 Fools Gold Sprint Enduro at Mace Mill in Georgetown as canceled. Benicia is the charter location.",
+        "bikeRequirements": "Section 11.2.2 of the 2026 District 36 enduro rules specifies a spark arrester and compliant muffler, plus an off-road permit or license in the bike’s home state. Check the current edition.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc12-7f25-0b404320c2d6"
+      }
     },
     "evidence": [
       {
@@ -8448,10 +8509,70 @@
         "factNotes": [
           "Club identity and updates."
         ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc12-7f25-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for California Enduro Riders Association lists Benicia and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://ama-d36.org/d36-clubs-promoters/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "name",
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "District 36 lists CERA for enduro and dual sport."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cc12-7f25-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The charter history records Fools Gold events around Georgetown.",
+          "The 2024 entry identifies the 50th edition.",
+          "A further Fools Gold entry is dated May 2025."
+        ]
+      },
+      {
+        "url": "http://results.ama-d36.org/2026/e/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The district lists CERA for the May 3 sprint enduro.",
+          "The listing specifies Mace Mill in Georgetown.",
+          "The district explicitly marks the 2026 round canceled."
+        ]
+      },
+      {
+        "url": "https://ama-d36.org/data/rules/2026_Ops_Manual_r.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Section 11.2.2 covers spark arresters, mufflers and permit or licensing requirements for enduro motorcycles."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The 2026 event was canceled. Retain the charter and useful race history without implying that registration is open. Use AMA while the older site is inaccessible."
   },
   {
     "recordNamespace": "clubs.json",
@@ -35396,5 +35517,1321 @@
     ],
     "verifiedAt": "2026-12-18",
     "reviewNote": "The event and charter agree on the organizer and date. Avoid price claims from the duplicated flyer text and leave the domain-only entry unmerged."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amainvadersmcyucaipa_mjrcua8r",
+    "expectedSlug": "invaders-mc-yucaipa-ca",
+    "expectedState": "ca",
+    "expectedName": "Invaders MC",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "The Invaders have a run of Alien Dawg events in their AMA record, including a change in format. The 2025 entry was a hare and hound. The March 2026 edition with Rovers used a desert scrambles course. For someone watching a rider compete, the useful distinction in that year’s instructions was between the start and the pits. Spectators had to stay clear of pit row, and the road to the start had restrictions on support vehicles.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactGuidance": "Ask the Invaders charter contact for a spectator map. Mention if you plan to bring an RV or help a youth rider.",
+        "ridingArea": "The March 2026 race used Spangler Hills. The Sunday packet gave different directions for registration and the start, and barred RVs on Teagle Wash Road.",
+        "guestParticipation": "The 2026 Alien Dawg Run required spectators to stay at least 50 feet from the course and off pit row. Youth chase riders had to register with the race referee.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c185-7eab-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c185-7eab-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA charter record for Invaders MC lists Yucaipa and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c185-7eab-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The Invaders charter history lists multiple Alien Dawg races.",
+          "The March 2025 entry was a hare and hound.",
+          "The March 2026 entry was a desert scrambles."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_d37_calendar_ver_1.4_-_20251218.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "District 37 lists the Rovers and Invaders race at Spangler Hills."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_riders_instructions.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The two clubs issued joint Sunday instructions for March 22, 2026.",
+          "The start and sign-up directions differ and Teagle Wash Road had vehicle restrictions.",
+          "Spectators had to stay off pit row and at least 50 feet from the course."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_youth_riders_instructions.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The March 21 youth packet requires chase riders to register with the race referee."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The Invaders charter has its own history beyond the joint Rovers event. Focus this entry on spectators and support vehicles."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaparadiseridgeride_mjrcua8r",
+    "expectedSlug": "paradise-ridge-riders-chico-ca",
+    "expectedState": "ca",
+    "expectedName": "Paradise Ridge Riders",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "website": "https://ridgeriders.clubexpress.com/",
+      "description": "The Paradise Ridge Riders combine single-track riding with work on the trails themselves. The club dates to 2001 and also works alongside other groups on the trails those groups maintain. For someone new to the area, a meeting in Chico is a useful place to compare a ride with a work day. The AMA lists a New Year’s poker run at Forest Ranch in 2025. Ask about the next outing before treating that date as an annual invitation.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "trail-offroad"
+        ],
+        "contactUrl": "https://ridgeriders.clubexpress.com/content.aspx?page_id=4&club_id=71553",
+        "contactGuidance": "Choose General Information on the club contact form. Ask which ride or maintenance day is suitable for a first visit.",
+        "guestParticipation": "Visitors are welcome at meetings. The club lists the first Wednesday of the month at 6 pm in Chico. Confirm the venue before setting out.",
+        "membershipEligibility": "New members and renewing riders can sign up in person or by mail. Ask what to bring to a meeting.",
+        "ridingArea": "Chico is the meeting city. The 2025 New Year’s trail ride was at Forest Ranch."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c973-85d4-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for Paradise Ridge Riders lists Chico and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://ridgeriders.clubexpress.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "website",
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The group dates to 2001.",
+          "Riders maintain single track and partner with other trail groups.",
+          "Meetings in Chico are open to visitors on the first Wednesday at 6 pm."
+        ]
+      },
+      {
+        "url": "https://ridgeriders.clubexpress.com/content.aspx?page_id=4&club_id=71553",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The inquiry form offers General Information."
+        ]
+      },
+      {
+        "url": "https://ridgeriders.clubexpress.com/content.aspx?page_id=22&club_id=71553&module_id=653362",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The membership page allows joining or renewing by mail or in person."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c973-85d4-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "AMA records the 2025 New Years Poker Run as a trail ride at Forest Ranch."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The Chico meeting and the club name match the charter. A past holiday ride supplies an example only."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaracersundertheson_mjrcua8r",
+    "expectedSlug": "racers-under-the-son-central-coast-santa-cruz-ca",
+    "expectedState": "ca",
+    "expectedName": "Racers Under the Son- Central Coast",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "name": "Racers Under the Son Central Coast (RUTS Central Coast)",
+      "website": "https://www.rutscentralcoast.org/",
+      "description": "RUTS Central Coast pairs Christian fellowship with off-road riding. Most events offer a choice of easier and harder routes. At the October 2026 Hollister Hills Poker Run, a family could try the organized ride without committing to a camping weekend. The organizers separated the free poker run and lunch from reservations for meals and overnight space. For a future visit, decide who wants to ride and who wants to stay at camp before choosing a registration option.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "trail-offroad",
+          "adventure-dual-sport"
+        ],
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c6e8-95a4-0b404320c2d6",
+        "calendarUrl": "https://www.rutscentralcoast.org/wp-content/uploads/2026/12/2027-Event-Schedule.pdf",
+        "contactGuidance": "Use the Central Coast charter email to ask about day use, park admission and reservations for non-riding family members.",
+        "ridingArea": "The 2027 schedule lists a Clear Creek dual-sport outing at New Idria and off-road events at Hollister Hills. Santa Cruz is the AMA contact city.",
+        "guestParticipation": "In October 2026 the poker run, lunch and prizes were free to everyone. Camping at Walnut Camp was limited to 30 sites. Check current day-use and camping terms separately.",
+        "membershipEligibility": "The Central Coast chapter asks prospective members who agree with its statement of faith to print and mail the application."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c6e8-95a4-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.ridingArea",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA charter record for Racers Under the Son- Central Coast lists Santa Cruz and provides a public inquiry route.",
+          "The charter publishes a Central Coast inquiry address at the club domain."
+        ]
+      },
+      {
+        "url": "https://www.rutscentralcoast.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "website",
+          "name"
+        ],
+        "factNotes": [
+          "The RUTS Central Coast site matches the organization domain in its AMA charter."
+        ]
+      },
+      {
+        "url": "https://www.rutscentralcoast.org/club-purpose/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The chapter promotes family involvement.",
+          "Sharing the Christian faith is part of its stated purpose.",
+          "The group rides off road and offers easier and harder routes at most events."
+        ]
+      },
+      {
+        "url": "https://www.rutscentralcoast.org/join-ruts-membership-information/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The application instructions refer to the statement of faith and mailing the form."
+        ]
+      },
+      {
+        "url": "https://www.rutscentralcoast.org/hhpr26",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The October 16 to 18, 2026 notice distinguished Saturday attendance from overnight camping.",
+          "The organizers offered the poker run, lunch and prizes free to all.",
+          "Walnut Camp had room for 30 campsites."
+        ]
+      },
+      {
+        "url": "https://www.rutscentralcoast.org/wp-content/uploads/2026/12/2027-Event-Schedule.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The 2027 calendar includes New Idria dual sport and Hollister Hills outings."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Exact charter, chapter domain and ride history distinguish Central Coast from Cypress and North, which share a legacy ID. Use the AMA email route because the website also shows template contacts."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "rc_thebsaownersclublosa_mjq8wmug",
+    "expectedSlug": "the-bsa-owners-club-los-angeles-ca",
+    "expectedState": "ca",
+    "expectedName": "The BSA Owners Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "website": "https://bsaocsc.org/",
+      "name": "BSA Owners Club of Southern California",
+      "description": "The BSA Owners Club of Southern California helps riders keep older British motorcycles running. Its contact list separates technical advice by engine family, down to individual BSA models. For a first outing, the calendar makes a distinction that matters even to someone who owns a British bike. Street rides welcome visitors on other makes. Taking the same rider onto a dual-sport route involves both club membership and a British motorcycle.",
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "road-social",
+          "adventure-dual-sport"
+        ],
+        "contactUrl": "https://bsaocsc.org/contact-us/",
+        "calendarUrl": "https://bsaocsc.org/calendar/",
+        "contactGuidance": "Use the membership contact for questions about joining. For a repair question, look up the model in the technical contacts first.",
+        "guestParticipation": "The calendar opens street rides to members and nonmembers on all makes. It reserves dual-sport events for members riding British bikes. Ask about the pace of a ride designed for smaller singles.",
+        "membershipEligibility": "Owning a British motorcycle is optional for membership. New and renewing members can use the online payment option or mail a form.",
+        "bikeRequirements": "The calendar allows modified frames and suspension on British dual-sport bikes. Check each ride for street registration and spark arrester requirements.",
+        "ridingArea": "The January 3, 2027 Toluca Loop street ride lists a Griffith Park start in Los Angeles. The January 6 dual-sport ride lists Phelan. Confirm the correct departure point."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://bsaocsc.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "name",
+          "website",
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The club identifies itself as BSA Owners Club of Southern California.",
+          "It supports restoration and riding of British motorcycles, including other makes.",
+          "British motorcycle ownership is optional.",
+          "Activities include street and dual-sport rides."
+        ]
+      },
+      {
+        "url": "https://bsaocsc.org/contact-us/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Membership and technical contacts are separate.",
+          "The technical list distinguishes unit and pre-unit engines.",
+          "It lists individual single-cylinder models."
+        ]
+      },
+      {
+        "url": "https://bsaocsc.org/calendar/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Street rides include nonmembers and all makes.",
+          "The more specific calendar rules restrict dual sport to members on British motorcycles and allow modifications.",
+          "The January 2027 notices distinguish Griffith Park and Phelan and list additional equipment for Wintergreen."
+        ]
+      },
+      {
+        "url": "https://lazoo.org/plan-your-visit/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The Los Angeles Zoo confirms its Griffith Park location."
+        ]
+      },
+      {
+        "url": "https://bsaocsc.org/membership-registration/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Membership registration offers online payment and a postal form."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The Southern California club’s Los Angeles ride supports this regional match. Use the specific calendar access rules over the general welcome. No private meeting address is reproduced."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaplonkerstrialsclu_mjrcua8r",
+    "expectedSlug": "plonkers-trials-club-fallbrook-ca",
+    "expectedState": "ca",
+    "expectedName": "Plonkers Trials Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "The Plonkers Trials Club has been part of Southern California trials since 1969. The regional association identifies Cougar Buttes as the club’s High Desert venue. A first-time competitor looking at the October 2026 Rocktoberfest program could choose a novice class and enter without Southern California Trials Association membership. An AMA license was still on the checklist. The advertised Sunday adventure ride was a separate outing, worth asking about before packing for a second day.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing",
+          "trail-offroad"
+        ],
+        "contactGuidance": "Ask the Plonkers charter contact which class and number plate to prepare for a first trial.",
+        "ridingArea": "The club holds trials at Cougar Buttes in the Lucerne Valley riding area. Fallbrook is the AMA charter city.",
+        "guestParticipation": "Rocktoberfest on October 3, 2026 listed an adult nonmember rate alongside the SCTA member rate. The organizer required an AMA license.",
+        "bikeRequirements": "The October 2026 checklist included an approved helmet, spark arrester, kill switch, front number plate and SCTA class sticker. The sticker was available at the event.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c60d-7fd4-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c60d-7fd4-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for Plonkers Trials Club lists Fallbrook and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://www.socaltrials.com/scta-clubs",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "SCTA dates the Plonkers to 1969.",
+          "It describes them as a High Desert trials club.",
+          "Cougar Buttes in Lucerne Valley is the venue for two events a season."
+        ]
+      },
+      {
+        "url": "https://www.socaltrials.com/event-details/202627round1",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "SCTA names the Plonkers as the October 2026 round host.",
+          "The entry schedule includes a novice class, adult nonmember fees and an AMA license requirement.",
+          "The equipment list includes a class sticker available on site.",
+          "A separate adventure ride was announced for Sunday."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The trials association names the host and gives distinct membership and equipment requirements. Keep the event venue separate from the charter."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amawomensdirtbikerac_mjrcua8r",
+    "expectedSlug": "womens-dirt-bike-racing-association-folsom-ca",
+    "expectedState": "ca",
+    "expectedName": "Women's Dirt Bike Racing Association",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "The Women’s Dirt Bike Racing Association organizes the Trailblazer Grand Prix at Prairie City. The March 2026 race program is a useful guide for families deciding whether to bring more than one bike. It separated riders by age, engine size and skill, and included races for electric motorcycles. A parent helping a younger entrant needed to plan for the sign-up desk as well as the start line. The pit area had a separate restriction on minors.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactGuidance": "Ask the association’s AMA contact to confirm the class for each bike and where the family can wait between races.",
+        "ridingArea": "The 2026 Trailblazer ran at Prairie City State Vehicular Recreation Area in Rancho Cordova. The charter lists Folsom.",
+        "guestParticipation": "On March 8, 2026, riders under 18 needed a parent or legal guardian at sign-up. Minors were barred from the pit area and spectators could neither enter nor cross the course.",
+        "bikeRequirements": "The March 2026 flyer required spark arresters and a 96 dB sound test for all participants. It listed electric motorcycle classes as well as engine-size classes.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c3ac-d948-0f2525b75b69"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c3ac-d948-0f2525b75b69",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for Women's Dirt Bike Racing Association lists Folsom and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c3ac-d948-0f2525b75b69",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA history identifies the Trailblazer organizer.",
+          "The Grand Prix appears in successive years at Rancho Cordova.",
+          "The 2026 race date is March 8."
+        ]
+      },
+      {
+        "url": "http://results.ama-d36.org/2026/gp/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "District 36 identifies the association and Prairie City SVRA for Trailblazer."
+        ]
+      },
+      {
+        "url": "http://results.ama-d36.org/2026/flyers/grand_prix/grand_prix_2026_round_2.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The March 8 Prairie City schedule includes youth, engine-size and electric motorcycle classes.",
+          "The flyer distinguishes sign-up supervision from pit and spectator restrictions.",
+          "All participants were subject to spark arrester and sound checks."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Use the District 36 program and AMA contact. The organizer’s name alone establishes no general restriction on entrants."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amadesertmotorcyclec_mjrcua8r",
+    "expectedSlug": "desert-motorcycle-club-inc-garden-grove-ca",
+    "expectedState": "ca",
+    "expectedName": "Desert Motorcycle Club, Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "website": "https://desertmc.com/",
+      "description": "Desert Motorcycle Club began in 1967 and incorporated in California the following year. It organizes the Winter Classic hare and hound. For a family planning a first race weekend, the January 2026 program involved two decisions before choosing a departure time. Youth races ran on Saturday and adults raced on Sunday. Among the adults, some classes finished after one loop while others continued for a second, changing the fuel and support plan.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactGuidance": "Ask the charter contact which loop assignment and race number apply to your class. For a club introduction, confirm the Montclair meeting.",
+        "ridingArea": "The club lists meetings in Montclair. District 37 scheduled the January 2026 Winter Classic in Johnson Valley.",
+        "guestParticipation": "The club invites prospective members to meet riders at District 37 desert events or a monthly meeting. Meetings are listed for the third Wednesday at 7:30 pm in Montclair.",
+        "bikeRequirements": "The January 2026 Winter Classic required a national race number unless the rider belonged to District 37 and had a locally approved number. Check before ordering graphics.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ce6c-7ea4-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ce6c-7ea4-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA charter record for Desert Motorcycle Club, Inc. lists Garden Grove and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://desertmc.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "website"
+        ],
+        "factNotes": [
+          "The official Desert Motorcycle Club site links to its Winter Classic."
+        ]
+      },
+      {
+        "url": "https://desertmc.com/about/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club formed in 1967 and incorporated in 1968.",
+          "It organizes hare and hound races.",
+          "Prospective members may meet the club at races or third Wednesday evening meetings in Montclair."
+        ]
+      },
+      {
+        "url": "https://nationalhareandhound.com/desertmc/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The national series names Desert MC as host of the January 2026 Winter Classic.",
+          "Youth and adults raced on different days.",
+          "Loop count varied by class and the national number requirement included a District 37 exception."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_d37_calendar_ver_1.4_-_20251218.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "District 37 lists the Winter Classic weekend at Johnson Valley."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Retain the Garden Grove charter city and give separate meeting and competition locations. The published invitation covers introductions."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaroadrunneroffroad_mjrcua8r",
+    "expectedSlug": "roadrunner-off-road-racing-club-descanso-ca",
+    "expectedState": "ca",
+    "expectedName": "Roadrunner Off-Road Racing Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Roadrunner Offroad Club’s 2026 programs illustrate two different ways to race the Imperial County desert. At King of the Desert in February, the motorcycle and ATV race covered three laps of about 33 miles each. The December Christmas Classic used a nine-mile course and a one-hour clock. Those formats call for different fuel planning. Even for the same date and venue, check the vehicle heading on the flyer. The King of the Desert utility vehicle race had its own afternoon start.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "calendarUrl": "https://www.amad38.com/",
+        "contactGuidance": "Ask the AMA charter contact for the motorcycle flyer. District 38 lists separate motorcycle and UTV events under the same King of the Desert name.",
+        "ridingArea": "King of the Desert ran at Plaster City West in February 2026. The December Christmas Classic notice named Plaster City East. Check the side of the riding area before towing.",
+        "guestParticipation": "The 2026 King of the Desert motorcycle notice offered a non-district entry rate and required AMA membership. Riders needed their helmets at check-in.",
+        "bikeRequirements": "The February 2026 motorcycle race required a MotoTally RFID tag. The flyer offered tags at sign-up.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c6ec-880e-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c6ec-880e-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA charter record for Roadrunner Off-Road Racing Club lists Descanso and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/D38Clubs.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The district roster identifies Roadrunner Offroad Club."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c6ec-880e-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The charter lists King of the Desert in February 2026.",
+          "Its race history includes Imperial County venues.",
+          "It also lists the December 12 Christmas Classic."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/RoadRunner/KOD/2026_KOD_MC_ATV.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The motorcycle and ATV race at Plaster City West listed three 33-mile laps.",
+          "The morning event had district and non-district rates and required AMA membership.",
+          "The flyer specified helmets for check-in and an RFID tag."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/RoadRunner/KOD/2026_KOD_UTV.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The separate February 2026 King of the Desert UTV program listed a 2 pm start."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/RoadRunner/CC/2026_RR_CC_MC_ATV.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The December 2026 Christmas Classic listed a one-hour format on a nine-mile loop at Plaster City East."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The district schedule separates motorcycle and ATV events from UTV races."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Use the specific motorcycle flyer for distances and entry rules. Keep the UTV sheet as context only. The race format comes from the organizer’s instructions."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amainterstate8dezert_mjrcua8r",
+    "expectedSlug": "interstate-8-dezert-racers-la-mesa-ca",
+    "expectedState": "ca",
+    "expectedName": "Interstate 8 Dezert Racers",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Interstate 8 Dezert Racers appears as I8 on the District 38 calendar. The club’s AMA history includes Monster Mash and Speed Limit 100. For Sweetheart Kiss in February 2027 the motorcycle and ATV program sets out four laps totaling 100 miles, or about 25 miles per lap. The morning timetable is especially useful for a first visit. Practice starts before on-site registration closes, leaving a rider who arrives at the deadline little time to prepare.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "calendarUrl": "https://www.amad38.com/",
+        "contactGuidance": "Use the Interstate 8 charter contact to confirm whether the practice window or the in-person registration schedule has changed.",
+        "ridingArea": "District 38 lists the February 20, 2027 Sweetheart Kiss motorcycle and ATV race at Plaster City East. The charter city is La Mesa.",
+        "guestParticipation": "The February 2027 flyer lists rates for both district members and nonmembers, plus a late sign-up charge. In-person registration ends at 8:30 am, practice starts at 8:15 am and the riders meeting is at 8:45 am.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb22-8ba1-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb22-8ba1-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for Interstate 8 Dezert Racers lists La Mesa and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/D38Clubs.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "District 38 lists I-8 Dezert Racers as an off-road club."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cb22-8ba1-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description"
+        ],
+        "factNotes": [
+          "The charter history includes Speed Limit 100 in 2023.",
+          "It lists Monster Mash in 2024 and 2026.",
+          "The 2026 entry uses the I-8 DR abbreviation."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.calendarUrl",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The calendar identifies I8 as Sweetheart Kiss host at Plaster City East on February 20, 2027."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/I8/SHK/MC_ATV/mcatv_flyer_with_QR.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The dated MC and ATV flyer gives four laps over 100 miles.",
+          "Practice begins 15 minutes before the end of sign-ups.",
+          "The schedule includes a riders meeting, member and nonmember rates and a late fee."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Use the motorcycle packet. The district home page carries an older heading, but its dated row and the organizer’s flyer agree."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaoverthebeltracing_mjrcua8r",
+    "expectedSlug": "over-the-belt-racing-inc-san-diego-ca",
+    "expectedState": "ca",
+    "expectedName": "Over The Belt Racing, Inc",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Over The Belt Racing’s Zela M80 at Superstition uses two loops of different lengths. For the January 2027 race, beginners and novices on motorcycles are scheduled to ride the 30-mile A loop twice. That is about 60 miles. Riders assigned the 20-mile B loop as well face about 80 miles. A crew comparing fuel needs should also ask about the cutoff. The instructions tie the closure of the A loop to the leader’s progress.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "calendarUrl": "https://www.amad38.com/",
+        "contactGuidance": "Ask the Over The Belt charter contact which loops your class must finish and whether a cutoff can end the race after one lap.",
+        "ridingArea": "The district and organizer list Superstition OHV in Imperial County for the January 23, 2027 Zela M80. San Diego is the charter city.",
+        "guestParticipation": "The 2027 rider instructions require AMA membership, a signed waiver at check-in and a wristband. They list check-in from 6 to 7:30 am for a 9 am start.",
+        "bikeRequirements": "The organizer specifies a green or red sticker or a street plate and calls for a permit for out-of-state or unregistered machines. Confirm which applies before traveling.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c054-895d-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c054-895d-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for Over The Belt Racing, Inc lists San Diego and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/D38Clubs.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The district roster names Over The Belt Racing Club."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c054-895d-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The charter lists the January 23, 2027 OTB Zela M80 hare and hound in Imperial."
+        ]
+      },
+      {
+        "url": "https://www.amad38.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.ridingArea",
+          "description"
+        ],
+        "factNotes": [
+          "District 38 pairs OTB with Zela M80 at Superstition and links the motorcycle instructions."
+        ]
+      },
+      {
+        "url": "https://cprey.gitlab.io/otb/2027_Sandblast/bikes.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The course has two 30-mile A laps and a 20-mile B lap, with beginners and novices finishing after the A laps.",
+          "The leader’s progress controls the first cutoff.",
+          "The organizer lists the check-in period, release, AMA requirement and machine registration options."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Use the AMA charter to identify the club. The imported website is the shared district calendar. Link the organizer’s bike instructions for this race only."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amalostangelsmclakeb_mjrcua8r",
+    "expectedSlug": "lost-angels-mc-lake-balboa-ca",
+    "expectedState": "ca",
+    "expectedName": "Lost Angels M.C.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Lost Angels MC moved from a Night Flight desert scrambles listing in 2024 to sprint enduros in the following two seasons. Its May 2026 Angel’s Flight instructions offer a useful lesson in reading a class chart. Groups A and B each had six tests, but A rode two loops of three tests and B rode three loops of two. Counting tests alone would have given a support crew the wrong idea about how often a rider would come around.",
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "racing"
+        ],
+        "contactGuidance": "Ask the Lost Angels charter contact for the loop chart and any nearby event warnings for the next sprint.",
+        "ridingArea": "At Spangler Hills in May 2026 another race passed close to two tests. The organizers cautioned riders to follow the course markings even when dust suggested a different line.",
+        "guestParticipation": "The May 2026 sprint required a valid AMA card. District 37 membership was needed for district points. Riders had to complete all tests assigned to their group to finish.",
+        "bikeRequirements": "The Angel’s Flight instructions required a transponder, an approved spark arrester and valid registration or a competition sticker.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c482-7f9f-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c482-7f9f-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The AMA charter record for Lost Angels M.C. lists Lake Balboa and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c482-7f9f-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The AMA lists Night Flight desert scrambles in July 2024.",
+          "The charter history includes a June 2025 enduro.",
+          "It lists a sprint enduro on May 16, 2026."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_lamc_spint_enduro_rider_instuctions_revision.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.guestParticipation",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The Angel’s Flight instructions identify Lost Angels at Spangler Hills on May 16.",
+          "The A and B groups had six tests over different loop counts.",
+          "Two tests approached a separate race course.",
+          "Rules specify the AMA card, district points, transponder, equipment and completion requirements."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Use dated race instructions and the AMA charter contact. Avoid copying the distorted map coordinates from the flyer."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaamadistrict37dual_mjrcua8r",
+    "expectedSlug": "ama-district-37-dual-sport-south-el-monte-ca",
+    "expectedState": "ca",
+    "expectedName": "AMA District 37 Dual Sport",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "AMA District 37 Dual Sport brings together clubs and promoters organizing Southern California rides. Its two-day LA-Barstow-to-Vegas event illustrates a trap in choosing a route by difficulty alone. The 2026 guide put the longest first-day fuel gap at 88 miles on the easy route and 102 on the hard one. On day two the longer gap was on the easy route, up to 103 miles compared with 95 on the hard route.",
+      "discovery": {
+        "activities": [
+          "adventure-dual-sport"
+        ],
+        "contactGuidance": "Use the Dual Sport charter contact for route or sign-up questions. Ask for the fuel gaps on each day and what cable to bring for the GPS download.",
+        "ridingArea": "The 2026 LA-Barstow-to-Vegas ride started in Palmdale with an overnight stop in Barstow. The AMA lists South El Monte for the organizer.",
+        "guestParticipation": "The organizer required AMA membership for the 2026 ride and asked riders to bring their card or a screenshot of confirmation. Check the new dates and entry window before arranging lodging.",
+        "bikeRequirements": "The 2026 ride required a street-licensed motorcycle, a working spark arrester and GPS navigation. Check fuel range on both days. The longest easy-route gap grew from 88 to 103 miles on day two.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc5d-8252-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc5d-8252-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for AMA District 37 Dual Sport lists South El Monte and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://district37dualsport.com/about-us-1",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The division is made up of local clubs and promoters.",
+          "It organizes AMA-sanctioned rides.",
+          "Its focus is Southern California dual sport."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cc5d-8252-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.ridingArea",
+          "description"
+        ],
+        "factNotes": [
+          "The Dual Sport charter records the November 2026 ride from Palmdale as dual sport and adventure."
+        ]
+      },
+      {
+        "url": "https://labarstowvegas.com/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The event page states the AMA requirement and proof options and gives Palmdale and Barstow sign-up locations."
+        ]
+      },
+      {
+        "url": "https://img1.wsimg.com/blobby/go/8fb6cca9-de30-44c1-9d1d-81331ed72627/downloads/81979226-265a-4cc2-9640-9e8741aee41c/LA-B-to-V%20Riders%20Instruction%202026.pdf?ver=1796095835911",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.bikeRequirements",
+          "discovery.ridingArea",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The two-day guide covers Palmdale, Barstow and Las Vegas.",
+          "Maximum fuel gaps on the easy and hard routes were 88 and 102 miles on day one and 103 and 95 on day two.",
+          "The equipment section covers street licensing, spark arresters and GPS or phone downloads."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The charter is a division of organizers. The dated rider packet takes precedence over mixed years elsewhere on the landing page."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amablackwidowsincsac_mjrcua8r",
+    "expectedSlug": "black-widows-inc-sacramento-ca",
+    "expectedState": "ca",
+    "expectedName": "Black Widows Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Black Widows Inc. organizes a Sacramento Delta poker run benefiting Shriners Children’s Northern California. Its 30th edition illustrates why a location on a ride calendar needs a second look. The AMA event listing gives Ryde for October 2026, while the host dealer listed a morning start in Folsom. The event also offered a separate way for supporters to donate. Before making a payment, ask which option includes a poker hand and which goes directly toward sponsorship.",
+      "discovery": {
+        "kind": "riding-club",
+        "activities": [
+          "road-social"
+        ],
+        "contactGuidance": "Use the AMA charter contact to request a current ride packet and a secure registration route. Confirm the start independently of the charity’s location.",
+        "ridingArea": "The AMA listed Ryde for the 2026 poker run. The dealer listed the start at Folsom Harley-Davidson. The Sacramento hospital was the beneficiary.",
+        "guestParticipation": "The October 3, 2026 dealer notice listed a 9 am start in Folsom. A sponsorship was a separate donation option. Ask about the next ride before sending money.",
+        "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c4a3-85bf-0b404320c2d6"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c4a3-85bf-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter record for Black Widows Inc. lists Sacramento and provides a public inquiry route."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c4a3-85bf-0b404320c2d6",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The charter history identifies road rides under the Black Widows Poker Run name.",
+          "The 29th edition was listed in 2025.",
+          "The 30th edition was listed for Ryde in 2026."
+        ]
+      },
+      {
+        "url": "https://www.folsomhd.com/default.asp?page=xcalendar&CalendarIDs=670&id=610340",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The host dealer advertised the October 3 poker run.",
+          "The event benefited Shriners Children’s Northern California in Sacramento.",
+          "The listing gave a 9 am start at Folsom Harley-Davidson and separate sponsorship and donation instructions."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Use the dealer listing for the start. Both HTTPS host variants failed. Keep the HTTP payment page out of public links and use the AMA charter for inquiries."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJz_0Wq5923IARyMxV5F5SGKg",
+    "expectedSlug": "american-legion-vista-ca",
+    "expectedState": "ca",
+    "expectedName": "American Legion",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "name": "American Legion Riders Chapter 365",
+      "website": "https://vistapost.org/american-legion-post-365/american-legion-riders-post-365/",
+      "description": "American Legion Riders Chapter 365 is the motorcycle group at Vista’s joint American Legion and VFW post. The post publishes a general calendar and has a separate membership page for riders. The local form distinguishes riders from passengers and includes a liability waiver. A couple planning to apply together should check which affiliation and motorcycle documents each person will need before signing.",
+      "discovery": {
+        "kind": "volunteer",
+        "contactUrl": "https://www.alrdoc.org/alr_chapterView.php?chapter_id=57",
+        "contactGuidance": "Use the chapter contact in the California directory to confirm the third Friday meeting at 7 pm in Vista. Ask whether visitors can sit in before applying.",
+        "membershipEligibility": "The application asks for a member number and Legion, Auxiliary or Sons affiliation. The post says to give the completed, signed form to a Chapter 365 member or the post bartender.",
+        "bikeRequirements": "The local waiver asks riders to certify licensing, registration and insurance. It also covers a qualifying member’s spouse or registered domestic partner. Ask about passenger eligibility before applying."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://vistapost.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "name",
+          "description",
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The Vista post hosts American Legion and VFW programs.",
+          "It identifies American Legion Riders Chapter 365 separately.",
+          "It publishes a general post calendar and links the Riders membership page."
+        ]
+      },
+      {
+        "url": "https://www.alrdoc.org/alr_chapterView.php?chapter_id=57",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "name",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The California department confirms Chapter 365 in Vista, separates post and chapter contacts and specifies a third Friday meeting."
+        ]
+      },
+      {
+        "url": "https://vistapost.org/american-legion-post-365/american-legion-riders-post-365/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "website",
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The Vista post has a dedicated American Legion Riders Chapter 365 page."
+        ]
+      },
+      {
+        "url": "https://vistapost.org/american-legion-post-365/american-legion-riders-post-365/american-legion-riders-chapter-365-membership/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "discovery.membershipEligibility",
+          "description"
+        ],
+        "factNotes": [
+          "The post provides an ALR365 membership form and directions for delivering it to a Riders member or the post bartender."
+        ]
+      },
+      {
+        "url": "https://vistapost.org/wp-content/uploads/2026/02/ALR-Application-Waiver.pdf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The application distinguishes riders and passengers.",
+          "It asks for affiliation and membership details.",
+          "The liability waiver covers the operator’s documentation and a spouse or registered domestic partner of a qualified member."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The imported Vista post phone matches the post website and California Riders roster. Narrow the generic post record to its motorcycle chapter. Omit the obsolete street address and avoid implying that all post members belong to the Riders."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJd4DrVznJwoARNb77zMFQYK0",
+    "expectedSlug": "east-side-riders-bike-club-hp-huntington-park-ca",
+    "expectedState": "ca",
+    "expectedName": "East Side Riders Bike Club HP",
+    "listingStatus": "excluded",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://esrbc.org/about-us/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The organization describes itself as a volunteer bicycle club and lists youth programs based on bicycle riding."
+        ]
+      },
+      {
+        "url": "https://esrbc.org/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The group describes its Watts youth and community service mission."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The imported East Side Riders Bike Club uses the same site and Watts program description. Its own About page establishes a bicycle organization outside the motorcycle directory."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJUT1pLJxvLw0RAlnNfKYWzwE",
+    "expectedSlug": "the-motor-cycle-club-cafe-san-rafael-ca",
+    "expectedState": "ca",
+    "expectedName": "The Motor Cycle Club Cafe",
+    "listingStatus": "excluded",
+    "changes": {},
+    "evidence": [
+      {
+        "url": "https://www.concellodemarin.es/contacto/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The municipal contact page places postal code 36900 in Marín, Pontevedra, Spain, matching the locality, postal code and province on the import."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "The Motor Cycle Club Cafe record contains a Spanish address in Marín, Pontevedra. It was assigned to San Rafael, California in error. The municipality establishes the geographic mismatch only."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amacactuscatslucerne_mjrcua8r",
+    "expectedSlug": "cactus-cats-lucerne-valley-ca",
+    "expectedState": "ca",
+    "expectedName": "Cactus Cats",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "location": {
+        "city": "Lake Havasu City",
+        "state": "az"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c179-d848-69241fb778cf",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus",
+          "location"
+        ],
+        "factNotes": [
+          "The same Cactus Cats charter record now lists Lake Havasu City, Arizona. The published contact phone matches the import."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "District 37 lists the same Cactus Cats contact number."
+        ]
+      },
+      {
+        "url": "https://www.amadistrict37.org/2023-trophy-availability.html",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The district records a Cactus Cats desert scrambles event in November 2023."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Correct the basic entry to the AMA charter city. A past District 37 event does not establish a California base or a current riding program. No meeting address, guest terms or profile added."
   }
 ]

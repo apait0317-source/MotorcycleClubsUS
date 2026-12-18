@@ -263,6 +263,19 @@ export function getProfileFragments(stateCode: string): [string, string][] {
   return fragments;
 }
 
+// A cached 308 for the bare profile URL may point back to the old fragment.
+// Keep the recovery URL distinct, and never redirect a basic lookup to itself.
+export function getLegacyEntryTargets(stateCode: string, page: 'state' | 'lookup'): [string, string][] {
+  const targets: [string, string][] = getProfileFragments(stateCode)
+    .map(([slug, canonical]) => [slug, `/clubs/${canonical}?from=lookup`]);
+  for (const club of clubs) {
+    const local = page === 'state' && club.State === stateCode;
+    const moved = club.editorial?.expectedState === stateCode && club.State !== stateCode;
+    if ((local || moved) && isThinClub(club)) targets.push([club.slug, basicLookup(club.State, club.slug)]);
+  }
+  return targets;
+}
+
 export function getThinClubsByState(stateCode: string): Club[] {
   return getClubsByState(stateCode).filter(isThinClub);
 }

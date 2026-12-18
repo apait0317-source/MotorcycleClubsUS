@@ -91,6 +91,14 @@ export default function AboutPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
         <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-18">December 18, 2026</time>. We combined the Central Coast Motorcycle Association listing
+          with <Link className="underline" href="/clubs/central-coast-trail-riders-association-san-luis-obispo-ca">Pozo Riders</Link>{' '}
+          after the group confirmed both names on its website. We also flagged the canceled 2026{' '}
+          <Link className="underline" href="/clubs/california-enduro-riders-association-benicia-ca">Fools Gold Enduro</Link>{' '}
+          and checked which <Link className="underline" href="/clubs/the-bsa-owners-club-los-angeles-ca">BSA rides</Link>{' '}
+          are open to nonmembers.
+        </p>
+        <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-18">December 18, 2026</time>. We corrected the meeting cities for the{' '}
           <Link className="underline" href="/clubs/salinas-ramblers-motorcycle-club-gilroy-ca">Salinas Ramblers</Link> and{' '}
           <Link className="underline" href="/clubs/ridge-runners-mc-santa-cruz-ca">Ridge Runners</Link>.

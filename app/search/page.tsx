@@ -1,12 +1,19 @@
 import { hasGuestInformation } from '@/lib/market-discovery';
 import SearchResults from '@/components/SearchResults';
-import { searchClubs, getAllStates, getIndexableClubs, getProfileFragments, isListableClub, isThinClub, isChapterListing } from '@/lib/data';
+import { searchClubs, getAllStates, getIndexableClubs, getLegacyEntryTargets, clubs, clubAliases, isListableClub, isThinClub, isChapterListing } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 import { RIDING_ACTIVITIES } from '@/lib/types';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 
 // The directory is bundled at build time. Reuse the same approved facts and holds as profiles.
 const profiles = getIndexableClubs();
+// Keep full former names searchable after a reviewed consolidation. Render
+// only the canonical profile, with the same state and activity filters.
+const formerNames = new Map<string, Set<string>>();
+for (const { aliasSlug, canonicalSlug } of clubAliases) {
+  const name = clubs.find(club => club.slug === aliasSlug)?.name.toLowerCase();
+  if (name) formerNames.set(name, (formerNames.get(name) ?? new Set<string>()).add(canonicalSlug));
+}
 const reviewedFacts = new Map(profiles.map(club =>
   [club.slug, toPublicComparisonRow(club)?.facts] as const));
 
@@ -30,10 +37,11 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   // for the public comparison, respecting directory and market holds.
   if (query && !error) {
     const term = query.toLowerCase();
+    const formerMatches = formerNames.get(term);
     const found = new Set(candidates);
     for (const club of profiles) {
       if ((!code || club.State === code) && !found.has(club)
-          && reviewedFacts.get(club.slug)?.ridingArea?.toLowerCase().includes(term)) {
+          && (formerMatches?.has(club.slug) || reviewedFacts.get(club.slug)?.ridingArea?.toLowerCase().includes(term))) {
         candidates.push(club);
       }
     }
@@ -57,7 +65,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   return <SearchResults
     query={query} states={states} state={state} activity={activity} guest={guest} error={error}
     unreviewedCount={unreviewed.length}
-    profiles={basic && state ? getProfileFragments(state.code) : undefined}
+    legacyTargets={basic && state ? getLegacyEntryTargets(state.code, 'lookup') : undefined}
     entries={basic ? shown.map(({ slug, name, City, stateName }) => ({ slug, name, City, stateName })) : undefined}
     clubs={basic ? [] : shown.map(club => {
       const facts = reviewedFacts.get(club.slug);

@@ -1,13 +1,18 @@
 import type { Club } from './types';
 import type { PublicClub } from './public-clubs';
 import { approvedDiscoveryFacts } from './enrichment';
-import { KIND_LABELS } from './market-discovery';
+import { ACTIVITY_LABELS, KIND_LABELS } from './market-discovery';
 import { clubRoute } from './data';
 import { getClubImages, getPrimaryImagePath } from './images';
 
-// Imported categories can make volunteer groups sound like riding clubs.
+// A volunteer group or recreational dual-sport organizer can have an imported racing label.
 export function displayCategory(club: Club) {
-  return approvedDiscoveryFacts(club).kind === 'volunteer' ? KIND_LABELS.volunteer : club.main_category;
+  const { kind, activities } = approvedDiscoveryFacts(club);
+  if (kind === 'volunteer') return KIND_LABELS.volunteer;
+  if (club.main_category === 'Sport/Racing Motorcycle club' && activities?.length && !activities.includes('racing')) {
+    return kind && kind !== 'other' ? KIND_LABELS[kind] : ACTIVITY_LABELS[activities[0]];
+  }
+  return club.main_category;
 }
 
 // Called only by server pages. Client search receives this allowlist, never the review object.

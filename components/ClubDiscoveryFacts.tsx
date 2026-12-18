@@ -11,12 +11,16 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (hostname === 'www.facebook.com') return 'Facebook notice (sign-in may be required)';
   if (hostname === 'www.youtube.com') return 'Officer interview';
   if (hostname === 'results.ama-d36.org' && path.endsWith('.pdf')) return 'District 36 archived flyer (PDF, HTTP)';
+  if (hostname === 'results.ama-d36.org' && path.startsWith('/2026/')) return 'District 36 results archive (HTTP)';
+  if (hostname === 'www.amad38.com' && path.endsWith('.pdf')) return 'District 38 race flyer (PDF)';
+  if (hostname === 'img1.wsimg.com' && path.includes('LA-B-to-V')) return 'LA-Barstow-to-Vegas instructions (PDF)';
   if (hostname === 'www.amadistrict37.org' && path.endsWith('.pdf')) return 'District 37 event document (PDF)';
   if (path.startsWith('/CharterAndEventSearch/Event/')) return 'AMA event history';
   if (path.endsWith('.png')) return 'Event flyer (image)';
   if (path.endsWith('.tif')) return 'Race flyer (TIFF download)';
   if (path === '/about-us-iron-order-mc/faqs/') return 'National membership FAQ';
   if (path === '/pumpkin-run/' || path === '/pages/colorado-600') return 'Event details and registration';
+  if (hostname === 'www.folsomhd.com') return 'Folsom dealer event calendar';
   if (path === '/') return 'Club home';
   if (path === '/resources/circuits') return 'Race circuits';
   if (path === '/volunteer') return 'Volunteer roles';
@@ -29,15 +33,21 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   return hostname;
 }
 
+function calendarTitle(url: string) {
+  const { hostname, pathname } = new URL(url);
+  if (hostname === 'www.bayarearidersforum.com') return 'Scheduled group rides';
+  if (hostname === 'northtxpgr.org') return 'Mission calendar';
+  if (hostname === 'www.amadistrict37.org') return 'District 37 calendar';
+  if (hostname === 'www.amad38.com') return 'District 38 calendar';
+  if (hostname === 'ama-d36.org' && pathname.endsWith('.pdf')) return 'District 36 calendar (PDF)';
+  return pathname.endsWith('.pdf') ? 'Club calendar (PDF)' : 'Club calendar';
+}
+
 export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicComparisonRow; marketId?: MarketId }) {
   const { facts, sources } = row;
   if (!Object.keys(facts).length) return null;
   const eventContact = facts.eventContactUrl;
-  const calendarHost = facts.calendarUrl && new URL(facts.calendarUrl).hostname;
-  const calendarLabel = calendarHost === 'www.bayarearidersforum.com' ? 'Scheduled group rides'
-    : calendarHost === 'northtxpgr.org' ? 'Mission calendar'
-      : calendarHost === 'ama-d36.org' && facts.calendarUrl?.endsWith('.pdf') ? 'District 36 calendar (PDF)'
-        : calendarHost === 'www.amadistrict37.org' ? 'District 37 calendar' : 'Club calendar';
+  const calendarLabel = facts.calendarUrl && calendarTitle(facts.calendarUrl);
   const checkedContact = sources.contactUrl?.find(source => source.url === facts.contactUrl);
   const checkedCalendar = sources.calendarUrl?.find(source => source.url === facts.calendarUrl);
   const items = [

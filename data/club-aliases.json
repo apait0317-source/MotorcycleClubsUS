@@ -533,5 +533,35 @@
       }
     ],
     "reviewNote": "The district roster and charter agree on the former Vikings domain. Both schedules attribute the April 2026 Johnson Valley sprint to this club."
+  },
+  {
+    "aliasSlug": "central-coast-motorcycle-association-rancho-santa-margarita-ca",
+    "canonicalSlug": "central-coast-trail-riders-association-san-luis-obispo-ca",
+    "sources": [
+      {
+        "url": "https://www.pozoriders.com/",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.pozoriders.com/contact",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The official Pozo Riders site explicitly identifies Central Coast Motorcycle Association as the business name of Central Coast Trail Riders Association. The imported address is in Santa Margarita despite the Rancho Santa Margarita label."
+  },
+  {
+    "aliasSlug": "stockton-motorcycle-club-stockton-ca",
+    "canonicalSlug": "stockton-motorcycle-club-inc-stockton-ca",
+    "sources": [
+      {
+        "url": "https://www.ama-d36-road-rider.org/d36-clubs",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://americanmotorcyclist.com/california-clubs-centennial/",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The imported Stockton Motorcycle Club is on the Highway 99 frontage road in Stockton 95205. District 36 places Stockton Motorcycle Club on South Highway 99 in that ZIP and lists Port Stockton separately on South Laurel Street. The AMA identifies the 1924 club under both the short and incorporated names."
   }
 ]

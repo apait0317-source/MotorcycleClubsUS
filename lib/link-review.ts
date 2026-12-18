@@ -5,6 +5,9 @@ export const withheldUrls: readonly string[] = [
   // December 18 California review. DNS failure and HTTP 401 respectively.
   'http://jackrabbitsmc.com',
   'http://www.haywardmc.com',
+  // CERA could not be reached. The Black Widows hosts failed HTTPS checks.
+  'https://cera.org/',
+  'http://www.blackwidowspokerrun.org',
   // December 12 review.
   'http://borinqueneersmc.org/',
   'http://gktrailriders.com',
