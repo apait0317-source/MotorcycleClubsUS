@@ -20,10 +20,25 @@ export const cityChoices: Record<string, Choice> = {
     advice: 'For a first introduction without choosing a route, Old Pueblo welcomes visitors at its Sunday meeting. If your goal is dual-sport riding, contact Trail Riders before the second Tuesday. Ask where that month’s meeting will be and whether you can sit in.',
     requires: [['old-pueblo-riders-tucson-az', 'guestParticipation'], ['trail-riders-of-southern-arizona-tucson-az', 'activities', 'membershipEligibility']],
   },
+  'ca/anaheim': {
+    heading: 'How far will you tow, and when do you need to arrive?',
+    advice: 'Anaheim is the charter city for both clubs. For a Hilltoppers weekend, check the drive to Twentynine Palms and budget separately for gate and race entry. For Prairie Dogs at Glen Helen, work backward from the earliest rider’s start. In 2026, sign-ups closed half an hour before the event.',
+    requires: [['hilltoppers-mc-inc-anaheim-ca', 'ridingArea', 'guestParticipation'], ['prairie-dogs-mc-anaheim-ca', 'ridingArea', 'guestParticipation']],
+  },
+  'ca/cypress': {
+    heading: 'Which commitments fit your riding?',
+    advice: 'For Marine Riders, check Marine or Fleet Marine Force corpsman eligibility and whether your bike can maintain highway speed. For Racers Under the Son, read the statement of faith and ask about the annual race volunteer shift. A first Monday meeting lets you do that before applying.',
+    requires: [['marine-riders-teuful-hunden-cypress-ca', 'membershipEligibility', 'bikeRequirements'], ['racers-under-the-son-inc-cypress-ca', 'guestParticipation', 'membershipEligibility']],
+  },
   'ca/huntington-beach': {
     heading: 'Where will you actually start?',
     advice: 'A Huntington Beach search can turn up a desert race and a past fundraiser on the coast. For the race, secure a pit spot and get camp directions. For the fundraiser, ask for a current registration page and start city before arranging a rental.',
     requires: [['huntington-beach-mc-ca', 'ridingArea', 'guestParticipation'], ['motorcycle-charity-associates-inc-huntington-beach-ca', 'ridingArea', 'contactGuidance']],
+  },
+  'ca/los-angeles': {
+    heading: 'Do you need a British classic to get started?',
+    advice: 'The Norton club accepts other makes. Ask about the pace of a back-road ride and check its departure city before setting out. If you’re interested in an antique motorcycle road run, ask SoCal AMCA which model years qualify before submitting the online form or mailing dues.',
+    requires: [['southern-california-norton-owners-club-los-angeles-ca', 'bikeRequirements', 'ridingArea'], ['classic-and-antique-motorcycle-club-los-angeles-ca', 'membershipEligibility', 'activities']],
   },
   'ca/modesto': {
     heading: 'What happens after the first evening?',

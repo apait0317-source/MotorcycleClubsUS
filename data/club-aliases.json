@@ -335,5 +335,203 @@
       }
     ],
     "reviewNote": "Both profiles describe the Lansing Motorcycle Club founded in 1920 that runs the Jack Pine Enduro. The official site lists one Lansing correspondence address."
+  },
+  {
+    "aliasSlug": "four-aces-mc-ca",
+    "canonicalSlug": "four-aces-mc-thousand-oaks-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cf90-7dfa-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://fouracesmc.org/",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The charter and District 37 roster both link the Four Aces domain in the cityless import. The club identifies itself as the Moose Run host."
+  },
+  {
+    "aliasSlug": "hilltoppers-mc-ca",
+    "canonicalSlug": "hilltoppers-mc-inc-anaheim-ca",
+    "sources": [
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c726-7fb5-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/hilltoppers_mc_grand_prix_2026_-_final.pdf",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "District 37 lists the Hilltoppers domain in the legacy row. The Anaheim charter history and district flyer identify the same 29 Palms Grand Prix weekend."
+  },
+  {
+    "aliasSlug": "jackrabbits-mc-ca",
+    "canonicalSlug": "jackrabbits-mc-long-beach-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cee4-7e49-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/riders_instructions__1_.pdf",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The AMA charter and District 37 roster both give jackrabbitsmc.com. The race packet confirms the district organizer."
+  },
+  {
+    "aliasSlug": "pasadena-motorcycle-club-pasadena-ca",
+    "canonicalSlug": "pasadena-motorcycle-club-glendale-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ce75-7dd4-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.pasadenamotorcycleclub.com/",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The Pasadena charter lists pasadenamc.com, which redirects to the official Pasadena Motorcycle Club site already reviewed under the Glendale slug."
+  },
+  {
+    "aliasSlug": "checkers-mc-phelan-ca",
+    "canonicalSlug": "checkers-mc-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c2e0-7fb2-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://checkersmc.com/sp/",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The Phelan charter lists the same Checkers site as the district roster and the existing Check Chase profile."
+  },
+  {
+    "aliasSlug": "prairie-dogs-mc-ca",
+    "canonicalSlug": "prairie-dogs-mc-anaheim-ca",
+    "sources": [
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c214-7ef1-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/grand-prix-series.html",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The legacy Prairie Dogs domain matches the district roster. The Anaheim charter and series page identify the same San Bernardino Grand Prix organizer."
+  },
+  {
+    "aliasSlug": "nor-cal-motorcycle-club-rocklin-ca",
+    "canonicalSlug": "norcal-mc-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c219-8af4-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c219-8af4-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "http://results.ama-d36.org/2026/flyers/enduro/enduro_2026_round_3.pdf",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://ama-d36.org/2026/09/23/the-wilseyville-hare-scrambles/",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The Rocklin charter history and NorCal race documents identify the same Wilseyville sprint and hare scrambles organizer. The old import used the club name as a city."
+  },
+  {
+    "aliasSlug": "rospectors-mc-ca",
+    "canonicalSlug": "prospectors-mc-lakewood-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ca07-7e6b-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.prospectorsmc.org/",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The misspelled legacy entry and the Lakewood charter share prospectorsmc.org, also listed for Prospectors by District 37."
+  },
+  {
+    "aliasSlug": "rovers-mc-ca",
+    "canonicalSlug": "rovers-mc-fresno-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cf72-7ef8-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cf72-7ef8-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_riders_instructions.pdf",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The Fresno charter identifies the District 37 Rovers and its event history names Rovers MC District 37. The district roster maps that club to the domain in the legacy import."
+  },
+  {
+    "aliasSlug": "vikings-mc-ca",
+    "canonicalSlug": "vikings-desert-motorcycle-club-norco-ca",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cea7-7ed2-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/district-37-clubs.html",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cea7-7ed2-0b404320c2d6",
+        "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://www.amadistrict37.org/uploads/3/0/5/4/30543554/2026_d37_calendar_ver_1.4_-_20251218.pdf",
+        "checkedAt": "2026-12-18"
+      }
+    ],
+    "reviewNote": "The district roster and charter agree on the former Vikings domain. Both schedules attribute the April 2026 Johnson Valley sprint to this club."
   }
 ]

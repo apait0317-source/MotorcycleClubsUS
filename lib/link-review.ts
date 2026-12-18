@@ -1,7 +1,11 @@
-// Manually withheld after failures, stale pages or unrelated content on December 12, 2026. Keep monitoring
+// Manually withheld after failures, stale pages or unrelated content. Keep monitoring
 // the exact URLs in the evidence archive. Remove a hold only after inspecting
 // the restored page. An access failure does not establish a club closure.
 export const withheldUrls: readonly string[] = [
+  // December 18 California review. DNS failure and HTTP 401 respectively.
+  'http://jackrabbitsmc.com',
+  'http://www.haywardmc.com',
+  // December 12 review.
   'http://borinqueneersmc.org/',
   'http://gktrailriders.com',
   'http://www.eccuma.com/',

@@ -16,7 +16,7 @@ import ClubCard from '@/components/ClubCard';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
-import { getClubsByState, isMotorcycleClub, isChapterListing, getAllStates, getStateByCode, getCitiesByState, getCityClubCount, getListableClubsByState, getThinClubsByState, isIndexableCity, isIndexableState } from '@/lib/data';
+import { getClubsByState, isMotorcycleClub, isChapterListing, getAllStates, getStateByCode, getCitiesByState, getCityClubCount, getListableClubsByState, getThinClubsByState, getProfileFragments, isIndexableCity, isIndexableState } from '@/lib/data';
 import { getStateIntro, stateIntroProfiles } from '@/lib/state-intros';
 import { sortForDisplay } from '@/lib/images';
 import { capitalizeCity, SITE_URL } from '@/lib/utils';
@@ -197,9 +197,9 @@ export default async function StatePage({ params }: PageProps) {
         </div>
       </section>
 
+      <LegacyEntryLink state={state.code} profiles={getProfileFragments(state.code)} slugs={thinClubs.map(club => club.slug)} />
       {thinClubs.length > 0 && (
         <section id="basic" className="mt-10 border-t border-gray-200 pt-6">
-          <LegacyEntryLink state={state.code} slugs={thinClubs.map(club => club.slug)} />
           <h2 className="text-xl font-bold">Looking for another name?</h2>
           <p className="mt-2 text-gray-700">Older records can help identify a missing club or report a correction. Names and cities may be outdated.</p>
           <Link className="inline-block py-3 underline text-amber-800" href={basicLookup(state.code)}>

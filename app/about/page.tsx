@@ -91,6 +91,16 @@ export default function AboutPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
         <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-18">December 18, 2026</time>. We corrected the meeting cities for the{' '}
+          <Link className="underline" href="/clubs/salinas-ramblers-motorcycle-club-gilroy-ca">Salinas Ramblers</Link> and{' '}
+          <Link className="underline" href="/clubs/ridge-runners-mc-santa-cruz-ca">Ridge Runners</Link>.
+          We also removed a domain for sale from the{' '}
+          <Link className="underline" href="/clubs/vikings-desert-motorcycle-club-norco-ca">Vikings</Link> listing
+          and flagged a difference between the{' '}
+          <Link className="underline" href="/clubs/sacramento-pits-inc-winters-ca">Sacramento PITS</Link> membership page
+          and its 2027 application.
+        </p>
+        <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-18">December 18, 2026</time>. We separated the{' '}
           <Link className="underline" href="/clubs/asgard-mc-gulfport-ms">Asgard charity ride</Link> from track registration and
           checked which <Link className="underline" href="/clubs/association-motorcycle-club-jonesboro-ar">Jonesboro Toy Run</Link>{' '}

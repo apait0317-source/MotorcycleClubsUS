@@ -4,6 +4,10 @@ import { contactLabel } from '@/lib/market-discovery';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 
 const visits = [
+  ['salinas-ramblers-motorcycle-club-gilroy-ca', 'Meet possible sponsors in Salinas'],
+  ['racers-under-the-son-inc-cypress-ca', 'Visit a Christian dirt bike group'],
+  ['district-36-road-riding-division-rodeo-ca', 'Find a road or dual-sport outing'],
+  ['ridge-runners-mc-santa-cruz-ca', 'Arrange a sponsor before visiting Soquel'],
   ['rose-city-motorcycle-club-portland-or', 'Meet road riders over breakfast'],
   ['border-riders-motorcycle-club-portland-or', 'Plan a camping weekend'],
   ['lobos-mc-portland-or', 'Meet off-road volunteers'],

@@ -6,10 +6,14 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (url === facts.calendarUrl) return 'Event information';
   if (url === facts.contactUrl) return contactLabel(url);
   if (url === facts.eventContactUrl) return 'Event organizer';
-  if (new URL(url).hostname === 'www.instagram.com') return 'Instagram profile (sign-in may be required)';
-  if (new URL(url).hostname === 'www.facebook.com') return 'Facebook notice (sign-in may be required)';
-  if (new URL(url).hostname === 'www.youtube.com') return 'Officer interview';
-  const path = new URL(url).pathname;
+  const { hostname, pathname: path } = new URL(url);
+  if (hostname === 'www.instagram.com') return 'Instagram profile (sign-in may be required)';
+  if (hostname === 'www.facebook.com') return 'Facebook notice (sign-in may be required)';
+  if (hostname === 'www.youtube.com') return 'Officer interview';
+  if (hostname === 'results.ama-d36.org' && path.endsWith('.pdf')) return 'District 36 archived flyer (PDF, HTTP)';
+  if (hostname === 'www.amadistrict37.org' && path.endsWith('.pdf')) return 'District 37 event document (PDF)';
+  if (path.startsWith('/CharterAndEventSearch/Event/')) return 'AMA event history';
+  if (path.endsWith('.png')) return 'Event flyer (image)';
   if (path.endsWith('.tif')) return 'Race flyer (TIFF download)';
   if (path === '/about-us-iron-order-mc/faqs/') return 'National membership FAQ';
   if (path === '/pumpkin-run/' || path === '/pages/colorado-600') return 'Event details and registration';
@@ -22,7 +26,7 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (path === '/what-we-do') return 'About the club';
   if (path === '/page-18200') return 'Riding rules';
   if (path.startsWith('/event-')) return 'Event listing';
-  return new URL(url).hostname;
+  return hostname;
 }
 
 export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicComparisonRow; marketId?: MarketId }) {
@@ -32,7 +36,8 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
   const calendarHost = facts.calendarUrl && new URL(facts.calendarUrl).hostname;
   const calendarLabel = calendarHost === 'www.bayarearidersforum.com' ? 'Scheduled group rides'
     : calendarHost === 'northtxpgr.org' ? 'Mission calendar'
-      : calendarHost === 'www.amadistrict37.org' ? 'District 37 calendar' : 'Club calendar';
+      : calendarHost === 'ama-d36.org' && facts.calendarUrl?.endsWith('.pdf') ? 'District 36 calendar (PDF)'
+        : calendarHost === 'www.amadistrict37.org' ? 'District 37 calendar' : 'Club calendar';
   const checkedContact = sources.contactUrl?.find(source => source.url === facts.contactUrl);
   const checkedCalendar = sources.calendarUrl?.find(source => source.url === facts.calendarUrl);
   const items = [

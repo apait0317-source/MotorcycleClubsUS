@@ -1,6 +1,6 @@
 import { hasGuestInformation } from '@/lib/market-discovery';
 import SearchResults from '@/components/SearchResults';
-import { searchClubs, getAllStates, getIndexableClubs, isListableClub, isThinClub, isChapterListing } from '@/lib/data';
+import { searchClubs, getAllStates, getIndexableClubs, getProfileFragments, isListableClub, isThinClub, isChapterListing } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 import { RIDING_ACTIVITIES } from '@/lib/types';
 import { toPublicComparisonRow } from '@/lib/market-projection';
@@ -57,6 +57,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   return <SearchResults
     query={query} states={states} state={state} activity={activity} guest={guest} error={error}
     unreviewedCount={unreviewed.length}
+    profiles={basic && state ? getProfileFragments(state.code) : undefined}
     entries={basic ? shown.map(({ slug, name, City, stateName }) => ({ slug, name, City, stateName })) : undefined}
     clubs={basic ? [] : shown.map(club => {
       const facts = reviewedFacts.get(club.slug);

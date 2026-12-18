@@ -252,6 +252,17 @@ export function getListableClubsByState(stateCode: string): Club[] {
   return getClubsByState(stateCode).filter(isListableClub);
 }
 
+// Old state and lookup bookmarks retain fragments even after a review or
+// consolidation. Resolve aliases here to avoid re-entering a cached redirect.
+export function getProfileFragments(stateCode: string): [string, string][] {
+  const targets = new Set(getListableClubsByState(stateCode).map(club => club.slug));
+  const fragments: [string, string][] = Array.from(targets, slug => [slug, slug]);
+  for (const { aliasSlug, canonicalSlug } of clubAliases) {
+    if (targets.has(canonicalSlug)) fragments.push([aliasSlug, canonicalSlug]);
+  }
+  return fragments;
+}
+
 export function getThinClubsByState(stateCode: string): Club[] {
   return getClubsByState(stateCode).filter(isThinClub);
 }
