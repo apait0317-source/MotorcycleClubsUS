@@ -1,0 +1,60 @@
+destination	sample_page	http	decision	reason
+https://www.amazon.com/s?k=full%20face%20motorcycle%20helmet%20DOT%20ECE&tag=usamotorcycle-20	/	503	recheck	Inconclusive automated access
+https://www.amazon.com/s?k=armored%20motorcycle%20jacket%20CE&tag=usamotorcycle-20	/	503	recheck	Inconclusive automated access
+https://www.amazon.com/s?k=leather%20motorcycle%20gloves%20knuckle%20protection&tag=usamotorcycle-20	/	503	recheck	Inconclusive automated access
+https://www.amazon.com/s?k=motorcycle%20helmet%20bluetooth%20intercom%20mesh&tag=usamotorcycle-20	/	503	recheck	Inconclusive automated access
+http://www.nalcvma.com/	/chapters/cvma	403	withhold	Unrelated content
+https://m.facebook.com/CVMA-Chapter-43-3-Valley-Crew-1604128349899661/	/chapters/cvma	200	recheck	Inconclusive automated access
+https://www.cvma3-4ironplains.com/	/chapters/cvma	404	withhold	Disconnected Wix site
+https://sites.google.com/site/cvma132/	/chapters/cvma	200	withhold	Google sign-in redirect
+https://cvma14-1.org/	/chapters/cvma	200	withhold	Parking redirect
+http://www.combatvetmaryland.org/	/chapters/cvma	200	withhold	Hosting placeholder
+https://m.facebook.com/UPCVMA	/chapters/cvma	200	recheck	Inconclusive automated access
+https://cvma4-3mo.com/	/chapters/cvma	200	withhold	Parking redirect
+https://cvmanc15-8.vet/	/chapters/cvma	200	withhold	Parking redirect
+http://cvma224.com/	/chapters/cvma	200	withhold	Parking redirect
+http://www.cvmapa22-6.com/	/chapters/cvma	200	withhold	Unrelated content
+http://www.sdcvma.com/	/chapters/cvma	200	withhold	Parking redirect
+http://www.cvma2310.com/	/chapters/cvma	200	withhold	Hosting placeholder
+https://www.hells-angels.com/alaska-charters/hamc-anchorage/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/usa/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/arizona-charters/hamc-cave-creek/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/arizona-charters/hamc-mesa/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/arizona-charters/hamc-phoenix/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/california-charters/hamc-bakersfield/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/california-charters/hamc-daly-city/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/california-charters/hamc-monterey/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/california-charters/hamc-sacramento/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/california-charters/hamc-ventura/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/colorado-charters/hamc-longmont/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/connecticut-charters/hamc-hartford/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/illinois-charters/hamc-chicago/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/maine-charters/hamc-canaan/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/massachusetts/hamc-lowell/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/minnesota-charters/hamc-minneapolis/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/nevada-charters/hamc-las-vegas/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/new-hampshire-charters/hamc-manchester/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/new-york-charters/hamc-new-york-city/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/new-york-charters/hamc-troy/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/new-york-charters/hamc-wallkill/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/north-carolina-charters/hamc-wilmington/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/rhode-island-charters/hamc-providence/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/hamc-florence/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/hamc-myrtle-beach/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/hamc-rock-hill/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.hells-angels.com/washington-charters/hamc-seattle/	/chapters/hells-angels-mc	000	recheck	Timeout
+https://www.vagosmc.com/	/chapters/vagos-mc	200	withhold	Pharmaceutical spam on organization homepage
+https://www.vagosmc.com/about-us/charters	/chapters/vagos-mc	200	withhold	Pharmaceutical spam on organization homepage
+https://www.midwestmc.com/contact	/city/in/indianapolis	404	withhold	Disconnected Wix site
+https://www.midwestmc.com/about	/city/in/indianapolis	404	withhold	Disconnected Wix site
+https://www.midwestmc.com/_files/ugd/a46bb3_4b15772929a7466c8374ce72133d8a22.pdf	/city/in/indianapolis	404	withhold	Disconnected Wix site
+https://magazine.americanmotorcyclist.com/6927/club-spotlight-bulldog-riders-mc-celebrates-70th/	/clubs/bulldog-riders-motorcycle-club-inc-flint-mi	502	withhold	Unavailable article or flyer
+https://embed-rech-01.dialog.cm/americanmotorcyclist/docs/oct_digital_issue	/clubs/central-coast-trail-riders-association-san-luis-obispo-ca	503	withhold	Unavailable article or flyer
+http://www.gktrailriders.com/images/booger_flyer_layout_2024.pdf	/clubs/grand-kankakee-trail-riders-la-porte-in	403	withhold	Unavailable article or flyer
+http://www.gktrailriders.com/images/2024_goblin_flyer.pdf	/clubs/grand-kankakee-trail-riders-la-porte-in	403	withhold	Unavailable article or flyer
+https://marineridersmichiana.org/contact.html	/clubs/marine-riders-michiana-elkhart-in	200	withhold	Domain sale overlay on archived pages
+https://marineridersmichiana.org/about.html	/clubs/marine-riders-michiana-elkhart-in	200	withhold	Domain sale overlay on archived pages
+https://marineridersmichiana.org/	/clubs/marine-riders-michiana-elkhart-in	200	withhold	Domain sale overlay on archived pages
+https://www.niagara.afrc.af.mil/Media/News/Article/178800/who-are-the-patriot-guard-riders/	/clubs/national-pgr-mulvane-ks	400	withhold	Unavailable article or flyer
+https://hycolakemagazine.com/wp-content/uploads/2020/Vol-3/Hyco-Lake-Magazine-2020-3.pdf	/clubs/steelhorse-strangers-motorcycle-club-inc-rocky-mount-nc	200	withhold	Parking redirect
+https://fox5sandiego.com/news/local-news/motorcycle-clubs-give-thanksgiving-meals/	/search?state=ca&basic=1	403	recheck	Inconclusive automated access

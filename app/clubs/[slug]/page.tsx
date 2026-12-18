@@ -10,7 +10,6 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import Rating from '@/components/Rating';
 import ClubCard from '@/components/ClubCard';
 import { chapterOrgForId } from '@/lib/chapter-orgs';
 import ClubImageGallery from '@/components/ClubImageGallery';
@@ -24,7 +23,7 @@ import { clubRoute, getListableClubsByState, getAllClubs, getClubBySlug, getRela
 import { getClubImages, getPrimaryImagePath } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
 import { reviewedFieldsCheckedAt } from '@/lib/enrichment';
-import { formatRating, formatReviews, capitalizeCity, SITE_URL } from '@/lib/utils';
+import { capitalizeCity, SITE_URL } from '@/lib/utils';
 import { clubMetaDescription, clubTitle } from '@/lib/seo';
 
 // A contact form is no evidence for a street address or a map pin.
@@ -128,6 +127,9 @@ export default async function ClubPage({ params }: PageProps) {
   }
 
   const comparisonRow = toPublicComparisonRow(club);
+  const coreCheck = club.editorial && reviewedFieldsCheckedAt(club.editorial);
+  const latestCheck = [coreCheck, ...Object.values(comparisonRow?.sources ?? {})
+    .flat().map(source => source.checkedAt)].filter(Boolean).sort().at(-1);
   const contact = profileContact(club);
   const hasPath = Boolean(comparisonRow?.facts.contactUrl);
   const needsHelp = !comparisonRow || !hasVisitorInformation(comparisonRow.facts);
@@ -200,21 +202,13 @@ export default async function ClubPage({ params }: PageProps) {
             )}
 
             <div className="flex flex-wrap items-center gap-4 mb-4">
-              {club.rating > 0 && (
-                <div className="flex items-center gap-2">
-                  <Rating rating={club.rating} size="md" />
-                  <span className="font-semibold text-gray-900">{formatRating(club.rating)}</span>
-                  <span className="text-gray-500">({formatReviews(club.reviews, 'Google')})</span>
-                </div>
-              )}
-
               <span className="text-gray-600">
                 {cityName}, {club.stateName}
               </span>
             </div>
 
             {club.website && !canOfferLink(club.website) && (
-              <p className="my-4 text-amber-900">The listed website was unavailable at our last check.
+              <p className="my-4 text-amber-900">We’ve withheld the website link because we couldn’t verify it as a reliable destination.
                 Confirm this club’s current activity and visitor arrangements before traveling.</p>
             )}
             {comparisonRow?.facts.ridingArea && (
@@ -272,11 +266,12 @@ export default async function ClubPage({ params }: PageProps) {
             {club.editorial && (
               <section aria-label="Information checked" className="mt-6 text-sm text-gray-600">
                 <p>
-                  Information checked: <time dateTime={reviewedFieldsCheckedAt(club.editorial)}>
-                    {new Date(`${reviewedFieldsCheckedAt(club.editorial)}T00:00:00Z`).toLocaleDateString('en-US', {
+                  Most recent field check: <time dateTime={latestCheck}>
+                    {new Date(`${latestCheck}T00:00:00Z`).toLocaleDateString('en-US', {
                       year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
                     })}
-                  </time> (latest profile review)
+                  </time>. Each source has its own check date.
+                  {coreCheck !== latestCheck && <> Last check of profile details: <time dateTime={coreCheck}>{coreCheck}</time>.</>}
                 </p>
                 <p>
                   Reviewed: {['organization identity', 'listing classification',

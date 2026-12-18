@@ -18,13 +18,12 @@ export function clubHasImages(placeId: string): boolean {
   return Boolean(manifest.get(placeId)?.length);
 }
 
-// Clubs with a local photo first, then by rating and review count.
+// Clubs with a local photo first, then alphabetically.
 export function sortForDisplay<T extends Club>(clubs: T[]): T[] {
   return [...clubs].sort((a, b) => {
     const imgDiff = Number(clubHasImages(b.place_id)) - Number(clubHasImages(a.place_id));
     if (imgDiff !== 0) return imgDiff;
-    if (b.rating !== a.rating) return b.rating - a.rating;
-    return b.reviews - a.reviews;
+    return a.name.localeCompare(b.name, 'en') || a.slug.localeCompare(b.slug, 'en');
   });
 }
 

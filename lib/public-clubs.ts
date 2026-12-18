@@ -2,7 +2,7 @@ import type { Club } from './types';
 
 // Explicit allowlist: editorial review metadata must never cross into client props.
 export type PublicClub = Pick<Club,
-  'place_id' | 'name' | 'reviews' | 'rating' | 'featured_image' | 'main_category' |
+  'place_id' | 'name' | 'featured_image' | 'main_category' |
   'address' | 'City' | 'State' | 'stateName' | 'slug' | 'images'> & { summary?: string; directoryHref?: string };
 
 // Keep literal matches and also accept "Coast Riders" for "Coast-Riders" or

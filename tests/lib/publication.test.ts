@@ -25,7 +25,7 @@ test('high diagnostic scores cannot promote empty or unreviewed prose', () => {
     assert.equal(isIndexableClub(row), false);
     assert.equal(isThinClub(row), true);
   }
-  assert.equal(clubContentScore(club()), 6, 'retain the historical diagnostic score');
+  assert.equal(clubContentScore(club()), 5, 'only directory details count');
 });
 
 test('classification-only review and unattributed or mismatched prose stay basic', () => {
@@ -76,4 +76,10 @@ test('state and city hubs need two reviewed profiles even when basic entries hav
   } finally {
     all.splice(initialLength);
   }
+});
+
+test('imported review counts cannot qualify an otherwise incomplete profile', () => {
+  const row = club({ website: '', phone: '', address: '', editorial: review(), rating: 5, reviews: 1000 });
+  assert.equal(clubContentScore(row), clubContentScore({ ...row, reviews: 0, rating: 0 }));
+  assert.equal(isListableClub(row), false);
 });

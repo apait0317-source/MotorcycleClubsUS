@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import type { Club } from './types';
 import { isTemplateDescription } from './data';
-import { capitalizeCity, formatRating, SITE_NAME } from './utils';
+import { capitalizeCity, SITE_NAME } from './utils';
 
 /** The layout title template appends this to every title that is not absolute. */
 export const TITLE_SUFFIX = ` | ${SITE_NAME}`;
@@ -104,8 +104,7 @@ const CONTACT_IN_TEXT = /https?:\/\/|www\.|@\w|\(?\d{3}\)?[-.\s]\d{3}[-.\s]\d{4}
 /**
  * Meta description for a club page. Uses the club's own text when it is long
  * enough to be useful and free of raw contact details; otherwise builds one from
- * fields in the data. Ratings are named as Google ratings because that is where
- * every rated row comes from.
+ * fields in the data.
  */
 export function clubMetaDescription(club: Club): string {
   const own = (club.description || '').replace(/\s+/g, ' ').trim();
@@ -118,9 +117,6 @@ export function clubMetaDescription(club: Club): string {
   if (isTemplateDescription(club.description)) parts.push('It holds a club charter with the American Motorcyclist Association.');
   const contact = contactSentence(club);
   if (contact) parts.push(contact);
-  if (club.reviews > 0) {
-    parts.push(`Rated ${formatRating(club.rating)} on Google from ${club.reviews} ${club.reviews === 1 ? 'review' : 'reviews'}.`);
-  }
   let text = parts.join(' ');
   if (text.length < META_MIN) text += ' See the location, contact details, and nearby clubs.';
   return truncateAtWord(text, META_MAX);

@@ -176,7 +176,7 @@ test('unreachable sites stay in the audit trail and out of links and organizatio
     const club = getClubBySlug(slug)!;
     assert.ok(club.editorial?.evidence.length);
     const html = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) }));
-    assert.match(html, /website was unavailable/);
+    assert.match(html, /withheld the website link/);
     assert.doesNotMatch(html, /onebloodmc35\.com|portstocktonmc\.com/);
   }
 });

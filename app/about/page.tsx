@@ -44,10 +44,6 @@ export default function AboutPage() {
           </li>
           <li className="flex items-start gap-2">
             {check}
-            <span>Google ratings and review counts where a club has them</span>
-          </li>
-          <li className="flex items-start gap-2">
-            {check}
             <span>
               {guides.length} plain-language <Link href="/guides" className="text-amber-700 hover:underline">rider guides</Link> on
               how clubs work, how to join one, and how to behave around clubs and on group rides
@@ -63,14 +59,14 @@ export default function AboutPage() {
         <p className="text-gray-600 mb-4">
           Listings come from club websites, published charter lists, public business listings, and submissions from
           riders and club officers. Chapter listings for the American Motorcyclist Association link to the
-          association&apos;s public charter search. Ratings and review counts come from Google.
+          association&apos;s public charter search.
         </p>
         <p className="text-gray-600 mb-6">
-          Full profiles need an original description supported by a recorded source review. Photos, ratings and contact
+          Full profiles need an original description supported by a recorded source review. Photos and contact
           fields alone do not qualify an entry. State pages link to a separate list of basic entries for corrections.
           We withhold unverified contact details and street directions in that list. In the state profile grid,
-          approved photos, Google ratings and review counts determine display order. No club pays for a profile
-          or to move up, and a Google rating is not a membership or safety assessment.
+          clubs with approved photos appear first. Within each group we sort by name. No club pays for a profile
+          or to move up.
         </p>
 
         <p className="text-gray-600 mb-6">

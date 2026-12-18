@@ -1,14 +1,3 @@
-export function formatRating(rating: number): string {
-  return rating.toFixed(1);
-}
-
-/** Pass `source` ("Google") to name where the reviews were written. */
-export function formatReviews(reviews: number, source?: string): string {
-  if (reviews === 0) return 'No reviews';
-  const noun = source ? `${source} review` : 'review';
-  return reviews === 1 ? `1 ${noun}` : `${reviews} ${noun}s`;
-}
-
 export function getStateName(stateCode: string): string {
   const stateNames: Record<string, string> = {
     'al': 'Alabama', 'ak': 'Alaska', 'az': 'Arizona', 'ar': 'Arkansas',

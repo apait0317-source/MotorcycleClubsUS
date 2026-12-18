@@ -24,7 +24,7 @@ export default function TermsPage() {
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Description of Service</h2>
         <p>
           {SITE_NAME} is an online directory of motorcycle clubs in the United States. We provide
-          information about clubs, including locations, contact details, and public ratings. Our
+          information about clubs, including locations and contact details. Our
           service is provided &quot;as is&quot; without warranties of any kind.
         </p>
 

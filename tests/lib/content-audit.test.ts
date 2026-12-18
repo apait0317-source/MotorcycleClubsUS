@@ -5,7 +5,7 @@ import type { Club } from '../../lib/types';
 
 const club = (slug: string, changes: Partial<Club> = {}): Club => ({
   place_id: `audit_${slug}`, slug, name: slug, description: '', website: 'https://example.org',
-  phone: '555-0100', reviews: 1, rating: 0, address: '', featured_image: '',
+  phone: '555-0100', reviews: 1, rating: 0, address: '1 Road, Austin, TX', featured_image: '',
   main_category: 'Motorcycle club', categories: '', closed_on: '', link: '', query: '',
   'query-02': '', City: 'Austin', State: 'tx', stateName: 'Texas', citySlug: 'austin', ...changes,
 });
@@ -21,7 +21,7 @@ const supported = (slug: string): Club => {
 };
 
 test('projects only the additional description points', () => {
-  const result = auditContent([club('empty'), club('short', { description: 'Short description', reviews: 0 })]);
+  const result = auditContent([club('empty'), club('short', { description: 'Short description', address: '', reviews: 0 })]);
   assert.deepEqual(result.candidates.map(c => [c.slug, c.score, c.descriptionPoints, c.potentialScoreAfterDescription]),
     [['empty', 3, 0, 5], ['short', 3, 1, 4]]);
 });
@@ -48,20 +48,20 @@ test('retains every record and audits thin and demoted real clubs while excludin
 
 test('high-score unsourced prose and classification-only review enter the backlog', () => {
   const unreviewed = club('unsourced', { description: 'x'.repeat(60), address: '1 Road, Austin, TX' });
-  const classified = supported('classified');
+  const classified = { ...supported('classified'), address: '' };
   classified.editorial!.changes = {};
   classified.editorial!.evidence[0].fields = ['listingStatus'];
   const result = auditContent([unreviewed, classified, supported('complete')]);
-  assert.deepEqual(result.candidates.map(c => c.slug), ['classified', 'unsourced']);
+  assert.deepEqual(result.candidates.map(c => c.slug), ['unsourced', 'classified']);
   assert.ok(result.candidates.every(candidate => candidate.missingFields.includes('description')));
   assert.equal(result.listableAtLeastFive, 1);
   assert.deepEqual(result.records.map(row => [row.slug, row.score, row.listable, row.sourceBackedDescription]),
-    [['unsourced', 6, false, false], ['classified', 5, false, false], ['complete', 5, true, true]]);
+    [['unsourced', 5, false, false], ['classified', 4, false, false], ['complete', 5, true, true]]);
 });
 
 test('ranks website, reaching five, low score and stable slug without mutating inputs', () => {
   const rows = [club('z'), club('a'), club('no-site', { website: '', address: '1 Road, Austin, TX' }),
-    club('four', { address: '1 Road, Austin, TX' }), supported('complete')];
+    club('four', { description: 'Short' }), supported('complete')];
   assert.deepEqual(auditContent(rows).candidates.map(c => c.slug), ['a', 'z', 'four', 'no-site']);
   assert.deepEqual(rows.map(c => c.slug), ['z', 'a', 'no-site', 'four', 'complete']);
   assert.equal(auditContent(rows).listableAtLeastFive, 1);

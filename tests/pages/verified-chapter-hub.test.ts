@@ -144,6 +144,9 @@ test('reviewed chapter descriptions show their own sources and dates without int
 test('Vagos indexing hold excludes its sitemap entry while preserving its route and discovery links', async () => {
   const org = getVerifiedChapterOrgs().find((entry) => entry.slug === 'vagos-mc');
   assert.ok(org, 'Vagos remains in the chapter registry');
+  const hub = load(renderToStaticMarkup(createElement(VerifiedChapterHub, { org })));
+  assert.equal(hub('a[href*="vagosmc.com"]').length, 0);
+  assert.match(hub.text(), /Source link withheld/);
   const metadata = await generateMetadata({ params: Promise.resolve({ org: 'vagos-mc' }) });
   assert.deepEqual(metadata.robots, { index: false, follow: true });
   assert.equal(sitemap().some((entry) => entry.url === `${SITE_URL}/chapters/vagos-mc`), false);

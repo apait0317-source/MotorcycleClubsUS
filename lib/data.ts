@@ -122,7 +122,6 @@ export function clubContentScore(club: Club): number {
   else if (d && !isTemplateDescription(d)) score += 1;
   if (club.website) score += 1;
   if (club.phone) score += 1;
-  if (club.reviews > 0) score += 1;
   if (hasStreetAddress(club)) score += 1;
   return score;
 }
@@ -312,14 +311,6 @@ export function getIndexableCities(): City[] {
   return cities.filter(isIndexableCity);
 }
 
-export function getFeaturedClubs(limit: number = 12): Club[] {
-  return [...clubs]
-    .filter(isListableClub)
-    .filter(club => club.rating >= 4.5 && club.reviews >= 10)
-    .sort((a, b) => b.rating - a.rating || b.reviews - a.reviews)
-    .slice(0, limit);
-}
-
 export function getPopularCities(limit: number = 12): City[] {
   return [...cities]
     .map((city) => ({ ...city, clubCount: getCityClubCount(city) }))
@@ -354,21 +345,9 @@ export function searchClubs(query: string, stateCode?: string): Club[] {
     );
 }
 
-export function getTopRatedClubs(limit: number = 8): Club[] {
-  return [...clubs]
-    .filter(isListableClub)
-    .filter(club => club.rating > 0 && club.reviews >= 5)
-    .sort((a, b) => {
-      // Sort by rating first, then by review count
-      if (b.rating !== a.rating) return b.rating - a.rating;
-      return b.reviews - a.reviews;
-    })
-    .slice(0, limit);
-}
-
 // A stable selection for the home page. The data has no "added" date, so this
 // is not a recency list and must not be labelled as one. It takes listable
-// clubs from the end of the file so it differs from the rating-sorted lists.
+// clubs from the end of the file in reverse order.
 export function getExploreClubs(limit: number = 8): Club[] {
   return [...clubs].filter(isListableClub).reverse().slice(0, limit);
 }
@@ -387,23 +366,17 @@ export interface SiteStats {
   clubCount: number;
   stateCount: number;
   cityCount: number;
-  ratedCount: number;
-  averageRating: number;
   veteranClubCount: number;
   womensClubCount: number;
 }
 
 export function getSiteStats(): SiteStats {
   const list = getMotorcycleClubs();
-  const rated = list.filter((c) => c.rating > 0 && c.reviews > 0);
-  const avg = rated.length ? rated.reduce((sum, c) => sum + c.rating, 0) / rated.length : 0;
   const cityKeys = new Set(list.map((c) => `${c.State}/${c.citySlug}`));
   return {
     clubCount: list.length,
     stateCount: new Set(list.map((c) => c.State)).size,
     cityCount: cityKeys.size,
-    ratedCount: rated.length,
-    averageRating: Math.round(avg * 10) / 10,
     veteranClubCount: list.filter((c) => /veteran|combat/i.test(c.main_category || '')).length,
     womensClubCount: list.filter((c) => /women/i.test(c.main_category || '')).length,
   };

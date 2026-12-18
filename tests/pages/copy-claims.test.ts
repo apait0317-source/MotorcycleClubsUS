@@ -41,8 +41,8 @@ test('no page, component, or lib file makes a banned claim', () => {
   assert.deepEqual(hits, []);
 });
 
-test('ratings are labelled as Google ratings wherever review counts are shown', () => {
+test('cards and profiles never read imported scores', () => {
   for (const file of ['components/ClubCard.tsx', 'app/clubs/[slug]/page.tsx']) {
-    assert.match(readFileSync(join(ROOT, file), 'utf8'), /formatReviews\([^)]*'Google'\)/, file);
+    assert.doesNotMatch(readFileSync(join(ROOT, file), 'utf8'), /club\.(rating|reviews)\b/, file);
   }
 });

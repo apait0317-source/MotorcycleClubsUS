@@ -3672,12 +3672,10 @@
     "expectedName": "*Midwest Mc",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Mid-West Motorcycle Club was founded in Indianapolis in 1923 and holds AMA charter 81. It describes itself as a club for multiple motorcycle brands. Its history includes hill climbs, flat track racing and motocross. The club's New Year's Day Hangover Rally benefits Damar Services, while its swap meet, established in 1983, moved to Hendricks County Fairgrounds in 2021.",
+      "description": "Mid-West Motorcycle Club of Indiana advertised the Hangover Rally in Indianapolis. The New Year’s Day 2026 announcement listed a 9 a.m. start on South Harding Street and mentioned raffles and invited donations. Before planning a trip, look for a new announcement with the current start location and registration rules.",
       "name": "Mid-West Motorcycle Club of Indiana",
       "discovery": {
-        "contactUrl": "https://www.midwestmc.com/contact",
-        "bikeRequirements": "Mid-West welcomes multiple motorcycle brands. Check the rules for the particular run you plan to enter.",
-        "guestParticipation": "The club’s timed runs may include solo riders, passengers and teams. All entrants must sign a liability release."
+        "ridingArea": "The 2026 Hangover Rally announcement named South Harding Street in Indianapolis as the event location."
       }
     },
     "evidence": [
@@ -3747,10 +3745,24 @@
         "factNotes": [
           "The Hangover Rally page links these as current timed run rules. Entrant classes are determined at registration and a liability release is mandatory."
         ]
+      },
+      {
+        "url": "https://happeningnext.com/event/hangover-rally-2026-eid3a0d3f46ki",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "listingStatus",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The event listing identifies Midwest Motorcycle Club as host.",
+          "It advertises a January 1, 2026 start at 9 a.m. on South Harding Street in Indianapolis.",
+          "The organizer describes raffles and asks interested donors to send a private message."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-12",
-    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. “We are multi-brand motorcycle club.”",
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. “We are multi-brand motorcycle club.” December 18. The Wix site is disconnected. Preserve its historical citations but withdraw the form, bike and timed run instructions. Rechecked the rally announcement. It establishes plans only.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "midwest-mc-indianapolis-in",
     "expectedState": "in"
@@ -17385,10 +17397,23 @@
           "membershipEligibility: page text reads \"There are no dues, no uniforms, and no prerequisites beyond respect. You don’t need to ride. You don’t need to be a veteran.\"",
           "contactUrl: page text reads \"Joining the Patriot Guard Riders is simple. Click the “Login/Join” link in the top menu or Register Here\""
         ]
+      },
+      {
+        "url": "https://patriotguard.org/about-us/",
+        "checkedAt": "2026-12-18",
+        "fields": [
+          "description",
+          "listingStatus"
+        ],
+        "factNotes": [
+          "National volunteer organization honors veterans, fallen military personnel and first responders.",
+          "Families invite volunteers to attend funeral services.",
+          "Respect is the only membership requirement."
+        ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-18",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 18. Confirmed the mission and participation terms on the national website. The original Air Force history link returned an error. Retain it only in the evidence archive."
   },
   {
     "recordNamespace": "clubs.json",

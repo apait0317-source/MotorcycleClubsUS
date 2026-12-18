@@ -3,8 +3,7 @@
 import Link from 'next/link';
 import ClubImage from './ClubImage';
 import { basicLookup, type PublicClub } from '@/lib/public-clubs';
-import { formatRating, formatReviews, capitalizeCity } from '@/lib/utils';
-import Rating from './Rating';
+import { capitalizeCity } from '@/lib/utils';
 import { emitClubInteraction } from '@/lib/analytics';
 
 interface ClubCardProps {
@@ -65,20 +64,6 @@ export default function ClubCard({ club, guestInformation, matchedArea }: ClubCa
             </div>
           )}
           {!club.summary && <p className="text-xs text-gray-500 mb-3">{club.directoryHref?.startsWith('/chapters/') ? 'View chapter directory' : 'Basic entry · Check or correct the listing'}</p>}
-
-          {/* Rating. Ratings and review counts come from Google. */}
-          <div className="flex items-center gap-2">
-            {club.reviews > 0 ? (
-              <>
-                <Rating rating={club.rating} />
-                <span className="text-sm text-gray-500">
-                  {formatRating(club.rating)} ({formatReviews(club.reviews, 'Google')})
-                </span>
-              </>
-            ) : (
-              <span className="text-sm text-gray-400">{formatReviews(0, 'Google')}</span>
-            )}
-          </div>
         </div>
       </article>
     </Link>

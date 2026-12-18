@@ -112,3 +112,18 @@ for (const { name, changes, expected } of [
     if (!Object.hasOwn(changes, 'description')) assert.doesNotMatch(scope, /description/i);
   });
 }
+
+test('the newest visitor check advances the page date without redating earlier profile details', async () => {
+  const { reviewedFieldsCheckedAt } = await import('@/lib/enrichment');
+  const { toPublicComparisonRow } = await import('@/lib/market-projection');
+  const item = getAllClubs().filter(isIndexableClub).find(entry =>
+    Object.values(toPublicComparisonRow(entry)?.sources ?? {}).flat()
+      .some(source => source.checkedAt > reviewedFieldsCheckedAt(entry.editorial!)))!;
+  const coreDate = reviewedFieldsCheckedAt(item.editorial!);
+  const latest = Object.values(toPublicComparisonRow(item)!.sources).flat().map(s => s.checkedAt).sort().at(-1);
+  const html = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: item.slug }) }));
+  const dates = load(html)('section[aria-label="Information checked"] p:first-child time');
+  assert.equal(dates.first().attr('datetime'), latest);
+  assert.equal(dates.last().attr('datetime'), coreDate);
+  assert.doesNotMatch(html, /latest profile review|Google reviews?|out of 5 stars/i);
+});

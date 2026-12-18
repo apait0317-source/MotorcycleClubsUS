@@ -123,8 +123,8 @@ export default function HomePage() {
         <div className="site-container grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:gap-20">
           <div>
             <h2 id="directory-heading" className="font-display text-3xl font-bold sm:text-4xl">Choose the riding. Compare the commitment.</h2>
-            <p className="mt-4 text-base leading-relaxed text-gray-700">A name, patch or Google rating cannot tell you whether a club fits your life. Start with the riding you want to do, then compare published activities, membership rules and the time you can commit.</p>
-            <p className="mt-4 text-base leading-relaxed text-gray-700">Full profiles have source-reviewed summaries. Basic entries have not completed that review and may be incomplete or outdated. Neither is an endorsement or an invitation to a private clubhouse. A reviewed summary does not mean every address, phone number or Google rating has been reverified.</p>
+            <p className="mt-4 text-base leading-relaxed text-gray-700">A name or patch cannot tell you whether a club fits your life. Start with the riding you want to do, then compare published activities, membership rules and the time you can commit.</p>
+            <p className="mt-4 text-base leading-relaxed text-gray-700">Full profiles have source-reviewed summaries. Basic entries have not completed that review and may be incomplete or outdated. Neither is an endorsement or an invitation to a private clubhouse. A reviewed summary does not mean every address or phone number has been reverified.</p>
             <div className="mt-4 flex flex-col items-start gap-1">
               {guides.filter(guide => guide.marketId).map(guide => (
                 <Link key={guide.slug} href={`/guides/${guide.slug}`} className="home-link">{guide.shortTitle} <span aria-hidden="true">→</span></Link>

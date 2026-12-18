@@ -1,3 +1,4 @@
+import { canOfferLink } from '@/lib/link-review';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
@@ -65,7 +66,7 @@ export async function generateMetadata({ params }: { params: Promise<{ org: stri
   if (!org) return { title: 'Not Found' };
   const chapters = getChapterListings(org.slug);
   const stateCount = groupByState(chapters).length;
-  const hasOwnLinks = chapters.some((chapter) => chapter.website && chapter.website !== org.website);
+  const hasOwnLinks = chapters.some((chapter) => chapter.website && canOfferLink(chapter.website) && chapter.website !== org.website);
   return {
     alternates: { canonical: `/chapters/${org.slug}` },
     ...(org.index ? {} : { robots: { index: false, follow: true } }),
@@ -101,7 +102,7 @@ export default async function ChapterOrgPage({ params }: { params: Promise<{ org
       </div>
       <p className="text-gray-600 mb-8">
         {chapters.length} chapters in {groups.length} states, compiled from public sources.
-        {org.website && (
+        {org.website && canOfferLink(org.website) && (
           <>
             {' '}
             <a href={org.website} rel="noopener noreferrer" className="text-amber-700 hover:underline">Visit the organization&apos;s site</a>.
@@ -138,7 +139,7 @@ export default async function ChapterOrgPage({ params }: { params: Promise<{ org
             <ul className="divide-y divide-gray-200 border-y border-gray-200">
               {group.chapters.map((chapter) => {
                 // Chapters that only point at the organization's own site add no link of their own.
-                const ownSite = chapter.website && chapter.website !== org.website;
+                const ownSite = chapter.website && canOfferLink(chapter.website) && chapter.website !== org.website;
                 const descriptionReview = hasSourceBackedDescription(chapter) ? chapter.editorial : undefined;
                 const descriptionSources = descriptionReview ? [...new Set(descriptionReview.evidence
                   .filter(source => source.fields.includes('description')).map(source => source.url))] : [];
@@ -158,7 +159,7 @@ export default async function ChapterOrgPage({ params }: { params: Promise<{ org
                         <p>{chapter.description}</p>
                         <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm mt-2">
                           <span>Information checked: <time dateTime={descriptionReview.verifiedAt}>{descriptionReview.verifiedAt}</time></span>
-                          {descriptionSources.map(url => <a key={url} href={url} rel="noopener noreferrer" className="text-amber-700 hover:underline break-all">{url}</a>)}
+                          {descriptionSources.filter(canOfferLink).map(url => <a key={url} href={url} rel="noopener noreferrer" className="text-amber-700 hover:underline break-all">{url}</a>)}
                         </div>
                       </div>
                     )}

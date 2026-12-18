@@ -10,6 +10,8 @@ test('public projection serializes only public fields, without editorial evidenc
   assert.ok(enriched.editorial);
   const projected = toPublicClub(enriched);
   assert.equal('editorial' in projected, false);
+  assert.equal('rating' in projected, false);
+  assert.equal('reviews' in projected, false);
   assert.doesNotMatch(JSON.stringify(projected), /reviewNote|factNotes|listingStatus/);
   assert.equal(projected.name, enriched.name);
   assert.equal(projected.address, enriched.editorial.changes.location?.address ?? '');

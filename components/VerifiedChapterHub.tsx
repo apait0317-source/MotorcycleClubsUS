@@ -1,3 +1,4 @@
+import { canOfferLink } from '@/lib/link-review';
 import { chapterCoverageNote } from '@/lib/directory-lookups';
 import Link from 'next/link';
 import Breadcrumbs from './Breadcrumbs';
@@ -27,7 +28,7 @@ export default function VerifiedChapterHub({ org }: { org: VerifiedChapterOrg })
         {org.chapters.length > 0
           ? `${org.chapters.length} source-listed US chapter locations in ${groups.length} states.`
           : 'City-level chapter coverage pending.'}
-        {org.website && <> <a href={org.website} rel="noopener noreferrer" className="text-amber-700 hover:underline">Visit the organization&apos;s site</a>.</>}
+        {org.website && canOfferLink(org.website) && <> <a href={org.website} rel="noopener noreferrer" className="text-amber-700 hover:underline">Visit the organization&apos;s site</a>.</>}
         {' '}<Link href="/contact" className="text-amber-700 hover:underline">Send a correction</Link>.
       </p>
 
@@ -66,7 +67,7 @@ export default function VerifiedChapterHub({ org }: { org: VerifiedChapterOrg })
                         <p>{chapter.description}</p>
                         <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm mt-2">
                           <span>Information checked: <time dateTime={chapter.descriptionVerifiedAt}>{chapter.descriptionVerifiedAt}</time></span>
-                          {[...new Set(chapter.descriptionEvidence.map(source => source.url))].map(url => (
+                          {[...new Set(chapter.descriptionEvidence.map(source => source.url))].filter(canOfferLink).map(url => (
                             <a key={url} href={url} rel="noopener noreferrer" className="text-amber-700 hover:underline break-all">{url}</a>
                           ))}
                         </div>
@@ -74,10 +75,10 @@ export default function VerifiedChapterHub({ org }: { org: VerifiedChapterOrg })
                     ) : null}
                     <p className="text-sm text-gray-600 mt-1">{chapter.address ? `Public address: ${chapter.address}` : 'City only; no public street address reviewed.'}</p>
                     <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm mt-2">
-                      <a href={source.url} rel="noopener noreferrer" className="text-amber-700 hover:underline">Chapter source</a>
+                      {canOfferLink(source.url) ? <a href={source.url} rel="noopener noreferrer" className="text-amber-700 hover:underline">Chapter source</a> : <span>Source link withheld</span>}
                       <span className="text-gray-500">Checked <time dateTime={source.checkedAt}>{source.checkedAt}</time></span>
-                      {chapter.website && chapter.website !== org.website && chapter.website !== chapter.sourceUrl && <a href={chapter.website} rel="noopener noreferrer" className="text-amber-700 hover:underline">Chapter page</a>}
-                      {chapter.mapsUrl && <a href={chapter.mapsUrl} rel="noopener noreferrer" className="text-amber-700 hover:underline">View source map</a>}
+                      {chapter.website && canOfferLink(chapter.website) && chapter.website !== org.website && chapter.website !== chapter.sourceUrl && <a href={chapter.website} rel="noopener noreferrer" className="text-amber-700 hover:underline">Chapter page</a>}
+                      {chapter.mapsUrl && canOfferLink(chapter.mapsUrl) && <a href={chapter.mapsUrl} rel="noopener noreferrer" className="text-amber-700 hover:underline">View source map</a>}
                       {profile && <Link href={`/clubs/${profile.slug}`} className="text-amber-700 hover:underline">Detailed club profile</Link>}
                     </div>
                   </li>
@@ -99,7 +100,7 @@ export default function VerifiedChapterHub({ org }: { org: VerifiedChapterOrg })
               return (
                 <li key={entry.state} id={cityStates.has(entry.state) ? undefined : `state-${entry.state}`}>
                   <span className="font-semibold text-gray-900">{state.name}</span>
-                  {' '}<a href={source.url} rel="noopener noreferrer" className="text-amber-700 hover:underline">State source</a>
+                  {' '}{canOfferLink(source.url) ? <a href={source.url} rel="noopener noreferrer" className="text-amber-700 hover:underline">State source</a> : <span>Source link withheld</span>}
                   <span className="text-gray-500">; checked <time dateTime={source.checkedAt}>{source.checkedAt}</time></span>
                   {indexableStates.has(entry.state) && <> · <Link href={`/state/${entry.state}`} className="text-amber-700 hover:underline">All {state.name} clubs</Link></>}
                   <p className="text-gray-700 empty:hidden">{chapterCoverageNote(org.slug, entry.state)}</p>
@@ -114,9 +115,9 @@ export default function VerifiedChapterHub({ org }: { org: VerifiedChapterOrg })
         <h2 className="text-xl font-bold text-gray-900 mb-3">Sources and review dates</h2>
         <p className="text-gray-600 mb-4">These public sources support the organization context and chapter locations above. Review dates describe when the sources were checked.</p>
         <ul className="space-y-3 text-sm">
-          {org.sources.map((source) => (
-            <li key={source.url}>
-              <a href={source.url} rel="noopener noreferrer" className="text-amber-700 hover:underline break-all">{source.url}</a>
+          {org.sources.map((source, index) => (
+            <li key={canOfferLink(source.url) ? source.url : `withheld-${index}`}>
+              {canOfferLink(source.url) ? <a href={source.url} rel="noopener noreferrer" className="text-amber-700 hover:underline break-all">{source.url}</a> : <span>Source link withheld</span>}
               <span className="block text-gray-600">Checked <time dateTime={source.checkedAt}>{source.checkedAt}</time></span>
             </li>
           ))}

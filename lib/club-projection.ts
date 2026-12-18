@@ -22,8 +22,6 @@ export function toPublicClub(club: Club): PublicClub {
   return {
     place_id: club.place_id,
     name: club.name,
-    reviews: club.reviews,
-    rating: club.rating,
     featured_image: promoted ? getPrimaryImagePath(club) ?? '' : '',
     main_category: displayCategory(club),
     address: club.editorial?.changes.location?.address ?? '',

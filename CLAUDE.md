@@ -65,7 +65,7 @@ Data tooling is quarterly and evidence-led; see the procedure below. Discovery s
 - Every number shown to visitors comes from the data files. Never hardcode a count.
 - Do not write unverifiable claims ("largest", "most comprehensive", "all 50 states"). `tests/pages/copy-claims.test.ts` blocks a list of banned phrases. Extend that list when you find a new one.
 - Do not invent dates. The data has no "added" date field. The home page section "More Clubs to Explore" is a selection, not a recency list.
-- Every rating and review count comes from Google (all 541 rated rows carry a Google Maps link). Show it as `formatReviews(n, 'Google')`.
+- Keep imported Google ratings and review counts out of public pages, client data, metadata, eligibility and ordering.
 - State intros are factual. Source every road, event, and base name before it goes in. Write no club counts and no rankings.
 - Club descriptions are in our own words. Never paste text from a club site, a charter list, or another directory into `data/clubs.json`. `tests/lib/descriptions.test.ts` enforces it.
 - Copy rules: plain English, short sentences, no em dashes, no filler.

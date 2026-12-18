@@ -96,9 +96,9 @@ export const cityChoices: Record<string, Choice> = {
     requires: [['owyhee-motorcycle-club-boise-id', 'guestParticipation', 'ridingArea'], ['treasure-valley-trail-machine-association-tvtma-boise-id', 'activities', 'membershipEligibility']],
   },
   'in/indianapolis': {
-    heading: 'Entering a timed run or supporting veterans?',
-    advice: 'For a Mid-West run with a passenger, check which class takes pairs and who must sign a release. If your goal is veterans’ advocacy, a Rolling Thunder meeting lets you ask about the chapter’s POW and MIA work and pick up an application.',
-    requires: [['midwest-mc-indianapolis-in', 'guestParticipation'], ['rolling-thunder-chapter-1-indiana-indianapolis-in', 'guestParticipation', 'membershipEligibility']],
+    heading: 'Looking for a rally or a veterans’ meeting?',
+    advice: 'Mid-West advertised a New Year’s Day rally in Indianapolis in 2026. Check for a new flyer before using that year’s start location. If your goal is veterans’ advocacy, a Rolling Thunder meeting lets you ask about the chapter’s POW and MIA work and pick up an application.',
+    requires: [['midwest-mc-indianapolis-in', 'ridingArea'], ['rolling-thunder-chapter-1-indiana-indianapolis-in', 'guestParticipation', 'membershipEligibility']],
   },
   'nm/albuquerque': {
     heading: 'What needs to happen before you ride?',

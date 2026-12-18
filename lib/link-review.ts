@@ -2,6 +2,24 @@
 // the exact URLs in the evidence archive. Remove a hold only after inspecting
 // the restored page. An access failure does not establish a club closure.
 export const withheldUrls: readonly string[] = [
+  // Chapter links returning sign-in, hosting placeholders or parking pages.
+  'https://www.cvma3-4ironplains.com/',
+  'https://sites.google.com/site/cvma132/',
+  'https://cvma14-1.org/',
+  'http://www.combatvetmaryland.org/',
+  'https://cvma4-3mo.com/',
+  'https://cvmanc15-8.vet/',
+  'http://cvma224.com/',
+  'http://www.sdcvma.com/',
+  'http://www.cvma2310.com/',
+  // Missing flyer and inaccessible document viewer.
+  'http://www.gktrailriders.com/images/2024_goblin_flyer.pdf',
+  'https://embed-rech-01.dialog.cm/americanmotorcyclist/docs/oct_digital_issue',
+  // Parking redirect, unavailable flyers and articles.
+  'https://hycolakemagazine.com/wp-content/uploads/2020/Vol-3/Hyco-Lake-Magazine-2020-3.pdf',
+  'http://www.gktrailriders.com/images/booger_flyer_layout_2024.pdf',
+  'https://magazine.americanmotorcyclist.com/6927/club-spotlight-bulldog-riders-mc-celebrates-70th/',
+  'https://www.niagara.afrc.af.mil/Media/News/Article/178800/who-are-the-patriot-guard-riders/',
   // December 18 California review. DNS failure and HTTP 401 respectively.
   'http://jackrabbitsmc.com',
   'http://www.haywardmc.com',
@@ -42,8 +60,22 @@ export const withheldUrls: readonly string[] = [
   'https://www.portstocktonmc.com/',
   'https://www.visitmtsthelens.com/event/dino-daze-at-toutle-motorsports-park/',
 ];
-const unavailable = new Set(withheldUrls);
+const unavailable = new Set(withheldUrls.map(url => new URL(url).href));
+
+// Block all paths and subdomains when a host serves unrelated material.
+const withheldDomains = [
+  'nalcvma.com', // Unrelated sports streams
+  'midwestmc.com', // Disconnected Wix domain
+  'vagosmc.com', // Pharmaceutical spam
+  'cvmapa22-6.com', // Unrelated commercial site
+  'marineridersmichiana.org', // Domain marketplace overlay on archived pages
+];
 
 export function canOfferLink(url: string): boolean {
-  return url !== 'http://n/a' && !unavailable.has(url);
+  const parsed = URL.parse(url);
+  if (!parsed || !['https:', 'http:'].includes(parsed.protocol)) return false;
+  parsed.hash = '';
+  if (parsed.href === 'http://n/a' || unavailable.has(parsed.href)) return false;
+  const host = parsed.hostname.replace(/\.$/, '');
+  return !withheldDomains.some(domain => host === domain || host.endsWith('.' + domain));
 }

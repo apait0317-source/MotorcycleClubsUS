@@ -102,12 +102,9 @@ test('a placeholder description is replaced by one built from the data', () => {
   assert.ok(out.length >= 70 && out.length <= 160);
 });
 
-test('the built description names Google as the source of ratings', () => {
+test('imported ratings do not change metadata', () => {
   const out = clubMetaDescription(club({ rating: 4.8, reviews: 12 }));
-  assert.match(out, /Rated 4\.8 on Google from 12 reviews\./);
-  const single = clubMetaDescription(club({ rating: 5, reviews: 1 }));
-  assert.match(single, /Rated 5\.0 on Google from 1 review\./);
-  assert.doesNotMatch(clubMetaDescription(club()), /Google/);
+  assert.equal(out, clubMetaDescription(club()));
 });
 
 test('the built description uses the right article, keeps acronyms, and describes AMA charters', () => {
