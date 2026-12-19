@@ -10,10 +10,12 @@ import { SITE_NAME, SITE_DESCRIPTION, SITE_URL, SITE_TAGLINE } from "@/lib/utils
 
 // Keep the first painted typeface if fonts arrive late. A mid-read swap
 // rewraps the navigation and the visitor instructions on narrow screens.
+// Let the blocking stylesheet load before fetching fonts on a cold visit.
 const inter = localFont({
   src: './fonts/Inter-Latin.woff2',
   weight: '100 900',
   display: 'optional',
+  preload: false,
   adjustFontFallback: false,
   // Cover the menu and external link glyphs even on a slow first visit.
   fallback: ['InterExtended', 'Arial', 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', 'sans-serif'],
@@ -26,7 +28,8 @@ const display = localFont({
   preload: false,
 });
 const displayHeavy = localFont({
-  src: './fonts/BarlowCondensed-ExtraBold.woff2',
+  src: './fonts/BarlowCondensed-ExtraBold-Latin.woff2',
+  preload: false,
   weight: '800',
   variable: '--font-heading-heavy',
   display: 'optional',

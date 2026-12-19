@@ -17,20 +17,15 @@ const sitemap = readFileSync(join(root, 'sitemap.xml.body'), 'utf8');
 const locations = load(sitemap, { xmlMode: true })('loc').map((_, element) => load(element).text()).get();
 const redirects = JSON.parse(readFileSync('.next/routes-manifest.json', 'utf8')).redirects;
 const checked = [];
-const fontBytes = new Map();
+const headingBytes = statSync('app/fonts/BarlowCondensed-ExtraBold-Latin.woff2').size;
+assert.ok(headingBytes < 16 * 1024, 'Wordmark and heading font exceeds 16 KiB');
 
 for (const club of clubs) {
   const html = readPage(`clubs/${club.slug}`);
   const $ = load(html);
   assert.equal($('h1').text(), club.name);
   const fonts = $('link[rel="preload"][as="font"]').map((_, tag) => $(tag).attr('href')).get();
-  for (const url of fonts) {
-    assert.ok(url.startsWith('/_next/static/media/'));
-    if (!fontBytes.has(url)) fontBytes.set(url, statSync(join('.next', url.slice('/_next/'.length))).size);
-  }
-  // A profile's preloads should cost less than the original body font alone.
-  const total = fonts.reduce((sum, url) => sum + fontBytes.get(url), 0);
-  assert.ok(total < statSync('app/fonts/Inter-Variable.woff2').size, 'Full font preload regression on ' + club.slug);
+  assert.deepEqual(fonts, [], 'Fonts compete with the first stylesheet on ' + club.slug);
   const schemas = $('script[type="application/ld+json"]').map((_, element) => JSON.parse($(element).text())).get();
   const organization = schemas.find(schema => schema['@id']?.endsWith(`/clubs/${club.slug}#organization`));
   assert.ok(organization, `Missing organization for ${club.slug}`);
@@ -83,7 +78,7 @@ const files = [...walk(root).filter(path => /\.(html|rsc|txt|body)$/.test(path))
 for (const file of files) assert.doesNotMatch(readFileSync(file, 'utf8'), /reviewNote|factNotes|expectedName/, `Private review fields leaked in ${file}`);
 const report = { reviewedEntities: clubs.length, gate, aliases: clubAliases.length, sitemapUrls: locations.length,
   publicFilesScanned: files.length, canonicalProfilesChecked: checked, privateFieldsAbsent: true,
-  preloadedFonts: Object.fromEntries(fontBytes) };
+  headingBytes };
 mkdirSync('work/market-depth', { recursive: true });
 writeFileSync('work/market-depth/output-check.json', JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report, null, 2));

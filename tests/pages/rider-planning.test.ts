@@ -135,7 +135,7 @@ test('worksheet preserves guide prompts, limits picks and keeps event contacts s
   assert.equal($('article').length, 3);
   assert.equal($('fieldset').length, 3);
   assert.equal($('form input, form textarea, form fieldset').length, 0);
-  assert.match($('article').eq(1).text(), /Direct club contact unconfirmed.*Event contact only/);
+  assert.match($('article').eq(1).text(), /Asgard information line on flyer.*Event contact only/);
   assert.match($('article').first().text(), /\$65/);
   assert.equal($('article a[href^="/clubs/"]').last().attr('href'), '/clubs/' + bear);
   assert.doesNotMatch($.html(), /adsbygoogle|reviewNote|factNotes/);

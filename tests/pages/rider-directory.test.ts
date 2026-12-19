@@ -90,7 +90,7 @@ test('activity and guest filters require published facts, preserve paging and do
   const trail = await search({ state: 'wa', guest: '1', activity: 'trail-offroad' });
   assert.match(trail('article').text(), /Tacoma Trail Cruisers/);
   assert.doesNotMatch(trail('article').text(), /Vintage Motorcycle Enthusiasts|Basic entry/);
-  assert.match(trail('form').text(), /Some require an invitation/);
+  assert.match(trail('form').text(), /past events.*Confirm a new invitation/);
   const broad = trail('a').filter((_, link) => trail(link).text() === 'Search all states').attr('href')!;
   assert.match(broad, /activity=trail-offroad&guest=1/);
   assert.doesNotMatch(broad, /state=/);
@@ -176,6 +176,7 @@ test('unreachable sites stay in the audit trail and out of links and organizatio
   assert.ok(getClubBySlug(slug)!.editorial?.evidence.length);
   const html = renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) }));
   assert.match(html, /withheld the website link/);
+  assert.doesNotMatch(html, /Sports club/);
   assert.doesNotMatch(html, /onebloodmc35\.com/);
 });
 
@@ -207,8 +208,8 @@ test('show the whole guest rule in filtered results and keep general contact adv
   assert.match(club.text(), /introductions on the road/);
   assert.match(club('[data-visitor-details]').text(), /cruiser over 650 cc/);
   assert.ok(club('a[href="https://ironordermc.net/about-us-iron-order-mc/faqs/"]').length);
-  const adviceOnly = await profile('motorcycle-charity-associates-inc-huntington-beach-ca');
-  assert.match(adviceOnly.text(), /beneficiary/);
+  const adviceOnly = await profile('old-school-dirt-riders-inc-nokomis-fl');
+  assert.match(adviceOnly.text(), /Use the AMA charter contact/);
   assert.equal(adviceOnly('[data-visitor-details]').length, 0);
   const filtered = await search({ state: 'nc', q: 'Iron Order', guest: '1' });
   assert.equal(filtered('article').length, 0);
@@ -291,19 +292,21 @@ test('partner details help with an event but cannot qualify a club for guest sea
     const $ = await profile(slug);
     const button = $('a').filter((_, el) => $(el).text().includes(label));
     assert.equal(button.attr('href'), club.discovery?.eventContactUrl);
-    assert.match($.text(), /verify a direct club contact/);
-    assert.equal($('[data-visitor-details], a[href^="tel:"], a[href*="google.com/maps"]').length, 0);
-    assert.ok(!$('a[href*="guest=1"]').length || club.State === 'ar');
-    const [audit] = visitorAudit([club], new Date());
+    assert.notEqual(button.attr('href'), club.discovery?.contactUrl);
+    assert.equal($('a[href^="tel:"], a[href*="google.com/maps"]').length, 0);
+    // If the direct evidence goes away, the partner link must not take its place.
+    const partnerOnly = structuredClone(club);
+    partnerOnly.editorial!.evidence = partnerOnly.editorial!.evidence.filter(source =>
+      !source.fields.includes('discovery.contactUrl'));
+    const [audit] = visitorAudit([partnerOnly], new Date());
     assert.equal(audit.nextCheck, 'verify-club-beyond-event');
     assert.equal(audit.hasVisitorInformation, false);
     assert.equal(audit.guestSearchEligible, false);
-    assert.equal((await search({ q: club.name, guest: '1' }))('article').length, 0);
   }
 });
 
 test('unconfirmed profiles have working recovery paths with real guest results or a guide', async () => {
-  for (const slug of ['one-blood-mc-jacksonville-fl', 'motorcycle-charity-associates-inc-huntington-beach-ca', 'stnmc-anchorage-ak']) {
+  for (const slug of ['gideons-motorcycle-club-miami-fl', 'old-school-dirt-riders-inc-nokomis-fl', 'midwest-mc-indianapolis-in']) {
     const club = getClubBySlug(slug)!;
     const $ = await profile(slug);
     const more = $('a[href^="/search?state="][href$="guest=1"]');
@@ -334,31 +337,35 @@ test('historical flyers retain the entry terms, date caveat and sign-in warning'
   }
 });
 
-test('dated evidence for the eight follow-ups stays visible without implying guest access', async () => {
-  for (const [slug, expected] of [
-    ['asgard-mc-gulfport-ms', /Kiln to Bay St. Louis.*November 2026 Toy Run/],
-    ['association-motorcycle-club-jonesboro-ar', /2025 Jonesboro Toy Run.*November 2026 benefit concert.*21\+/],
-    ['bull-city-riders-durhamnc-durham-nc', /RealBullBusiness.*2023 portrait exhibition/],
-    ['motorcycle-charity-associates-inc-huntington-beach-ca', /rider registration link.*beneficiary.*Guest access is unconfirmed/],
-    ['one-blood-mc-jacksonville-fl', /onebloodmcjax.*CK On Wheels.*food only.*Harley-Davidson/],
-    ['scorpions-mc-oakland-county-south-lyon-mi', /September 2025 pig roast.*November 2026.*raffle tickets/],
-    ['stnmc-anchorage-ak', /personal recovery information.*August 15, 2026/],
-    ['tru-ryderz-motorcycle-club-columbus-ga', /Columbus Bikers’ Alliance.*Atlanta and Fort Valley/],
+test('eight visitor follow-ups show dated terms and the scope of each inquiry route', async () => {
+  for (const [slug, label, expected] of [
+    ['asgard-mc-gulfport-ms', /Asgard information line/, /Kiln to Bay St. Louis.*\$10 per motorcycle.*\$50 for the weekend/],
+    ['association-motorcycle-club-jonesboro-ar', /Joint Toy Run inquiry line/, /42nd Toy Run.*unwrapped toy or \$10.*21\+.*concert/],
+    ['bull-city-riders-durhamnc-durham-nc', /Anniversary discussion/, /Comments are public.*July 17–18, 2026.*\$25 at the door/],
+    ['motorcycle-charity-associates-inc-huntington-beach-ca', /charity email/, /beneficiary.*October 2010.*invitation has expired/],
+    ['one-blood-mc-jacksonville-fl', /Club on Facebook/, /OneBloodMC Jax.*any bike.*November 27, 2026.*prospective members needed a Harley-Davidson/],
+    ['scorpions-mc-oakland-county-south-lyon-mi', /Club event discussion/, /Comments are public.*September 2025 pig roast.*November 2026.*raffle tickets/],
+    ['stnmc-anchorage-ak', /Club event discussion/, /personal recovery information.*August 15, 2026/],
+    ['tru-ryderz-motorcycle-club-columbus-ga', /Columbus event contact/, /POC.*hotel.*2021 blessing.*September 2026 anniversary/],
   ] as const) {
     const club = getClubBySlug(slug)!;
     const [audit] = visitorAudit([club], new Date());
-    assert.equal(audit.guestSearchEligible, false, slug);
-    assert.equal(audit.hasVisitorInformation, false, slug);
+    assert.equal(audit.nextCheck, 'monitor', slug);
+    assert.ok(audit.guestSearchEligible && audit.hasVisitorInformation, slug);
     const $ = await profile(slug);
-    assert.equal($('[data-visitor-details]').length, 0, slug);
+    const facts = $('[data-visitor-details]');
+    const button = facts.find('a').first();
+    assert.match(button.text(), label, slug);
+    assert.equal(button.attr('href'), club.discovery!.contactUrl, slug);
+    assert.match(facts.text(), /Contact page checked 2026-12-19/, slug);
     assert.match($.text(), expected, slug);
-    const prompt = audit.nextCheck === 'verify-participation' ? /rider registration page or guest policy/
-      : audit.nextCheck === 'verify-club-beyond-event' ? /beyond this event/ : /public chapter link for inquiries/;
-    assert.match($.text(), prompt, slug);
-    const latest = audit.sources.filter(source => source.checkedAt === '2026-12-18');
-    assert.ok(latest.length, slug);
-    for (const source of latest) assert.ok($('a').toArray().some(a => $(a).attr('href') === source.url), source.url);
-    assert.doesNotMatch($.html(), /reviewNote|factNotes|onebloodmc35\.com|eccuma\.com/);
+    const latest = audit.sources.filter(source => source.checkedAt === '2026-12-19');
+    assert.ok(latest.some(source => source.field === 'contactUrl' && source.url === button.attr('href')), slug);
+    for (const source of latest) assert.ok(facts.find('a').toArray().some(a => $(a).attr('href') === source.url), source.url);
+    assert.doesNotMatch($.html(), /reviewNote|factNotes|onebloodmc35\.com|eccuma\.com|href="tel:/);
+    const results = await search({ state: club.State, q: club.name, guest: '1' });
+    const card = results('a[href="/clubs/' + slug + '"] article');
+    assert.ok(card.text().includes(club.discovery!.guestParticipation!), slug);
   }
 });
 
@@ -390,7 +397,9 @@ test('an archived Alaska gallery is absent from the page, preview, schema, searc
   const metadata = await clubMetadata({ params: Promise.resolve({ slug }) });
   const results = await search({ state: 'ak', q: 'STNMC' });
   const state = renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'ak' }) }));
-  assert.match($.text(), /Second to None/);
+  assert.equal($('h1').text(), 'Second to None MC (STNMC)');
+  const byName = await search({ state: 'ak', q: 'Second to None' });
+  assert.ok(byName('a[href="/clubs/' + slug + '"]').length);
   assert.ok(results('a[href="/clubs/' + slug + '"]').length);
   assert.equal(metadata.openGraph?.images, undefined);
   assert.doesNotMatch($.html() + results.html() + state, /stnmc_wB1q0xVw|streetviewpixels|ggpht\.com|permissionRef|archive\/club-images/);
