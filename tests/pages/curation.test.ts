@@ -76,9 +76,12 @@ test('a reviewed profile needs published visiting details and a contact route to
   const previous = keys.map(key => process.env[key]);
   try {
     for (const key of keys) process.env[key] = '1234567890';
-    for (const [slug, eligible] of [
+    for (const [slug, eligible, published = true] of [
       ['aztalan-cycle-club-janesville-wi', true],
       ['raw-iron-brotherhood-mc-milwaukee-wi', true],
+      ['old-school-dirt-riders-inc-nokomis-fl', false, false], // Contact without entry terms.
+      ['gideons-motorcycle-club-miami-fl', false, false], // No inquiry route.
+      // Dated event and public discussion contacts stay ad-free pending placement review.
       ['one-blood-mc-jacksonville-fl', false],
       ['bull-city-riders-durhamnc-durham-nc', false],
       ['scorpions-mc-oakland-county-south-lyon-mi', false],
@@ -86,12 +89,12 @@ test('a reviewed profile needs published visiting details and a contact route to
       ['tru-ryderz-motorcycle-club-columbus-ga', false],
       ['iron-order-mc-asheville-asheville-nc', true], // National requirements and local form.
       ['cross-mc-clubhouse-gilroy-ca', true],
-      ['motorcycle-charity-associates-inc-huntington-beach-ca', false], // Form and referral only.
-      ['asgard-mc-gulfport-ms', false], // Venue only.
-      ['association-motorcycle-club-jonesboro-ar', false], // Event partner only.
+      ['motorcycle-charity-associates-inc-huntington-beach-ca', false],
+      ['asgard-mc-gulfport-ms', false],
+      ['association-motorcycle-club-jonesboro-ar', false],
     ] as const) {
       const $ = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
-      assert.equal($('section[data-visitor-details="published"]').length, Number(eligible), slug);
+      assert.equal($('section[data-visitor-details="published"]').length, Number(published), slug);
       assert.equal($('script[src*="/pagead/js/adsbygoogle.js"]').length, Number(eligible), slug);
       assert.equal($('ins.adsbygoogle').length, Number(eligible), slug);
       assert.equal($('a[rel~="sponsored"]').length, 0, slug);

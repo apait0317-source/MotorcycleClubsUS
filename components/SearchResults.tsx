@@ -71,8 +71,8 @@ export default function SearchResults({ clubs, entries, directories, legacyTarge
           <label className="flex gap-3 items-center min-h-12 sm:col-span-2 lg:col-span-4">
             <input key={String(guest)} name="guest" type="checkbox" value="1" defaultChecked={guest}
               className="w-5 h-5 shrink-0 accent-amber-800" />
-            <span>Only clubs with published guest information and an official contact.
-              <span className="block text-sm text-gray-600">Includes race entry, spectator rules and restrictions. Some require an invitation.</span>
+            <span>Only clubs with guest or event details and a way to ask questions.
+              <span className="block text-sm text-gray-600">Includes past events, entry restrictions and public discussions. Confirm a new invitation before traveling.</span>
             </span>
           </label>
         </>}

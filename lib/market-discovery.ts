@@ -30,6 +30,10 @@ export function hasVisitorInformation(facts: ClubDiscovery): boolean {
 // Describe the destination accurately when the path goes through an association or a form.
 export function contactLabel(url: string) {
   const { hostname, pathname } = new URL(url);
+  if (hostname === 'gulfportdragway.com' && pathname.endsWith('/Memorial-Day-Blowout-2.jpg')) return 'Asgard information line on flyer (image)';
+  if (hostname === 'www.vipride.net' && pathname === '/charity.html') return 'Find MCA’s charity email';
+  if (hostname === 'www.instagram.com' && pathname === '/p/DfumDlDFe2k/embed/') return 'Joint Toy Run inquiry line (Instagram flyer, sign-in may be required)';
+  if (hostname === 'www.instagram.com' && pathname === '/p/DfTFN1GxnD4/') return 'Anniversary discussion (Instagram sign-in required to comment)';
   if (hostname === 'northtxpgr.org' && pathname === '/contact-us/') return 'General volunteer inquiries';
   if (hostname === 'bacaworld.org' && pathname === '/indiana/contact-indiana-state-president/') return 'Ask the Indiana state president';
   if (hostname === 'services.americanmotorcyclist.com') return 'Club contact via AMA';
@@ -38,6 +42,10 @@ export function contactLabel(url: string) {
   if (hostname === 'results.ama-d36.org' && pathname.endsWith('.pdf')) return 'Race contact and rules (PDF)';
   if (hostname === 'www.woodscyclecountry.com') return 'Ask the sponsoring dealer';
   if (hostname === 'www.facebook.com' || hostname === 'facebook.com') {
+    if (pathname.endsWith('/4542064832678862/')) return 'Columbus event contact on flyer (Facebook sign-in may be required)';
+    if (pathname.endsWith('/1213583517467832/') || pathname.endsWith('/1121101586921778/')) {
+      return 'Club event discussion (Facebook sign-in required to comment)';
+    }
     return pathname.startsWith('/groups/') ? 'Find the club group (Facebook sign-in may be required)' : 'Club on Facebook (sign-in may be required)';
   }
   if (hostname === 'www.ppimrg.com') return 'Find the chapter group';

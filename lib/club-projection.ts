@@ -9,6 +9,9 @@ import { getClubImages, getPrimaryImagePath } from './images';
 export function displayCategory(club: Club) {
   const { kind, activities } = approvedDiscoveryFacts(club);
   if (kind === 'volunteer') return KIND_LABELS.volunteer;
+  if (club.main_category === 'Sports club' && club.editorial?.listingStatus === 'confirmed-club') {
+    return kind && kind !== 'other' ? KIND_LABELS[kind] : 'Motorcycle club';
+  }
   if (club.main_category === 'Sport/Racing Motorcycle club' && activities?.length && !activities.includes('racing')) {
     return kind && kind !== 'other' ? KIND_LABELS[kind] : ACTIVITY_LABELS[activities[0]];
   }

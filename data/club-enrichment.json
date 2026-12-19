@@ -4977,9 +4977,11 @@
       "description": "Second to None MC is an Anchorage motorcycle club focused on sobriety and recovery. Its stated purpose draws on principles used in 12-step programs. The club offers fellowship to motorcyclists working toward a clean and sober life, and describes members as supporting and encouraging others in recovery through the example of their own daily conduct.",
       "website": "https://www.secondtononemcalaska.com/",
       "discovery": {
-        "contactGuidance": "Look for Second to None M/C – Anchorage, Alaska on Facebook for chapter notices. The website sells merchandise. Keep personal recovery information out of public comments and order forms.",
-        "guestParticipation": "The Anchorage chapter invited followers to its 19th anniversary party on August 15, 2026 and later thanked attendees. Look for a new invitation that specifies whether guests can join a ride or attend a gathering."
-      }
+        "contactGuidance": "For ticket questions, comment on the Anchorage chapter’s latest event notice. The club answered a question from an out-of-town reader on its October 2026 raffle post. Keep personal recovery information out of public comments and shop forms.",
+        "guestParticipation": "The Anchorage chapter invited followers to its 19th anniversary party on August 15, 2026 and later thanked attendees. Look for a new invitation that specifies whether guests can join a ride or attend a gathering.",
+        "contactUrl": "https://www.facebook.com/SecondToNoneMC/posts/come-on-out-to-three-bears-in-chugiak-for-a-chance-to-win-this-bike-second-to-no/1121101586921778/"
+      },
+      "name": "Second to None MC (STNMC)"
     },
     "evidence": [
       {
@@ -4988,7 +4990,8 @@
         "fields": [
           "listingStatus",
           "description",
-          "website"
+          "website",
+          "name"
         ],
         "factNotes": [
           "The official Alaska website identifies Second to None M/C Anchorage, Alaska and uses STNMC on its club merchandise.",
@@ -5036,10 +5039,21 @@
         "factNotes": [
           "The chapter thanked supporters and attendees after the party on August 19, 2026."
         ]
+      },
+      {
+        "url": "https://www.facebook.com/SecondToNoneMC/posts/come-on-out-to-three-bears-in-chugiak-for-a-chance-to-win-this-bike-second-to-no/1121101586921778/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The club replied as author to an out-of-town ticket inquiry on its October 3 Chugiak raffle post. No private message test."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Official replacement site matches full club name, Alaska/Anchorage location and acronym. Description is limited to the published mission and purpose; no clinical claims, sobriety duration, eligibility restrictions, contact details or meeting schedule are inferred. The old domain returned INVALID_ARGUMENT through Firecrawl. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, guestParticipation. December 18 follow-up. Confirmed chapter announcements and the anniversary recap. No general inquiry channel verified. The shop and comments are unsuitable for private information."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Official replacement site matches full club name, Alaska/Anchorage location and acronym. Description is limited to the published mission and purpose; no clinical claims, sobriety duration, eligibility restrictions, contact details or meeting schedule are inferred. The old domain returned INVALID_ARGUMENT through Firecrawl. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, guestParticipation. December 18 follow-up. Confirmed chapter announcements and the anniversary recap. No general inquiry channel verified. The shop and comments are unsuitable for private information. December 19 review. The Anchorage account publicly answered a ticket question. Limit the route to event logistics. No invitation to share personal circumstances or claim of a private inbox."
   },
   {
     "placeId": "ChIJ91UXFuaAa4cR7rmTf_E6DeQ",
@@ -5298,7 +5312,8 @@
         "ridingArea": "MCA’s ride recap follows a route through Hollywood and Beverly Hills, then up Pacific Coast Highway to Malibu. Confirm the start point before arranging a rental in Huntington Beach.",
         "activities": [
           "road-social"
-        ]
+        ],
+        "guestParticipation": "The October 2010 announcement for MCA’s Hollywood charity ride welcomed all motorcycle enthusiasts and directed them to MCA for registration. That invitation has expired. Ask for a new ride notice before booking travel."
       }
     },
     "evidence": [
@@ -5355,10 +5370,30 @@
         "factNotes": [
           "MCA describes the Hollywood and Beverly Hills ride continuing along Pacific Coast Highway."
         ]
+      },
+      {
+        "url": "https://www.newswire.com/newsroom/en/operation-morale-boost-launches-oct-9th-1328693",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Operation Morale Boost announcement dated October 4, 2010 identifies the Hollywood ride, welcomes enthusiasts and directs readers to MCA for registration."
+        ]
+      },
+      {
+        "url": "https://www.vipride.net/charity.html",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "MCA’s Charity page still links to an organizational email for inquiries."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Supplied organization website redirects to its own VIP Ride site, which repeats the exact organization name and Huntington Beach address. Summary describes a motorcycle charity event organization, with no unsupported club membership claims. December 12 follow-up. The dedicated Charity page displays Motorcycle Charity Associates Inc., “please contact us” and a club mail link. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, ridingArea. December 18 follow-up. The live mail link is for inquiries. The Hollywood recap gives a route only. The 2015 Sturgis benefit was a different event and supplies no current rider terms."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Supplied organization website redirects to its own VIP Ride site, which repeats the exact organization name and Huntington Beach address. Summary describes a motorcycle charity event organization, with no unsupported club membership claims. December 12 follow-up. The dedicated Charity page displays Motorcycle Charity Associates Inc., “please contact us” and a club mail link. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance, ridingArea. December 18 follow-up. The live mail link is for inquiries. The Hollywood recap gives a route only. The 2015 Sturgis benefit was a different event and supplies no current rider terms. December 19 review. The Hollywood invitation describes the October 2010 benefit only. The registration page for a new event remains unconfirmed."
   },
   {
     "placeId": "ChIJ33wTX1e35YgRXqiyRvd7CyE",
@@ -5368,8 +5403,9 @@
       "description": "One Blood MC is a Jacksonville motorcycle club. In an interview, club officers described a Harley-Davidson requirement for prospective members and a fourth-Friday bike night. They directed inquiries to social media. Check for a recent announcement from the Jacksonville club before relying on that schedule.",
       "discovery": {
         "bikeRequirements": "In an interview, Jacksonville club officers said prospective members needed a Harley-Davidson. Ask whether that rule is still in effect.",
-        "contactGuidance": "Jacksonville officers directed inquiries to social media. On Instagram, look for OneBloodMC Jax (@onebloodmcjax). Check for a dated chapter notice before counting on a fourth-Friday bike night.",
-        "guestParticipation": "Food vendor CK On Wheels welcomed nonmembers to get food at the Jacksonville annual event on October 30, 2026. That invitation covered food only. Check separately for a guest ride or bike night."
+        "contactGuidance": "Jacksonville officers direct questions to social media. Look for OneBloodMC Jax on Facebook, the account named on the October bike night flyer. Ask which Friday the next event falls on and whether guests need a wristband.",
+        "guestParticipation": "One Blood welcomed riders on any bike to its November 27, 2026 bike night. Officers described a Harley-Davidson requirement for membership. Check the next invitation before heading out.",
+        "contactUrl": "https://www.facebook.com/onebloodmc.jax/"
       }
     },
     "evidence": [
@@ -5401,29 +5437,39 @@
         ]
       },
       {
-        "url": "https://www.instagram.com/onebloodmcjax/",
-        "checkedAt": "2026-12-18",
+        "url": "https://www.facebook.com/onebloodmc.jax/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "OneBloodMC Jax publishes local Jacksonville notices under the name given on the club’s October flyer."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/onebloodmc.jax/posts/pfbid03UxQfqvd84HBB8qA2Fhdv4gD83Gd97duHJ8mofQPp9xzMZ5oX52jjLgSwjwz6UQBl",
+        "checkedAt": "2026-12-19",
         "fields": [
           "discovery.contactGuidance"
         ],
         "factNotes": [
-          "OneBloodMC Jax uses the onebloodmcjax Instagram handle and lists the previously recorded club domain. Its public profile does not establish a usable inquiry option."
+          "The October 23 Jacksonville flyer identifies the Facebook name and cites an annual wristband offer."
         ]
       },
       {
-        "url": "https://www.facebook.com/ck.onwheels/posts/bikes-wings-good-vibes-ck-on-wheels-is-pulling-up-today-for-the-one-blood-motorc/1672760460887210/",
-        "checkedAt": "2026-12-18",
+        "url": "https://www.facebook.com/onebloodmc.jax/posts/pfbid02mmbWE8s31r1Jj7c52rxmMTwZ6mfTNs9FwrNoUaGJQK7PXopPRGo2nLNEraFpBJ3Ll",
+        "checkedAt": "2026-12-19",
         "fields": [
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "CK On Wheels identified the One Blood Motorcycle Club annual event in Jacksonville on October 30, 2026.",
-          "The vendor explicitly invited nonmembers to get food."
+          "The Jacksonville club’s November 27, 2026 poster explicitly invited all bikes and community riders for that evening."
         ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Official One Blood MC homepage metadata identifies the exact Jacksonville street address and supports the club-specific summary. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements, contactGuidance. December 18 follow-up. Matched the Jacksonville social identity. No general messaging option verified. Keep the old domain on hold and retain the officer interview for prospective members."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Official One Blood MC homepage metadata identifies the exact Jacksonville street address and supports the club-specific summary. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements, contactGuidance. December 18 follow-up. Matched the Jacksonville social identity. No general messaging option verified. Keep the old domain on hold and retain the officer interview for prospective members. December 19 review. The officer interview directs people to Facebook. The October flyer identifies the Jacksonville account and the November invitation distinguishes bike night from joining. No message delivery or monthly schedule assumed."
   },
   {
     "placeId": "ChIJjbOSele-Z0gR1dkBVwPfUzM",
@@ -6025,7 +6071,9 @@
     "changes": {
       "description": "Tru Ryderz Motorcycle Club began in Columbus in September 2002. An official chapter history describes nine founding men and says women began joining later that year. It also records the Columbus group's support for civic organizations through donated time and money. The same history describes the club's later expansion to chapters in other states, placing the Columbus organization at the start of that development.",
       "discovery": {
-        "contactGuidance": "Look for Tru Ryderz MC under Columbus Bikers’ Alliance on the Georgia Council list. The chapter history also names Atlanta and Fort Valley. Check who is hosting before traveling. The council handles scheduling and administration, so seek a Columbus chapter notice for guest terms."
+        "contactGuidance": "Use the “POC” line at the foot of the Columbus chapter’s 2026 anniversary flyer for event questions. The number in the hotel box is for rooms. Ask which gathering is open to visitors before making a reservation.",
+        "contactUrl": "https://www.facebook.com/groups/2745917682293595/posts/4542064832678862/",
+        "guestParticipation": "The Columbus chapter’s 2021 blessing welcomed motorcycles, cars and bicycles. Its September 2026 anniversary listed a Friday meet-and-greet separately from Saturday’s clubhouse party. Check the next notice for eligible vehicles and guest entry."
       }
     },
     "evidence": [
@@ -6073,10 +6121,32 @@
         "factNotes": [
           "The council describes its contact as covering calendar, website, scheduling, promotions and administration."
         ]
+      },
+      {
+        "url": "https://www.facebook.com/groups/2745917682293595/posts/4542064832678862/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Tru Ryderz Columbus mother chapter flyer for September 18–20, 2026 distinguishes the chapter event contact from the hotel and lists separate Friday and Saturday gatherings."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/Tru1224/posts/pfbid02ABk2YtF2r4NDh2fzrH1BqcgeEAeDytizqfrNepRcNdpSiewLBYkxg35EoeWjnQBSl",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Columbus chapter invited motorcycles, cars and bicycles to the 2021 blessing."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Source is an official affiliated chapter's account of the Columbus mother organization, not facts from a different local chapter transferred by name. All facts are historical and attributed as such. No personal names, military credentials, current roster, district count, unsupported superlatives or phone change added. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance. December 18 follow-up. A council listing confirms the Columbus affiliation. The administrative inbox and other chapters do not establish a local inquiry route."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Source is an official affiliated chapter's account of the Columbus mother organization, not facts from a different local chapter transferred by name. All facts are historical and attributed as such. No personal names, military credentials, current roster, district count, unsupported superlatives or phone change added. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance. December 18 follow-up. A council listing confirms the Columbus affiliation. The administrative inbox and other chapters do not establish a local inquiry route. December 19 review. The mother chapter names a point of contact on its Columbus anniversary flyer. Use only for event inquiries. Do not reproduce the individual’s details or transfer past entry terms."
   },
   {
     "placeId": "ChIJj85T5rZx2EcRs3nlGv4cyaQ",
@@ -6892,10 +6962,11 @@
     "changes": {
       "description": "Association Motorcycle Club is a Jonesboro-area club associated with the community’s annual toy run. In 2025, it joined District 2 A.B.A.T.E. of Arkansas for the 41st event. More than 100 motorcycles took part, and riders brought new toys or contributed cash. The donated toys were taken to Southwest Church for distribution to children at Christmas.",
       "discovery": {
-        "guestParticipation": "For the 2025 Jonesboro Toy Run, riders brought a new unwrapped toy or $10 cash. The November 2026 benefit concert also offered entry for an unwrapped toy or $10, with a 21+ limit for the show. Ask A.B.A.T.E. District 2 about age and donation rules for the next ride.",
+        "guestParticipation": "The 42nd Toy Run on November 21, 2026 asked for a new unwrapped toy or $10. The flyer listed 10 a.m. registration at Osment Harley-Davidson and a 2 p.m. departure. The 21+ rule applied to the benefit concert. Check the next ride’s age rules separately.",
         "ridingArea": "The 2025 Toy Run went from the Harley-Davidson dealership in Jonesboro to Clopton Clinic. Organizers took donations to Southwest Church after the ride.",
-        "contactGuidance": "Look up “District 2 Jonesboro” in the December 2026 A.B.A.T.E. newsletter for Toy Run questions. The district holds its own meetings at the Association clubhouse. Check separately before visiting the club.",
-        "eventContactUrl": "http://www.arkansasabate.org/Newsletter/December%202026.pdf"
+        "contactGuidance": "For the Jonesboro Toy Run, use “For Info Call” above the sponsors on the joint Association M/C and A.B.A.T.E. flyer. Both the 41st and 42nd runs listed that line. Ask where to check in and whether passengers need a second donation. District 2 is the ride partner.",
+        "eventContactUrl": "http://www.arkansasabate.org/Newsletter/December%202026.pdf",
+        "contactUrl": "https://www.instagram.com/p/DfumDlDFe2k/embed/"
       }
     },
     "evidence": [
@@ -6946,10 +7017,32 @@
           "The Jonesboro event listing dates the Jasmine Cain Toy Run party to November 13, 2026.",
           "The 21-and-over show offered admission for one unwrapped toy or $10."
         ]
+      },
+      {
+        "url": "https://www.instagram.com/p/DfumDlDFe2k/embed/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Osment shared the 42nd Toy Run flyer naming Association M/C and A.B.A.T.E. District 2. The flyer gives the joint inquiry line, donation, check-in and departure times. The dealer caption has a different phone number."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/groups/897197663945795/posts/2711963442469199/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The co-issued 41st ride flyer shows the same information number as the 42nd."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred. December 18 follow-up. The show and ride had similar donation amounts. No ride age limit inferred from the concert and no direct chapter contact confirmed."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred. December 18 follow-up. The show and ride had similar donation amounts. No ride age limit inferred from the concert and no direct chapter contact confirmed. December 19 review. Two consecutive joint Association MC flyers publish the same ride inquiry line. Who answers is unknown. Neither the line nor District 2 is represented as a membership contact."
   },
   {
     "recordNamespace": "clubs.json",
@@ -21281,8 +21374,9 @@
     "changes": {
       "description": "Scorpions MC Oakland County is listed in South Lyon, Michigan. A motorcycle calendar advertised the chapter’s 2025 pig roast and motorcycle giveaway there, and a music listing advertised another pig roast in 2026. ABATE of Michigan recognizes the chapter as a sustaining member. The Motorcycle Riders Foundation also listed it as a Michigan sustaining member in October 2026.",
       "discovery": {
-        "guestParticipation": "The September 2025 pig roast in South Lyon was public. In November 2026 the chapter offered bike lift raffle tickets at the door of its memorial wild game dinner and later thanked attendees. Check guest entry for each new event separately.",
-        "contactGuidance": "Check the chapter name on the notice. ABATE of Michigan lists Scorpions MC in Oakland County, and the chapter posts as Scorpions M/C Oakland County on Facebook. Look for the South Lyon event location and a new invitation before traveling."
+        "guestParticipation": "The September 2025 pig roast in South Lyon was public. For the September 2026 party, riders could buy advance tickets from a chapter member or pay at the gate. The November 2026 dinner had separate raffle tickets at the door. Check each new invitation for admission terms.",
+        "contactGuidance": "Ask about gate times or tickets in the comments on the Oakland County chapter’s latest event notice. The chapter answered a raffle timing question on its September party post. Comments are public, so leave out personal details.",
+        "contactUrl": "https://www.facebook.com/100064485846130/posts/here-it-is-folks-september-12th-2026-were-doing-it-again-oakland-county-scorpion/1213583517467832/"
       }
     },
     "evidence": [
@@ -21363,28 +21457,49 @@
         ]
       },
       {
-        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037czkqA7dJ6EhFHtNCP43KV6EPUYg4nRaeBqW9NyNd4jurYKNVmgtvvVckGG5yDfFl&id=100064485846130",
-        "checkedAt": "2026-12-18",
+        "url": "https://www.facebook.com/100064485846130/posts/here-it-is-folks-september-12th-2026-were-doing-it-again-oakland-county-scorpion/1213583517467832/",
+        "checkedAt": "2026-12-19",
         "fields": [
-          "discovery.guestParticipation"
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
         ],
         "factNotes": [
-          "The November 2026 Oakland County dinner notice advertised bike lift raffle tickets at the door."
+          "The Oakland County page answered a raffle timing question as the author in the September 12 party discussion. This is a public channel only."
         ]
       },
       {
-        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TSm8U4s4c2JUV4rhQWEp69QZhUqPBVtVt93j9xgeNNU7eVhNQtZHmZRu4q4Ro1nVl&id=100064485846130",
-        "checkedAt": "2026-12-18",
+        "url": "https://www.facebook.com/100064485846130/posts/one-week-away-folks-gates-open-at-4pm-first-band-5-becomes-west-takes-the-stage/1361701875989328/",
+        "checkedAt": "2026-12-19",
         "fields": [
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "The Oakland County chapter thanked attendees, members and supporters of the November memorial wild game dinner."
+          "Chapter notice offered presale through members and same-day admission at the gate."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/100064485846130/posts/pfbid037czkqA7dJ6EhFHtNCP43KV6EPUYg4nRaeBqW9NyNd4jurYKNVmgtvvVckGG5yDfFl",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The chapter advertised raffle tickets at the door for its November memorial dinner."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/100064485846130/posts/pfbid02TkZejaAXcFefsjvzqiv8wqi2RXom26BQJF8brMJuqceUYQ4e3REje49UAQYZnxyCl",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The chapter thanked guests following the November dinner."
         ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for guestParticipation. December 18 follow-up. The chapter’s invitation and recap establish past activity. Neither establishes standing clubhouse access or a general inquiry route."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for guestParticipation. December 18 follow-up. The chapter’s invitation and recap establish past activity. Neither establishes standing clubhouse access or a general inquiry route. December 19 review. Public event questions only. The Oakland County chapter replied as author. Replaced login-only dinner permalinks with accessible versions."
   },
   {
     "recordNamespace": "clubs.json",
@@ -22312,10 +22427,12 @@
           "racing"
         ],
         "bikeRequirements": "For the 2025 Blowout, racers needed a helmet, jacket, boots, full-finger gloves and eye protection. Check the current class rules with the track.",
-        "contactGuidance": "Gulfport Dragway handles race decisions for the Memorial Day Blowout. Ask the track about class eligibility and race registration. The track contact is for the event only.",
+        "contactGuidance": "For Toy Run questions, use the number marked “General” for Asgard MC near the bottom of the 2026 Blowout flyer. The club used that number on its Toy Run flyer too. For race classes and registration, use the track contact.",
         "eventContactUrl": "https://gulfportdragway.com/contact-us/",
-        "guestParticipation": "Riders in the November 2026 Toy Run could give a new toy or money. Gulfport Dragway invited racers to the May 2026 Blowout. Ask the track about race classes and sign-up times. Look for a separate donation notice for the next Toy Run."
-      }
+        "guestParticipation": "The November 2026 Toy Run welcomed everyone and asked for one new toy or $10 per motorcycle. The May 2026 Blowout charged by the person, $20 for Sunday or $50 for the weekend. Check the next flyer for prices and departure times.",
+        "contactUrl": "https://gulfportdragway.com/wp-content/uploads/2026/04/Memorial-Day-Blowout-2.jpg"
+      },
+      "name": "Asgard MC"
     },
     "evidence": [
       {
@@ -22323,7 +22440,8 @@
         "checkedAt": "2026-11-02",
         "fields": [
           "description",
-          "listingStatus"
+          "listingStatus",
+          "name"
         ],
         "factNotes": [
           "Local television identifies Asgard MC as organizer of the 2026 Memorial Day Blowout.",
@@ -22386,10 +22504,33 @@
           "WLOX reports Asgard’s 42nd Toy Run in November 2026, starting in Kiln and heading to Bay St. Louis.",
           "Riders could contribute a new toy or money."
         ]
+      },
+      {
+        "url": "https://gulfportdragway.com/wp-content/uploads/2026/04/Memorial-Day-Blowout-2.jpg",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Asgard MC and Gulfport Dragway published separate general club and track racing numbers. The weekend and Sunday prices were per person."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/BoutsRoutes/posts/get-yourself-in-gear-for-the-42nd-annual-asgard-toy-run-happening-tomorrow-start/1464032955877254/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactGuidance",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Asgard flyer for November 29 repeats the club line for run information. Open invitation with a toy or $10 per motorcycle."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The official venue’s flyers identify Asgard M.C., Gulfport Dragway and the motorcycle drag race schedule for the 2025 event. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred. December 18 follow-up. WLOX identifies the charity route. The track remains a race contact only. No current general inquiry route verified."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. The official venue’s flyers identify Asgard M.C., Gulfport Dragway and the motorcycle drag race schedule for the 2025 event. December 13 follow-up. Use the event partner for event questions only. No club membership contact inferred. December 18 follow-up. WLOX identifies the charity route. The track remains a race contact only. No current general inquiry route verified. December 19 review. The same line appears on two club flyers. Keep the separate track link for racing. No standing invitation or membership claim."
   },
   {
     "recordNamespace": "clubs.json",
@@ -22651,7 +22792,9 @@
       "name": "Bull City Riders Motorcycle Club",
       "description": "Bull City Riders Motorcycle Club is a Durham, North Carolina club founded in 1977. The Durham Arts Council highlighted its history and community role in the 2023 exhibition “Portraits of a Brotherhood.” A 2024 arts grant supported a documentary project about its founders.",
       "discovery": {
-        "contactGuidance": "Look for announcements from Bull City Riders Motorcycle Club under RealBullBusiness on Facebook. The Durham Arts Council listing was for a 2023 portrait exhibition. Before traveling, check that the riders themselves have invited guests and listed an entry time."
+        "contactGuidance": "Sign in to comment on Bull City Riders’ 50th anniversary announcement. Ask which events admit guests and what a ticket covers. Comments are public. Leave out personal details. On Facebook, the club answered a venue question on its 2023 anniversary post as RealBullBusiness.",
+        "contactUrl": "https://www.instagram.com/p/DfTFN1GxnD4/",
+        "guestParticipation": "For the July 17–18, 2026 rally, the Durham club advertised $20 in advance or $25 at the door. The flyer did not specify which gatherings the price covered. The August 7–8 fish fry was a separate invitation to friends and family."
       }
     },
     "evidence": [
@@ -22702,16 +22845,6 @@
         ]
       },
       {
-        "url": "https://durhamarts.org/2023/09/20/bcr-portraits-of-a-brotherhood/",
-        "checkedAt": "2026-12-18",
-        "fields": [
-          "discovery.contactGuidance"
-        ],
-        "factNotes": [
-          "Durham Arts Council dates the gallery exhibition to September through November 2023 and identifies the club founded in 1977."
-        ]
-      },
-      {
         "url": "https://www.facebook.com/RealBullBusiness/",
         "checkedAt": "2026-12-18",
         "fields": [
@@ -22720,10 +22853,61 @@
         "factNotes": [
           "The RealBullBusiness page identifies Bull City Riders Motorcycle Club and carries posts under that name."
         ]
+      },
+      {
+        "url": "https://www.instagram.com/p/DfTFN1GxnD4/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The Durham club invited supporters to save the anniversary dates. Its public thread displayed an existing comment, Reply and a sign-in prompt to comment. No year or price inferred."
+        ]
+      },
+      {
+        "url": "https://www.instagram.com/p/DZF7juLxnPT/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The rally flyer lists $20 advance and $25 at the door alongside a Friday meet-and-greet and Saturday events."
+        ]
+      },
+      {
+        "url": "https://www.instagram.com/p/DZVoFlTvnfJ/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The chapter identifies July 17–18, 2026 as the 49th anniversary weekend."
+        ]
+      },
+      {
+        "url": "https://www.instagram.com/p/DbJubVLxZ-r/",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The August 7–8, 2026 fundraiser announcement invites friends and family to the fish fry."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/RealBullBusiness/posts/pfbid0x9nGUsNVUj372AxZoCzbbymt3yeh6TVe12MraMohvNv1RzAmnmqQuVqfhPC36QBDl",
+        "checkedAt": "2026-12-19",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Bull City Riders responded as the chapter to a Saturday location question in its July 2023 event discussion. No inference about private replies."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance. December 18 follow-up. Matched the Durham club page. Public posts did not establish a working inquiry route or guest admission rules."
+    "verifiedAt": "2026-12-19",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 13 follow-up. New rider guidance is limited to the dated sources for contactGuidance. December 18 follow-up. Matched the Durham club page. Public posts did not establish a working inquiry route or guest admission rules. December 19 review. The chapter’s anniversary announcement displays an active conversation and an explicit option to comment after sign-in. Public event questions only. Neither a reply nor access to a private inbox has been established."
   },
   {
     "recordNamespace": "clubs.json",

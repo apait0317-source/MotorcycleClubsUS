@@ -40,6 +40,19 @@ function profileContact(club: Club) {
   };
 }
 
+// These profiles now answer event questions, often via a dated flyer or a
+// public discussion. Keep the existing placement hold until a separate review.
+const pendingPlacementReview = new Set([
+  'asgard-mc-gulfport-ms',
+  'association-motorcycle-club-jonesboro-ar',
+  'bull-city-riders-durhamnc-durham-nc',
+  'motorcycle-charity-associates-inc-huntington-beach-ca',
+  'one-blood-mc-jacksonville-fl',
+  'scorpions-mc-oakland-county-south-lyon-mi',
+  'stnmc-anchorage-ak',
+  'tru-ryderz-motorcycle-club-columbus-ga',
+]);
+
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
@@ -148,7 +161,7 @@ export default async function ClubPage({ params }: PageProps) {
   const chapterOrg = chapterOrgForId(club.place_id);
   // Profiles can be indexed before their visiting or joining information is ready for ads.
   // Publishing a new contact should never opt a profile into automatic ads.
-  const showAds = isAdEnabled('inline') && Boolean(comparisonRow && hasVisitorInformation(comparisonRow.facts));
+  const showAds = isAdEnabled('inline') && !needsHelp && !pendingPlacementReview.has(club.slug);
   const showDescription = Boolean(club.description) && !amaChartered;
   const cityName = capitalizeCity(club.City);
   // A source used only to remove an unrelated website should not offer that
@@ -356,7 +369,7 @@ export default async function ClubPage({ params }: PageProps) {
                   <dd className="mt-1 flex flex-wrap gap-2">
                     {club.categories.split(',').map((cat) => (
                       <span key={cat.trim()} className="bg-gray-200 text-gray-700 text-sm px-3 py-1 rounded-full">
-                        {cat.trim()}
+                        {cat.trim() === club.main_category ? category : cat.trim()}
                       </span>
                     ))}
                   </dd>

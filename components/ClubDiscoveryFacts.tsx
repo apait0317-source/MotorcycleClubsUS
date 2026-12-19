@@ -8,7 +8,8 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (url === facts.contactUrl) return contactLabel(url);
   if (url === facts.eventContactUrl) return 'Event organizer';
   const { hostname, pathname: path } = new URL(url);
-  if (hostname === 'www.instagram.com') return 'Instagram profile (sign-in may be required)';
+  if (hostname === 'www.instagram.com') return path.startsWith('/p/') ? 'Instagram notice (sign-in may be required)' : 'Instagram profile (sign-in may be required)';
+  if (hostname === 'www.newswire.com' && path.includes('operation-morale-boost')) return 'October 2010 ride announcement';
   if (hostname === 'www.facebook.com') return 'Facebook notice (sign-in may be required)';
   if (hostname === 'www.youtube.com') return 'Officer interview';
   if (hostname === 'results.ama-d36.org' && path.endsWith('.pdf')) return 'District 36 archived flyer (PDF, HTTP)';
@@ -50,7 +51,8 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
   if (!Object.keys(facts).length) return null;
   const eventContact = facts.eventContactUrl;
   const calendarLabel = facts.calendarUrl && calendarTitle(facts.calendarUrl);
-  const checkedContact = sources.contactUrl?.find(source => source.url === facts.contactUrl);
+  const checkedContact = sources.contactUrl?.filter(source => source.url === facts.contactUrl)
+    .sort((a, b) => b.checkedAt.localeCompare(a.checkedAt))[0];
   const checkedCalendar = sources.calendarUrl?.find(source => source.url === facts.calendarUrl);
   const items = [
     ['How to follow up', facts.contactGuidance, 'contactGuidance'],
@@ -89,7 +91,11 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
           <div key={field}>
             <dt className="font-semibold">{label}</dt>
             <dd className="text-gray-700">{value}
-              {sources[field]?.map(source => (
+              {sources[field]?.filter(source =>
+                // The contact button just above already cites this exact check.
+                field !== 'contactGuidance' || source.url !== checkedContact?.url ||
+                  source.checkedAt !== checkedContact.checkedAt
+              ).map(source => (
                 <span key={source.url + source.checkedAt} className="block text-sm text-gray-600 mt-1">
                   <a href={source.url} target="_blank" rel="noopener noreferrer nofollow external" className="text-amber-800 underline break-words">
                     Published source<span className="sr-only"> for {label}</span> · {sourceLabel(source.url, facts)}
