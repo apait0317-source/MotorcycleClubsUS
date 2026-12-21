@@ -198,6 +198,22 @@ test('a published restriction is visible alongside the guest filter contact', as
   assert.equal(page('[data-visitor-details] a').first().attr('href'), 'https://bkny7.com/contact-us');
 });
 
+// Exercise the fallback even when the live directory has no outstanding gaps.
+async function withoutVisitorEvidence(slug: string, missing: 'participation' | 'contact') {
+  const review = getClubBySlug(slug)!.editorial!;
+  const evidence = review.evidence;
+  const fields = missing === 'contact' ? ['discovery.contactUrl']
+    : ['discovery.guestParticipation', 'discovery.membershipEligibility', 'discovery.bikeRequirements'];
+  try {
+    review.evidence = evidence.filter(source => !source.fields.some(field => fields.includes(field)));
+    const $ = await profile(slug);
+    assert.equal($('[data-visitor-details], ins.adsbygoogle, script[src*="/pagead/js/adsbygoogle.js"]').length, 0);
+    return $;
+  } finally {
+    review.evidence = evidence;
+  }
+}
+
 const profile = async (slug: string) => load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
 
 test('show the whole guest rule in filtered results and keep general contact advice separate', async () => {
@@ -208,7 +224,7 @@ test('show the whole guest rule in filtered results and keep general contact adv
   assert.match(club.text(), /introductions on the road/);
   assert.match(club('[data-visitor-details]').text(), /cruiser over 650 cc/);
   assert.ok(club('a[href="https://ironordermc.net/about-us-iron-order-mc/faqs/"]').length);
-  const adviceOnly = await profile('old-school-dirt-riders-inc-nokomis-fl');
+  const adviceOnly = await withoutVisitorEvidence('old-school-dirt-riders-inc-nokomis-fl', 'participation');
   assert.match(adviceOnly.text(), /Use the AMA charter contact/);
   assert.equal(adviceOnly('[data-visitor-details]').length, 0);
   const filtered = await search({ state: 'nc', q: 'Iron Order', guest: '1' });
@@ -308,7 +324,7 @@ test('partner details help with an event but cannot qualify a club for guest sea
 test('unconfirmed profiles have working recovery paths with real guest results or a guide', async () => {
   for (const slug of ['gideons-motorcycle-club-miami-fl', 'old-school-dirt-riders-inc-nokomis-fl', 'midwest-mc-indianapolis-in']) {
     const club = getClubBySlug(slug)!;
-    const $ = await profile(slug);
+    const $ = await withoutVisitorEvidence(slug, slug.startsWith('old-school') ? 'participation' : 'contact');
     const more = $('a[href^="/search?state="][href$="guest=1"]');
     if (more.length) {
       const query = Object.fromEntries(new URL(more.attr('href')!, SITE_URL).searchParams);
@@ -366,6 +382,41 @@ test('eight visitor follow-ups show dated terms and the scope of each inquiry ro
     const results = await search({ state: club.State, q: club.name, guest: '1' });
     const card = results('a[href="/clubs/' + slug + '"] article');
     assert.ok(card.text().includes(club.discovery!.guestParticipation!), slug);
+  }
+});
+
+test('visitor follow-ups distinguish applications, public discussions and dated event terms', async () => {
+  for (const [slug, label, expected, guest] of [
+    ['american-gold-wing-association-winter-haven-fl', /via AMA/, /June 2024.*\$55 for nonmembers.*required to join the rides/, true],
+    ['american-voyager-association-pembroke-pnes-fl', /application or renewal/, /board page.*motorcycle of any make/, false],
+    ['central-florida-motorcycle-riders-headquarters-orlando-fl', /free Rider account/, /RSVP for public events.*require confirmation/, true],
+    ['gideons-motorcycle-club-miami-fl', /on mobile/, /narrow the browser window.*Margate/, false],
+    ['grand-kankakee-trail-riders-la-porte-in', /via AMA/, /April 18, 2026.*AMA releases.*optional that Saturday/, true],
+    ['marine-riders-michiana-elkhart-in', /email on Facebook/, /October 10, 2026.*\$5 more for a passenger/, true],
+    ['midwest-mc-indianapolis-in', /Rally signup discussion/, /Comments are public.*January 1, 2026.*dart run.*timed run/, true],
+    ['old-school-dirt-riders-inc-nokomis-fl', /via AMA/, /single-weekend membership.*April 2026.*\$80 on race day/, true],
+    ['sarasota-area-dirt-riders-association-arcadia-fl', /via AMA/, /October 2025.*Peewee.*parent had to sign/, true],
+    ['suncoast-brotherhood-tampa-fl', /mail app/, /December 2025.*gift card.*18 for membership/, true],
+    ['treasure-coast-trail-riders-inc-fort-pierce-fl', /via AMA/, /2026 Showdown.*weekend gate access.*race wristbands/, true],
+  ] as const) {
+    const club = getClubBySlug(slug)!;
+    const [audit] = visitorAudit([club], new Date());
+    assert.equal(audit.nextCheck, 'monitor', slug);
+    assert.equal(audit.guestSearchEligible, guest, slug);
+    const $ = await profile(slug);
+    const facts = $('[data-visitor-details]');
+    const button = facts.find('a').first();
+    assert.match(button.text(), label, slug);
+    assert.match(facts.text(), expected, slug);
+    assert.ok(audit.sources.some(s => s.field === 'contactUrl' && s.url === button.attr('href')), slug);
+    const added = audit.sources.filter(s => s.checkedAt === '2026-12-21');
+    assert.ok(added.length, slug);
+    for (const source of added) assert.ok($('a').toArray().some(a => $(a).attr('href') === source.url), source.url);
+    assert.doesNotMatch($.html(), /marineridersmichiana\.org|midwestmc\.com|gktrailriders\.com|factNotes|reviewNote/);
+    const results = await search({ state: club.State, q: club.name, guest: '1' });
+    const card = results('a[href="/clubs/' + slug + '"] article');
+    assert.equal(card.length, Number(guest), slug);
+    if (guest) assert.ok(card.text().includes(club.discovery!.guestParticipation!), slug);
   }
 });
 

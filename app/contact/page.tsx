@@ -1,5 +1,6 @@
 'use client';
 
+import FormDeliveryError from '@/components/FormDeliveryError';
 import { Suspense, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
@@ -64,7 +65,6 @@ function ContactForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       {/* Honeypot: hidden from people, filled by bots. */}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-      {status === 'error' && <div role="alert" className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">{error}</div>}
 
       <div>
         <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
@@ -120,6 +120,7 @@ function ContactForm() {
         />
       </div>
 
+      {status === 'error' && <FormDeliveryError error={error} />}
       <button
         type="submit"
         disabled={status === 'loading'}

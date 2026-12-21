@@ -3808,40 +3808,16 @@
     "expectedName": "*Midwest Mc",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Mid-West Motorcycle Club of Indiana advertised the Hangover Rally in Indianapolis. The New Year’s Day 2026 announcement listed a 9 a.m. start on South Harding Street and mentioned raffles and invited donations. Before planning a trip, look for a new announcement with the current start location and registration rules.",
+      "description": "For Mid-West Motorcycle Club’s Hangover Rally in Indianapolis, check the rally and each run separately. On New Year’s Day 2026, the club kept the 9 a.m. signup and silent auction on the schedule even after calling off the timed run. The dart run was still planned, with cars as well as motorcycles welcome.",
       "name": "Mid-West Motorcycle Club of Indiana",
       "discovery": {
         "ridingArea": "The 2026 Hangover Rally announcement named South Harding Street in Indianapolis as the event location.",
-        "contactGuidance": "For another Hangover Rally, look for a new organizer notice giving the year, staging time and whether there is a ride. The old donation invitation does not establish admission or membership rules."
+        "contactGuidance": "The club replied to a registration suggestion in the December 2026 Hangover Rally discussion. Ask there about advance signup or the status of a run. Comments are public, so leave out personal details.",
+        "contactUrl": "https://www.facebook.com/MidwestMotorcycleClub/posts/1605186854988185/",
+        "guestParticipation": "On January 1, 2026, the club welcomed cars and motorcycles for the dart run. Road conditions canceled the timed run. Check the organizer’s update on the morning of the rally before deciding what to bring."
       }
     },
     "evidence": [
-      {
-        "url": "https://www.midwestmc.com/about",
-        "checkedAt": "2026-11-01",
-        "fields": [
-          "description",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "Founded1923 in Indianapolis; AMA charter81.",
-          "Multibrand motorcycle club.",
-          "History includes hill climbs flat track and motocross.",
-          "Hangover Rally benefits Damar Services.",
-          "Swap meet began1983 and moved to Hendricks County Fairgrounds2021."
-        ]
-      },
-      {
-        "url": "https://www.midwestmc.com/about",
-        "checkedAt": "2026-11-02",
-        "fields": [
-          "name",
-          "listingStatus"
-        ],
-        "factNotes": [
-          "The stored domain identifies the full club name, Indianapolis history and multi-brand focus."
-        ]
-      },
       {
         "url": "https://happeningnext.com/event/hangover-rally-2026-eid3a0d3f46ki",
         "checkedAt": "2026-11-02",
@@ -3854,40 +3830,9 @@
         ]
       },
       {
-        "url": "https://www.midwestmc.com/contact",
-        "checkedAt": "2026-11-28",
-        "fields": [
-          "discovery.contactUrl"
-        ],
-        "factNotes": [
-          "contactUrl: page markup carries a contact form and an email link"
-        ]
-      },
-      {
-        "url": "https://www.midwestmc.com/about",
-        "checkedAt": "2026-12-12",
-        "fields": [
-          "discovery.bikeRequirements"
-        ],
-        "factNotes": [
-          "“We are multi-brand motorcycle club.”"
-        ]
-      },
-      {
-        "url": "https://www.midwestmc.com/_files/ugd/a46bb3_4b15772929a7466c8374ce72133d8a22.pdf",
-        "checkedAt": "2026-12-12",
-        "fields": [
-          "discovery.guestParticipation"
-        ],
-        "factNotes": [
-          "The Hangover Rally page links these as current timed run rules. Entrant classes are determined at registration and a liability release is mandatory."
-        ]
-      },
-      {
         "url": "https://happeningnext.com/event/hangover-rally-2026-eid3a0d3f46ki",
         "checkedAt": "2026-12-18",
         "fields": [
-          "description",
           "listingStatus",
           "discovery.ridingArea"
         ],
@@ -3898,18 +3843,33 @@
         ]
       },
       {
-        "url": "https://happeningnext.com/event/hangover-rally-2026-eid3a0d3f46ki",
-        "checkedAt": "2026-12-18",
+        "url": "https://www.facebook.com/MidwestMotorcycleClub/posts/1605186854988185/",
+        "checkedAt": "2026-12-21",
         "fields": [
+          "discovery.contactUrl",
           "discovery.contactGuidance"
         ],
         "factNotes": [
-          "The January 2026 listing advertises raffles and invites donation inquiries. Its time and address apply only to that rally."
+          "The club invited riders on December 1, 2026 and replied to an online registration suggestion on December 14."
+        ]
+      },
+      {
+        "url": "https://www.facebook.com/MidwestMotorcycleClub/posts/1306401128200094/",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "description",
+          "listingStatus",
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The January 1, 2026 post retained signup at 9 a.m. and the auction.",
+          "Road conditions caused the timed run cancellation.",
+          "The club still planned a dart run for motorcycles and cars."
         ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. “We are multi-brand motorcycle club.” December 18. The Wix site is disconnected. Preserve its historical citations but withdraw the form, bike and timed run instructions. Rechecked the rally announcement. It establishes plans only.",
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "Backup proposal independently reviewed from official organization site; no phone or website substitution. Identity aligns with supplied name and city. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 12 follow-up. “We are multi-brand motorcycle club.” December 18. The Wix site is disconnected. Preserve its historical citations but withdraw the form, bike and timed run instructions. Rechecked the rally announcement. It establishes plans only. December 21 review. The club replied publicly to a signup suggestion on December 14. This is a public event thread. The disconnected domain stays withheld.",
     "recordNamespace": "clubs.json",
     "expectedSlug": "midwest-mc-indianapolis-in",
     "expectedState": "in"
@@ -13717,7 +13677,10 @@
           "touring"
         ],
         "membershipEligibility": "The US membership page lists $25 for an individual or a couple at the same address. Check handling charges before paying.",
-        "ridingArea": "The association advertises Mansfield, Pennsylvania for its June 2027 international rally. Pembroke Pines is the headquarters listed in the bylaws."
+        "ridingArea": "The association advertises Mansfield, Pennsylvania for its June 2027 international rally. Pembroke Pines is the headquarters listed in the bylaws.",
+        "contactUrl": "https://www.amervoyassoc.org/membership_form.php",
+        "contactGuidance": "Choose new membership or renewal on the application. For a question before paying, use the email link under Chapter Development & Membership Recruitment on the board page.",
+        "bikeRequirements": "You can apply with a motorcycle of any make. You don’t need a Kawasaki Voyager."
       }
     },
     "evidence": [
@@ -13800,10 +13763,42 @@
         "factNotes": [
           "The association asks applicants to complete the required form fields before payment."
         ]
+      },
+      {
+        "url": "https://www.amervoyassoc.org/membership_form.php",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The application accepts new members and renewals and welcomes all motorcycle brands."
+        ]
+      },
+      {
+        "url": "https://www.amervoyassoc.org/bylaws.php",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "Articles 2 and 3 describe the association and membership regardless of motorcycle make."
+        ]
+      },
+      {
+        "url": "https://www.amervoyassoc.org/board.php",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The board directory provides an email link for Chapter Development & Membership Recruitment."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. Checked the application, bylaws and board contact route. Rally entry remains a separate question."
   },
   {
     "recordNamespace": "clubs.json",
@@ -14538,8 +14533,11 @@
         ],
         "membershipEligibility": "The free Rider tier includes public event RSVPs. Supporter adds priority for limited rides. Crew roles are by invitation.",
         "bikeRequirements": "CFMR welcomes different makes and models and asks riders to bring a road-ready motorcycle.",
-        "ridingArea": "The December 2025 restaurant tour included Orlando and a one-night Winter Park listing. Confirm the current gathering point.",
-        "calendarUrl": "https://www.cfmrhq.com/events"
+        "ridingArea": "For a paved ride, look for the Apopka Loop in the route library. The Ocala Forest option includes mixed terrain. Check the event listing for the actual meeting point.",
+        "calendarUrl": "https://www.cfmrhq.com/events",
+        "contactUrl": "https://www.cfmrhq.com/auth/signup",
+        "contactGuidance": "Choose the free Rider account to RSVP. The signup form asks for your name and email. The phone field is optional.",
+        "guestParticipation": "New riders can RSVP for public events with a free Rider account. Some events also require confirmation. Check the event page before leaving and ask which pace group to join at the ride briefing."
       },
       "name": "Central Florida Motorcycle Riders"
     },
@@ -14587,7 +14585,6 @@
         "checkedAt": "2026-12-18",
         "fields": [
           "description",
-          "discovery.ridingArea",
           "discovery.calendarUrl"
         ],
         "factNotes": [
@@ -14616,10 +14613,52 @@
         "factNotes": [
           "The FAQ describes groups by pace and accepts road-ready bikes across makes and models."
         ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/auth/signup",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Rider signup is free, requires name and email and marks phone optional."
+        ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/membership",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Rider membership links to signup and includes public event RSVPs."
+        ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The FAQ welcomes new riders and describes RSVPs, confirmation for some events, briefings and pace groups."
+        ]
+      },
+      {
+        "url": "https://www.cfmrhq.com/routes",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The route library lists a paved Apopka Loop and mixed terrain in Ocala Forest."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review. A past Orlando stop supports the area. Drop the headquarters claim and do not repurpose a sponsor email for visitors. Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review. A past Orlando stop supports the area. Drop the headquarters claim and do not repurpose a sponsor email for visitors. Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. Replaced the old dinner stop with the route library and verified the free public event signup path. No walk-in access assumed."
   },
   {
     "recordNamespace": "clubs.json",
@@ -15015,7 +15054,9 @@
       "discovery": {
         "kind": "traditional-mc",
         "membershipEligibility": "The club describes a Christian mission and welcomes men and women from different riding backgrounds. Ask about the process for a particular chapter.",
-        "ridingArea": "The club lists Margate for headquarters, Orlando for Central Florida and a separate Jacksonville chapter."
+        "ridingArea": "The club lists Margate for headquarters, Orlando for Central Florida and a separate Jacksonville chapter.",
+        "contactUrl": "https://www.gideonsmcusa.com/",
+        "contactGuidance": "On a phone, scroll below the store to “Contact us.” If the form is missing on desktop, narrow the browser window. Include a reply address and say whether you want Margate headquarters or a local chapter."
       }
     },
     "evidence": [
@@ -15079,10 +15120,21 @@
           "It identifies as a Christian motorcycle ministry.",
           "It welcomes men and women from different riding backgrounds."
         ]
+      },
+      {
+        "url": "https://www.gideonsmcusa.com/",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The public Contact us form below the store was visible at 390 and 435 pixels and hidden at 770, 1100 and 1400 pixels."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. The public contact form appeared at phone widths only. The membership form serves a different purpose."
   },
   {
     "recordNamespace": "clubs.json",
@@ -15583,7 +15635,11 @@
       "discovery": {
         "kind": "advocacy",
         "calendarUrl": "https://suncoastbrotherhood.com/",
-        "ridingArea": "The December 2026 calendar places meetings in Dunedin. Use the calendar to distinguish a general meeting from a board session or an annual ride."
+        "ridingArea": "The December 2026 calendar places meetings in Dunedin. Use the calendar to distinguish a general meeting from a board session or an annual ride.",
+        "contactUrl": "https://suncoastbrotherhood.com/contact.php",
+        "contactGuidance": "Choose Meetings or Events under “Send Us An Email.” The form opens a draft in your email app. Review it and press send there.",
+        "guestParticipation": "The Pinellas chapter asks each Toy Run participant to sign a registration form and donate $10 plus a gift. For the December 2025 run, Dunedin specified cash and a new unwrapped toy or gift card. Check the next notice before buying a gift.",
+        "membershipEligibility": "The Pinellas chapter sets a minimum age of 18 for membership. Its bylaws describe a 30–90 day probationary period that the board can extend."
       },
       "website": "https://suncoastbrotherhood.com/"
     },
@@ -15636,10 +15692,53 @@
         "factNotes": [
           "The 2025 city notice gives 9 a.m. signup and noon departure."
         ]
+      },
+      {
+        "url": "https://suncoastbrotherhood.com/contact.php",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The Meetings and Events categories are available in a mailto form that hands off to the visitor’s email application."
+        ]
+      },
+      {
+        "url": "https://suncoastbrotherhood.com/docs/2023-08-23-scbh-bylaws.pdf#page=6",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Section 3.B requires Toy Run registration, a signature, $10 and a child’s gift.",
+          "Section 2.A sets probation at 30–90 days with extensions by board majority."
+        ]
+      },
+      {
+        "url": "https://suncoastbrotherhood.com/docs/scbh-constitution-05.16.13-final.pdf#page=3",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Article III(A) restricts chapter membership to adults age 18 or older."
+        ]
+      },
+      {
+        "url": "https://www.dunedin.gov/Events-directory/2025-Events-Meetings/2025-Special-Events/Suncoast-Brotherhoods-45th-Annual-Motorcycle-Toy-Run",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The city’s December 21, 2025 listing specified $10 cash per person and a new unwrapped toy or gift card."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. Distinguished the Pinellas chapter’s membership age rule from attendance at one city-listed charity ride. The email form opens a draft."
   },
   {
     "recordNamespace": "clubs.json",
@@ -17429,7 +17528,7 @@
     "expectedName": "Grand Kankakee Trail Riders",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Grand Kankakee Trail Riders is an off-road riding club associated with the Sand Goblin Enduro and Sand Booger Family Trail Ride near Roselawn, Indiana. The club says it works with landowners for events instead of maintaining designated club grounds. AMA District 17’s 2026 schedule marks the Sand Goblin Enduro as run. The club describes the Sand Booger as a noncompetitive family trail ride.",
+      "description": "Grand Kankakee Trail Riders offered two different ways to ride near Roselawn in April 2026. Families could repeat a marked 18-mile loop at their own pace on Saturday. The club billed that ride as noncompetitive. Riders looking to race should check the Sand Goblin Enduro listing and ask about bike requirements before unloading.",
       "discovery": {
         "ridingArea": "Grand Kankakee held the 2026 Sand Goblin Enduro near Roselawn, Indiana.",
         "activities": [
@@ -17437,7 +17536,7 @@
         ],
         "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c93e-86ab-0b404320c2d6",
         "bikeRequirements": "The 2024 Sand Goblin Enduro required a headlight, taillight and license plate. Ask for the next rule sheet before choosing a bike.",
-        "guestParticipation": "For the 2024 Sand Booger family event, riders could choose an exhibition class. AMA and district memberships were optional that Saturday. Ask for the next flyer and check the Sunday enduro separately."
+        "guestParticipation": "The April 18, 2026 Sand Booger Family Trail Ride welcomed all ages and skill levels. Riders paid $25, registered and completed AMA releases. AMA membership was optional that Saturday. Check the Sunday enduro rules separately."
       }
     },
     "evidence": [
@@ -17445,7 +17544,6 @@
         "url": "https://gktrailriders.com/about-us",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -17458,7 +17556,6 @@
         "url": "https://m.amadistrict17.com/services/2026schedule.htm",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -17469,7 +17566,6 @@
         "url": "https://gktrailriders.com/annual-events",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -17481,7 +17577,8 @@
         "checkedAt": "2026-12-12",
         "fields": [
           "discovery.ridingArea",
-          "discovery.activities"
+          "discovery.activities",
+          "description"
         ],
         "factNotes": [
           "The AMA District 17 2026 enduro table marks the Sand Goblin Enduro, GKTR, Roselawn IN as run."
@@ -17508,18 +17605,21 @@
         ]
       },
       {
-        "url": "http://www.gktrailriders.com/images/booger_flyer_layout_2024.pdf",
-        "checkedAt": "2026-12-13",
+        "url": "https://www.facebook.com/gktrailrider/posts/sand-booger-family-trail-ride-a-day-of-off-road-funsaturday-april-18looking-for-/1485204213394858/",
+        "checkedAt": "2026-12-21",
         "fields": [
+          "description",
           "discovery.guestParticipation"
         ],
         "factNotes": [
-          "The club’s 2024 Sand Booger Saturday flyer invited X-class exhibition riders and made AMA and district membership optional."
+          "The April 18 Sand Booger was a noncompetitive family ride open to all ages and skill levels.",
+          "The marked 18-mile loop could be repeated at each rider’s pace.",
+          "Saturday required registration, $25 and AMA releases. AMA membership was optional."
         ]
       }
     ],
-    "verifiedAt": "2026-12-13",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements, guestParticipation."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. December 12 follow-up. Use the AMA charter for inquiries. No open ride was inferred. December 13 follow-up. New rider guidance is limited to the dated sources for bikeRequirements, guestParticipation. December 21 review. Used the club’s 2026 Saturday notice in place of inaccessible 2024 terms. Sunday equipment rules remain unconfirmed."
   },
   {
     "recordNamespace": "clubs.json",
@@ -17604,11 +17704,12 @@
     "expectedName": "Marine Riders Michiana",
     "listingStatus": "confirmed-club",
     "changes": {
-      "description": "Marine Riders Michiana is an Elkhart-area motorcycle organization. A 2014 VFW publication says it was founded in 2009 by riders from northern Indiana and southern Michigan and reported its sponsorship of a residence at the VFW National Home. A 2024 calendar advertised its annual poker run in Elkhart. Its public podcast listed episodes in 2025 and describes riding and preserving veterans’ legacies.",
+      "description": "Marine Riders Michiana organizes benefit rides around Elkhart. For its June 2026 poker run, riders could check in at 10:30 a.m. before the noon departure. For the October Toys for Tots ride, the club gave passengers a separate price and offered a gift option. Ask which donations the next ride accepts before buying a toy.",
       "discovery": {
-        "membershipEligibility": "Marines can join with a DD214 that confirms their service. The club does not consider anyone with a bad conduct discharge.",
-        "bikeRequirements": "Members need a motorcycle that can handle highway speeds. Any manufacturer is fine.",
-        "contactUrl": "https://marineridersmichiana.org/contact.html"
+        "contactUrl": "https://www.facebook.com/MarineRidersMichiana",
+        "contactGuidance": "Look in the Elkhart club’s Facebook contact details for its email. Ask whether passengers can join the next benefit ride and where to check in.",
+        "ridingArea": "The club’s 2026 poker run and Toys for Tots ride both started in Elkhart. Confirm the new staging address before heading out.",
+        "guestParticipation": "For the October 10, 2026 Toys for Tots ride, the club invited riders and passengers. The flyer asked for $20 per rider and $5 more for a passenger, or an unwrapped gift of equivalent value."
       }
     },
     "evidence": [
@@ -17616,7 +17717,6 @@
         "url": "https://vfwmi.us/uploads/mov%20julaugsept%202014.pdf",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -17629,7 +17729,6 @@
         "url": "https://www.cyclefish.com/motorcycle_events/pasts/page/34?category_id=2&order=creation_date%20DESC&state=0",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -17640,7 +17739,6 @@
         "url": "https://podcastaddict.com/podcast/the-marine-riders-michiana/5993203",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -17651,7 +17749,6 @@
         "url": "https://www.charitynavigator.org/ein/462211329",
         "checkedAt": "2026-11-02",
         "fields": [
-          "description",
           "listingStatus"
         ],
         "factNotes": [
@@ -17659,38 +17756,47 @@
         ]
       },
       {
-        "url": "https://marineridersmichiana.org/about.html",
-        "checkedAt": "2026-11-28",
+        "url": "https://www.facebook.com/MarineRidersMichiana",
+        "checkedAt": "2026-12-21",
         "fields": [
-          "discovery.membershipEligibility"
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
         ],
         "factNotes": [
-          "membershipEligibility: page text reads \"Membership is open to Marines who can show a DD214 confirming their service.\""
+          "The Elkhart organization lists an email in its contact details independent of the parked website."
         ]
       },
       {
-        "url": "https://marineridersmichiana.org/",
-        "checkedAt": "2026-11-28",
+        "url": "https://www.facebook.com/MarineRidersMichiana/posts/join-us-saturday/1608363137999134/",
+        "checkedAt": "2026-12-21",
         "fields": [
-          "discovery.bikeRequirements"
+          "description",
+          "listingStatus",
+          "discovery.guestParticipation",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "bikeRequirements: page text reads \"You must own a motorcycle capable of handling highway speeds\""
+          "The October 7 invitation advertises the October 10, 2026 Toys for Tots ride from Elkhart.",
+          "The flyer lists $20 per rider and $5 more per passenger.",
+          "An unwrapped gift of equal value is an alternative."
         ]
       },
       {
-        "url": "https://marineridersmichiana.org/contact.html",
-        "checkedAt": "2026-11-28",
+        "url": "https://www.instagram.com/reel/DYDNGnHIPpq/",
+        "checkedAt": "2026-12-21",
         "fields": [
-          "discovery.contactUrl"
+          "description",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "contactUrl: page text reads \"Interested in joining? If you are a United States Marine with a motorcycle that can handle highway speeds, email us\""
+          "The Marine Riders Michiana podcast promoted the June 13, 2026 poker run in Elkhart.",
+          "Check-in was at 10:30 a.m.",
+          "The published departure time was noon."
         ]
       }
     ],
-    "verifiedAt": "2026-11-28",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified. November 28 follow-up: published riding, membership and contact facts were added from the organization's own pages. Each fact was matched to quoted page text. The summary was not re-reviewed on this date. December 21 review. Replaced the parked site with the contact details and dated invitations on the club’s own social channels. Retired unverified service and equipment claims."
   },
   {
     "recordNamespace": "clubs.json",
@@ -38404,7 +38510,8 @@
         "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb9d-9265-0b404320c2d6",
         "contactGuidance": "Use the AMA charter contact for Sarasota Area Dirt Riders Association to confirm the host and the final rider instructions.",
         "ridingArea": "Look for SADRA in the series schedule. It lists Ona for April 24 and 25, 2027. The November 2026 Ona listing is marked canceled.",
-        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule"
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule",
+        "guestParticipation": "Taking a child to a first race? At The Wicked Woods in Bartow in October 2025, Peewee entry was $30 in advance or $40 on site, separate from the $30 gate. A parent had to sign for riders under 18. Ask which releases to bring for the next round. Florida Trail Riders requires spectators to wear issued wristbands too."
       }
     },
     "evidence": [
@@ -38471,10 +38578,41 @@
         "factNotes": [
           "The November 2026 SADRA round in Ona is marked canceled due to rain."
         ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-sadra",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The October 25–26, 2025 Bartow weekend listed a $30 gate, Peewee fees of $30 or $40 and a parent signature for minors."
+        ]
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0883/7978/5489/files/SADRA_sign_up_a7149486-2a3b-4e50-9967-49a9e7950813.pdf?v=1760736836",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The October 25–26, 2025 Bartow weekend listed a $30 gate, Peewee fees of $30 or $40 and a parent signature for minors.",
+          "The flyer requires spectators and participants to wear armbands."
+        ]
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0883/7978/5489/files/2027_Rule_Book_FINAL_110526.pdf?v=1794282230",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Page 19 covers spectator and participant wristbands at series events."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. Checked the series listing, host flyer and 2027 FTR rulebook. Historical entry fees and current series rules have separate scope."
   },
   {
     "recordNamespace": "clubs.json",
@@ -38608,7 +38746,8 @@
         "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cea8-95fa-0b404320c2d6",
         "contactGuidance": "Use the AMA charter contact for Treasure Coast Trail Riders, Inc. to confirm the host and the final rider instructions.",
         "ridingArea": "For May 8, 2027, the AMA lists Okeechobee and the series lists Indiantown. Confirm the gate with the Fort Pierce charter contact.",
-        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule"
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule",
+        "guestParticipation": "The January 31–February 1, 2026 Showdown at Indiantown charged $30 for weekend gate access. Bikes and quads cost another $70 to pre-enter or $80 for late entry. Under Florida Trail Riders rules, keep both your gate and race wristbands on to compete. Check the next flyer for fees."
       }
     },
     "evidence": [
@@ -38676,10 +38815,41 @@
           "The venue is Indiantown.",
           "A weekend gate fee appears separately from entry fees."
         ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-treasure-coast-trail-riders-showdown-at-indiantown",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Showdown weekend gate pass cost $30. The flyer listed $70 pre-entry and $80 post-entry for bikes and quads."
+        ]
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0883/7978/5489/files/TCTR_Showdown_at_Indiantown.pdf?v=1768401397",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Showdown weekend gate pass cost $30. The flyer listed $70 pre-entry and $80 post-entry for bikes and quads.",
+          "The flyer requires spectators and participants to wear armbands."
+        ]
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0883/7978/5489/files/2027_Rule_Book_FINAL_110526.pdf?v=1794282230",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Page 19 requires both wristbands for riders to compete when issued."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. Checked the series listing, host flyer and 2027 FTR rulebook. Historical entry fees and current series rules have separate scope."
   },
   {
     "recordNamespace": "clubs.json",
@@ -38811,7 +38981,8 @@
         "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ca35-8a47-0b404320c2d6",
         "contactGuidance": "Use the AMA charter contact for Old School Dirt Riders, Inc. to confirm the host and the final rider instructions.",
         "ridingArea": "Florida Trail Riders lists Punta Gorda on April 10 and 11 and October 23 and 24, 2027. Look for rounds five and ten.",
-        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule"
+        "calendarUrl": "https://floridatrailriders.com/pages/event-scedule",
+        "guestParticipation": "Trying one race? Florida Trail Riders requires current membership for hare scrambles and offers a single-weekend membership. Budget separately for the gate and race entry. At Melon Bash 13 in Punta Gorda in April 2026, the gate cost $30 and adult entry was $70 in advance or $80 on race day."
       }
     },
     "evidence": [
@@ -38867,10 +39038,41 @@
         "factNotes": [
           "Old School Dirt Riders is listed for April and October at Punta Gorda in 2027. The series result table also names the host."
         ]
+      },
+      {
+        "url": "https://floridatrailriders.com/pages/event-melon-bash-13",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Melon Bash 13 ran April 11–12, 2026 in Punta Gorda with a $30 gate and adult entry priced at $70 in advance or $80 on race day."
+        ]
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0883/7978/5489/files/FTR_Flyer_Melon_Bash_13.pdf?v=1772383908",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Melon Bash 13 ran April 11–12, 2026 in Punta Gorda with a $30 gate and adult entry priced at $70 in advance or $80 on race day.",
+          "The flyer requires spectators and participants to wear armbands."
+        ]
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0883/7978/5489/files/2027_Rule_Book_FINAL_110526.pdf?v=1794282230",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "Pages 13 and 19 cover single-event membership for one competition weekend and the membership requirement for hare scrambles."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "December 18 Florida review. The AMA town identifies the charter. Event locations come from the organizer and series listings. Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. Checked the series listing, host flyer and 2027 FTR rulebook. Historical entry fees and current series rules have separate scope."
   },
   {
     "recordNamespace": "clubs.json",
@@ -39040,7 +39242,9 @@
           "touring"
         ],
         "contactUrl": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c466-7f72-0b404320c2d6",
-        "ridingArea": "Winter Haven is the charter city. Confirm the host town and overnight arrangements for the edition of the Gold Classic you plan to attend."
+        "ridingArea": "Winter Haven is the charter city. Confirm the host town and overnight arrangements for the edition of the Gold Classic you plan to attend.",
+        "guestParticipation": "For the June 2024 Gold Classic in La Vale, Maryland, the association’s Pennsylvania representative listed $55 for nonmembers and $45 for members. Registration covered the rally activities and was required to join the rides. Ask for this year’s registration sheet.",
+        "bikeRequirements": "The AMA listed motorcycles only for the May 2025 Gold Classic in Winchester, Virginia. Check with the organizer before assuming a specific make is required."
       }
     },
     "evidence": [
@@ -39073,10 +39277,40 @@
           "The 2024 rally listing names La Vale.",
           "Winchester appears in the May 2025 road ride listing."
         ]
+      },
+      {
+        "url": "https://goldwingdocs.com/forum/viewtopic.php?t=71962#p422401",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The February 2024 post identifies its author as the AGWA Pennsylvania representative. It quotes $55 for nonmembers and $45 for members and requires registration for activities including rides."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/Details/ccc12f28-00e0-c36a-a003-0b46cb7429fc",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.guestParticipation"
+        ],
+        "factNotes": [
+          "The Winter Haven association is the organizer of Gold Classic XL in La Vale, June 9–13, 2024."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/Details/ccc12f28-00e0-ccf2-9303-0b48056fc78c",
+        "checkedAt": "2026-12-21",
+        "fields": [
+          "discovery.bikeRequirements"
+        ],
+        "factNotes": [
+          "The Winchester event record for May 18–23, 2025 specifies motorcycles only."
+        ]
       }
     ],
-    "verifiedAt": "2026-12-18",
-    "reviewNote": "December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified."
+    "verifiedAt": "2026-12-21",
+    "reviewNote": "December 18 Florida review.  Public guidance is limited to the cited sources. No imported street or phone verified. December 21 review. Matched the Pennsylvania representative’s notice to the Winter Haven charter by rally name, dates and venue. No general guest or make policy inferred."
   },
   {
     "recordNamespace": "clubs.json",

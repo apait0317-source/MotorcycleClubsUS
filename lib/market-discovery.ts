@@ -30,6 +30,10 @@ export function hasVisitorInformation(facts: ClubDiscovery): boolean {
 // Describe the destination accurately when the path goes through an association or a form.
 export function contactLabel(url: string) {
   const { hostname, pathname } = new URL(url);
+  if (hostname === 'www.amervoyassoc.org' && pathname === '/membership_form.php') return 'Membership application or renewal';
+  if (hostname === 'www.cfmrhq.com' && pathname === '/auth/signup') return 'Sign up for a free Rider account';
+  if (hostname === 'www.gideonsmcusa.com' && pathname === '/') return 'Contact form on mobile';
+  if (hostname === 'suncoastbrotherhood.com' && pathname === '/contact.php') return 'Start an email in your mail app';
   if (hostname === 'gulfportdragway.com' && pathname.endsWith('/Memorial-Day-Blowout-2.jpg')) return 'Asgard information line on flyer (image)';
   if (hostname === 'www.vipride.net' && pathname === '/charity.html') return 'Find MCA’s charity email';
   if (hostname === 'www.instagram.com' && pathname === '/p/DfumDlDFe2k/embed/') return 'Joint Toy Run inquiry line (Instagram flyer, sign-in may be required)';
@@ -42,6 +46,8 @@ export function contactLabel(url: string) {
   if (hostname === 'results.ama-d36.org' && pathname.endsWith('.pdf')) return 'Race contact and rules (PDF)';
   if (hostname === 'www.woodscyclecountry.com') return 'Ask the sponsoring dealer';
   if (hostname === 'www.facebook.com' || hostname === 'facebook.com') {
+    if (pathname === '/MarineRidersMichiana') return 'Find the club email on Facebook (sign-in may be required)';
+    if (pathname === '/MidwestMotorcycleClub/posts/1605186854988185/') return 'Rally signup discussion (Facebook sign-in required to comment)';
     if (pathname.endsWith('/4542064832678862/')) return 'Columbus event contact on flyer (Facebook sign-in may be required)';
     if (pathname.endsWith('/1213583517467832/') || pathname.endsWith('/1121101586921778/')) {
       return 'Club event discussion (Facebook sign-in required to comment)';
