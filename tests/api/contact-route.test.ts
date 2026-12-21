@@ -87,3 +87,23 @@ test('provider response without an acknowledgement is not reported as sent', asy
   assert.equal(res.status, 500);
   assert.deepEqual(await res.json(), { error: 'Failed to send message' });
 });
+
+test('log only a fixed diagnosis for delivery failures and never publish provider details', async () => {
+  for (const [name, message, label] of [
+    ['validation_error', 'The private.example domain is not verified. Please, add and verify your domain.', 'unverified-domain'],
+    ['validation_error', 'You can only send testing emails to your own email address (owner@example.com)', 'test-recipient-only'],
+    ['restricted_api_key', 're_secret', 'restricted-key'],
+    ['suspended_api_key', 're_secret', 'suspended-key'],
+    ['invalid_permission', 'private', 'missing-permission'],
+    ['validation_error', 'jane@example.com', 'validation'],
+    ['private@example.com', 'domain is not verified', 'unknown'],
+  ]) {
+    const logged: unknown[][] = [];
+    console.error = (...args) => { logged.push(args); };
+    globalThis.fetch = async () => Response.json({ name, message }, { status: 403 });
+    const result = await post(good);
+    assert.equal(result.status, 500);
+    assert.deepEqual(await result.json(), { error: 'Failed to send message' });
+    assert.deepEqual(logged, [['Contact form delivery failed', 403, label]]);
+  }
+});

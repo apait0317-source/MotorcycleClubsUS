@@ -51,6 +51,17 @@ const pendingPlacementReview = new Set([
   'scorpions-mc-oakland-county-south-lyon-mi',
   'stnmc-anchorage-ak',
   'tru-ryderz-motorcycle-club-columbus-ga',
+  'american-gold-wing-association-winter-haven-fl',
+  'american-voyager-association-pembroke-pnes-fl',
+  'central-florida-motorcycle-riders-headquarters-orlando-fl',
+  'gideons-motorcycle-club-miami-fl',
+  'grand-kankakee-trail-riders-la-porte-in',
+  'marine-riders-michiana-elkhart-in',
+  'midwest-mc-indianapolis-in',
+  'old-school-dirt-riders-inc-nokomis-fl',
+  'sarasota-area-dirt-riders-association-arcadia-fl',
+  'suncoast-brotherhood-tampa-fl',
+  'treasure-coast-trail-riders-inc-fort-pierce-fl',
 ]);
 
 interface PageProps {

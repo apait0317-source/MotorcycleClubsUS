@@ -18,8 +18,26 @@ export interface OutboundEmail {
 
 export class EmailConfigError extends Error {}
 
+// Never log provider text, even if a response echoes the form or sender.
+// Only return fixed labels for documented Resend errors.
+function rejectionReason(body: unknown) {
+  if (!body || typeof body !== 'object' || !('name' in body)) return 'unknown';
+  switch (body.name) {
+    case 'restricted_api_key': return 'restricted-key';
+    case 'suspended_api_key': return 'suspended-key';
+    case 'invalid_permission': return 'missing-permission';
+    case 'validation_error': {
+      const message = 'message' in body && typeof body.message === 'string' ? body.message : '';
+      if (message.includes('domain is not verified')) return 'unverified-domain';
+      if (message.startsWith('You can only send testing emails')) return 'test-recipient-only';
+      return 'validation';
+    }
+    default: return 'unknown';
+  }
+}
+
 export class EmailDeliveryError extends Error {
-  constructor(readonly status: number) {
+  constructor(readonly status: number, readonly reason: ReturnType<typeof rejectionReason> = 'unknown') {
     super(`Resend responded ${status}`);
   }
 }
@@ -50,9 +68,8 @@ export async function sendEmail(
     // Never let a stalled provider hold the serverless function open.
     signal: AbortSignal.timeout(10_000),
   });
-  // Provider error bodies may echo an address or other form content.
-  if (!res.ok) throw new EmailDeliveryError(res.status);
   const json: unknown = await res.json().catch(() => null);
+  if (!res.ok) throw new EmailDeliveryError(res.status, rejectionReason(json));
   const id = json && typeof json === 'object' && 'id' in json ? json.id : undefined;
   if (typeof id !== 'string' || !id.trim()) throw new Error('Resend did not acknowledge message acceptance');
   return { id: id.trim() };

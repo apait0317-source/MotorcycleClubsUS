@@ -9,7 +9,7 @@ import ClubPage from '@/app/clubs/[slug]/page';
 import CityPage from '@/app/city/[state]/[city]/page';
 import StatePage from '@/app/state/[code]/page';
 import ClubCard from '@/components/ClubCard';
-import { clubRoute, getAllCities, getAllClubs, getAllStates, getIndexableClubs, getStateSummary, getIndexableStates, isIndexableCity } from '@/lib/data';
+import { clubRoute, getClubBySlug, getAllCities, getAllClubs, getAllStates, getIndexableClubs, getStateSummary, getIndexableStates, isIndexableCity } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 
 test('homepage leads with reviewed profiles and labels its basic coverage separately', () => {
@@ -76,11 +76,20 @@ test('a reviewed profile needs published visiting details and a contact route to
   const previous = keys.map(key => process.env[key]);
   try {
     for (const key of keys) process.env[key] = '1234567890';
-    for (const [slug, eligible, published = true] of [
+    for (const [slug, eligible] of [
       ['aztalan-cycle-club-janesville-wi', true],
       ['raw-iron-brotherhood-mc-milwaukee-wi', true],
-      ['old-school-dirt-riders-inc-nokomis-fl', false, false], // Contact without entry terms.
-      ['gideons-motorcycle-club-miami-fl', false, false], // No inquiry route.
+      ['american-gold-wing-association-winter-haven-fl', false],
+      ['american-voyager-association-pembroke-pnes-fl', false],
+      ['central-florida-motorcycle-riders-headquarters-orlando-fl', false],
+      ['gideons-motorcycle-club-miami-fl', false],
+      ['grand-kankakee-trail-riders-la-porte-in', false],
+      ['marine-riders-michiana-elkhart-in', false],
+      ['midwest-mc-indianapolis-in', false],
+      ['old-school-dirt-riders-inc-nokomis-fl', false],
+      ['sarasota-area-dirt-riders-association-arcadia-fl', false],
+      ['suncoast-brotherhood-tampa-fl', false],
+      ['treasure-coast-trail-riders-inc-fort-pierce-fl', false],
       // Dated event and public discussion contacts stay ad-free pending placement review.
       ['one-blood-mc-jacksonville-fl', false],
       ['bull-city-riders-durhamnc-durham-nc', false],
@@ -94,10 +103,25 @@ test('a reviewed profile needs published visiting details and a contact route to
       ['association-motorcycle-club-jonesboro-ar', false],
     ] as const) {
       const $ = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
-      assert.equal($('section[data-visitor-details="published"]').length, Number(published), slug);
+      assert.equal($('section[data-visitor-details="published"]').length, 1, slug);
       assert.equal($('script[src*="/pagead/js/adsbygoogle.js"]').length, Number(eligible), slug);
       assert.equal($('ins.adsbygoogle').length, Number(eligible), slug);
       assert.equal($('a[rel~="sponsored"]').length, 0, slug);
+    }
+
+    // Test the content gate independently of the explicit placement holds.
+    const slug = 'aztalan-cycle-club-janesville-wi';
+    const review = getClubBySlug(slug)!.editorial!;
+    const evidence = review.evidence;
+    try {
+      for (const missing of [['discovery.contactUrl'],
+        ['discovery.guestParticipation', 'discovery.membershipEligibility', 'discovery.bikeRequirements']]) {
+        review.evidence = evidence.filter(source => !source.fields.some(field => missing.includes(field)));
+        const $ = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
+        assert.equal($('[data-visitor-details], ins.adsbygoogle, script[src*="/pagead/js/adsbygoogle.js"]').length, 0);
+      }
+    } finally {
+      review.evidence = evidence;
     }
   } finally {
     keys.forEach((key, index) => {

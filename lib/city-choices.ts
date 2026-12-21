@@ -105,8 +105,8 @@ export const cityChoices: Record<string, Choice> = {
   },
   'in/indianapolis': {
     heading: 'Looking for a rally or a veterans’ meeting?',
-    advice: 'Mid-West advertised a New Year’s Day rally in Indianapolis in 2026. Check for a new flyer before using that year’s start location. If your goal is veterans’ advocacy, a Rolling Thunder meeting lets you ask about the chapter’s POW and MIA work and pick up an application.',
-    requires: [['midwest-mc-indianapolis-in', 'ridingArea'], ['rolling-thunder-chapter-1-indiana-indianapolis-in', 'guestParticipation', 'membershipEligibility']],
+    advice: 'At Mid-West’s 2026 Hangover Rally, road conditions canceled the timed run while the dart run stayed on the schedule. Check the club’s morning update for your run before setting out. If your goal is veterans’ advocacy, a Rolling Thunder meeting lets you ask about the chapter’s POW and MIA work and pick up an application.',
+    requires: [['midwest-mc-indianapolis-in', 'ridingArea', 'guestParticipation'], ['rolling-thunder-chapter-1-indiana-indianapolis-in', 'guestParticipation', 'membershipEligibility']],
   },
   'nm/albuquerque': {
     heading: 'What needs to happen before you ride?',

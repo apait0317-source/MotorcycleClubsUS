@@ -5,7 +5,7 @@ const issueFields = new URLSearchParams({
 
 export default function PublicListingReport() {
   return (
-    <section aria-label="Public listing reports" className="mb-8 rounded-xl border border-amber-200 bg-amber-50 p-5">
+    <section id="public-report" aria-label="Public listing reports" className="mb-8 rounded-xl border border-amber-200 bg-amber-50 p-5">
       <h2 className="text-lg font-semibold text-gray-900">Report a listing on GitHub</h2>
       <p className="my-2 text-gray-700">
         Suggest a new club or correct a public listing. Include the club name, city and a link to an official source.

@@ -1,5 +1,6 @@
 'use client';
 
+import FormDeliveryError from '@/components/FormDeliveryError';
 import { useState } from 'react';
 import { getStateName } from '@/lib/utils';
 
@@ -147,7 +148,6 @@ export default function SubmitForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
       <input type="text" name="website_url" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-      {submitError && <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">{submitError}</div>}
       <div className="grid md:grid-cols-2 gap-6">
         {/* Club Name */}
         <div className="md:col-span-2">
@@ -298,6 +298,7 @@ export default function SubmitForm() {
         </div>
       </div>
 
+      {submitError && <FormDeliveryError error={submitError} />}
       <div className="pt-4">
         <button
           type="submit"

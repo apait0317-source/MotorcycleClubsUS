@@ -8,7 +8,16 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (url === facts.contactUrl) return contactLabel(url);
   if (url === facts.eventContactUrl) return 'Event organizer';
   const { hostname, pathname: path } = new URL(url);
-  if (hostname === 'www.instagram.com') return path.startsWith('/p/') ? 'Instagram notice (sign-in may be required)' : 'Instagram profile (sign-in may be required)';
+  if (hostname === 'goldwingdocs.com') return '2024 rally notice from the Pennsylvania representative';
+  if (hostname === 'www.amervoyassoc.org' && path === '/board.php') return 'Board and membership contacts';
+  if (hostname === 'www.amervoyassoc.org' && path === '/bylaws.php') return 'Association bylaws';
+  if (hostname === 'www.cfmrhq.com' && path === '/routes') return 'Route library';
+  if (hostname === 'cdn.shopify.com' && path.includes('/0883/7978/5489/files/') && path.endsWith('.pdf')) {
+    return path.includes('2027_Rule_Book') ? '2027 Florida Trail Riders rules (PDF)' : 'Florida Trail Riders event flyer (PDF)';
+  }
+  if (hostname === 'suncoastbrotherhood.com' && path.endsWith('.pdf')) return path.includes('bylaws') ? 'Chapter bylaws (PDF)' : 'Chapter constitution (PDF)';
+  if (hostname === 'www.dunedin.gov') return 'City of Dunedin event notice';
+  if (hostname === 'www.instagram.com') return path.startsWith('/p/') || path.startsWith('/reel/') ? 'Instagram notice (sign-in may be required)' : 'Instagram profile (sign-in may be required)';
   if (hostname === 'www.newswire.com' && path.includes('operation-morale-boost')) return 'October 2010 ride announcement';
   if (hostname === 'www.facebook.com') return 'Facebook notice (sign-in may be required)';
   if (hostname === 'www.youtube.com') return 'Officer interview';

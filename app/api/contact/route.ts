@@ -30,7 +30,11 @@ export async function POST(req: Request) {
       console.error(`Contact form is not configured: ${error.message}`);
       return Response.json({ error: 'Contact form is not configured' }, { status: 503 });
     }
-    console.error('Contact form delivery failed', error instanceof EmailDeliveryError ? error.status : 'unacknowledged');
+    if (error instanceof EmailDeliveryError) {
+      console.error('Contact form delivery failed', error.status, error.reason);
+    } else {
+      console.error('Contact form delivery failed', 'unacknowledged');
+    }
     return Response.json({ error: 'Failed to send message' }, { status: 500 });
   }
 }
