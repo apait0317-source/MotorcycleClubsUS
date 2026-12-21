@@ -65,3 +65,20 @@ test('early defaults work without Analytics and a later config preserves the CMP
   assert.equal(commands.filter(command => command[0] === 'consent').length, 2);
   assert.equal(commands.at(-1)?.[0], 'config');
 });
+
+test('an advertising-only grant and withdrawal never grant analytics or reinitialize consent', () => {
+  const queue: unknown[][] = [];
+  const context = createContext({ window: { dataLayer: queue } });
+  runInContext(googleConsentDefaults(), context);
+  for (const choice of ['granted', 'denied']) {
+    const update = { ad_storage: choice, ad_user_data: choice, ad_personalization: choice };
+    queue.push(['consent', 'update', update]);
+    runInContext(googleAnalyticsInitialization('G-TEST123456'), context);
+    const consent = queue.filter(command => command[0] === 'consent');
+    const effective = Object.assign({}, ...consent.map(command => command[2]));
+    assert.equal(effective.analytics_storage, 'denied');
+    assert.equal(effective.ad_user_data, choice);
+    assert.equal(consent.filter(command => command[1] === 'default').length, 1);
+    assert.equal(consent.length, choice === 'granted' ? 2 : 3);
+  }
+});

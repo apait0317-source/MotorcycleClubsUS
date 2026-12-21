@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import SchemaMarkup from '@/components/SchemaMarkup';
 import { getAllStates, getStateSummary, getIndexableStates, getListableClubsByState } from '@/lib/data';
-import { SITE_URL } from '@/lib/utils';
+import { capitalizeCity, SITE_URL } from '@/lib/utils';
 
 // Counted from the data, so the copy stays true when coverage changes.
 const stateCount = getIndexableStates().length;
@@ -24,6 +24,9 @@ export default async function StatesPage() {
   const promoted = new Set(states.map((state) => state.code));
   const basicStates = getAllStates().filter((state) => !promoted.has(state.code)
     && getStateSummary(state.code).clubCount > 0);
+
+  // Don't require a trip through a noindex state page to find a reviewed club.
+  const limited = basicStates.map(state => ({ state, clubs: getListableClubsByState(state.code) }));
 
   // Listable club counts per state, matching the cards on each state page.
   const statesWithCounts = states.map(state => {
@@ -85,12 +88,21 @@ export default async function StatesPage() {
         <section className="mt-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-3">More states with basic listings</h2>
           <p className="text-gray-600 mb-5">
-            These states have fewer reviewed profiles. Use the lookup to correct a name or find a completed profile on the state page. Limited coverage is not a sign that
-            there are no clubs in a state.
+            Where we’ve reviewed one club, you can open its profile below. Choose the state name to look up
+            other listings or suggest a correction. Limited coverage doesn’t tell you how many clubs are active.
           </p>
-          <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-            {basicStates.map((state) => (
-              <li key={state.code}><Link href={`/state/${state.code}`} className="text-amber-700 hover:underline">{state.name}</Link></li>
+          <ul className="grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {limited.map(({ state, clubs }) => (
+              <li key={state.code} className="border-t border-gray-200">
+                <Link href={`/state/${state.code}`} className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline">
+                  {state.name}
+                </Link>
+                {clubs.map(club => (
+                  <Link key={club.slug} href={`/clubs/${club.slug}`} className="block min-h-11 pb-3 text-gray-800 underline">
+                    {club.name} · {capitalizeCity(club.City)}
+                  </Link>
+                ))}
+              </li>
             ))}
           </ul>
         </section>

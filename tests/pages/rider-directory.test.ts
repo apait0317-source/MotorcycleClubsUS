@@ -43,8 +43,9 @@ test('noindex can be read and matches sitemap exclusion without losing Portland'
   for (const [state, city, index] of [['or', 'portland', true], ['or', 'clackamas', false], ['ak', 'big-lake', false]] as const) {
     const params = Promise.resolve({ state, city });
     const meta = await generateMetadata({ params });
-    assert.equal(meta.alternates?.canonical, `/city/${state}/${city}`);
-    assert.equal(urls.has(SITE_URL + meta.alternates!.canonical), index);
+    const path = `/city/${state}/${city}`;
+    assert.equal(meta.alternates?.canonical, index ? path : undefined);
+    assert.equal(urls.has(SITE_URL + path), index);
     assert.deepEqual(meta.robots, index ? undefined : { index: false, follow: true });
     if (!index) await assert.rejects(() => CityPage({ params }), (error: unknown) =>
       (error as { digest: string }).digest.includes(`;/state/${state};308`));

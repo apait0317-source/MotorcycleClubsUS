@@ -1,8 +1,7 @@
-// The owner uses Google's banner worldwide and permits cookieless measurement.
-// Advanced Consent Mode loads the tag with denied defaults in every country;
-// only the configured CMP supplies the visitor's consent updates. Account-side
-// advertising AND analytics consent-mode settings must be enabled. This code
-// does not publish a CMP message or grant consent.
+// Denied defaults are worldwide. The published CMP controls its own audience.
+// Google may update only the advertising signals. Keep analytics_storage denied
+// unless the CMP supplies a separate analytics decision. Never infer a grant
+// from a tag load, an expired timeout or a different purpose's consent.
 
 export function googleConsentDefaults(): string {
   const defaults = {

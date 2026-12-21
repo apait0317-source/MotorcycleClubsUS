@@ -87,6 +87,14 @@ export default function AboutPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
         <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-21">December 21, 2026</time>. We updated contact paths and entry details for eleven clubs.
+          For example, <Link className="underline" href="/clubs/grand-kankakee-trail-riders-la-porte-in">Grand Kankakee</Link>{' '}
+          listed AMA membership as optional for its{' '}
+          <a className="underline" href="https://www.facebook.com/gktrailrider/posts/sand-booger-family-trail-ride-a-day-of-off-road-funsaturday-april-18looking-for-/1485204213394858/">April 18 family ride</a>.
+          That Saturday’s terms don’t establish the rules for Sunday’s enduro. Check the event date and restrictions
+          before making plans based on a guest filter result.
+        </p>
+        <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-18">December 18, 2026</time>. We checked the remaining California imports,
           moved older chapter names to their organization directories and withheld conflicting city labels.
           The <Link className="underline" href="/state/ca#regional">regional guide</Link> explains where meetings rotate

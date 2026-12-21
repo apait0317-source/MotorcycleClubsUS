@@ -99,8 +99,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
+  // The destination owns the metadata for redirected basic and chapter listings.
+  if (!isIndexableClub(club)) return { robots: { index: false, follow: true } };
+
   const cityName = capitalizeCity(club.City);
-  const indexable = isIndexableClub(club);
 
   const description = clubMetaDescription(profileContact(club));
   const photo = getPrimaryImagePath(club);
@@ -108,8 +110,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: clubTitle(club),
     alternates: { canonical: `/clubs/${club.slug}` },
-    // Thin listings, dealers, venues, and bars stay reachable but out of the index.
-    ...(indexable ? {} : { robots: { index: false, follow: true } }),
     description,
     openGraph: {
       title: `${club.name} - ${cityName}, ${club.stateName}`,
