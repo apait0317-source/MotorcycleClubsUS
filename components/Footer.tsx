@@ -80,6 +80,7 @@ export default function Footer() {
               <li><Link href="/about" className="text-gray-300 hover:text-white transition text-sm inline-flex min-h-11 items-center">About</Link></li>
               <li><Link href="/contact" className="text-gray-300 hover:text-white transition text-sm inline-flex min-h-11 items-center">Contact</Link></li>
               <li><Link href="/privacy" className="text-gray-300 hover:text-white transition text-sm inline-flex min-h-11 items-center">Privacy Policy</Link></li>
+              <li><Link href="/privacy#choices" prefetch={false} className="text-gray-300 hover:text-white transition text-sm inline-flex min-h-11 items-center">Privacy choices</Link></li>
               <li><Link href="/terms" className="text-gray-300 hover:text-white transition text-sm inline-flex min-h-11 items-center">Terms of Service</Link></li>
               <li><Link href="/disclaimer" className="text-gray-300 hover:text-white transition text-sm inline-flex min-h-11 items-center">Disclaimer</Link></li>
             </ul>
@@ -87,6 +88,9 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-gray-800 text-center">
+          <p id="privacy-choices" tabIndex={-1} className="hidden target:block mb-4 text-gray-100 text-sm">
+            Where available, use Google’s “Privacy and cookie settings” at the bottom of the page.
+          </p>
           <p className="text-gray-400 text-sm">
             &copy; {new Date().getFullYear()} {SITE_NAME}. All rights reserved.
           </p>

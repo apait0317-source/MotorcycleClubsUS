@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: `Privacy Policy for ${SITE_NAME}: what we collect, how advertising cookies work on this site, and how to opt out.`,
 };
 
-const UPDATED = 'December 18, 2026';
+const UPDATED = 'December 21, 2026';
 
 export default function PrivacyPage() {
   return (
@@ -72,11 +72,26 @@ export default function PrivacyPage() {
           Google&apos;s own policies are described at{' '}
           <a href="https://policies.google.com/technologies/partner-sites" className="text-amber-600 hover:underline" rel="noopener noreferrer" target="_blank">How Google uses information from sites that use its services</a>.
         </p>
-        <p>
-          Where a consent or privacy choices message is displayed, use its controls to choose the advertising options
-          available for your region or to revisit a previous choice. You can also use the Google Ads Settings and
-          third-party opt-out links above.
-        </p>
+        <section id="choices" aria-labelledby="choice-title" tabIndex={-1}
+          className="my-6 scroll-mt-24 rounded-lg border border-gray-300 p-5 text-gray-800">
+          <h3 id="choice-title" className="mb-3 text-xl font-semibold">Privacy choices</h3>
+          <p>
+            If Google shows its European regulations message, choose “Consent,” “Do not consent” or “Manage options.”
+            You can keep using the directory if you decline.
+          </p>
+          <p className="mt-3">
+            To change or withdraw a choice, open{' '}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- A full load activates the footer :target and initializes the CMP on the tagged page. */}
+            <a className="text-amber-800 underline" href="/#privacy-choices">the bottom of our homepage</a>{' '}
+            in the same browser. Where the message applies, choose “Privacy and cookie settings” and save your new
+            choice. Following the link alone does not give consent.
+          </p>
+          <p className="mt-3">
+            Available controls depend on your region and browser. Some pages, including this policy,
+            don’t load Google’s advertising script on a direct visit. If a US state privacy link is shown,
+            use it separately to review your opt-out options.
+          </p>
+        </section>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">5. Analytics</h2>
         <p>

@@ -28,19 +28,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const city = getCityBySlug(state, citySlug);
   if (!city) return { title: 'City Not Found' };
 
+  // A 308 has no standalone city document. Only its destination declares a canonical.
+  if (cityRoute(city).kind === 'redirect') return { robots: { index: false, follow: true } };
+
   const cityName = capitalizeCity(city.name);
   const count = getCityClubCount(city);
-  const indexable = isIndexableCity(city);
-
-  const description = count
-    ? `Browse ${count} source-reviewed motorcycle club ${count === 1 ? 'profile' : 'profiles'} in ${cityName}, ${city.stateName}. Check club sources before visiting.`
-    : `Check directory coverage in ${cityName} and explore other motorcycle clubs in ${city.stateName}.`;
+  const description = `Browse ${count} source-reviewed motorcycle club profiles in ${cityName}, ${city.stateName}. Check club sources before visiting.`;
   return {
     title: cityTitle(cityName, city.stateName, city.state),
     description,
     alternates: { canonical: `/city/${city.state}/${city.slug}` },
-    // Cities with a single club duplicate that club's page; keep them out of the index.
-    ...(indexable ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `Motorcycle Clubs in ${cityName}, ${city.stateName}`,
       description,
