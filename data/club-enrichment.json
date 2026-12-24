@@ -39551,5 +39551,104 @@
     ],
     "verifiedAt": "2026-12-18",
     "reviewNote": "December 18 Florida identity check. AMA lists Ghost Ryderz Extreme Motorcycle Club in Tampa. The imported site showed a construction notice. No verified visitor or membership terms."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "cur_lonsmen_new_england_ma",
+    "expectedSlug": "lonsmen-motorcycle-club-of-new-england-sharon-ma",
+    "expectedState": "ma",
+    "expectedName": "Lonsmen Motorcycle Club of New England",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "This motorcycle club draws riders from Massachusetts, Rhode Island and New Hampshire. Its outings generally begin near Sharon, Canton or Easton in Massachusetts. The group belongs to the Jewish Motorcyclists Alliance and takes part in its annual Ride 2 Remember. Sharon is a riding-area reference, not a verified clubhouse location.",
+      "website": "https://lonsmen.com/",
+      "location": {
+        "city": "Sharon",
+        "state": "ma"
+      },
+      "discovery": {
+        "kind": "traditional-mc",
+        "activities": [
+          "road-social"
+        ],
+        "membershipEligibility": "The club describes its members as men and women. Jewish faith is not a condition of joining.",
+        "bikeRequirements": "The club specifically includes three-wheeled motorcycles (trikes) among its riders.",
+        "contactUrl": "https://lonsmen.com/contact/",
+        "contactGuidance": "Use the public inquiry form. It asks for your riding experience and current or former club affiliations. Ask the club before attending a ride.",
+        "ridingArea": "Sharon, Canton and Easton area of Massachusetts; members also live in Rhode Island and New Hampshire."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://lonsmen.com/",
+        "checkedAt": "2026-12-23",
+        "fields": [
+          "description",
+          "website",
+          "listingStatus",
+          "location",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Official site identifies the group as Lonsmen MC, a motorcycle club of men and women.",
+          "It describes members across Massachusetts, Rhode Island and New Hampshire.",
+          "The group names Sharon, Canton and Easton in Massachusetts as the area where rides generally originate. Sharon is the first named municipality; the page does not give a clubhouse location.",
+          "It welcomes people who are not Jewish and mentions trikes.",
+          "Its riding and shared-meal theme supports road/social riding."
+        ]
+      },
+      {
+        "url": "https://jmar2r.org/clubs.phtml",
+        "checkedAt": "2026-12-23",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The Jewish Motorcyclists Alliance member roster lists Lonsmen Motorcycle Club of New England in Massachusetts, separately from the Charlotte club."
+        ]
+      },
+      {
+        "url": "https://lonsmen.com/jma/",
+        "checkedAt": "2026-12-23",
+        "fields": [
+          "description",
+          "listingStatus",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The club reports membership in the Jewish Motorcyclists Alliance.",
+          "It reports attending the annual Ride 2 Remember."
+        ]
+      },
+      {
+        "url": "https://lonsmen.com/contact/",
+        "checkedAt": "2026-12-23",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Public form requests name, email, message, riding experience, referral source and past/current motorcycle or riding club affiliations; CAPTCHA is required.",
+          "The form is a direct inquiry path, not a ride signup or membership acceptance. No delivery test was performed.",
+          "No street address or public chapter phone is displayed."
+        ]
+      },
+      {
+        "url": "https://lonsmen.com/about/",
+        "checkedAt": "2026-12-23",
+        "fields": [
+          "listingStatus"
+        ],
+        "factNotes": [
+          "The official About page identifies Charlotte and metro Baltimore as sister chapters, separate from the submitted New England club."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-23",
+    "reviewNote": "Issue #9: New England identity verified against the official site and alliance roster. Sharon anchors the state/city directory because it is the first of three named ride-origin municipalities; no verified headquarters or regular meeting site. Membership openness and trikes are expressly described; no guest-ride policy, dues, minimum riding experience, bike-brand or engine-size rule, formal acceptance process, street address, direct phone, or contact email was verified. Do not infer unrestricted guest access or add sister chapters. The contact form was inspected, not submitted."
   }
 ]

@@ -43,6 +43,8 @@ function profileContact(club: Club) {
 // These profiles now answer event questions, often via a dated flyer or a
 // public discussion. Keep the existing placement hold until a separate review.
 const pendingPlacementReview = new Set([
+  // New official contact and eligibility facts await a separate placement review.
+  'lonsmen-motorcycle-club-of-new-england-sharon-ma',
   'asgard-mc-gulfport-ms',
   'association-motorcycle-club-jonesboro-ar',
   'bull-city-riders-durhamnc-durham-nc',

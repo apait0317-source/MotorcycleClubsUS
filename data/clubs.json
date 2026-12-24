@@ -21043,6 +21043,28 @@
     "query-02": ""
   },
   {
+    "place_id": "cur_lonsmen_new_england_ma",
+    "name": "Lonsmen Motorcycle Club of New England",
+    "slug": "lonsmen-motorcycle-club-of-new-england-sharon-ma",
+    "description": "This motorcycle club draws riders from Massachusetts, Rhode Island and New Hampshire. Its outings generally begin near Sharon, Canton or Easton in Massachusetts. The group belongs to the Jewish Motorcyclists Alliance and takes part in its annual Ride 2 Remember. Sharon is a riding-area reference, not a verified clubhouse location.",
+    "reviews": 0,
+    "rating": 0,
+    "website": "https://lonsmen.com/",
+    "phone": "",
+    "featured_image": "",
+    "main_category": "Motorcycle club",
+    "categories": "Motorcycle club",
+    "closed_on": "",
+    "address": "",
+    "link": "",
+    "City": "sharon",
+    "State": "ma",
+    "stateName": "Massachusetts",
+    "citySlug": "sharon",
+    "query": "",
+    "query-02": ""
+  },
+  {
     "place_id": "csv_outlawsmcsouthshorem_mjrbpnza",
     "name": "Outlaws MC - South Shore",
     "slug": "outlaws-mc-south-shore-south-shore-ma",
