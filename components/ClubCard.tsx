@@ -1,5 +1,7 @@
 'use client';
 
+import { VISIT_LABELS } from '@/lib/market-discovery';
+import type { GuestScope } from '@/lib/types';
 import Link from 'next/link';
 import ClubImage from './ClubImage';
 import { basicLookup, type PublicClub } from '@/lib/public-clubs';
@@ -9,10 +11,11 @@ import { emitClubInteraction } from '@/lib/analytics';
 interface ClubCardProps {
   club: PublicClub;
   guestInformation?: string;
+  guestScope?: GuestScope;
   matchedArea?: string;
 }
 
-export default function ClubCard({ club, guestInformation, matchedArea }: ClubCardProps) {
+export default function ClubCard({ club, guestInformation, guestScope, matchedArea }: ClubCardProps) {
   // Prefer the attached gallery, then the local photo selected by the server.
   const primaryImage = club.images?.find(img => img.isPrimary);
   const imageSrc = primaryImage
@@ -20,7 +23,10 @@ export default function ClubCard({ club, guestInformation, matchedArea }: ClubCa
     : club.featured_image;
 
   return (
-    <Link href={club.directoryHref || basicLookup(club.State, club.slug)} onClick={() => {
+    <Link
+      aria-label={[club.name, capitalizeCity(club.City), club.stateName].filter(Boolean).join(', ')}
+      className="block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4"
+      href={club.directoryHref || basicLookup(club.State, club.slug)} onClick={() => {
       if (club.directoryHref?.startsWith('/clubs/')) emitClubInteraction({ name: 'club_profile_open', clubId: club.place_id, surface: 'card' });
     }}>
       <article className="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow duration-300">
@@ -51,11 +57,11 @@ export default function ClubCard({ club, guestInformation, matchedArea }: ClubCa
           </h3>
 
           <p className="text-gray-500 text-sm mb-2">
-            {capitalizeCity(club.City)}, {club.stateName}
+            {[capitalizeCity(club.City), club.stateName].filter(Boolean).join(', ')}
           </p>
 
           {matchedArea && <p className="text-sm mb-3 text-gray-800"><strong>Riding area</strong> · {matchedArea}</p>}
-          {guestInformation && <p className="text-sm mb-3 text-gray-800"><strong>Guest and event information</strong> · {guestInformation}</p>}
+          {guestInformation && <p className="text-sm mb-3 text-gray-800"><strong>{guestScope ? VISIT_LABELS[guestScope] : 'Guest and event information'}</strong> · {guestInformation}</p>}
           {(guestInformation || matchedArea) && <p className="text-sm mb-3 text-amber-800 underline">View profile and sources</p>}
           {club.summary && !guestInformation && !matchedArea && (
             <div className="mb-3">

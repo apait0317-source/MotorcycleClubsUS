@@ -87,3 +87,16 @@ test('the policy explains how to revisit Google choices without adding a publish
   assert.match(footer('#privacy-choices').text(), /Privacy and cookie settings/);
   assert.doesNotMatch(policy.html(), /adsbygoogle|googlefc|gtag\(/);
 });
+
+test('the retired Hartford listing leads to its sourced history without advertising a meeting place', async () => {
+  const slug = 'borinqueneers-mc-motorcycle-club-hartford-ct';
+  const href = '/state/ct#resource-borinqueneers';
+  assert.deepEqual(clubRoute(getClubBySlug(slug)!), { kind: 'redirect', href });
+  const $ = load(renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'ct' }) })));
+  const card = $('#resource-borinqueneers');
+  assert.equal(card.length, 1);
+  assert.equal(card.find('a').length, 2);
+  assert.match(card.text(), /65th Infantry Regiment/);
+  assert.doesNotMatch(card.text(), /600 cc|East Hartford|clubhouse/);
+  assert.equal($('a[href*="borinqueneersmc."]').length, 0);
+});

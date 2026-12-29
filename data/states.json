@@ -3,15 +3,15 @@
     "code": "al",
     "name": "Alabama",
     "slug": "al",
-    "clubCount": 32,
-    "cityCount": 18
+    "clubCount": 33,
+    "cityCount": 19
   },
   {
     "code": "ak",
     "name": "Alaska",
     "slug": "ak",
-    "clubCount": 10,
-    "cityCount": 4
+    "clubCount": 11,
+    "cityCount": 5
   },
   {
     "code": "az",
@@ -45,7 +45,7 @@
     "code": "ct",
     "name": "Connecticut",
     "slug": "ct",
-    "clubCount": 31,
+    "clubCount": 32,
     "cityCount": 16
   },
   {
@@ -59,8 +59,8 @@
     "code": "dc",
     "name": "District of Columbia",
     "slug": "dc",
-    "clubCount": 0,
-    "cityCount": 0
+    "clubCount": 2,
+    "cityCount": 1
   },
   {
     "code": "fl",
@@ -80,8 +80,8 @@
     "code": "hi",
     "name": "Hawaii",
     "slug": "hi",
-    "clubCount": 9,
-    "cityCount": 5
+    "clubCount": 11,
+    "cityCount": 6
   },
   {
     "code": "id",
@@ -122,22 +122,22 @@
     "code": "ky",
     "name": "Kentucky",
     "slug": "ky",
-    "clubCount": 21,
+    "clubCount": 22,
     "cityCount": 11
   },
   {
     "code": "la",
     "name": "Louisiana",
     "slug": "la",
-    "clubCount": 22,
-    "cityCount": 12
+    "clubCount": 23,
+    "cityCount": 13
   },
   {
     "code": "me",
     "name": "Maine",
     "slug": "me",
-    "clubCount": 4,
-    "cityCount": 4
+    "clubCount": 6,
+    "cityCount": 6
   },
   {
     "code": "md",
@@ -150,7 +150,7 @@
     "code": "ma",
     "name": "Massachusetts",
     "slug": "ma",
-    "clubCount": 36,
+    "clubCount": 38,
     "cityCount": 24
   },
   {
@@ -171,7 +171,7 @@
     "code": "ms",
     "name": "Mississippi",
     "slug": "ms",
-    "clubCount": 12,
+    "clubCount": 13,
     "cityCount": 6
   },
   {
@@ -192,14 +192,14 @@
     "code": "ne",
     "name": "Nebraska",
     "slug": "ne",
-    "clubCount": 8,
+    "clubCount": 10,
     "cityCount": 5
   },
   {
     "code": "nv",
     "name": "Nevada",
     "slug": "nv",
-    "clubCount": 21,
+    "clubCount": 22,
     "cityCount": 7
   },
   {
@@ -276,8 +276,8 @@
     "code": "pr",
     "name": "Puerto Rico",
     "slug": "pr",
-    "clubCount": 8,
-    "cityCount": 7
+    "clubCount": 10,
+    "cityCount": 8
   },
   {
     "code": "ri",
@@ -297,14 +297,14 @@
     "code": "sd",
     "name": "South Dakota",
     "slug": "sd",
-    "clubCount": 9,
+    "clubCount": 11,
     "cityCount": 5
   },
   {
     "code": "tn",
     "name": "Tennessee",
     "slug": "tn",
-    "clubCount": 48,
+    "clubCount": 49,
     "cityCount": 23
   },
   {
@@ -325,8 +325,8 @@
     "code": "vt",
     "name": "Vermont",
     "slug": "vt",
-    "clubCount": 7,
-    "cityCount": 7
+    "clubCount": 9,
+    "cityCount": 9
   },
   {
     "code": "va",
@@ -346,7 +346,7 @@
     "code": "wv",
     "name": "West Virginia",
     "slug": "wv",
-    "clubCount": 15,
+    "clubCount": 17,
     "cityCount": 8
   },
   {

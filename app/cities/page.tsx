@@ -33,6 +33,7 @@ export default function CitiesPage() {
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
           Motorcycle Clubs by City
         </h1>
+        <Link className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline" href="/states#map">Explore the motorcycle clubs map →</Link>
         <p className="text-lg text-gray-600 max-w-3xl">
           {cities.length} cities with two or more source-reviewed profiles. Compare local options for a first visit and see where rides take place.
           For places with less coverage, <Link className="underline" href="/search">search by town or riding area</Link>.

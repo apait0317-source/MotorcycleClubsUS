@@ -22,6 +22,12 @@ export function toPublicComparisonRow(club: Club): PublicComparisonRow | undefin
     // Avoid repeating visitor guidance that can no longer be checked.
     if (!sources[key]?.length) delete facts[key];
   }
+  // A removed guest note must also withdraw its classification.
+  if (!facts.guestParticipation || !sources.guestScope?.some(s =>
+    sources.guestParticipation?.some(g => g.url === s.url && g.checkedAt === s.checkedAt))) {
+    delete facts.guestScope;
+    delete sources.guestScope;
+  }
   return { id: club.place_id, slug: club.slug, name: club.name, city: club.City, state: club.State,
     profileHref: `/clubs/${club.slug}`, facts, sources };
 }

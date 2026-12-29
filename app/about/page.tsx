@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { AFFILIATE_DISCLOSURE } from '@/lib/affiliates';
 import { getSiteStats, getIndexableClubs, getMotorcycleClubs, isChapterListing } from '@/lib/data';
+import { getVerifiedChapterOrgs } from '@/lib/verified-chapters';
 import { guides } from '@/lib/guides';
 import { SITE_NAME } from '@/lib/utils';
 
@@ -22,6 +23,7 @@ export default function AboutPage() {
   const stats = getSiteStats();
   const reviewedCount = getIndexableClubs().length;
   const chapterCount = getMotorcycleClubs().filter(isChapterListing).length;
+  const cityListings = getVerifiedChapterOrgs().reduce((sum, org) => sum + org.chapters.length, 0);
   const basicCount = stats.clubCount - reviewedCount - chapterCount;
 
   return (
@@ -33,7 +35,9 @@ export default function AboutPage() {
           {SITE_NAME} helps riders compare {reviewedCount} source-reviewed profiles. We also list{' '}
           <Link className="underline" href="/chapters">{chapterCount} chapter records</Link> and keep{' '}
           {basicCount.toLocaleString()} basic records in a separate lookup. The {stats.clubCount.toLocaleString()} total
-          counts records, including possible duplicates. We can’t tell how many groups are active from that number.
+          counts records, including possible duplicates. Separately, our research on national rosters covers
+          {' '}{cityListings} city listings, including historical entries. The same chapter can appear in more
+          than one source. These totals cannot tell us how many groups are active.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">What the directory offers</h2>
@@ -54,6 +58,12 @@ export default function AboutPage() {
             <span>Search by name, city, state, riding activity or published guest information. City pages compare at least two reviewed profiles.</span>
           </li>
         </ul>
+
+        <p className="text-gray-600 mb-6">
+          The <Link href="/states#map" className="underline">map</Link> counts reviewed profiles by their listed state.
+          A race, meeting or ride may take place in a different state. Check the riding area before making plans.
+          A zero on the map means we have no documented match for that filter. The map works without accessing your device location.
+        </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Where the listings come from</h2>
         <p className="text-gray-600 mb-4">
@@ -85,7 +95,34 @@ export default function AboutPage() {
           promise that a club accepts new members. Use the correction link on a profile to report an error.
         </p>
 
+        <p className="text-gray-600 mb-4">
+          We use AI tools to compare public sources, flag inconsistent dates and draft summaries. A source check
+          means we reviewed published material. It doesn’t imply a phone call, a visit or an endorsement by the club.
+          An automated link check can flag a missing page. It cannot establish whether a club has closed.
+        </p>
+        <p className="text-gray-600 mb-6">
+          For the <Link className="underline" href="/search?guest=road">guest road ride filter</Link>, we look for a published
+          way for nonmembers to ride and a way to contact the organizer. A meeting invitation, a past event or an
+          application form alone does not qualify. Each guest note has one main category. Read the details for
+          additional restrictions such as a sponsor, registration or a limit on visits.
+        </p>
+
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Recent directory corrections</h2>
+        <p className="text-gray-600 mb-4">
+          <time dateTime="2026-12-29">December 29, 2026</time>. We corrected the
+          {' '}<Link className="underline" href="/clubs/central-coast-trail-riders-association-san-luis-obispo-ca">Pozo Riders</Link>{' '}
+          New Year’s notice after the organizer postponed the ride. We also separated the
+          {' '}<Link className="underline" href="/clubs/south-florida-riders-club-boynton-beach-fl">South Florida Riders</Link>{' '}
+          departure point from the lunch map and combined duplicate listings into one
+          <Link className="underline" href="/clubs/atlanta-motorcycle-club-winder-ga"> Atlanta Motorcycle Club profile</Link>.
+          Its AMA charter lists Winder and its contact is in Washington, Georgia.
+        </p>
+        <p className="text-gray-600 mb-4">
+          We checked <Link href="/chapters" className="underline">chapter directories</Link> against organization lists.
+          Where the source names a state or region without identifying a city, we leave the city out.
+          We removed unreliable search-result fragments from the basic lookup and withheld place names extracted
+          from club names without a supporting source.
+        </p>
         <p className="text-gray-600 mb-4">
           <time dateTime="2026-12-21">December 21, 2026</time>. We updated contact paths and entry details for eleven clubs.
           For example, <Link className="underline" href="/clubs/grand-kankakee-trail-riders-la-porte-in">Grand Kankakee</Link>{' '}

@@ -50,7 +50,19 @@ export default async function GuidePage({ params }: PageProps) {
   const affiliateOffer = getGuideAffiliateOffer(guide.slug);
   const market = markets.find(entry => entry.id === guide.marketId);
   const comparisonRows = market ? getMarketClubs(market.id).map(toPublicComparisonRow).filter(row => row !== undefined) : [];
-  const others = guides.filter((g) => g.slug !== guide.slug);
+  const topics = [
+    ['how-to-join-a-motorcycle-club', 'mc-vs-riding-club', 'how-to-verify-a-motorcycle-club', 'can-i-ride-as-a-guest', 'prospecting-for-a-motorcycle-club'],
+    ['motorcycle-club-glossary', 'types-of-motorcycle-clubs', 'how-motorcycle-clubs-work', 'how-to-start-a-motorcycle-club', 'motorcycle-club-etiquette-and-patches'],
+    ['best-motorcycle-roads-in-the-us', 'group-riding-safety', 'motorcycle-rallies-and-events', 'charity-rides-and-poker-runs', 'can-i-ride-as-a-guest'],
+    ['veteran-motorcycle-clubs', 'womens-motorcycle-clubs', 'types-of-motorcycle-clubs', 'how-to-join-a-motorcycle-club'],
+  ];
+  const related = topics.find(group => group.includes(guide.slug)) ??
+    ['can-i-ride-as-a-guest', 'how-to-verify-a-motorcycle-club', 'group-riding-safety', 'mc-vs-riding-club'];
+  // Rotate the topic in reading order so every member has an incoming
+  // recommendation, even when it appears near the end of the full catalog.
+  const start = related.indexOf(guide.slug) + 1;
+  const others = [...related.slice(start), ...related.slice(0, start)]
+    .filter(slug => slug !== guide.slug).map(getGuide).filter(item => item !== undefined).slice(0, 3);
   const popularStates = [...getIndexableStates()].sort((a, b) => b.clubCount - a.clubCount).slice(0, 8);
 
   const articleSchema = {
@@ -88,6 +100,7 @@ export default async function GuidePage({ params }: PageProps) {
             <p className="text-sm text-gray-500">
               Updated {new Date(`${guide.updated}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })} · {guide.readingMinutes} min read
             </p>
+            {market && comparisonRows.length > 0 && <a href="#compare" className="inline-block py-3 font-semibold text-amber-800 underline">Jump to the club comparison</a>}
           </header>
 
           {guide.sections.map((section, i) => (
@@ -109,14 +122,14 @@ export default async function GuidePage({ params }: PageProps) {
                   {section.references.map(ref => <li key={ref.url}><a href={ref.url}>{ref.title}</a></li>)}
                 </ul>
               )}
-              {i === 0 && market && comparisonRows.length > 0 && <>
+              {i === guide.sections.length - 1 && market && comparisonRows.length > 0 && <div id="compare" className="scroll-mt-20">
                 <ClubComparison rows={comparisonRows} marketId={market.id} heading={`Compare ${market.title} clubs`} />
                 <nav aria-label="Regional guide next steps" className="flex flex-wrap gap-4 text-sm font-medium">
                   <Link href={`/state/${market.state}`} className="text-amber-700 hover:underline">{getStateName(market.state)} directory</Link>
                   <Link href="/guides/how-to-join-a-motorcycle-club" className="text-amber-700 hover:underline">Prepare your first contact</Link>
                   <Link href="/guides/how-to-verify-a-motorcycle-club" className="text-amber-700 hover:underline">Verify a club and chapter</Link>
                 </nav>
-              </>}
+              </div>}
               {affiliateOffer && section.heading === affiliateOffer.afterHeading && (
                 <AffiliateSection title={affiliateOffer.title} products={affiliateOffer.products} placement="guide_inline" compact className="mt-6" />
               )}
@@ -148,6 +161,7 @@ export default async function GuidePage({ params }: PageProps) {
                 </li>
               ))}
             </ul>
+            <Link href="/guides" className="inline-block py-3 font-semibold text-amber-800 underline">All rider guides</Link>
           </nav>
         </article>
 

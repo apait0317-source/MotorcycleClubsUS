@@ -1,11 +1,12 @@
+import VisitLinks from '@/components/VisitLinks';
 import LegacyEntryLink from '@/components/LegacyEntryLink';
-import { regionalResources } from '@/lib/directory-lookups';
+import { chapterCoverageLabel, regionalResources } from '@/lib/directory-lookups';
 import { basicLookup } from '@/lib/public-clubs';
-import { ACTIVITY_LABELS, hasGuestInformation } from '@/lib/market-discovery';
+import { ACTIVITY_LABELS, hasGuestInformation, hasVisitOption } from '@/lib/market-discovery';
 import { RIDING_ACTIVITIES } from '@/lib/types';
 import FirstVisits from '@/components/FirstVisits';
 import { getGuide } from '@/lib/guides';
-import ClubComparison from '@/components/ClubComparison';
+import RegionalShortlist from '@/components/RegionalShortlist';
 import { getMarketClubs, markets } from '@/lib/markets';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 import { toPublicClub } from '@/lib/club-projection';
@@ -84,7 +85,7 @@ export default async function StatePage({ params }: PageProps) {
   // Sparse reviewed coverage carries no ads.
   const indexable = isIndexableState(state);
   // Only monetize a local comparison with editorial context and two visitor options.
-  const showAds = indexable && intro.some(item => item.profile) && guestCount >= 2;
+  const showAds = indexable && intro.some(item => item.profile) && facts.filter(hasVisitOption).length >= 2;
 
   return (
     <div data-local-ads={showAds ? "eligible" : "off"} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -108,10 +109,11 @@ export default async function StatePage({ params }: PageProps) {
         <div className="flex flex-wrap gap-x-5 mb-3 text-amber-800 underline">
           {clubs.length > 0 && <a className="py-3" href="#directory">{clubs.length} reviewed {clubs.length === 1 ? 'profile' : 'profiles'}</a>}
           {chapters.length > 0 && <a className="py-3" href="#chapters">{chapters.length} chapter {chapters.length === 1 ? 'listing' : 'listings'}</a>}
-          {guestCount > 0 && <Link className="py-3" href={`/search?state=${state.code}&guest=1`}>Guest and event rules ({guestCount})</Link>}
-          <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name}</Link>
+          {guestCount > 0 && <Link className="py-3" href={`/search?state=${state.code}&guest=1`}>All guest and event notes ({guestCount})</Link>}
+          <Link className="py-3" href="/states#map">Club map</Link>
+          {(clubs.length > 0 || chapters.length > 0) && <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name}</Link>}
           {clubs.length > 0 && <Link className="py-3" href={`/compare?state=${state.code}`}>Compare costs and time</Link>}
-          {resources.length > 0 && <a className="py-3" href="#regional">Regional options</a>}
+          {resources.length > 0 && <a className="py-3" href="#regional">{state.code === 'ct' ? 'Club history' : 'Regional options'}</a>}
           {thinClubs.length > 0 && <a className="py-3" href="#basic">Missing a club?</a>}
         </div>
         {clubs.length > 0 && intro.map(({ paragraph, profile }, i) => (
@@ -123,9 +125,10 @@ export default async function StatePage({ params }: PageProps) {
           </p>
         ))}
       </div>
+      <VisitLinks state={state.code} facts={facts} />
       {activities.length > 0 && (
         <section className="mb-8 rounded-xl bg-paper p-5" aria-label="Riding activities">
-          <h2 className="text-xl font-bold">Find a ride in {state.name}</h2>
+          <h2 className="text-xl font-bold">Riding activities in {state.name}</h2>
           <p className="mt-1 text-sm text-gray-700">Each link counts profiles with a source for that activity. A club can appear in several groups.</p>
           <div className="flex flex-wrap gap-x-5">
             {activities.map(({ activity, count }) => (
@@ -140,8 +143,8 @@ export default async function StatePage({ params }: PageProps) {
 
       {resources.length > 0 && (
         <section id="regional" aria-labelledby="regional-title" className="mb-10 scroll-mt-24">
-          <h2 id="regional-title" className="text-2xl font-bold mb-2">Regional options in {state.name}</h2>
-          <p className="text-gray-700 mb-3 max-w-3xl">Some groups rotate meeting places or cover several cities. Use these sources to check eligibility and where to start. Past events illustrate what to ask about before you travel.</p>
+          <h2 id="regional-title" className="text-2xl font-bold mb-2">{state.code === 'ct' ? 'Connecticut club history' : 'Regional options in ' + state.name}</h2>
+          {state.code !== 'ct' && <p className="text-gray-700 mb-3 max-w-3xl">Some groups rotate meeting places or cover several cities. Use these sources to check eligibility and where to start. Past events illustrate what to ask about before you travel.</p>}
           <div className="grid gap-4 lg:grid-cols-2">
             {resources.map(item => (
               <section key={item.id} id={`resource-${item.id}`} className="rounded-lg border p-4 scroll-mt-24 target:ring-2 target:ring-amber-700">
@@ -164,10 +167,10 @@ export default async function StatePage({ params }: PageProps) {
       {chapterOrgs.length > 0 && (
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-gray-900 mb-3">Chapter directories for {state.name}</h2>
-          <p className="text-gray-600 mb-3">These organization directories include public sources for chapters in {state.name}. Some sources name only the state; others identify a city. Review sources and coverage notes on each page.</p>
+          <p className="text-gray-600 mb-3">Some organizations list a city and others name only {state.name}. Check the coverage notes and source dates. A chapter listing alone gives no permission to visit.</p>
           <ul className="space-y-2">
             {chapterOrgs.map((org) => (
-              <li key={org.slug}><Link href={`/chapters/${org.slug}#state-${state.code}`} className="text-amber-700 hover:underline">{org.name} chapters in {state.name}</Link></li>
+              <li key={org.slug}><Link href={`/chapters/${org.slug}#state-${state.code}`} className="text-amber-700 hover:underline">{org.name} chapters in {state.name}</Link>{chapterCoverageLabel(org, state.code) && <span className="text-sm text-gray-700"> · {chapterCoverageLabel(org, state.code)}</span>}</li>
             ))}
           </ul>
         </section>
@@ -207,7 +210,7 @@ export default async function StatePage({ params }: PageProps) {
       )}
 
       {regionalGuide && comparisonRows.length > 0 && <p className="mt-8"><Link href={`/guides/${regionalGuide.slug}`} className="font-semibold text-amber-700 hover:underline">{regionalGuide.shortTitle} →</Link></p>}
-      {market && comparisonRows.length > 0 && <ClubComparison rows={comparisonRows} marketId={market.id} heading={`Compare ${market.title} clubs`} />}
+      {market && regionalGuide && comparisonRows.length > 0 && <RegionalShortlist rows={comparisonRows} marketId={market.id} title={market.title} guide={`/guides/${regionalGuide.slug}`} />}
 
       <section id="directory" className="scroll-mt-24">
         <h2 className="text-2xl font-bold text-gray-900 mb-3">Source-reviewed profiles in {state.name}</h2>

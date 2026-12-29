@@ -1,5 +1,7 @@
-import { directoryLookups, lookupCity } from './directory-lookups';
-import { basicLookup, matchesName } from './public-clubs';
+import { cvmaListing, withCvmaRoster } from './cvma-roster';
+import { canOfferLink } from './link-review';
+import { directoryLookups, isUnconfirmedResult, lookupCity } from './directory-lookups';
+import { basicLookup, cityKey, matchesName } from './public-clubs';
 import { Club, State, City } from './types';
 import clubsData from '@/data/clubs.json';
 import approvedEnrichments from '@/data/club-enrichment.json';
@@ -13,15 +15,16 @@ import { deriveDirectoryCities } from './club-geography';
 import aliasData from '@/data/club-aliases.json';
 import { validateClubAliases, resolveClubSlug, type ClubAlias } from './club-aliases';
 
-export const clubs: Club[] = applyApprovedEnrichments(canonicalClubRecords(clubsData as Club[]), approvedEnrichments);
-const { destinations: lookupDestinations, search: searchDirectoryLookups } = directoryLookups(clubs);
+export const clubs: Club[] = withCvmaRoster(applyApprovedEnrichments(canonicalClubRecords(clubsData as Club[]), approvedEnrichments));
+const { destinations: lookupDestinations, search: searchDirectoryLookups, duplicateNames } = directoryLookups(clubs);
 export { searchDirectoryLookups };
 const aliasErrors = validateClubAliases(clubs, aliasData);
 if (aliasErrors.length) throw new Error(`Invalid club aliases: ${aliasErrors.join('; ')}`);
 export const clubAliases: ClubAlias[] = aliasData as ClubAlias[];
 export const states: State[] = statesData as State[];
 export const cities: City[] = deriveDirectoryCities(clubs.filter(club =>
-  !lookupDestinations.has(club.slug) && !clubAliases.some(alias => alias.aliasSlug === club.slug)), citiesData as City[]);
+  !club.place_id.startsWith('cvma_roster_') && !lookupDestinations.has(club.slug)
+  && !clubAliases.some(alias => alias.aliasSlug === club.slug)), citiesData as City[]);
 
 // Cities below this threshold redirect to their state and stay out of the sitemap.
 export const MIN_CITY_CLUBS_FOR_INDEX = 2;
@@ -63,7 +66,7 @@ const EXCLUDED_CATEGORIES = new Set([
   'Church', 'Place of worship', 'Religious organization',
 
   // Other non-club categories
-  'Tour operator', 'Transportation service', 'Rental agency',
+  'Tour operator', 'Transportation service', 'Rental agency', 'Motorcycle rental agency',
   'Hotel', 'Motel', 'Campground', 'RV park',
   'Training center', 'Event planner', 'Event management company', 'Party planner',
   'Sports complex', 'Sports activity location', 'Sports school', 'Martial arts school',
@@ -78,7 +81,7 @@ const EXCLUDED_CATEGORIES = new Set([
 
 // Check if a club is actually a motorcycle club (not a bar, school, etc.)
 export function isMotorcycleClub(club: Club): boolean {
-  if (lookupDestinations.has(club.slug)) return false;
+  if (lookupDestinations.has(club.slug) || isUnconfirmedResult(club)) return false;
   if (clubAliases.some(alias => alias.aliasSlug === club.slug)) return false;
   if (club.editorial?.listingStatus === 'excluded') return false;
   const category = club.main_category?.trim() || '';
@@ -134,7 +137,7 @@ export function hasSourceBackedDescription(club: Club): boolean {
   return review?.listingStatus === 'confirmed-club'
     && Boolean(approved?.trim())
     && approved === club.description
-    && review.evidence.some(source => source.fields.includes('description'));
+    && review.evidence.some(source => source.fields.includes('description') && canOfferLink(source.url));
 }
 
 // A row taken from a national organization's own chapter list (see
@@ -146,6 +149,11 @@ export function isChapterListing(club: Club): boolean {
 
 // Listable: shown as a card on listing pages and linked internally.
 export function isListableClub(club: Club): boolean {
+  // Retire the full listing if its only direct contact has been withheld.
+  // Keep the evidence and the correction entry for a future recheck.
+  const contact = club.editorial?.changes.discovery?.contactUrl;
+  const fallback = club.editorial?.changes.website;
+  if (contact && !canOfferLink(contact) && !(fallback && canOfferLink(fallback)) && !club.editorial?.changes.phone) return false;
   return isMotorcycleClub(club) && !isChapterListing(club)
     && hasSourceBackedDescription(club) && clubContentScore(club) >= MIN_CLUB_SCORE_FOR_INDEX;
 }
@@ -171,6 +179,8 @@ export type ClubRoute =
   | { kind: 'not-found' };
 
 export function clubRoute(club: Club): ClubRoute {
+  // The new national roster anchors have never had a standalone URL.
+  if (club.place_id.startsWith('cvma_roster_')) return { kind: 'not-found' };
   if (club.editorial?.listingStatus === 'excluded') return { kind: 'unavailable' };
   const directory = lookupDestinations.get(club.slug);
   if (directory) return { kind: 'redirect', href: directory };
@@ -190,7 +200,27 @@ export function getAllClubs(): Club[] {
   return clubs;
 }
 
-// Chapter rows for one organization, ordered by state, then city, then name.
+// Preserve original roster anchors, but show one result for a chapter
+// supported by both its national directory and a reviewed local profile.
+export function chapterProfile(chapter: Club): Club | undefined {
+  if (chapter.slug === 'women-on-wheels-twin-rose-lady-riders-lancaster-pa') {
+    const profile = getClubBySlug('twin-rose-lady-riders-mount-joy-pa');
+    if (profile && isListableClub(profile) && profile.State === chapter.State && profile.citySlug === chapter.citySlug
+      && profile.editorial?.evidence.some(source => source.url === 'https://womenonwheels.org/chapters/')) return profile;
+  }
+  const cvma = cvmaListing(chapter);
+  if (!cvma) return;
+  const local: Record<string, string> = {
+    '15-1': 'combat-veterans-motorcycle-associationr-nc-chapter-15-1-fayetteville-nc',
+    '20-13': 'combat-veterans-motorcycle-association-port-orange-fl',
+    '25-8': 'combat-veterans-motorcycle-association-ga-25-8-inc-savannah-ga',
+  };
+  const target = local[cvma.number];
+  const profile = target && getClubBySlug(target);
+  if (profile && isListableClub(profile) && profile.State === chapter.State
+    && profile.citySlug === chapter.citySlug && profile.name.match(/\b\d+-\d+\b/)?.[0] === cvma.number) return profile;
+}
+
 export function getChapterListings(orgSlug: string): Club[] {
   const org = CHAPTER_ORGS.find((o) => o.slug === orgSlug);
   if (!org) return [];
@@ -274,11 +304,20 @@ export function getProfileFragments(stateCode: string): [string, string][] {
 export function getLegacyEntryTargets(stateCode: string, page: 'state' | 'lookup'): [string, string][] {
   const targets: [string, string][] = getProfileFragments(stateCode)
     .map(([slug, canonical]) => [slug, `/clubs/${canonical}?from=lookup`]);
+  for (const { aliasSlug, canonicalSlug } of clubAliases) {
+    const former = clubs.find(club => club.slug === aliasSlug);
+    if (former?.State === stateCode && !targets.some(([slug]) => slug === aliasSlug)) {
+      targets.push([aliasSlug, `/clubs/${canonicalSlug}?from=lookup`]);
+    }
+  }
   for (const club of clubs) {
     const directory = lookupDestinations.get(club.slug);
-    if (directory && club.State === stateCode) targets.push([club.slug, directory]);
+    if (directory && (club.State === stateCode || club.editorial?.expectedState === stateCode)) {
+      targets.push([club.slug, directory]);
+    }
     const local = page === 'state' && club.State === stateCode;
     const moved = club.editorial?.expectedState === stateCode && club.State !== stateCode;
+    if (moved && isListableClub(club)) targets.push([club.slug, `/clubs/${club.slug}?from=lookup`]);
     if ((local || moved) && isThinClub(club)) targets.push([club.slug, basicLookup(club.State, club.slug)]);
   }
   return targets;
@@ -297,6 +336,8 @@ export function getThinClubsByCity(stateCode: string, citySlug: string): Club[] 
 }
 
 export function isIndexableCity(city: City): boolean {
+  // Washington and the District of Columbia describe the same local directory.
+  if (city.state === 'dc' && city.slug === 'washington') return false;
   return getCityClubCount(city) >= MIN_CITY_CLUBS_FOR_INDEX;
 }
 
@@ -333,13 +374,18 @@ export function getRelatedClubs(club: Club, limit: number = 6): Club[] {
 
 export function searchClubs(query: string, stateCode?: string): Club[] {
   const q = query.toLowerCase();
+  const city = cityKey(q);
+  const chapterNumber = q.match(/^(?:(?:cvma|combat veterans motorcycle association) )?(?:chapter )?(\d+-\d+)$/)?.[1];
+  const association = /^(?:cvma|combat veterans motorcycle association)(?: chapters?)?$/.test(q);
   const state = (stateCode || '').toLowerCase();
   return clubs
     .filter(isMotorcycleClub) // Only search actual motorcycle clubs
     .filter(club => !state || club.State === state)
     .filter(club =>
-      matchesName(club.name, q) ||
-      lookupCity(club).toLowerCase().includes(q) ||
+      chapterNumber ? cvmaListing(club)?.number === chapterNumber :
+      (association && club.place_id.startsWith('cvma_')) ||
+      matchesName(club.name, q) || duplicateNames.get(club.slug)?.some(name => matchesName(name, q)) ||
+      lookupCity(club).toLowerCase().includes(q) || cityKey(lookupCity(club)) === city ||
       club.stateName.toLowerCase().includes(q) ||
       club.editorial?.changes.location?.address?.toLowerCase().includes(q)
     );
@@ -372,7 +418,7 @@ export interface SiteStats {
 
 export function getSiteStats(): SiteStats {
   const list = getMotorcycleClubs();
-  const cityKeys = new Set(list.map((c) => `${c.State}/${c.citySlug}`));
+  const cityKeys = new Set(list.filter(c => lookupCity(c)).map((c) => `${c.State}/${c.citySlug}`));
   return {
     clubCount: list.length,
     stateCount: new Set(list.map((c) => c.State)).size,
@@ -419,6 +465,7 @@ export function getStateSummary(stateCode: string): StateSummary {
   const list = getClubsByState(stateCode).filter(isMotorcycleClub).filter((club) => !isChapterListing(club));
   const byCity = new Map<string, { name: string; slug: string; state: string; clubCount: number }>();
   for (const club of list) {
+    if (!lookupCity(club)) continue;
     const key = club.citySlug;
     const entry = byCity.get(key) || { name: club.City, slug: club.citySlug, state: club.State, clubCount: 0 };
     entry.clubCount += 1;

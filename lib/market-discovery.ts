@@ -1,4 +1,4 @@
-import type { ClubDiscovery, ClubKind, RidingActivity } from './types';
+import type { ClubDiscovery, ClubKind, GuestScope, RidingActivity } from './types';
 
 export interface PublicComparisonRow {
   id: string;
@@ -23,6 +23,34 @@ export function hasGuestInformation(facts?: ClubDiscovery): boolean {
   return Boolean(facts?.contactUrl && facts.guestParticipation);
 }
 
+export const VISIT_LABELS: Record<GuestScope, string> = {
+  road: 'Guest road rides',
+  trail: 'Guest trail rides',
+  meeting: 'Meetings and socials',
+  event: 'Event entry and volunteering',
+  invitation: 'Invitation or sponsor needed',
+  limited: 'Restricted or unclear access',
+  dated: 'Specific event notices',
+  past: 'Past event examples',
+};
+
+export function matchesVisit(facts: ClubDiscovery | undefined, filter: GuestScope | '1', activity?: RidingActivity) {
+  if (!hasGuestInformation(facts)) return false;
+  if (filter === '1') return true;
+  if (facts?.guestScope !== filter) return false;
+  // A club can run both public street rides and members-only dirt rides.
+  // The discipline on the invitation must agree with the requested activity.
+  if (filter === 'road' && activity) return activity === 'road-social' || activity === 'touring';
+  if (filter === 'trail' && activity) return activity === 'trail-offroad';
+  return true;
+}
+
+export const VISIT_OPTIONS = ['road', 'trail', 'meeting', 'event', 'invitation'] as const satisfies readonly GuestScope[];
+
+export function hasVisitOption(facts?: ClubDiscovery) {
+  return VISIT_OPTIONS.some(option => matchesVisit(facts, option));
+}
+
 export function hasVisitorInformation(facts: ClubDiscovery): boolean {
   return Boolean(facts.contactUrl && (facts.guestParticipation || facts.membershipEligibility || facts.bikeRequirements));
 }
@@ -30,6 +58,16 @@ export function hasVisitorInformation(facts: ClubDiscovery): boolean {
 // Describe the destination accurately when the path goes through an association or a form.
 export function contactLabel(url: string) {
   const { hostname, pathname } = new URL(url);
+  if (hostname === 'www.harleyofjackson.com') return 'Contact the Jackson chapter sponsor';
+  if (hostname === 'www.cyclecityltd.com') return 'Honolulu chapter via Cycle City';
+  if (hostname === 'www.namknights.org') return 'Capital Chapter via the national roster';
+  if (hostname === 'scrcnational.com') return 'Chapter contact via Southern Cruisers';
+  if (hostname === 'www.vespaclubpuertorico.com') return 'Club phone and membership (Spanish)';
+  if (hostname === 'www.motorsport-pr.com') return 'Guaynabo sponsor contact';
+  if (hostname === 'www.northeastfrontierbstmc.com') return 'Chapter officer directory';
+  if (hostname === 'northmiamiharley.com') return 'Chapter ride hotline';
+  if (hostname === 'www.woodscyclecountry.com') return 'Dealer contact for the local group';
+  if (hostname === 'www.usveteransmc.org' && pathname === '/contact') return 'National club contact';
   if (hostname === 'www.amervoyassoc.org' && pathname === '/membership_form.php') return 'Membership application or renewal';
   if (hostname === 'www.cfmrhq.com' && pathname === '/auth/signup') return 'Sign up for a free Rider account';
   if (hostname === 'www.gideonsmcusa.com' && pathname === '/') return 'Contact form on mobile';
@@ -44,7 +82,6 @@ export function contactLabel(url: string) {
   if (hostname === 'www.alrdoc.org' && pathname === '/alr_chapterView.php') return 'Chapter contact via California Legion Riders';
   if (hostname === 'www.ama-d36-road-rider.org') return 'Club contact via District 36';
   if (hostname === 'results.ama-d36.org' && pathname.endsWith('.pdf')) return 'Race contact and rules (PDF)';
-  if (hostname === 'www.woodscyclecountry.com') return 'Ask the sponsoring dealer';
   if (hostname === 'www.facebook.com' || hostname === 'facebook.com') {
     if (pathname === '/MarineRidersMichiana') return 'Find the club email on Facebook (sign-in may be required)';
     if (pathname === '/MidwestMotorcycleClub/posts/1605186854988185/') return 'Rally signup discussion (Facebook sign-in required to comment)';

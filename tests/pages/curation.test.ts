@@ -9,7 +9,7 @@ import ClubPage from '@/app/clubs/[slug]/page';
 import CityPage from '@/app/city/[state]/[city]/page';
 import StatePage from '@/app/state/[code]/page';
 import ClubCard from '@/components/ClubCard';
-import { clubRoute, getClubBySlug, getAllCities, getAllClubs, getAllStates, getIndexableClubs, getStateSummary, getIndexableStates, isIndexableCity } from '@/lib/data';
+import { clubRoute, getClubBySlug, getAllCities, getAllClubs, getIndexableClubs, getIndexableStates, isIndexableCity } from '@/lib/data';
 import { toPublicClub } from '@/lib/club-projection';
 
 test('homepage leads with reviewed profiles and labels its basic coverage separately', () => {
@@ -53,13 +53,21 @@ test('excluded notices carry no shopping block, and basic profiles and sparse ci
   await assert.rejects(() => CityPage({ params: Promise.resolve({ state: sparse.state, city: sparse.slug }) }), redirectsTo(`/state/${sparse.state}`));
 });
 
-test('states without a full comparison remain discoverable as limited coverage', async () => {
-  const html = renderToStaticMarkup(await StatesPage());
-  const promoted = new Set(getIndexableStates().map((state) => state.code));
-  const basic = getAllStates().filter((state) => !promoted.has(state.code) && getStateSummary(state.code).clubCount > 0);
-  assert.ok(basic.length > 0);
-  assert.match(html, /More states with basic listings/);
-  for (const state of basic) assert.ok(html.includes(`/state/${state.code}`), state.name);
+test('a state that drops to one profile stays reachable in the limited coverage list', async () => {
+  const records = getAllClubs();
+  const original = records.slice();
+  const retained = getIndexableClubs().find(club => club.State === 'dc')!;
+  try {
+    records.splice(0, records.length, ...original.filter(club => club.State !== 'dc' || club === retained));
+    const html = renderToStaticMarkup(await StatesPage());
+    assert.ok(!getIndexableStates().some(state => state.code === 'dc'));
+    assert.match(html, /More states with basic listings/);
+    assert.match(html, /id="coverage-dc"/);
+    assert.ok(html.includes('/state/dc'));
+    assert.ok(html.includes('/clubs/' + retained.slug));
+  } finally {
+    records.splice(0, records.length, ...original);
+  }
 });
 
 test('unreviewed names remain correctable without publishing phone numbers or directions', async () => {
@@ -97,7 +105,10 @@ test('a reviewed profile needs published visiting details and a contact route to
       ['stnmc-anchorage-ak', false],
       ['tru-ryderz-motorcycle-club-columbus-ga', false],
       ['iron-order-mc-asheville-asheville-nc', true], // National requirements and local form.
-      ['cross-mc-clubhouse-gilroy-ca', true],
+      ['cross-mc-clubhouse-gilroy-ca', false],
+      ['heart-and-soul-racing-colora-md', false],
+      ['steelhorse-strangers-motorcycle-club-inc-rocky-mount-nc', false],
+      ['moving-violations-motorcycle-club-boston-ma', false],
       ['motorcycle-charity-associates-inc-huntington-beach-ca', false],
       ['asgard-mc-gulfport-ms', false],
       ['association-motorcycle-club-jonesboro-ar', false],

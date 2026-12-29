@@ -178,3 +178,17 @@ test('reviews prioritize dated notices and fees independently of other checks an
   assert.ok(queue.filter(item => item.slug === clubs[2].slug && item.field === 'description').every(item => item.reason === 'routine review'));
   assert.deepEqual(clubs, before);
 });
+
+test('review reminders catch separate ride dates, ranges and month-only plans', () => {
+  const expected = [
+    ['dallas-hog-dallas-tx', 'guestParticipation', '2027-01-08'],
+    ['florida-suncoast-trail-blazers-motorcycle-club-inc-lecanto-fl', 'description', '2027-01-03'],
+    ['apollo-motorcycle-club-sharpes-fl', 'guestParticipation', '2027-02-22'],
+    ['over-the-belt-racing-inc-san-diego-ca', 'description', '2027-02-01'],
+  ];
+  for (const [slug, field, date] of expected) {
+    const club = getClubBySlug(slug)!;
+    const checks = freshnessQueue([club], new Date(date)).filter(row => row.field === field);
+    assert.ok(checks.some(row => row.reason === 'dated notice' && row.reviewOn === date && row.due), slug);
+  }
+});

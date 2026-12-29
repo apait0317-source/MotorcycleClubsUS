@@ -1,9 +1,13 @@
+import { cvmaSources } from '../lib/cvma-roster';
+import { CHAPTER_ORGS } from '../lib/chapter-orgs';
+import { getChapterListings } from '../lib/data';
+import { getVerifiedChapterOrgs } from '../lib/verified-chapters';
 import { guides } from '../lib/guides';
 import { resourceGroups } from '../lib/directory-lookups';
 import aliasData from '../data/club-aliases.json';
 import { withheldUrls } from '../lib/link-review';
 import { readFileSync, mkdirSync, writeFileSync, appendFileSync } from 'node:fs';
-import { collectReviewedSourceUrls, sourceReportEntry, observeByHost, type SourceBaseline } from '../lib/source-check';
+import { collectPublicationSources, collectReviewedSourceUrls, sourceReportEntry, observeByHost, type SourceBaseline } from '../lib/source-check';
 import { canonicalClubRecords } from '../lib/canonical-clubs';
 import { validateEnrichments } from '../lib/enrichment';
 import type { Club, ClubEnrichment } from '../lib/types';
@@ -25,11 +29,13 @@ async function main() {
     seen.add(value.url);
   }
   const baselines = new Map((input as SourceBaseline[]).map(value => [value.url, value]));
-  const guideUrls = guides.flatMap(guide => guide.sections.flatMap(section =>
-    (section.references ?? []).map(ref => ref.url).filter(validUrl)));
-  const regionalUrls = resourceGroups.flatMap(group => group.resources).flatMap(item => item.sources.map(source => source.url).filter(validUrl));
+  const publicationUrls = collectPublicationSources(guides, getVerifiedChapterOrgs(), [
+    ...cvmaSources, 'https://mocvma.org/',
+    ...resourceGroups.flatMap(group => group.resources).flatMap(item => item.sources.map(source => source.url)),
+    ...CHAPTER_ORGS.flatMap(org => [org.website, ...getChapterListings(org.slug).map(chapter => chapter.website)]),
+  ]);
   const urls = [...new Set([
-    ...collectReviewedSourceUrls(approved as ClubEnrichment[], aliasData), ...guideUrls, ...regionalUrls, ...withheldUrls,
+    ...collectReviewedSourceUrls(approved as ClubEnrichment[], aliasData), ...publicationUrls, ...withheldUrls,
   ])].sort();
   const entries = (await observeByHost(urls)).map(observation =>
     sourceReportEntry(baselines.get(observation.url), observation));

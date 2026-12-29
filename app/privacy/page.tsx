@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: `Privacy Policy for ${SITE_NAME}: what we collect, how advertising cookies work on this site, and how to opt out.`,
 };
 
-const UPDATED = 'December 21, 2026';
+const UPDATED = 'December 29, 2026';
 
 export default function PrivacyPage() {
   return (
@@ -35,6 +35,8 @@ export default function PrivacyPage() {
           We use <a href="https://resend.com/legal/privacy-policy" className="underline">Resend</a> to deliver
           private contact and club submission forms to our inbox. Resend processes the name, email address,
           subject and message you submit. Include only what we need to review your request.
+          To diagnose spam and delivery problems, the site logs outcomes such as invalid form, spam check,
+          email provider acceptance or error. These diagnostic messages omit your form fields.
         </p>
         <p>
           A GitHub listing report is public. Anyone can see the report and your GitHub username.

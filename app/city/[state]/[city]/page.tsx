@@ -1,4 +1,5 @@
-import { hasGuestInformation } from '@/lib/market-discovery';
+import { lookupCity } from '@/lib/directory-lookups';
+import { hasVisitOption } from '@/lib/market-discovery';
 import { cityChoice } from '@/lib/city-choices';
 import { getGuide } from '@/lib/guides';
 import ClubComparison from '@/components/ClubComparison';
@@ -71,7 +72,7 @@ export default async function CityPage({ params }: PageProps) {
   // Keep ad eligibility tied to the same reviewed coverage gate as routing.
   const indexable = isIndexableCity(city);
   // Only monetize a local comparison with editorial context and two visitor options.
-  const showAds = indexable && Boolean(choice) && comparisonRows.filter(row => hasGuestInformation(row.facts)).length >= 2;
+  const showAds = indexable && Boolean(choice) && comparisonRows.filter(row => hasVisitOption(row.facts)).length >= 2;
 
   return (
     <div data-local-ads={showAds ? "eligible" : "off"} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -139,7 +140,7 @@ export default async function CityPage({ params }: PageProps) {
               </ul>
             </section>
           )}
-          {thinClubs.length > 0 && (
+          {thinClubs.some(club => lookupCity(club)) && (
             <Link className="home-link mt-6" href={{ pathname: '/search', query: { state: state.code, q: cityName, basic: '1' } }}>
               Look up basic entries matching {cityName}
             </Link>

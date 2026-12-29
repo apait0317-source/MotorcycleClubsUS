@@ -22,7 +22,10 @@ test('activity totals agree with the filtered directory, including overlapping a
 });
 
 test('a first visit comparison requires a different in-state profile with an activity, guest evidence and contact', async () => {
-  const current = rows.find(row => row.slug === 'fastr-mc-phoenix-az')!;
+  const fastR = rows.find(row => row.slug === 'fastr-mc-phoenix-az')!;
+  const historic = rows.filter(row => row.facts.guestScope === 'past');
+  assert.equal(rideMatch(fastR, historic), undefined);
+  const current = rows.find(row => row.slug === 'hilltoppers-mc-inc-anaheim-ca')!;
   const other = rideMatch(current, rows)!;
   assert.deepEqual(other.shared, ['racing']);
   const { row } = other;
@@ -32,7 +35,7 @@ test('a first visit comparison requires a different in-state profile with an act
   assert.equal(rideMatch(next, [first, next])?.row, first);
   assert.equal(rideMatch(current, [next, { ...first, city: current.city }])?.row.slug, 'aaa');
   assert.equal(rideMatch(current, [
-    { ...row, slug: current.slug }, { ...row, state: 'ca' },
+    { ...row, slug: current.slug }, { ...row, state: 'az' },
     ...[{ contactUrl: undefined }, { guestParticipation: undefined }, { activities: undefined }]
       .map(change => ({ ...row, facts: { ...row.facts, ...change } })),
   ]), undefined);

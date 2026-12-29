@@ -1,4 +1,4 @@
-import { hasGuestInformation, type PublicComparisonRow } from './market-discovery';
+import { hasGuestInformation, hasVisitOption, matchesVisit, type PublicComparisonRow } from './market-discovery';
 import { RIDING_ACTIVITIES, type RidingActivity } from './types';
 
 export const visitQuestions: Record<RidingActivity, string> = {
@@ -24,9 +24,10 @@ export function rideMatch(current: PublicComparisonRow, candidates: PublicCompar
   // at the end. Always choosing the first name repeats one club statewide.
   const after = (row: PublicComparisonRow) => Number(row.slug.localeCompare(current.slug) > 0);
   return candidates.flatMap(row => {
-    if (row.slug === current.slug || row.state !== current.state || !hasGuestInformation(row.facts)) return [];
-    const shared = current.facts.activities?.filter(activity => row.facts.activities?.includes(activity));
-    return shared?.length ? [{ row, shared, sameCity: row.city === current.city }] : [];
+    if (row.slug === current.slug || row.state !== current.state || !hasVisitOption(row.facts)) return [];
+    const shared = current.facts.activities?.filter(activity => row.facts.activities?.includes(activity)
+      && matchesVisit(row.facts, row.facts.guestScope!, activity));
+    return shared?.length ? [{ row, shared, sameCity: row.city.toLowerCase() === current.city.toLowerCase() }] : [];
   }).sort((a, b) => Number(b.sameCity) - Number(a.sameCity)
     || b.shared.length - a.shared.length
     || after(b.row) - after(a.row) || a.row.slug.localeCompare(b.row.slug))[0];

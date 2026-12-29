@@ -13,16 +13,25 @@ export async function POST(req: Request) {
   try {
     body = await req.json();
   } catch {
+    console.info('Contact form', 'invalid');
     return Response.json({ error: 'Invalid request' }, { status: 400 });
   }
 
   const result = validateContact(body);
-  if (result.ok === 'honeypot') return Response.json({ success: true });
-  if (result.ok === false) return Response.json({ error: result.error }, { status: 400 });
+  // Use fixed outcomes only. Never pass inputs or provider responses to logs.
+  if (result.ok === 'honeypot') {
+    console.info('Contact form', 'honeypot');
+    return Response.json({ success: true });
+  }
+  if (result.ok === false) {
+    console.info('Contact form', 'invalid');
+    return Response.json({ error: result.error }, { status: 400 });
+  }
 
   try {
     const { subject, text } = formatContactEmail(result.data);
     await sendEmail({ subject, text, replyTo: result.data.email });
+    console.info('Contact form', 'provider-accepted');
     return Response.json({ success: true });
   } catch (error) {
     if (error instanceof EmailConfigError) {

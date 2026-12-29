@@ -1,0 +1,329 @@
+{
+  "checkedAt": "2026-12-29",
+  "withheld": [
+    {
+      "slug": "806-mx-lubbock-tx",
+      "reason": "Lubbock motocross facility. Check for separate member organization before offering as a riding club.",
+      "sources": [
+        "https://www.trackfollower.com/tracks/806mx-tx"
+      ]
+    },
+    {
+      "slug": "carolina-carolina-pr",
+      "reason": "Place record for a municipality. Name equals query locality, address contains only Puerto Rico, no organization category or club identity.",
+      "sources": []
+    },
+    {
+      "slug": "club-902-lake-charles-la",
+      "reason": "Former name of a bar at the exact address. A second source classifies it as a closed nightclub.",
+      "sources": [
+        "https://www.nightclubs1.com/US/Lake-Charles/572032629886806/Boutte%E2%80%99s",
+        "https://www.yellowpages.com/lake-charles-la/late-night-restaurant",
+        "https://www.go-louisiana.com/Club-902/"
+      ]
+    },
+    {
+      "slug": "club-paddy-os-green-bay-wi",
+      "reason": "Same name, address and telephone in visitor directory. Same name and telephone appear in a restaurant/bar listing marked closed at a different address. Avoid claiming a specific closure date.",
+      "sources": [
+        "https://www.go-wisconsin.com/Green-Bay/Attractions/page%3A9/",
+        "https://www.yellowpages.com/reedsville-wi/paulines-supper-club"
+      ]
+    },
+    {
+      "slug": "clubstyle-hawaii-honolulu-hi",
+      "reason": "Imported rental-agency category plus rental/tour description. Matching name and phone appear in a local business directory. No primary club source established.",
+      "sources": [
+        "https://www.merchantcircle.com/hihaleiwa/autos"
+      ]
+    },
+    {
+      "slug": "coeur-dalene-cycling-club-coeur-dalene-id",
+      "reason": "Club’s own site identifies a cycling community. The related Strava page is for cycling.",
+      "sources": [
+        "https://cdacycling.club/",
+        "https://www.strava.com/clubs/cdacyclingclub"
+      ]
+    },
+    {
+      "slug": "coulson-racing-la-crosse-wi",
+      "reason": "Raw description identifies an Indianapolis 500 team. Its associated La Crosse profile lists Indy Car Series involvement.",
+      "sources": [
+        "https://www.linkedin.com/in/corey-coulson-9280072a"
+      ]
+    },
+    {
+      "slug": "downshifters-motor-club-levittown-pa",
+      "reason": "A classic automobile parts swap meet has the same name and exact event address. Published city also conflicts with address. Further evidence needed to identify a rider group.",
+      "sources": [
+        "https://www.carevents.com/events/downshifters-motor-club-fall-swap-meet/"
+      ]
+    },
+    {
+      "slug": "east-coast-clubs-united-motorcycle-ar",
+      "reason": "Truncated regional association name from source describing the DC/Maryland area. No basis for Arkansas. Imported website also appears on a different Jonesboro profile, where it should remain unpublished.",
+      "sources": [
+        "https://ridersinfo.net/clubs/"
+      ]
+    },
+    {
+      "slug": "freewheelers-car-club-inc-niagara-falls-ny",
+      "reason": "Car club in Niagara Falls, NY. The NY corporation name and city match the imported name.",
+      "sources": [
+        "https://www.bizprofile.net/ny/niagara-falls/freewheelers-car-club-inc"
+      ]
+    },
+    {
+      "slug": "grampian-motorcycle-club-highlands-ranch-co",
+      "reason": "The matching official website identifies a Scottish ride group. The imported Colorado query provides no basis for a US listing.",
+      "sources": [
+        "https://grampianmotorcycleclub.co.uk/"
+      ]
+    },
+    {
+      "slug": "grand-rapids-bike-polo-grand-rapids-mi",
+      "reason": "Official site confirms bike polo as the organization’s activity.",
+      "sources": [
+        "https://grandrapidsbikepolo.com/"
+      ]
+    },
+    {
+      "slug": "harrisburg-mc-de",
+      "reason": "Source identifies Marysville PA, not Delaware. Two Harrisburg Motorcycle Club candidates in PA have different cities. Resolve with primary evidence before consolidating.",
+      "sources": [
+        "https://ridersinfo.net/clubs/"
+      ]
+    },
+    {
+      "slug": "havasu-moto-lake-havasu-city-az",
+      "reason": "Category and import description agree with this operator’s Lake Havasu City dirt bike tour business.",
+      "sources": [
+        "https://www.havasumoto.com/"
+      ]
+    },
+    {
+      "slug": "iowa-latino-cycling-club-des-moines-ia",
+      "reason": "Des Moines sports club promotes bicycle road races and World Bicycle Day.",
+      "sources": [
+        "https://www.localgymsandfitness.com/XX/Unknown/344716379496160/Iowa-Latino-Cycling-Club"
+      ]
+    },
+    {
+      "slug": "jarrods-test-org-pickerington-oh",
+      "reason": "Apparent test record. Explicit test organization name, 555-1234 test number, generic AMA site and template text in source data.",
+      "sources": [
+        "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c596-c23d-0b477575ff94"
+      ]
+    },
+    {
+      "slug": "libertados-mc-aloha-or",
+      "reason": "Original address, coordinates and a local motorcycling events listing identify the club in León, Spain. The search phrase is the only link to Oregon.",
+      "sources": [
+        "https://cantabriaharleydavidson.com/recinto/club-house-libertados-mc-leon/"
+      ]
+    },
+    {
+      "slug": "mavericks-mc-de",
+      "reason": "The source places this exact entry in Hatboro PA, outside Delaware. Do not publish a new locality or active status from this legacy source alone.",
+      "sources": [
+        "https://ridersinfo.net/clubs/"
+      ]
+    },
+    {
+      "slug": "mc-club-spokane-valley-wa",
+      "reason": "Generic name MC CLUB, sports category and different search and address cities. No identified organization.",
+      "sources": []
+    },
+    {
+      "slug": "missing-link-mc-midwest-ks",
+      "reason": "Source lists Kansas City, Missouri. No independent corroboration for a Kansas chapter.",
+      "sources": [
+        "https://ridersinfo.net/clubs/"
+      ]
+    },
+    {
+      "slug": "motor-club-of-americas-salt-lake-city-ut",
+      "reason": "Same name and address lead to an emergency roadside assistance and discount plan.",
+      "sources": [
+        "https://www.businesses10.com/US/SaltLake-City/438130509719553/Motor-Club-of-Americas"
+      ]
+    },
+    {
+      "slug": "motorcycle-club-livonia-mi",
+      "reason": "Generic result name Motorcycle Club and no category or identifying details. Its imported city is the query location and conflicts with the address.",
+      "sources": []
+    },
+    {
+      "slug": "national-motor-club-san-antonio-tx",
+      "reason": "National Motor Club provides roadside assistance plans. The import points at a TVC affiliate URL and gives no evidence of an organized riding group.",
+      "sources": [
+        "https://www.nmc.com/aboutus/"
+      ]
+    },
+    {
+      "slug": "patriots-mc-pa-de",
+      "reason": "The source places this exact entry in Warminster PA, outside Delaware. Do not publish a new locality or active status from this legacy source alone.",
+      "sources": [
+        "https://ridersinfo.net/clubs/"
+      ]
+    },
+    {
+      "slug": "sayers-motocross-san-antonio-tx",
+      "reason": "Matching name and address are listed as a motorsport venue. Club identity still needs confirmation.",
+      "sources": [
+        "https://www.americanosports.com/state/texas/sport/motorsports/"
+      ]
+    },
+    {
+      "slug": "shield-and-cross-mc-inc-de",
+      "reason": "The source places this exact entry in Harrison NY, outside Delaware. Do not publish a new locality or active status from this legacy source alone.",
+      "sources": [
+        "https://ridersinfo.net/clubs/"
+      ]
+    },
+    {
+      "slug": "soule-racing-fort-smith-ar",
+      "reason": "The matched address belongs to a shop for an individual dirt bike racing team. The listed city comes from the search query. No evidence for a public motorcycle club.",
+      "sources": [
+        "https://souleracingshop.com/policies/contact-information",
+        "https://souleracingshop.com/"
+      ]
+    },
+    {
+      "slug": "south-shore-mc-de",
+      "reason": "The source places this exact entry in Amityville NY, outside Delaware. Do not publish a new locality or active status from this legacy source alone.",
+      "sources": [
+        "https://ridersinfo.net/clubs/"
+      ]
+    },
+    {
+      "slug": "templar-order-motorcycle-club-columbus-in",
+      "reason": "Withhold the Indiana association for this import. Address says Columbus OH, the matching club confirms central Ohio. Distinguish the separate Indiana Original row.",
+      "sources": [
+        "https://www.templarordermcohio.com/about-us.html"
+      ]
+    },
+    {
+      "slug": "utah-moto-club-west-jordan-ut",
+      "reason": "Import specifies both motorcycle rental agency and motorcycle shop, plus rentals, upfitting and apparel. No independent club identity established.",
+      "sources": []
+    },
+    {
+      "slug": "yumanos-bikers-yuma-az",
+      "reason": "Source record gives a Tijuana, Baja California, Mexico address and a point in the same area. Yuma, AZ is the search term and has no supporting club evidence.",
+      "sources": []
+    }
+  ],
+  "duplicates": [
+    {
+      "slug": "and-atv-club-or",
+      "target": "central-oregon-motorcycle-atv-club-bend-or",
+      "sources": [
+        "https://ridersinfo.net/clubs/",
+        "https://www.offroaders.com/atv/northwest-atv-clubs.html"
+      ],
+      "reason": "Prior review restores the wrapped COMAC name and cites Bend. Both records name the same Oregon group. Official name also appears in the Oregon register. The raw AMA website is a placeholder and should stay withheld."
+    },
+    {
+      "slug": "central-illinois-mc-mattoon-il",
+      "target": "central-illinois-motorcycle-club-normal-il",
+      "sources": [
+        "https://m.amadistrict17.com/history/2014%20Banquet%20book.pdf",
+        "https://americanmotorcyclist.com/events/scheduled-events/ama-flat-track-grand-championship/"
+      ],
+      "reason": "District 17 documentation pairs the full club name with a Mattoon mailing address. The AMA confirms its current club grounds are in Neoga. Correct the target location to Neoga first."
+    },
+    {
+      "slug": "dawn-patrol-motorcycle-club-manville-nj",
+      "target": "dawn-patrol-motorcycle-club-union-city-nj",
+      "sources": [
+        "https://bridgewaternj.gov/government/documents/resident-forms/department-documents/planning/master-plan-amendment-and-re-examination-reports/125-housing-element-and-fair-share-plan-amendment/file",
+        "https://www.law4hogs.com/event/dawn-patrol-mc-memorial-day-weekend-ride-picnic/"
+      ],
+      "reason": "Bridgewater’s records show Manville as the same club’s mailing address. Prior editorial work places the clubhouse in Bridgewater."
+    },
+    {
+      "slug": "garden-spot-mc-de",
+      "target": "garden-spot-motorcycle-club-lancaster-pa",
+      "sources": [
+        "https://ridersinfo.net/clubs/",
+        "https://nearspotusa.com/zip/17567"
+      ],
+      "reason": "Same club name. The original import source specifies Reamstown PA, matching the address of the Lancaster-slug record. Withhold the misleading city or verify Reamstown for the surviving basic."
+    },
+    {
+      "slug": "mt-scott-mc-or",
+      "target": "mt-scott-motorcycle-club-portland-or",
+      "sources": [
+        "https://www.mtscottmc.com/"
+      ],
+      "reason": "Same club name, Oregon state and official domain. Keep the record with confirmed website."
+    },
+    {
+      "slug": "muddobbers-mc-inc-in",
+      "target": "muddobbers-mc-inc-matthews-in",
+      "sources": [
+        "https://ridersinfo.net/clubs/",
+        "https://muddobbersmc.org/about/"
+      ],
+      "reason": "Same club name, official domain and Matthews IN per the original source."
+    },
+    {
+      "slug": "portsmouth-motorcycle-club-portsmouth-nh",
+      "target": "portsmouth-motorcycle-club-portsmouth-oh",
+      "sources": [
+        "https://www.yellowpages.com/portsmouth-oh/mip/portsmouth-motorcycle-club-2558479"
+      ],
+      "reason": "Original address is Portsmouth, Ohio, despite the New Hampshire search phrase. The address and phone match the Ohio business directory. The AMA row has the same club and Ohio city."
+    },
+    {
+      "slug": "ramapo-motorcycle-club-poughkeepsie-ny",
+      "target": "ramapo-motorcycle-club-nanuet-ny",
+      "sources": [
+        "https://ramapomc.org/events"
+      ],
+      "reason": "Same club name and official domain. Club rides depart Nanuet. Avoid inferring a meeting location from the Poughkeepsie search term."
+    },
+    {
+      "slug": "reading-mc-de",
+      "target": "reading-motorcycle-club-philadelphia-pa",
+      "sources": [
+        "https://ridersinfo.net/clubs/",
+        "https://www.readingmc.com/home.html"
+      ],
+      "reason": "Source specifies Oley PA and the identical domain. Official club confirms Oley, as does the PA overlay."
+    },
+    {
+      "slug": "reading-motorcycle-club-inc-oley-pa",
+      "target": "reading-motorcycle-club-philadelphia-pa",
+      "sources": [
+        "https://www.readingmc.com/home.html"
+      ],
+      "reason": "Same Oley PA location and identical domain. Retain reviewed location on existing PA entry."
+    },
+    {
+      "slug": "salt-lake-motorcycle-club-riverton-ut",
+      "target": "salt-lake-motorcycle-club-salt-lake-city-ut",
+      "sources": [
+        "https://www.saltlakemc.com/"
+      ],
+      "reason": "Same name and official domain in UT. Retain one identity and withhold precise city pending primary location review."
+    },
+    {
+      "slug": "treaty-city-motorcycle-club-inc-greenville-oh",
+      "target": "treaty-city-motorcycle-club-springfield-oh",
+      "sources": [
+        "https://aces-races.com/wp-content/uploads/2021/10/PEACE_PIPE_ENDURO_PRE-ENTRY-2021.pdf"
+      ],
+      "reason": "Same name, phone and Greenville OH locality. Existing canonical candidate has an editorial location correction."
+    },
+    {
+      "slug": "wetzel-mc-inc-oh",
+      "target": "wetzel-mc-inc-van-wert-oh",
+      "sources": [
+        "https://www.wetzelmc.com/contactus"
+      ],
+      "reason": "Same club name and official domain. Official contact page gives Van Wert OH mailing area."
+    }
+  ]
+}

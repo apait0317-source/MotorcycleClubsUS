@@ -4,6 +4,8 @@ import {
   cityRoute, clubRoute, getAllCities, getAllClubs, getChapterListings, getRelatedClubs, getStateByCode,
   getThinClubsByState, isIndexableCity, isIndexableClub, isListableClub,
 } from '../../lib/data';
+import { toPublicClub } from '../../lib/club-projection';
+import basicReview from '../../data/basic-review.json';
 import { CHAPTER_ORGS } from '../../lib/chapter-orgs';
 
 const routes = getAllClubs().map((club) => ({ club, route: clubRoute(club) }));
@@ -19,9 +21,11 @@ test('a basic entry redirects to its anchored entry in the unreviewed lookup', (
   const basic = routes.filter(({ route }) => route.kind === 'redirect' && route.href.startsWith('/search?'));
   assert.ok(basic.length > 0);
   for (const { club, route } of basic) {
-    assert.equal(route.kind === 'redirect' && route.href, `/search?state=${club.State}&basic=1#${club.slug}`);
-    assert.ok(getStateByCode(club.State), `no state page for ${club.slug}`);
-    assert.ok(getThinClubsByState(club.State).some((entry) => entry.slug === club.slug), `${club.slug} is not on its state page`);
+    const slug = basicReview.duplicates.find(pair => pair.slug === club.slug)?.target ?? club.slug;
+    const destination = getAllClubs().find(entry => entry.slug === slug)!;
+    assert.equal(route.kind === 'redirect' && route.href, `/search?state=${destination.State}&basic=1#${slug}`);
+    assert.ok(getStateByCode(destination.State), `no state page for ${club.slug}`);
+    assert.ok(getThinClubsByState(destination.State).includes(destination), `${club.slug} is not on its state page`);
   }
 });
 
@@ -31,7 +35,13 @@ test('a national chapter row redirects to its anchored entry on the organization
   for (const { club, route } of chapters) {
     const org = CHAPTER_ORGS.find((entry) => club.place_id.startsWith(entry.idPrefix));
     assert.ok(org, club.slug);
-    assert.equal(route.kind === 'redirect' && route.href, `/chapters/${org.slug}#${club.slug}`);
+    const target = `/chapters/${org.slug}#${club.slug}`;
+    if (club.place_id.startsWith('cvma_roster_')) {
+      assert.equal(route.kind, 'not-found'); // No new per-chapter URLs.
+    } else {
+      assert.equal(route.kind === 'redirect' && route.href, target);
+    }
+    assert.equal(toPublicClub(club).directoryHref, target);
     assert.ok(getChapterListings(org.slug).some((entry) => entry.slug === club.slug), `${club.slug} is not on its hub`);
   }
 });

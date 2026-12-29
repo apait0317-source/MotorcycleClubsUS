@@ -563,5 +563,447 @@
       }
     ],
     "reviewNote": "The imported Stockton Motorcycle Club is on the Highway 99 frontage road in Stockton 95205. District 36 places Stockton Motorcycle Club on South Highway 99 in that ZIP and lists Port Stockton separately on South Laurel Street. The AMA identifies the 1924 club under both the short and incorporated names."
+  },
+  {
+    "aliasSlug": "wisconsin-dual-sport-riders-madison-wi",
+    "canonicalSlug": "wisconsin-dual-sport-riders-fall-river-wi",
+    "sources": [
+      {
+        "url": "https://wdsr.clubexpress.com/content.aspx?page_id=4&club_id=411067",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb25-8824-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://wdsr.clubexpress.com/content.aspx",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Both imports name Wisconsin Dual Sport Riders, share the same phone and differ only by www on the club domain. The Madison import carries the Fall River street and ZIP listed by the club. Its phone matches the official contact and AMA charter in Fall River. The group hosts both annual events in Wabeno. Preserve the Madison URL as a redirect."
+  },
+  {
+    "aliasSlug": "christian-motorcyclists-association-national-cma-hatfield-ar",
+    "canonicalSlug": "christian-motorcyclists-association-hatfield-ar",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cb83-7f5b-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://cmausa.org/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Both Hatfield imports identify the same national CMA site and phone. The current AMA listing gives Mena, while CMA lists Hatfield for postal mail. Neither source describes a separate local Hatfield chapter."
+  },
+  {
+    "aliasSlug": "the-atlanta-motorcycle-club-atlanta-ga",
+    "canonicalSlug": "atlanta-motorcycle-club-winder-ga",
+    "sources": [
+      {
+        "url": "https://www.riderclubs.com/motorcycle-clubs/united-states/georgia/atlanta",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.riderclubs.com/club/atlanta-motorcycle-club",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://atlantamotorcycleclub.com/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The import used a results city for a club with an AMA charter in Winder and a club contact in Washington, Georgia. The original directory links the same 1948 Atlanta racing club from both metro result pages. Their profile and the club site identify one organization."
+  },
+  {
+    "aliasSlug": "the-atlanta-motorcycle-club-greenville-sc",
+    "canonicalSlug": "atlanta-motorcycle-club-winder-ga",
+    "sources": [
+      {
+        "url": "https://www.riderclubs.com/motorcycle-clubs/united-states/south-carolina/greenville",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.riderclubs.com/club/atlanta-motorcycle-club",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://atlantamotorcycleclub.com/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The import used a results city for a club with an AMA charter in Winder and a club contact in Washington, Georgia. The original directory links the same 1948 Atlanta racing club from both metro result pages. Their profile and the club site identify one organization."
+  },
+  {
+    "aliasSlug": "four-seasons-mc-de",
+    "canonicalSlug": "four-seasons-mc-newark-de",
+    "sources": [
+      {
+        "url": "https://www.fourseasonsmc.com/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Both Delaware rows name Four Seasons MC and use the same club domain. The imported city Four Seasons was derived from the name. The club confirms its Delaware identity."
+  },
+  {
+    "aliasSlug": "sport-touring-mc-de",
+    "canonicalSlug": "skylands-sport-touring-motorcycle-club-asbury-nj",
+    "sources": [
+      {
+        "url": "https://www.sporttouringmc.com/",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://sporttouringmc.com/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The imported website redirects to Skylands Sport Touring Motorcycle Club, which lists rotating ride starts in New Jersey. Sport Touring was derived from the club name. There is no separate Delaware club at this domain."
+  },
+  {
+    "aliasSlug": "stoney-lonesome-motorcycle-club-columbus-in",
+    "canonicalSlug": "stoney-lonesome-motorcycle-club-fort-wayne-in",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c258-7e36-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The AMA charter names the same club in Columbus. Both records use the same domain and phone. The reviewed profile already corrects the old Fort Wayne location to Columbus."
+  },
+  {
+    "aliasSlug": "midwest-motorcycle-club-indianapolis-in",
+    "canonicalSlug": "midwest-mc-indianapolis-in",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c411-7de0-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c411-7de0-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.midwestmc.com/about",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://magazine.americanmotorcyclist.com/6843/two-wheeled-generosity/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The Indianapolis AMA charter lists repeated Hangover Rally events. The club history and AMA magazine identify Mid-West as the Indianapolis organizer of that annual rally."
+  },
+  {
+    "aliasSlug": "flying-dutchmen-cycle-club-new-ulm-mn",
+    "canonicalSlug": "flying-dutchmen-cycle-club-brooklyn-park-mn",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cde1-7e78-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-cde1-7e78-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://flyingdutchmenmotorcycleclub.com/about/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Both reviewed entries cite the same club history near New Ulm. The current AMA charter and its New Ulm hillclimb history match the club’s program. The AMA domain is misspelled, so retain the verified website."
+  },
+  {
+    "aliasSlug": "south-shore-motorcycle-club-amityville-ny",
+    "canonicalSlug": "south-shore-motorcycle-club-new-rochelle-ny",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cc8b-7dde-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.southshoremotorcycleclub.com/about-us.html",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The Amityville AMA charter points to the reviewed club domain. The club gives the same Amityville location and Seabro Avenue clubhouse as the corrected profile."
+  },
+  {
+    "aliasSlug": "lobos-mc-inc-north-plains-or",
+    "canonicalSlug": "lobos-mc-portland-or",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c217-7e83-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Event/?orgGUID=ccc12f28-0007-c217-7e83-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.lobosmc.com/schedule",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.lobosmc.com/eventinfo",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The AMA record includes Lobos Kids Day in North Plains, the China Hat races in Bend and the Lone Wolf ISDE. The reviewed Oregon club publishes the same events and lists its meeting place in Clackamas."
+  },
+  {
+    "aliasSlug": "lebanon-valley-motorcycle-club-inc-lebanon-pa",
+    "canonicalSlug": "lebanon-valley-motorcycle-club-lebanon-pa",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c4b4-7e64-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.lebanonvalleymc.com/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The AMA listing for the incorporated club and the reviewed club share the Lebanon location and website. The club lists its Lebanon street address."
+  },
+  {
+    "aliasSlug": "york-motorcycle-club-york-pa",
+    "canonicalSlug": "the-york-motorcycle-club-york-pa",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c034-7de7-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://yorkmotorcycle.com/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Both York entries use the same domain. The AMA charter lists York, Pennsylvania and the club history identifies the York Motorcycle Club name and AMA charter."
+  },
+  {
+    "aliasSlug": "mount-baker-motorcycle-club-bellingham-wa",
+    "canonicalSlug": "mt-baker-motor-cycle-club-marysville-wa",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c646-7e04-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://hanneganspeedway.us/track",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Both reviewed entries cite Hannegan Speedway. The AMA lists the same domain and Bellingham address city as the club, which identifies itself as owner and operator of the track."
+  },
+  {
+    "aliasSlug": "combat-vet-riders-inc-spokane-valley-wa",
+    "canonicalSlug": "combat-vet-riders-inc-spokane-wa",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cca6-89fd-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.combatvetriders.org/join-us/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The AMA charter points to the same Combat Vet Riders site and Spokane Valley city as the reviewed entry. The joining page gives its Spokane Valley mailing address."
+  },
+  {
+    "aliasSlug": "border-riders-motorcycle-club-tacoma-wa",
+    "canonicalSlug": "border-riders-motorcycle-club-portland-or",
+    "sources": [
+      {
+        "url": "https://www.riderclubs.com/motorcycle-clubs/united-states/washington/tacoma",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.riderclubs.com/motorcycle-clubs/united-states/oregon/portland",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.borderriders.com/what-we-do",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The Tacoma and Portland source lists both place this 1969 club in Portland, Oregon. The club describes one regional membership across Washington, Oregon and British Columbia. Both reviewed records identify the same website."
+  },
+  {
+    "aliasSlug": "gateway-riders-bmw-motorcycle-club-springfield-il",
+    "canonicalSlug": "gateway-riders-bmw-club-hillsboro-mo",
+    "sources": [
+      {
+        "url": "https://www.riderclubs.com/motorcycle-clubs/united-states/illinois/springfield",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.riderclubs.com/club/gateway-riders-bmw-motorcycle-club",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://gatewayriders.com/join-gateway-riders-bmw-motorcycle-club/",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-ce9b-7f31-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The Springfield search result places this BMW club in Ballwin, Missouri. The club describes riding on both sides of the St. Louis area and gives Missouri meeting locations. Its AMA listing points to the same site. No separate Springfield chapter was established."
+  },
+  {
+    "aliasSlug": "rose-city-motorcycle-club-tacoma-wa",
+    "canonicalSlug": "rose-city-motorcycle-club-portland-or",
+    "sources": [
+      {
+        "url": "https://www.riderclubs.com/motorcycle-clubs/united-states/washington/tacoma",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.riderclubs.com/club/rose-city-motorcycle-club",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.rosecitymotorcycleclub.org/about2",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The Tacoma search result leads to the club in Portland, Oregon. The founding year of 1911, Oregon history and website all match the Portland profile."
+  },
+  {
+    "aliasSlug": "sinister-steel-motorcycle-association-union-city-nj",
+    "canonicalSlug": "sinister-steel-motorcycle-association-union-beach-nj",
+    "sources": [
+      {
+        "url": "https://sinistersteelma.wixsite.com/sinistersteelmotorcy",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c601-8b31-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The imported Union City record gives a street address in Union Beach and the official association website. The organization identifies itself as AMA chartered. The AMA lists the same association in Union Beach."
+  },
+  {
+    "aliasSlug": "universal-riders-club-of-pittsburgh-inc-cranberry-township-pa",
+    "canonicalSlug": "universal-riders-club-of-pittsburgh-inc-pittsburgh-pa",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cf78-95db-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://urcpghinc.com/contact",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://urcpghinc.com/faq",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The AMA charter in Cranberry Township and the Greater Pittsburgh club publish the same organization name and contact email. The club identifies its AMA affiliation in the FAQ."
+  },
+  {
+    "aliasSlug": "alamo-city-gypsy-mc-tx",
+    "canonicalSlug": "alamo-city-gypsy-mc-san-antonio-tx",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-cfb5-86d4-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://gypsy-mc.org/event/50th-st-valentines-day-massacre-gypsy-mc-alamo-city/",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://massacrerally.com/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The imported Texas row uses the rally site as its website and turns the club name into the city. Gypsy MC International identifies Alamo City as the organizer, links that exact rally site and gives the same 2027 dates. The AMA lists the chapter in San Antonio."
+  },
+  {
+    "aliasSlug": "gypsy-mc-int-crossroads-clubhouse-victoria-tx",
+    "canonicalSlug": "gypsy-mc-intl-crossroads-chapter-bloomington-tx",
+    "sources": [
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c823-d07e-0b472695a00a",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://gypsy-mc.org/event/11th-annual-crossroads-rally-gypsy-crossroads/",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://gypsy-mc.org/event/13th-annual-crossroads-rally-gypsy-mc-crossroads/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The charter identifies the Crossroads chapter in Bloomington. The parent’s 2025 notice names its venue as Crossroads Club House, 179 Church Street, Victoria, exactly matching the separate clubhouse row. Both use the same parent domain. Keep the charter for contact and treat the clubhouse as a past event venue."
+  },
+  {
+    "aliasSlug": "the-blue-comet-motorcycle-club-philadelphia-pa",
+    "canonicalSlug": "blue-comet-motorcycle-club-skippack-pa",
+    "sources": [
+      {
+        "url": "https://bluecometmc.com/",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c92a-7e20-0b404320c2d6",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://bluecometmc.com/home/membership-information/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The Philadelphia search result gives 4042 Mensch Road, (610) 489-1240 and bluecometmc.com. The club and AMA match that number and site and identify Skippack. The raw Schwenksville postal label does not establish a separate Philadelphia club."
+  },
+  {
+    "aliasSlug": "daytona-200-motorcycle-club-daytona-beach-fl",
+    "canonicalSlug": "daytona-200-motorcycle-club-deland-fl",
+    "sources": [
+      {
+        "url": "https://www.daytona200mc.com/contact-us.html",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.daytona200mc.com/meetings-and-events.html",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "The campground record and the reviewed club share the same name, website and 3602 W. International Speedway Boulevard address. The club describes both the clubhouse and the rally campground at this property. Route the campground slug to that profile."
+  },
+  {
+    "aliasSlug": "white-rose-mc-de",
+    "canonicalSlug": "white-rose-motorcycle-club-silver-spring-md",
+    "sources": [
+      {
+        "url": "https://whiterosemc.org/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Both records are corrected to Spring Grove, PA and have the same official domain and club identity. Preserve former Delaware and Maryland slug handling."
+  },
+  {
+    "aliasSlug": "queensboro-mc-de",
+    "canonicalSlug": "queensboro-mc-bellerose-ny",
+    "sources": [
+      {
+        "url": "https://ridersinfo.net/clubs/",
+        "checkedAt": "2026-12-29"
+      },
+      {
+        "url": "https://queensboromc.org/",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "reviewNote": "Same name, identical domain. Original source specifies NY and the club identifies its location in Queens, New York City. Bellerose is not a confirmed meeting location."
   }
 ]

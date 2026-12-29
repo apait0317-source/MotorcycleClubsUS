@@ -32,9 +32,22 @@ export default function HomePage() {
     .map((state) => ({ ...state, clubCount: getListableClubsByState(state.code).length }))
     .sort((a, b) => b.clubCount - a.clubCount || a.name.localeCompare(b.name))
     .slice(0, 6);
+  // Keep direct, predictable routes to popular state directories as coverage changes.
+  const quickLinks = getIndexableStates().filter(state =>
+    ['ar', 'ca', 'fl', 'ga', 'il', 'ma', 'mi', 'nj', 'oh', 'pa', 'tx', 'wa', 'wi'].includes(state.code)
+    && !gridStates.some(card => card.code === state.code));
   const stats = getSiteStats();
   const reviewed = getIndexableClubs();
-  const exploreClubs = [...reviewed].reverse().map(toPublicClub);
+  const reviewedLocations = new Set(reviewed.map(club => club.State + '/' + club.citySlug)).size;
+  // Keep the opening examples stable (racing, membership and service) as new
+  // records arrive. The full reviewed pool still participates in the rotation.
+  const opening = new Set([
+    'aztalan-cycle-club-janesville-wi',
+    'raw-iron-brotherhood-mc-milwaukee-wi',
+    'patriot-guard-riders-west-virginia-charleston-wv',
+  ]);
+  const exploreClubs = [...reviewed].sort((a, b) =>
+    Number(opening.has(b.slug)) - Number(opening.has(a.slug))).map(toPublicClub);
   const hasSponsor = isValidSponsor(QUARTERLY_SPONSOR);
   const homeGuides = guideSlugs.flatMap((slug) => {
     const guide = guides.find((item) => item.slug === slug);
@@ -51,8 +64,8 @@ export default function HomePage() {
         <p className="mt-4 text-sm leading-relaxed text-gray-700">
           {reviewed.length} source-reviewed profiles. Check the riding area and visitor rules before you travel.
         </p>
-        <Link className="inline-block mr-6 py-3 font-semibold text-amber-800 underline" href="/search?guest=1">
-          Find clubs with guest information by riding activity
+        <Link className="inline-block mr-6 py-3 font-semibold text-amber-800 underline" href="/states#map">
+          Motorcycle clubs map
         </Link>
         <Link className="inline-block py-3 font-semibold text-amber-800 underline" href="/compare">
           Compare clubs, time and costs
@@ -77,6 +90,15 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+            {quickLinks.length > 0 && (
+              <nav aria-label="More state directories" className="mt-4 flex flex-wrap gap-x-5">
+                {quickLinks.map(state => (
+                  <Link key={state.code} href={`/state/${state.code}`} className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4">
+                    {state.name}
+                  </Link>
+                ))}
+              </nav>
+            )}
             <Link href="/states" className="home-link mt-5">All states and basic coverage <span aria-hidden="true">→</span></Link>
           </div>
           <SponsorPlacement sponsor={QUARTERLY_SPONSOR} />
@@ -91,7 +113,7 @@ export default function HomePage() {
             <span className="section-marker" aria-hidden="true" />
             <h2 id="clubs-heading" className="home-heading">Clubs worth getting to know.</h2>
             <p className="mt-4 text-base font-semibold">Source-reviewed club profiles</p>
-            <p className="mt-2 mb-7 max-w-3xl text-base leading-relaxed text-gray-700">Original summaries checked against named sources. Review scope is shown on each profile; current details still need confirmation.</p>
+            <p className="mt-2 mb-7 max-w-3xl text-base leading-relaxed text-gray-700">Original summaries checked against named sources. Each profile explains what we checked. Confirm the details before you travel.</p>
             <HomeClubList clubs={exploreClubs} />
           </div>
         </div>
@@ -143,7 +165,7 @@ export default function HomePage() {
             <h2 className="font-display text-3xl font-bold sm:text-4xl">Your club belongs here.</h2>
             <p className="mt-4 text-base leading-relaxed text-gray-700">Know a club that&apos;s not listed? Send its name, city, and a website or contact. We review every submission before it goes live. Corrections and basic listings are free.</p>
             <Link href="/submit" className="brand-button mt-6">Submit a club <span aria-hidden="true">↗</span></Link>
-            <p className="mt-6 text-sm leading-relaxed text-gray-600">{stats.clubCount.toLocaleString()} records including chapters and basic entries · {stats.cityCount.toLocaleString()} cities on file</p>
+            <p className="mt-6 text-sm leading-relaxed text-gray-600">{stats.clubCount.toLocaleString()} records including chapters and basic entries · {reviewedLocations.toLocaleString()} locations with reviewed profiles</p>
           </div>
         </div>
       </section>

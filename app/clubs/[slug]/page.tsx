@@ -19,7 +19,7 @@ import { canOfferLink } from '@/lib/link-review';
 import { isAdEnabled } from '@/lib/ads';
 import AdSlot from '@/components/AdSlot';
 import AdSenseLoader from '@/components/AdSenseLoader';
-import { hasGuestInformation, hasVisitorInformation } from '@/lib/market-discovery';
+import { hasGuestInformation, hasVisitOption, hasVisitorInformation } from '@/lib/market-discovery';
 import { clubRoute, getListableClubsByState, getAllClubs, getClubBySlug, getRelatedClubs, isIndexableClub, isTemplateDescription, isIndexableCity, getCityBySlug } from '@/lib/data';
 import { getClubImages, getPrimaryImagePath } from '@/lib/images';
 import { correctionHref } from '@/lib/contact';
@@ -44,6 +44,83 @@ function profileContact(club: Club) {
 // These profiles now answer event questions, often via a dated flyer or a
 // public discussion. Keep the existing placement hold until a separate review.
 const pendingPlacementReview = new Set([
+  // Keep newly published profiles separate from placement approval.
+  'north-alabama-trail-riders-assn-madison-al',
+  'southeastern-trials-riders-association-chattanooga-tn',
+  'oklahoma-trail-riders-broken-arrow-ok',
+  'downed-bikers-association-oklahoma-city-ok',
+  'ridge-runners-enduro-team-of-mississippi-meridian-ms',
+  'birmingham-hog-chapter-0030-trussville-al',
+  'cajun-hog-chapter-1681-scott-la',
+  'middle-tennessee-imrg-1921-murfreesboro-tn',
+  'jackson-harley-owners-group-jackson-ms',
+  'kentuckiana-hog-chapter-2032-louisville-ky',
+  'laramie-county-riders-association-cheyenne-wy',
+  'wyoming-motorcycle-trials-association-mills-wy',
+  'dust-devils-mc-sun-valley-nv',
+  'european-motorcycle-owners-of-las-vegas-nv',
+  'hawaii-motorsports-association-haleiwa-hi',
+  'honolulu-hog-chapter-honolulu-hi',
+  'kenai-peninsula-racing-lions-motocross-kenai-ak',
+  'heartland-wings-gwta-chapter-a-omaha-ne',
+  'dhd-omaha-hog-chapter-4411-omaha-ne',
+  'sioux-falls-hog-chapter-4871-sioux-falls-sd',
+  'black-hills-hog-chapter-5357-rapid-city-sd',
+  'rock-and-roll-trials-club-sanford-me',
+  'patriot-guard-riders-west-virginia-charleston-wv',
+  'bmw-riders-of-southern-maine-topsham-me',
+  'southern-maine-portland-hog-4708-gorham-me',
+  'cycle-conservation-club-of-vermont-johnson-vt',
+  'bmw-motorcycle-owners-of-vermont-barnard-vt',
+  'vespa-club-of-dc-washington-dc',
+  'vfw-riders-post-6418-saint-albans-wv',
+  'southern-cruisers-mountaineer-267-morgantown-wv',
+  'nam-knights-of-america-capital-chapter-washington-dc',
+  'alamo-city-gypsy-mc-san-antonio-tx',
+  'baca-michigan-detroit-mi',
+  'blue-comet-motorcycle-club-skippack-pa',
+  'bmw-motorrad-club-northern-illinois-hoffman-estates-il',
+  'breakaways-riding-club-cypress-tx',
+  'chicago-hog-chicago-il',
+  'chicago-region-bmw-owners-association-niles-il',
+  'dallas-hog-dallas-tx',
+  'freedom-cruisers-riding-club-macomb-mi',
+  'gold-wing-touring-association-wings-of-eagles-kalamazoo-mi',
+  'gypsy-mc-intl-crossroads-chapter-bloomington-tx',
+  'king-philip-trail-riders-attleboro-ma',
+  'merrimack-valley-hog-3185-lowell-ma',
+  'miami-hog-miami-fl',
+  'michigan-ontario-trials-association-oxford-mi',
+  'moving-violations-motorcycle-club-boston-ma',
+  'muskegon-motorcycle-club-clarksville-mi',
+  'north-texas-norton-owners-association-irving-tx',
+  'pagoda-motorcycle-club-birdsboro-pa',
+  'rolling-thunder-chapter-2-illinois-wauconda-il',
+  'twin-rose-lady-riders-mount-joy-pa',
+  'delmarva-riders-hagerstown-md',
+  'queensboro-mc-bellerose-ny',
+  'white-rose-motorcycle-club-silver-spring-md',
+  'vespa-club-puerto-rico-san-juan-pr',
+  'puerto-rico-harley-owners-group-guaynabo-pr',
+  'imrg-new-braunfels-new-braunfels-tx',
+  'buffalo-soldiers-motorcycle-club-hartford-ct',
+  'arkansas-dirt-riders-inc-bryant-ar',
+  'central-arkansas-chapter-harley-owners-group-little-rock-ar',
+  'christian-motorcyclists-association-hatfield-ar',
+  'greater-atlanta-british-motorcycle-association-alpharetta-ga',
+  'atlanta-hog-atlanta-ga',
+  'cherokee-cycle-club-inc-buford-ga',
+  'combat-veterans-motorcycle-association-ga-25-8-inc-savannah-ga',
+  'atlanta-motorcycle-club-winder-ga',
+  'madison-motorcycle-club-madison-wi',
+  'wisconsin-bmw-motorcycle-club-inc-milwaukee-wi',
+  'kettle-moraine-sport-riders-inc-west-bend-wi',
+  'wisconsin-dual-sport-riders-fall-river-wi',
+  'valley-springs-motorcycle-club-inc-bay-city-wi',
+  'driftless-dual-sport-riders-monona-wi',
+  'wisconsin-observed-trials-association-prairie-du-chien-wi',
+  'east-bay-rats-mc-berkeley-ca',
+  'kentucky-vulcan-riders-lexington-ky',
   // New official contact and eligibility facts await a separate placement review.
   'lonsmen-motorcycle-club-of-new-england-sharon-ma',
   'asgard-mc-gulfport-ms',
@@ -175,7 +252,10 @@ export default async function ClubPage({ params }: PageProps) {
   const chapterOrg = chapterOrgForId(club.place_id);
   // Profiles can be indexed before their visiting or joining information is ready for ads.
   // Publishing a new contact should never opt a profile into automatic ads.
-  const showAds = isAdEnabled('inline') && !needsHelp && !pendingPlacementReview.has(club.slug);
+  // A past event or a vehicle requirement alone is useful context, but
+  // offers no current way to participate. Keep it visible and ad-free.
+  const showAds = isAdEnabled('inline') && !needsHelp && !pendingPlacementReview.has(club.slug)
+    && Boolean(comparisonRow?.facts.membershipEligibility || hasVisitOption(comparisonRow?.facts));
   const showDescription = Boolean(club.description) && !amaChartered;
   const cityName = capitalizeCity(club.City);
   // A source used only to remove an unrelated website should not offer that
@@ -349,7 +429,8 @@ export default async function ClubPage({ params }: PageProps) {
             </div>
           )}
 
-          {/* Details */}
+          {(contact.address || contact.phone || (contact.website && contact.website !== comparisonRow?.facts.contactUrl)
+            || amaChartered || (amaSource && club.link !== comparisonRow?.facts.contactUrl)) && (
           <div className="bg-gray-50 rounded-xl p-6 mb-8">
             <h2 className="text-xl font-semibold text-gray-900 mb-4">Club Details</h2>
             <dl className="space-y-4">
@@ -377,18 +458,6 @@ export default async function ClubPage({ params }: PageProps) {
                   </dd>
                 </div>
               )}
-              {club.categories && (
-                <div>
-                  <dt className="text-sm font-medium text-gray-500">Categories</dt>
-                  <dd className="mt-1 flex flex-wrap gap-2">
-                    {club.categories.split(',').map((cat) => (
-                      <span key={cat.trim()} className="bg-gray-200 text-gray-700 text-sm px-3 py-1 rounded-full">
-                        {cat.trim() === club.main_category ? category : cat.trim()}
-                      </span>
-                    ))}
-                  </dd>
-                </div>
-              )}
               {amaChartered && (
                 <div>
                   <dt className="text-sm font-medium text-gray-500">Affiliation</dt>
@@ -413,6 +482,7 @@ export default async function ClubPage({ params }: PageProps) {
               </div>
             )}
           </div>
+          )}
 
           {comparisonRow && !needsHelp && <RideMatch current={comparisonRow} />}
           {relatedClubs.length > 0 && (

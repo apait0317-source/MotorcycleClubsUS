@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import clubsData from '@/data/clubs.json';
+import roster from '@/data/cvma-roster.json';
+import { cvmaListing } from '@/lib/cvma-roster';
 import {
   getAllClubs,
   getChapterListings,
@@ -101,7 +103,21 @@ test('getChapterListings returns every row for the organization, ordered by stat
     const expected = new Set(rows.filter((r) => r.place_id.startsWith(org.idPrefix)).map((r) => r.slug));
     const got = getChapterListings(org.slug);
     assert.ok(got.length > 0, org.slug);
-    assert.ok(got.length <= expected.size && got.every((c) => expected.has(c.slug)), org.slug);
+    if (org.slug === 'cvma') {
+      const numbers = got.map(club => cvmaListing(club)?.number);
+      assert.equal(numbers.length, 377);
+      assert.equal(new Set(got.map(club => club.State)).size, 50);
+      assert.deepEqual(numbers.sort(), roster.chapters.map(row => row.number).sort());
+      for (const slug of expected) assert.ok(got.some(row => row.slug === slug), slug);
+      for (const club of got) {
+        const source = cvmaListing(club)!;
+        assert.equal(source.city.toLowerCase(), club.City.toLowerCase());
+        assert.equal(source.state, club.State);
+        assert.ok(/^https:\/\/www\.combatvet\.us\/chapters(?:\?start=\d+)?$/.test(roster.sources[source.page - 1]));
+      }
+    } else {
+      assert.ok(got.length <= expected.size && got.every((c) => expected.has(c.slug)), org.slug);
+    }
     const keys = got.map((c) => `${c.stateName}|${c.City}|${c.name}`);
     assert.deepEqual(keys, [...keys].sort((a, b) => a.localeCompare(b)), `${org.slug} is not sorted`);
   }

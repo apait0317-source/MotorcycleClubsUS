@@ -1,5 +1,5 @@
 import { visitorQuestions } from '@/lib/visitor-questions';
-import { ACTIVITY_LABELS, KIND_LABELS, contactLabel, hasVisitorInformation, type PublicComparisonRow } from '@/lib/market-discovery';
+import { VISIT_LABELS, ACTIVITY_LABELS, KIND_LABELS, contactLabel, hasVisitorInformation, type PublicComparisonRow } from '@/lib/market-discovery';
 import type { MarketId } from '@/lib/analytics';
 import TrackedClubLink from './TrackedClubLink';
 
@@ -32,6 +32,11 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
   if (path === '/about-us-iron-order-mc/faqs/') return 'National membership FAQ';
   if (path === '/pumpkin-run/' || path === '/pages/colorado-600') return 'Event details and registration';
   if (hostname === 'www.folsomhd.com') return 'Folsom dealer event calendar';
+  if (hostname === 'www.vespaclubpuertorico.com') return path.endsWith('.pdf') ? 'Ride instructions (Spanish PDF)' : 'Vespa Club Puerto Rico (Spanish)';
+  if (hostname === 'www.tulla.net') return 'Chapter history (Spanish)';
+  if (hostname === 'www.harley-davidson.com' && path.includes('find-a-dealer')) return 'Harley-Davidson dealer and chapter listing';
+  if (hostname === 'centennial.legion.org') return 'American Legion Post 136 history';
+  if (hostname === 'mannysalehouse.com') return 'Restaurant address';
   if (path === '/') return 'Club home';
   if (path === '/resources/circuits') return 'Race circuits';
   if (path === '/volunteer') return 'Volunteer roles';
@@ -46,6 +51,7 @@ function sourceLabel(url: string, facts: PublicComparisonRow['facts']) {
 
 function calendarTitle(url: string) {
   const { hostname, pathname } = new URL(url);
+  if (hostname === 'www.ngpcseries.com') return 'Grand Prix schedule and registration';
   if (hostname === 'www.bayarearidersforum.com') return 'Scheduled group rides';
   if (hostname === 'northtxpgr.org') return 'Mission calendar';
   if (hostname === 'www.amadistrict37.org') return 'District 37 calendar';
@@ -60,7 +66,7 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
   if (!Object.keys(facts).length) return null;
   const eventContact = facts.eventContactUrl;
   const calendarLabel = facts.calendarUrl && calendarTitle(facts.calendarUrl);
-  const checkedContact = sources.contactUrl?.filter(source => source.url === facts.contactUrl)
+  const checkedContact = sources.contactUrl?.filter(source => source.url.split('#')[0] === facts.contactUrl?.split('#')[0])
     .sort((a, b) => b.checkedAt.localeCompare(a.checkedAt))[0];
   const checkedCalendar = sources.calendarUrl?.find(source => source.url === facts.calendarUrl);
   const items = [
@@ -84,7 +90,8 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
         )}
         {eventContact && (
           <a href={eventContact} target="_blank" rel="noopener noreferrer" className="py-3 font-semibold text-amber-800 underline">
-            {new URL(eventContact).pathname.toLowerCase().endsWith('.pdf') ? 'Event partner contacts (PDF)' : 'Contact the event venue'} ↗
+            {new URL(eventContact).pathname.toLowerCase().endsWith('.pdf') ? 'Event partner contacts (PDF)'
+              : new URL(eventContact).hostname === 'gulfportdragway.com' ? 'Contact the event venue' : 'Event contact'} ↗
           </a>
         )}
         {facts.calendarUrl && <a href={facts.calendarUrl} className="py-3 font-semibold text-amber-800 underline">{calendarLabel} ↗</a>}
@@ -98,7 +105,7 @@ export default function ClubDiscoveryFacts({ row, marketId }: { row: PublicCompa
       <dl className="space-y-4">
         {items.map(([label, value, field]) => value && (
           <div key={field}>
-            <dt className="font-semibold">{label}</dt>
+            <dt className="font-semibold">{label}{field === 'guestParticipation' && facts.guestScope && <> · {VISIT_LABELS[facts.guestScope]}</>}</dt>
             <dd className="text-gray-700">{value}
               {sources[field]?.filter(source =>
                 // The contact button just above already cites this exact check.

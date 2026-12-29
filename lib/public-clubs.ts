@@ -5,10 +5,17 @@ export type PublicClub = Pick<Club,
   'place_id' | 'name' | 'featured_image' | 'main_category' |
   'address' | 'City' | 'State' | 'stateName' | 'slug' | 'images'> & { summary?: string; directoryHref?: string };
 
+// Only expand a title at the start of a place name. A club name containing
+// the same letters may mean something entirely different.
+export function cityKey(value: string): string {
+  return value.toLowerCase().trim().replace(/^st\.?\s+/, 'saint ')
+    .replace(/^ft\.?\s+/, 'fort ').replace(/^mt\.?\s+/, 'mount ');
+}
+
 // Keep literal matches and also accept "Coast Riders" for "Coast-Riders" or
 // "HOG" for "H.O.G.". Punctuation alone must not match every record.
 export function matchesName(name: string, query: string): boolean {
-  const normalize = (value: string) => value.toLowerCase().replaceAll('.', '').replace(/[-\s]+/g, ' ').trim();
+  const normalize = (value: string) => value.toLowerCase().replace(/[.’']/g, '').replace(/[-,\s]+/g, ' ').trim();
   const term = normalize(query);
   return name.toLowerCase().includes(query.toLowerCase()) || (term.length > 0 && normalize(name).includes(term));
 }

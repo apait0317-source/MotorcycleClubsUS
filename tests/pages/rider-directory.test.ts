@@ -186,7 +186,9 @@ test('restored Port Stockton source supports bike eligibility without merging th
   const page = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug }) })));
   assert.ok(page('section[data-visitor-details] a[href="https://www.portstocktonmc.com/"]').length);
   assert.match(page('body').text(), /welcomes all kinds of bikes/);
-  assert.doesNotMatch(page('body').text(), /withheld the website link|7:30 p.m./);
+  assert.doesNotMatch(page('body').text(), /withheld the website link/);
+  // The related San Jose Dons card has its own verified time. It cannot become a Stockton rule.
+  assert.doesNotMatch(page('[data-visitor-details]').text(), /7:30 p.m./);
   assert.match(page('body').text(), /1924 Stockton club is a separate organization/);
 });
 
@@ -264,10 +266,11 @@ test('Cessna shows both issues and keeps the uncertain Wednesday schedule out of
   assert.equal((await search({ state: 'ks', guest: '1', q: 'Cessna' }))('article').length, 0);
 });
 
-test('Maryland and North Dakota compare two distinct first visits with direct evidence', async () => {
+test('Maryland distinguishes an old event from a visit option and North Dakota offers two options', async () => {
   for (const [code, expected] of [['md', /pit pass.*one-day MAMA membership/], ['nd', /health insurance.*bike application/]] as const) {
     const $ = load(renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code }) })));
-    const visits = $('section').filter((_, el) => $(el).find('h2').first().text() === 'Choose a first visit');
+    const title = code === 'md' ? 'What to check before visiting' : 'Choose a first visit';
+    const visits = $('section').filter((_, el) => $(el).find('h2').first().text() === title);
     assert.equal(visits.find('article').length, 2);
     assert.match(visits.text(), expected);
     assert.ok(visits.find('article time').length >= 2);

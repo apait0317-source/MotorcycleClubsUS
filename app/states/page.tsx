@@ -1,3 +1,5 @@
+import CoverageMap from '@/components/CoverageMap';
+import { coverageByState } from '@/lib/state-coverage';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -6,15 +8,20 @@ import { getAllStates, getStateSummary, getIndexableStates, getListableClubsBySt
 import { capitalizeCity, SITE_URL } from '@/lib/utils';
 
 // Counted from the data, so the copy stays true when coverage changes.
-const stateCount = getIndexableStates().length;
+const directories = getIndexableStates();
+const stateCount = directories.filter(state => !['dc', 'pr'].includes(state.code)).length;
+const coverage = new Intl.ListFormat('en-US').format([
+  `${stateCount} states`,
+  ...directories.filter(state => ['dc', 'pr'].includes(state.code)).map(state => state.name),
+]);
 
 export const metadata: Metadata = {
   alternates: { canonical: '/states' },
-  title: 'Browse Motorcycle Clubs by State',
-  description: `Find motorcycle clubs in ${stateCount} states and territories. Pick a state to see its clubs by city, with sources for guest rules and activity filters.`,
+  title: 'Motorcycle Clubs by State and Map',
+  description: `Find motorcycle clubs in ${coverage}. Use the map to compare guest rides, meetings and riding activities by state.`,
   openGraph: {
-    title: 'Browse Motorcycle Clubs by State',
-    description: `Find motorcycle clubs in ${stateCount} states and territories.`,
+    title: 'Motorcycle Clubs by State and Visitor Map',
+    description: `Find motorcycle clubs in ${coverage}.`,
     url: `${SITE_URL}/states`,
   },
 };
@@ -60,10 +67,12 @@ export default async function StatesPage() {
         </h1>
         <p className="text-lg text-gray-600 max-w-3xl">
           Compare source-reviewed profiles using summaries of club activities and published membership information.
-          Look for the separate list of basic entries on each state page if you need to report a correction.
+          Use the map for a first visit or browse by name. State pages also link to any basic entries that still need review.
         </p>
       </div>
 
+      <CoverageMap regions={coverageByState()} />
+      <h2 id="state-list" className="mb-5 scroll-mt-5 text-2xl font-bold">State directories</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {statesWithCounts.map((state) => (
           <Link
@@ -71,9 +80,9 @@ export default async function StatesPage() {
             href={`/state/${state.code}`}
             className="bg-white rounded-lg p-6 border border-gray-200 hover:border-gray-300 hover:shadow-lg transition group"
           >
-            <h2 className="font-semibold text-lg text-gray-900 group-hover:text-gray-700">
+            <h3 className="font-semibold text-lg text-gray-900 group-hover:text-gray-700">
               {state.name}
-            </h2>
+            </h3>
             <div className="mt-2 flex items-center justify-between text-sm text-gray-500">
               <span>{state.actualClubCount} reviewed profiles</span>
               <span>{state.actualCityCount} {state.actualCityCount === 1 ? 'city' : 'cities'}</span>
@@ -93,7 +102,7 @@ export default async function StatesPage() {
           </p>
           <ul className="grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
             {limited.map(({ state, clubs }) => (
-              <li key={state.code} className="border-t border-gray-200">
+              <li key={state.code} id={'coverage-' + state.code} className="scroll-mt-6 border-t border-gray-200">
                 <Link href={`/state/${state.code}`} className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline">
                   {state.name}
                 </Link>

@@ -58,9 +58,9 @@ test('monitoring also checks distinct website, contact and calendar destinations
   const { makeReviewedClub } = await import('../fixtures/market-clubs');
   const review = structuredClone(makeReviewedClub().editorial!);
   review.changes.website = 'https://example.org/';
-  review.changes.discovery = { contactUrl: 'https://example.org/join', calendarUrl: 'https://example.org/calendar' };
+  review.changes.discovery = { contactUrl: 'https://example.org/join', calendarUrl: 'https://example.org/calendar', eventContactUrl: 'https://example.org/event' };
   assert.deepEqual(collectReviewedSourceUrls([review], []), [
-    'https://example.org/', 'https://example.org/about', 'https://example.org/calendar', 'https://example.org/join',
+    'https://example.org/', 'https://example.org/about', 'https://example.org/calendar', 'https://example.org/event', 'https://example.org/join',
   ]);
 });
 
@@ -80,4 +80,25 @@ test('source workers preserve order and never overlap www and bare host requests
   });
   assert.equal(peak, 2);
   assert.deepEqual(result.map(item => item.url), urls);
+});
+
+test('review covers guide-level sources, inline citations, chapter pages and directory links once', async () => {
+  const { collectPublicationSources } = await import('@/lib/source-check');
+  const { reviewedOrg } = await import('../fixtures/verified-chapters');
+  const org = reviewedOrg();
+  org.chapters[0].website = 'https://example.org/visit';
+  const urls = collectPublicationSources([{
+    slug: 'test', title: 'Test', shortTitle: 'Test', description: 'Fixture', readingMinutes: 1,
+    published: '2026-12-01', updated: '2026-12-02',
+    sources: [{ title: 'Guide source', url: 'https://example.org/policy' }],
+    sections: [{ references: [
+      { title: 'Local', url: '/search?guest=road' },
+      { title: 'Details', url: 'https://example.org/details' },
+      { title: 'Duplicate', url: 'https://example.org/policy' },
+    ] }],
+  }], [org], ['https://example.org/directory', 'javascript:alert(1)', 'https://pass@example.org', undefined]);
+  for (const path of ['policy', 'visit', 'chapters', 'directory', 'details']) {
+    assert.equal(urls.filter(url => url === 'https://example.org/' + path).length, 1);
+  }
+  assert.ok(urls.every(url => /^https?:/.test(url) && !url.includes('@')));
 });

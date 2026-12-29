@@ -13,7 +13,12 @@ import { toPublicComparisonRow } from '@/lib/market-projection';
 import { canOfferLink } from '@/lib/link-review';
 
 const decisions = readFileSync('docs/reports/2026-12-18-florida-decisions.tsv', 'utf8')
-  .trimEnd().split('\n').slice(1).map(line => line.split('\t'));
+  .trimEnd().split('\n').slice(1).map(line => line.split('\t'))
+  .map(row => {
+    if (row[0] !== 'miami-hog-miami-fl') return row;
+    // The dealer and Chapter 694 have since been identified. Keep the historical audit intact.
+    return [row[0], 'profile', '/clubs/' + row[0], 'https://southmiamiharley.com/h-o-g-miami-north'];
+  });
 
 test('all original Florida basic entries have a decision and a matching destination', () => {
   assert.equal(decisions.length, 94);

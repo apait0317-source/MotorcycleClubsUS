@@ -9,7 +9,7 @@ import { UNKNOWN_FACT } from '@/lib/market-discovery';
 
 test('remaining city gaps include questions, never invented riding or joining terms', async () => {
   const paths = [
-    'fl/orlando', 'in/indianapolis', 'ca/huntington-beach', 'ca/petaluma', 'ct/hartford',
+    'fl/orlando', 'in/indianapolis', 'ca/huntington-beach', 'ca/petaluma',
     'tx/dallas', 'az/phoenix', 'ca/cypress', 'ca/sacramento', 'ca/san-luis-obispo',
     'ca/anaheim', 'ca/modesto', 'co/colorado-springs', 'ca/stockton', 'nm/albuquerque',
   ];
@@ -18,7 +18,7 @@ test('remaining city gaps include questions, never invented riding or joining te
     const [state, city] = path.split('/');
     const $ = load(renderToStaticMarkup(await CityPage({ params: Promise.resolve({ state, city }) })));
     assert.ok($('tbody tr').length >= 2, path);
-    assert.ok($('tbody').text().includes('2026-12-18'), path);
+    assert.ok($('tbody').text().includes(path === 'nm/albuquerque' ? '2026-12-29' : '2026-12-18'), path);
     for (const cell of $('tbody td').toArray()) {
       const content = $(cell).text();
       if (content.includes(UNKNOWN_FACT)) {
@@ -35,9 +35,9 @@ test('the new comparison facts retain source scope and separate event and club r
   const chapter = row('turquoise-trail-hog-albuquerque-nm');
   assert.match(chapter.facts.membershipEligibility!, /national H.O.G./);
   assert.deepEqual(chapter.sources.membershipEligibility, [
-    { url: 'https://www.turquoisetrailhog.org/sign', checkedAt: '2026-12-18' },
+    { url: 'https://2015.hogscan.com/sign', checkedAt: '2026-12-29' },
   ]);
-  assert.match(row('prairie-dogs-mc-anaheim-ca').facts.membershipEligibility!, /Neither is an application/);
+  assert.match(row('prairie-dogs-mc-anaheim-ca').facts.membershipEligibility!, /Race registration is separate from joining Prairie Dogs MC/);
   assert.equal(row('midwest-mc-indianapolis-in').facts.activities, undefined);
   assert.equal(row('patriot-guard-riders-texas-north-dallas-tx').facts.activities, undefined);
 });

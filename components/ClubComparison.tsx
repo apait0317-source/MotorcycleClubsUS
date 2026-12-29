@@ -5,8 +5,8 @@ import { useId, useState } from 'react';
 import Link from 'next/link';
 import TrackedClubLink from './TrackedClubLink';
 import { emitClubInteraction, isMarketId } from '@/lib/analytics';
-import { ACTIVITY_LABELS, KIND_LABELS, UNKNOWN_FACT, contactLabel, comparisonCoverage, filterComparisonRows, type PublicComparisonRow } from '@/lib/market-discovery';
-import { getStateName } from '@/lib/utils';
+import { VISIT_LABELS, ACTIVITY_LABELS, KIND_LABELS, UNKNOWN_FACT, contactLabel, comparisonCoverage, filterComparisonRows, type PublicComparisonRow } from '@/lib/market-discovery';
+import { capitalizeCity, getStateName } from '@/lib/utils';
 import type { ClubKind, RidingActivity } from '@/lib/types';
 
 export default function ClubComparison({ rows, marketId, heading }: { rows: PublicComparisonRow[]; marketId?: string; heading: string }) {
@@ -70,7 +70,7 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
                   <tr key={row.slug} className="align-top max-lg:block max-lg:p-5">
                     <th scope="row" className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 font-normal">
                       <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-semibold text-gray-900 hover:text-amber-700 hover:underline">{row.name}</TrackedClubLink>
-                      <p className="text-gray-500 mt-1">{row.city}, {row.state.toUpperCase()}</p>
+                      <p className="text-gray-500 mt-1">{capitalizeCity(row.city)}, {row.state.toUpperCase()}</p>
                       <p className="text-xs text-gray-600 mt-2">{row.facts.kind && KIND_LABELS[row.facts.kind]}</p>
                     </th>
                     <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-1/5 text-gray-700"><span className="block font-semibold lg:hidden">Riding</span>{row.facts.activities?.length ? <ul className="space-y-1">{row.facts.activities.map(activity => <li key={activity}>{ACTIVITY_LABELS[activity]}</li>)}</ul> : UNKNOWN_FACT}
@@ -82,6 +82,7 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
                       {row.facts.bikeRequirements && <p className="mt-3"><span className="font-medium text-gray-900">Bike requirements · </span>{row.facts.bikeRequirements}</p>}</td>
                     <td className="max-lg:block max-lg:mb-3 lg:p-5 lg:w-[30%] text-gray-700">
                       <span className="block font-semibold lg:hidden">Guests</span>
+                      {row.facts.guestScope && <p className="text-sm font-semibold text-amber-800">{VISIT_LABELS[row.facts.guestScope]}</p>}
                       <p>{row.facts.guestParticipation ?? 'Guest access is unconfirmed. Ask before attending.'}</p>
                       {row.facts.contactGuidance && <p className="mt-2">{row.facts.contactGuidance}</p>}
                       <div className="flex flex-wrap gap-x-4 gap-y-2 mt-3">

@@ -1,3 +1,5 @@
+import { cvmaCheckedAt, cvmaListing, cvmaSources } from '@/lib/cvma-roster';
+import { chapterCoverageLabel } from '@/lib/directory-lookups';
 import { canOfferLink } from '@/lib/link-review';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -6,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import VerifiedChapterHub from '@/components/VerifiedChapterHub';
 import { CHAPTER_ORGS, getChapterOrg } from '@/lib/chapter-orgs';
 import { getVerifiedChapterOrg, getVerifiedChapterOrgs, isIndexableVerifiedOrg } from '@/lib/verified-chapters';
-import { getChapterListings, getIndexableStates, hasSourceBackedDescription } from '@/lib/data';
+import { chapterProfile, getChapterListings, getIndexableStates, hasSourceBackedDescription } from '@/lib/data';
 import { fitTitle } from '@/lib/seo';
 import { capitalizeCity, SITE_URL } from '@/lib/utils';
 import type { Club } from '@/lib/types';
@@ -56,7 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ org: stri
       alternates: { canonical: `/chapters/${reviewed.slug}` },
       ...(isIndexableVerifiedOrg(reviewed) ? {} : { robots: { index: false, follow: true } }),
       title: fitTitle([`${reviewed.name} Chapters by State`, `${reviewed.short} Chapters by State`]),
-      description: reviewed.chapters.length > 0
+      description: chapterCoverageLabel(reviewed) ? `${reviewed.name}. ${chapterCoverageLabel(reviewed)}. Check the available evidence and its limits.` : reviewed.chapters.length > 0
         ? `${reviewed.chapters.length} source-listed ${reviewed.short} chapter locations in ${stateCount} US states, with public sources, review dates and coverage notes.`
         : `${reviewed.name} public sources and coverage notes. City-level US chapter coverage is pending.`,
       openGraph: { title: `${reviewed.name} Chapters by State`, url: `${SITE_URL}/chapters/${reviewed.slug}` },
@@ -111,6 +113,25 @@ export default async function ChapterOrgPage({ params }: { params: Promise<{ org
         Something wrong? <Link href="/contact" className="text-amber-700 hover:underline">Send a correction</Link>.
       </p>
 
+      {org.slug === 'cvma' && (
+        <section aria-label="Using the national roster" className="mb-8 space-y-3 rounded-xl bg-amber-50 p-5">
+          <h2 className="text-xl font-bold">Can I visit before joining?</h2>
+          <p>In <Link href="/clubs/combat-veterans-motorcycle-association-port-orange-fl" className="underline">Port Orange, Florida</Link>, Chapter 20-13 invites veterans
+            on rides before membership. Its general meeting also welcomes people who want to help. For
+            <Link href="/clubs/combat-veterans-motorcycle-association-ga-25-8-inc-savannah-ga" className="underline"> Cartersville, Georgia</Link>, start with Chapter 25-8’s
+            meeting instructions. Read the linked profiles for the local rules and contacts.</p>
+          <p className="text-sm">We checked the chapter numbers, states and roster cities against {cvmaSources.length} national directory
+            pages on <time dateTime={cvmaCheckedAt}>{cvmaCheckedAt}</time>. Each roster link opens the page we used.
+            If its order has changed, search the national directory by chapter number. Some chapters publish no local website.</p>
+          <form action="/search" role="search" aria-label="Find a CVMA chapter" className="flex flex-wrap gap-3 items-end">
+            <label className="font-medium">Chapter number or city
+              <input name="q" required className="block mt-1 border rounded bg-white px-3 py-2 text-base w-full" placeholder="20-13 or Port Orange, FL" />
+            </label>
+            <button type="submit" className="brand-button min-h-11">Search the directory</button>
+          </form>
+        </section>
+      )}
+
       <nav aria-label={`${org.short} chapters by state`} className="mb-10">
         <h2 className="text-xl font-bold text-gray-900 mb-3">Chapters by state</h2>
         <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2 text-gray-700">
@@ -136,11 +157,17 @@ export default async function ChapterOrgPage({ params }: { params: Promise<{ org
         {groups.map((group) => (
           <section key={group.code} aria-labelledby={`state-${group.code}`}>
             <h2 id={`state-${group.code}`} className="text-xl font-bold text-gray-900 mb-3">{group.name}</h2>
+            {org.slug === 'cvma' && group.code === 'mo' && (
+              <p className="mb-3">Several Missouri chapters share <a href="https://mocvma.org/" className="text-amber-800 underline">one state directory</a>. Use your chapter number there.</p>
+            )}
             <ul className="divide-y divide-gray-200 border-y border-gray-200">
               {group.chapters.map((chapter) => {
                 // Chapters that only point at the organization's own site add no link of their own.
-                const ownSite = chapter.website && canOfferLink(chapter.website) && chapter.website !== org.website;
-                const descriptionReview = hasSourceBackedDescription(chapter) ? chapter.editorial : undefined;
+                const sharedMissouri = org.slug === 'cvma' && group.code === 'mo' && /^https?:\/\/(?:www\.)?mocvma\.org\/?$/i.test(chapter.website);
+                const ownSite = chapter.website && !sharedMissouri && canOfferLink(chapter.website) && chapter.website !== org.website;
+                const profile = chapterProfile(chapter);
+                const listing = cvmaListing(chapter);
+                const descriptionReview = !profile && hasSourceBackedDescription(chapter) ? chapter.editorial : undefined;
                 const descriptionSources = descriptionReview ? [...new Set(descriptionReview.evidence
                   .filter(source => source.fields.includes('description')).map(source => source.url))] : [];
                 return (
@@ -149,6 +176,10 @@ export default async function ChapterOrgPage({ params }: { params: Promise<{ org
                       <span className="font-medium">{chapter.name}</span>
                       <span className="text-gray-600">, {capitalizeCity(chapter.City)}</span>
                     </span>
+                    {listing && <a className="py-2 text-sm underline text-amber-800" href={cvmaSources[listing.page - 1]}>
+                      National roster<span className="sr-only"> for {chapter.name}</span> · page {listing.page}
+                    </a>}
+                    {profile && <Link href={`/clubs/${profile.slug}`} className="text-sm font-semibold text-amber-800 underline py-2">Visiting and membership</Link>}
                     {ownSite && (
                       <a href={chapter.website} rel="noopener noreferrer" className="text-sm text-amber-700 hover:underline">
                         {linkLabel(chapter.website)}

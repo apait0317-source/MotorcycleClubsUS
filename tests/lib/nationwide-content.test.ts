@@ -68,5 +68,9 @@ test('motorcycle-oriented advocacy chapters retain consistent eligibility and th
     assert.equal(club.discovery?.kind, 'advocacy', slug);
     assert.ok(club.editorial?.evidence.some(source => source.fields.includes('discovery.kind')), slug);
   }
-  assert.equal(isListableClub(getClubBySlug('rolling-thunder-chapter-2-illinois-wauconda-il')!), false);
+  const wauconda = getClubBySlug('rolling-thunder-chapter-2-illinois-wauconda-il')!;
+  assert.equal(isListableClub(wauconda), true);
+  assert.equal(wauconda.discovery?.guestScope, 'meeting');
+  assert.match(wauconda.discovery?.guestParticipation ?? '', /meeting only/);
+  assert.equal(wauconda.discovery?.contactUrl, 'https://rollingthunderil2.org/contact/');
 });

@@ -107,3 +107,22 @@ test('log only a fixed diagnosis for delivery failures and never publish provide
     assert.deepEqual(logged, [['Contact form delivery failed', 403, label]]);
   }
 });
+
+test('contact diagnostics distinguish accepted, invalid and honeypot requests without logging form contents', async () => {
+  const events: unknown[][] = [];
+  const info = console.info;
+  try {
+    console.info = (...args) => { events.push(args); };
+    await post(good);
+    await post({ ...good, email: 'bad-input' });
+    await post({ ...good, website: 'hidden' });
+    await POST(new Request('http://localhost/api/contact', { method: 'POST', body: '{malformed' }));
+    assert.deepEqual(events, [
+      ['Contact form', 'provider-accepted'], ['Contact form', 'invalid'],
+      ['Contact form', 'honeypot'], ['Contact form', 'invalid'],
+    ]);
+    assert.equal(sent.length, 1);
+  } finally {
+    console.info = info;
+  }
+});

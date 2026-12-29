@@ -10,6 +10,46 @@ interface Choice {
 }
 
 export const cityChoices: Record<string, Choice> = {
+  'ne/omaha': {
+    heading: 'Can you join on short notice?',
+    advice: 'For a Wednesday dinner with Heartland Wings, send a head count by 5 p.m. In summer the ride leaves at 6. For a DHD Omaha ride, allow time to contact the Head Road Captain and arrange a host. Check the event type before asking for a waiver.',
+    requires: [
+      ['heartland-wings-gwta-chapter-a-omaha-ne', 'ridingArea', 'guestParticipation', 'calendarUrl'],
+      ['dhd-omaha-hog-chapter-4411-omaha-ne', 'guestParticipation', 'contactGuidance'],
+    ],
+  },
+  'nv/reno': {
+    heading: 'Are you looking for a ride or a meeting?',
+    advice: 'High Beemers organizes breakfast rides within reach of Reno and accepts all makes. Ask for the next destination and whether you can try a ride. For Dust Devils, use the local calendar to find a meeting that welcomes guests. Its Sparks charter address can send you to the wrong city.',
+    requires: [
+      ['high-beemers-motorcycle-club-of-northern-nevada-reno-nv', 'ridingArea', 'membershipEligibility'],
+      ['dust-devils-mc-sun-valley-nv', 'ridingArea', 'guestParticipation', 'calendarUrl'],
+    ],
+  },
+  'ny/queens': {
+    heading: 'Which Thursday is open, and will your motorcycle qualify?',
+    advice: 'If you want to sit in on a Queensboro meeting, email ahead for the last Thursday. Other Thursdays allow conversation before or after the meeting. If you are considering LAMA Queens with a bike between 600 and 649 cc, ask the chapter about the conflicting engine minimums on its homepage and FAQ before applying.',
+    requires: [
+      ['queensboro-mc-bellerose-ny', 'guestParticipation', 'contactUrl'],
+      ['latin-american-motorcycle-association-of-queens-incorporated-queens-ny', 'bikeRequirements', 'contactUrl'],
+    ],
+  },
+  'ma/boston': {
+    heading: 'Which Sunday meeting can you reach without a car?',
+    advice: 'The Boston listing for Yankee Beemers can mean a trip to Mendon for breakfast. Register for the meal and check the venue, especially in summer when it moves. Moving Violations welcomes guests by Zoom as well as in person. Email first to arrange access and save the trip across town.',
+    requires: [
+      ['yankee-beemers-boston-ma', 'guestParticipation', 'ridingArea'],
+      ['moving-violations-motorcycle-club-boston-ma', 'guestParticipation', 'contactGuidance'],
+    ],
+  },
+  'mi/oxford': {
+    heading: 'Are you looking for a fire service club or a trials event?',
+    advice: 'For Axemen Chapter 7, ask the Pontiac chapter how your current or retired firefighter union status affects eligibility. For an observed trials event, look up the host town before booking a place to stay. Oxford is the charter town, and the East Side rounds on the 2027 schedule are in Marlette.',
+    requires: [
+      ['axemen-mc-mi-7-oxford-mi', 'membershipEligibility', 'contactUrl'],
+      ['michigan-ontario-trials-association-oxford-mi', 'ridingArea', 'calendarUrl'],
+    ],
+  },
   'fl/orlando': {
     heading: 'Looking for a group ride or a school partnership?',
     advice: 'For a first outing with Central Florida Motorcycle Riders, ask about the pace group and confirm the venue before leaving. The restaurant tour changed stops. For an education project, use the Buffalo Soldiers chapter form to ask about the next scholarship cycle. Its Orlando post office box is for mail.',
@@ -30,7 +70,7 @@ export const cityChoices: Record<string, Choice> = {
   },
   'ca/anaheim': {
     heading: 'How far will you tow, and when do you need to arrive?',
-    advice: 'Anaheim is the charter city for both clubs. For a Hilltoppers weekend, check the drive to Twentynine Palms and budget separately for gate and race entry. For Prairie Dogs at Glen Helen, work backward from the earliest rider’s start. In 2026, sign-ups closed half an hour before the event.',
+    advice: 'Anaheim is the charter city for both clubs. For a Hilltoppers weekend, check the drive to Twentynine Palms and budget separately for gate and race entry. For Prairie Dogs at Glen Helen, complete waivers for spectators as well as riders. Online entry for the March 2027 round closes March 3, before the race weekend.',
     requires: [['hilltoppers-mc-inc-anaheim-ca', 'ridingArea', 'guestParticipation'], ['prairie-dogs-mc-anaheim-ca', 'ridingArea', 'guestParticipation']],
   },
   'ca/chico': {
@@ -75,7 +115,7 @@ export const cityChoices: Record<string, Choice> = {
   },
   'ca/san-luis-obispo': {
     heading: 'Which Central Coast outing fits your plans?',
-    advice: 'For a road day without annual dues, ask Coast Riders which outings accept the per-ride payment. For dirt, decide whether you want a campus group or a Pozo trail event. Ask the Penguins about campus eligibility and storage, or check the Pozo sign-up window before you load a trailer. A board meeting invitation alone tells you little about ride entry.',
+    advice: 'For a road day without annual dues, ask Coast Riders which outings accept the per-ride payment. For dirt, decide whether you want a campus group or a Pozo trail event. Ask the Penguins about campus eligibility and storage. Pozo Riders postponed the New Year’s ride for weather. Check the closure notice and wait for a new date before loading a trailer.',
     requires: [['coast-riders-motorcycle-club-inc-san-luis-obispo-ca', 'guestParticipation'], ['penguins-motorcycle-club-at-cal-poly-san-luis-obispo-ca', 'membershipEligibility'], ['central-coast-trail-riders-association-san-luis-obispo-ca', 'ridingArea', 'guestParticipation']],
   },
   'ca/south-el-monte': {
@@ -93,10 +133,15 @@ export const cityChoices: Record<string, Choice> = {
     advice: 'Pikes Peak has documented a lunch ride out of Colorado Springs. Ask the chapter about the next local departure. For the Colorado 600, budget travel to South Fork separately and check which track suits your bike before you register. The alliance’s mailing city can be misleading for travel planning.',
     requires: [['pikes-peak-imrg-2049-colorado-springs-co', 'ridingArea', 'guestParticipation'], ['trails-preservation-alliance-colorado-springs-co', 'ridingArea', 'guestParticipation']],
   },
-  'ct/hartford': {
-    heading: 'Should you bring a motorcycle?',
-    advice: 'Leave the bike at home for a first look at Milford’s track unless you already have riding privileges. Ask about the waiting list while you’re there. For a Borinqueneers application, check the Connecticut displacement rule and have your endorsement, registration and insurance details ready.',
-    requires: [['milford-riders-motorcycle-club-hartford-ct', 'guestParticipation', 'membershipEligibility'], ['borinqueneers-mc-motorcycle-club-hartford-ct', 'bikeRequirements', 'membershipEligibility']],
+  'ca/oakland': {
+    heading: 'Which Oakland invitations still apply?',
+    advice: 'Use Oakland Motorcycle Club’s visit calendar to reserve a meeting. The East Bay Rats Monday ride notice names a clubhouse that closed in 2019. Treat that route as history and ask for a new invitation and meeting point.',
+    requires: [['oakland-motorcycle-club-inc-san-francisco-ca', 'guestParticipation'], ['east-bay-rats-mc-berkeley-ca', 'guestParticipation', 'ridingArea']],
+  },
+  'de/newark': {
+    heading: 'Want to help with an enduro or bring the family?',
+    advice: 'Visit a first Tuesday meeting of Delaware Enduro Riders to ask about a checkpoint shift and the commitment expected of candidates. For a family day out, ask Four Seasons which public event has activities for non-riders. Get directions for the event itself before driving to either clubhouse.',
+    requires: [['delaware-enduro-riders-wilmington-de', 'guestParticipation', 'ridingArea'], ['four-seasons-mc-newark-de', 'guestParticipation']],
   },
   'id/boise': {
     heading: 'One race or a household membership?',
@@ -110,7 +155,7 @@ export const cityChoices: Record<string, Choice> = {
   },
   'nm/albuquerque': {
     heading: 'What needs to happen before you ride?',
-    advice: 'For a first Sandia track day, ask about novice preparation. Check AMA requirements separately if you move into racing. For a Turquoise Trail road ride, work backward from departure time to allow for a guest release and briefing.',
+    advice: 'For a first Sandia track day, ask about novice preparation. Check AMA requirements separately if you move into racing. For a Turquoise Trail road ride, find a date marked open and allow time for a guest release and briefing.',
     requires: [['sandia-motorcycle-roadracing-inc-albuquerque-nm', 'membershipEligibility', 'guestParticipation'], ['turquoise-trail-hog-albuquerque-nm', 'guestParticipation']],
   },
   'or/portland': {
@@ -120,8 +165,8 @@ export const cityChoices: Record<string, Choice> = {
   },
   'tx/dallas': {
     heading: 'Which membership comes first?',
-    advice: 'Check whether you already qualify through the Eagles or its Ladies Auxiliary before pursuing Eagle Riders. For L.A.M.A., email ahead for the monthly meeting details and ask which touring event would give you a chance to meet members. For a Patriot Guard flag line, start with national registration, then sign up for North Texas mission emails. A car is fine.',
-    requires: [['patriot-guard-riders-texas-north-dallas-tx', 'membershipEligibility', 'bikeRequirements'], ['dallas-eagle-riders-dallas-tx', 'membershipEligibility'], ['lama-of-dallas-dallas-tx', 'membershipEligibility', 'activities']],
+    advice: 'Check whether you already qualify through the Eagles or its Ladies Auxiliary before pursuing Eagle Riders. For a Patriot Guard flag line, start with national registration, then sign up for North Texas mission emails. A car is fine.',
+    requires: [['patriot-guard-riders-texas-north-dallas-tx', 'membershipEligibility', 'bikeRequirements'], ['dallas-eagle-riders-dallas-tx', 'membershipEligibility']],
   },
   'ut/helper': {
     heading: 'Who handles race entry, points and club membership?',

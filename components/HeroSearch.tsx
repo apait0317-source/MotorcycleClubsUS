@@ -49,7 +49,7 @@ export default function HeroSearch({ states }: HeroSearchProps) {
         </div>
         <div className="min-w-0">
           <label htmlFor="hero-query" className="mb-2 block text-sm font-semibold uppercase tracking-wider">City or club name</label>
-          <input id="hero-query" name="q" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search the directory" className="min-h-12 w-full min-w-0 rounded-sm border border-gray-500 bg-white px-4 py-3 text-base text-asphalt placeholder:text-gray-600" />
+          <input id="hero-query" name="q" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="City, state or club name" className="min-h-12 w-full min-w-0 rounded-sm border border-gray-500 bg-white px-4 py-3 text-base text-asphalt placeholder:text-gray-600" />
         </div>
         <button type="submit" className="brand-button w-full md:min-w-44">Find clubs <span aria-hidden="true">→</span></button>
       </div>

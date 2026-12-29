@@ -53,7 +53,7 @@ export default function DisclaimerPage() {
 
         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Advertising and affiliate links</h2>
         <p>
-          This site is supported by advertising served through Google AdSense and by affiliate links. As an Amazon
+          This site may earn revenue from Google AdSense where enabled and from affiliate links. As an Amazon
           Associate, we earn from qualifying purchases. Advertisers and affiliate programs do not influence which clubs
           are listed or how guides are written. Affiliate links are labeled. See the{' '}
           <Link href="/privacy" className="text-amber-600 hover:underline">privacy policy</Link> for how advertising

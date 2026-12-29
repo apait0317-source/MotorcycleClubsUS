@@ -11,7 +11,7 @@ export function DirectoryAnalytics() {
 
 // Mounted only on the first results page of a valid filtered search.
 // Use the query locally to distinguish consecutive searches with equal counts.
-export function SearchMeasurement({ total, basic }: { total: number; basic: boolean }) {
+export function SearchMeasurement({ total, basic, directoryMatches }: { total: number; basic: boolean; directoryMatches: number }) {
   const params = useSearchParams();
   const last = useRef<string | null>(null);
   useEffect(() => {
@@ -26,10 +26,14 @@ export function SearchMeasurement({ total, basic }: { total: number; basic: bool
         return;
       }
       last.current = key;
-      measure('directory_search', { result_count: total, directory: basic ? 'basic' : 'reviewed' });
+      // Preserve the historical record count. Chapter and regional links
+      // are distinct destinations and can be useful even with zero club cards.
+      measure('directory_search', {
+        result_count: total, directory: basic ? 'basic' : 'reviewed', directory_matches: directoryMatches,
+      });
     }
     send(0);
     return () => window.clearTimeout(timer);
-  }, [params, total, basic]);
+  }, [params, total, basic, directoryMatches]);
   return null;
 }

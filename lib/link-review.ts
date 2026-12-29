@@ -2,6 +2,21 @@
 // the exact URLs in the evidence archive. Remove a hold only after inspecting
 // the restored page. An access failure does not establish a club closure.
 export const withheldUrls: readonly string[] = [
+  // December 29. Legacy club paths loop to themselves or fail certificate checks.
+  'http://borinqueneersmc.com/chapters-capitolos/ct/',
+  'http://borinqueneersmc.com/requirements/',
+  'https://www.eceacompetitiondirtriders.com/about-us.html',
+  'http://www.eceacompetitiondirtriders.com/about-us.html',
+  'http://www.eceacompetitiondirtriders.com/contact-us.html',
+  'https://iera22.com/enduros/dallas/',
+  // Broken secure links and superseded unencrypted contact form. Use the national contact.
+  'https://www.usvmcoh.com/',
+  'https://www.usvmcoh.com/veteran-support.html',
+  'https://www.usvmcoh.com/vetfest-ohio-1.html',
+  'http://www.usvmcoh.com/contact-us-1.html',
+  // These look like local chapters but send visitors to the national homepage.
+  'http://11-5.wacvma.org/',
+  'http://11-6.wacvma.org/',
   // Chapter links returning sign-in, hosting placeholders or parking pages.
   'https://www.cvma3-4ironplains.com/',
   'https://sites.google.com/site/cvma132/',
@@ -63,6 +78,7 @@ const unavailable = new Set(withheldUrls.map(url => new URL(url).href));
 
 // Block all paths and subdomains when a host serves unrelated material.
 const withheldDomains = [
+  'kanakahekili.com', // Former club domain redirects to unrelated content
   'nalcvma.com', // Unrelated sports streams
   'midwestmc.com', // Disconnected Wix domain
   'vagosmc.com', // Pharmaceutical spam

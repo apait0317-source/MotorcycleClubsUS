@@ -61,14 +61,15 @@ test('a state page is indexable only when it has at least two listable clubs', (
   }
   const dc = getStateByCode('dc');
   assert.ok(dc);
-  assert.equal(isIndexableState(dc), false);
-  assert.ok(getIndexableStates().every((s) => s.code !== 'dc'));
+  assert.equal(isIndexableState(dc), true);
+  assert.ok(getIndexableStates().some((s) => s.code === 'dc'));
   assert.ok(getIndexableStates().some((s) => s.code === 'ca'));
 });
 
 test('every indexable state opens with original editorial', () => {
   for (const state of getIndexableStates()) {
     const intro = getStateIntro(state.code);
+    assert.equal(stateIntroProfiles[state.code]?.length, intro.length, state.code);
     assert.ok(intro.length >= 2, `${state.code} has no intro`);
     const words = intro.join(' ').split(/\s+/).length;
     assert.ok(words >= 50, `${state.code} intro is ${words} words`);

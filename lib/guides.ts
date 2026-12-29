@@ -27,9 +27,10 @@ const standardGuides: Guide[] = [
     description:
       'What to expect when you approach a motorcycle club, from the first ride to prospecting, dues, bylaws, and the questions to ask before you commit.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 6,
     sources: [
+      { title: 'NHTSA helmet fit and certification guide', url: 'https://www.nhtsa.gov/motorcycle-safety/choose-right-motorcycle-helmet' },
       { title: 'CVMA: Mission and membership categories', url: 'https://www.combatvet.us/' },
       { title: 'Harley-Davidson: H.O.G. membership benefits and requirements', url: 'https://www.harley-davidson.com/us/en/content/hog/membership-benefits.html' },
       { title: 'AMA: Start a Motorcycle Club and bylaw templates', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/start-a-motorcycle-club/' },
@@ -96,7 +97,8 @@ const standardGuides: Guide[] = [
       {
         heading: 'Prepare for an invited guest ride',
         paragraphs: [
-          'Once the organizer confirms an invitation, ask about the briefing, route, experience level, and required riding gear. Check what you already own for fit and condition before deciding whether anything needs replacing. Buying equipment does not establish membership eligibility or replace training. If you compare helmet or glove options, check the actual item and its manufacturer information rather than relying on a shopping-result label.',
+          'Once the host confirms a guest spot, ask about gear, pace, route, fuel range and the briefing time. Try your gear on together at home. A jacket collar that pushes your helmet up when you turn to look behind you is easier to spot before the group sets off.',
+          'NHTSA recommends trying a new helmet on for 30 to 45 minutes before riding to check for pressure points. A DOT label represents the manufacturer’s certification. Check its details against the examples in the NHTSA guide, which also illustrates misleading labels.',
         ],
       },
       {
@@ -126,6 +128,19 @@ const standardGuides: Guide[] = [
         ],
       },
       {
+        heading: 'Two $25 applications with different rules',
+        paragraphs: [
+          'Atlanta H.O.G. and Central Arkansas H.O.G. both require current national Harley Owners Group membership and charge $25 in local dues. The same application routine could cost you a second trip.',
+          'Atlanta asks applicants to type their details before printing the form, then send it with a check. Central Arkansas asks for a handwritten form with an ink signature and declines emailed applications. It accepts the form and dues by mail, at the dealership or at a social. Check the payment options for the way you plan to submit it.',
+          'If you already belong to the national group, use $25 as the local starting cost. Otherwise add the current national fee as well. Check the renewal date and guest policy before paying.',
+        ],
+        references: [
+          { title: 'Atlanta application instructions', url: 'https://atlantahog.com/about/join-us/' },
+          { title: 'Central Arkansas application instructions', url: 'https://www.cachog.com/join' },
+          { title: 'Compare the two chapters and estimate first-year costs', url: '/compare?club=atlanta-hog-atlanta-ga&club=central-arkansas-chapter-harley-owners-group-little-rock-ar' },
+        ],
+      },
+      {
         heading: 'What it costs',
         paragraphs: [
           'Ask for the current dues, application fees, required gear, event costs, and travel expectations in writing. National membership and local chapter dues may be separate. Add fuel, lodging, and the time needed for meetings and rides to the comparison. There is no single reliable cost or attendance requirement for every MC or riding club. Check the full commitment before accepting sponsorship or paying a fee.',
@@ -140,7 +155,7 @@ const standardGuides: Guide[] = [
     description:
       'The difference between a motorcycle club and a riding club, what veteran, women\'s, brand, ministry, off-road, and rights organizations do, and what the 1% patch means.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 4,
     sources: [
       { title: 'CVMA: Mission and membership categories', url: 'https://www.combatvet.us/' },
@@ -157,13 +172,19 @@ const standardGuides: Guide[] = [
       {
         heading: 'Traditional motorcycle clubs (MC)',
         paragraphs: [
-          'An MC is a membership organization with officers (typically president, vice president, secretary, treasurer, sergeant at arms, and road captain), bylaws, a prospecting process, and a patch that members earn and the club owns. Many wear a three-piece patch: a top rocker with the club name, a center emblem, and a bottom rocker with a territory. Others wear a one-piece or two-piece patch by choice or by regional custom. MCs vary from family-oriented clubs that run charity events to clubs that are strictly closed to outsiders. The letters "MC" on a vest or in a name are the simplest marker.',
+          'The letters MC stand for motorcycle club. A club may have elected officers, bylaws, member sponsors and a probationary period. San Francisco Motorcycle Club, for example, welcomes visitors to meetings and rides but requires a vote to admit a prospect. Ask the chapter about its own process before judging how open it is to newcomers.',
+        ],
+        references: [
+          { title: 'SFMC on visiting and applying', url: 'https://www.sf-mc.org/faq' },
         ],
       },
       {
         heading: 'Riding clubs (RC) and riding associations',
         paragraphs: [
-          'Riding clubs exist to ride together. Membership is usually open to anyone with a motorcycle and the dues, there is little or no prospecting, and members can leave freely. Many RCs wear a one-piece patch or no patch at all, and most avoid the territorial bottom rocker out of respect for local MC custom. Riding associations and social riding groups are the same idea at larger scale, sometimes with regional chapters under a national charter.',
+          'A riding club can organize casual day rides, tours or overnight trips. The club may put a limit on guest rides, require advance registration or accept a fee for each outing. Ask when dues become necessary and check whether the group has the right pace and range for your motorcycle.',
+        ],
+        references: [
+          { title: 'Compare two clubs’ schedules and costs', url: '/guides/mc-vs-riding-club' },
         ],
       },
       {
@@ -181,7 +202,11 @@ const standardGuides: Guide[] = [
       {
         heading: 'Women\'s clubs',
         paragraphs: [
-          'Women\'s clubs range from national organizations such as Women On Wheels and the Motor Maids, founded in 1940, to local riding groups and women-only MCs. Some admit only riders, not passengers. Some welcome male associate members for events. The common thread is leadership by women and rides organized around women riders\' interests, from skills clinics to long-distance touring.',
+          'Women On Wheels welcomes riders and passengers. Motor Maids requires a valid license with a motorcycle endorsement. An applicant must legally own and operate her motorcycle or operate one belonging to an immediate family member. An event organizer can set a different attendance rule from the group that hosts it.',
+        ],
+        references: [
+          { title: 'Compare eligibility for riders and passengers', url: '/guides/womens-motorcycle-clubs' },
+          { title: 'Motor Maids application requirements', url: 'https://www.motormaidsinc.org/join-today/' },
         ],
       },
       {
@@ -205,7 +230,10 @@ const standardGuides: Guide[] = [
       {
         heading: 'Rider rights organizations',
         paragraphs: [
-          'ABATE chapters, the Motorcycle Riders Foundation, and the American Motorcyclist Association lobby on helmet laws, lane filtering, insurance, and land access. They are membership organizations rather than riding clubs, though most chapters hold rides and rallies. Membership is open to anyone, and these groups are a practical way to meet riders from every other kind of club in your area.',
+          'An advocacy group can be a good starting point for someone interested in access, legislation or public education. Check the state organization’s own eligibility rules. ABATE of Ohio accepts people age 18 or older who share its aims, charges $20 annually and does not require a motorcycle. Ask a local chapter which meeting covers the issue you care about.',
+        ],
+        references: [
+          { title: 'ABATE of Ohio membership and dues', url: 'https://abate.com/membership/' },
         ],
       },
       {
@@ -223,7 +251,7 @@ const standardGuides: Guide[] = [
     description:
       'How to read a cut, what not to do around club members, how to behave at a clubhouse or club event, and the rules of riding in a pack.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 4,
     sources: [
       { title: 'Motorcycle Safety Foundation: Guide to Group Riding', url: 'https://msf-usa.org/documents/library/group-riding/' },
@@ -231,24 +259,20 @@ const standardGuides: Guide[] = [
     sections: [
       {
         paragraphs: [
-          'Club culture runs on customs that nobody writes down for outsiders. Most of them exist to prevent misunderstandings between clubs, and most are easy to follow once you know them. This guide covers the three situations a new rider is most likely to face: reading and respecting patches, visiting a clubhouse or club event, and riding in a group.',
+          'Start with the host’s invitation. The same club may hold a public ride, a private business meeting and a ticketed benefit in one week. Ask which parts of the day are open to you, who is organizing them and where to check in.',
         ],
       },
       {
         heading: 'Reading a cut',
         paragraphs: [
-          'A cut (also called colors or a vest) carries a club\'s identity. A three-piece patch has a top rocker with the club name, a center emblem, and a bottom rocker that names a territory, usually a state or city. The small "MC" cube near the center confirms the wearer belongs to a traditional club. A one-piece patch is common among riding clubs, brand groups, and ministries. Side patches and tabs may show an office (President, Road Captain), a nickname, years of membership, a chapter, or a memorial. Support patches, often reading "Support" followed by a club\'s initials or numbers, are worn by people who are not members but back a particular MC.',
+          'A cut is a vest or jacket that carries insignia. A three-piece layout can include a curved patch above a central emblem and another below it. The curved pieces are often called rockers. Look for a chapter name, a memorial or an office held by the wearer. An MC tab carries the initials for motorcycle club. Ask the organization what its symbols mean and which gatherings welcome visitors.',
         ],
       },
       {
-        heading: 'Patch rules that keep you out of trouble',
-        list: [
-          'Never touch another rider\'s cut, not even to point at a patch.',
-          'Do not wear patches, rockers, or the letters MC unless a club has given them to you.',
-          'Do not put a territory rocker on a vest for a riding club or an informal group.',
-          'Do not wear a support patch for one club to an event hosted by a different club.',
-          'Do not buy or wear a "replica" patch of a real club, however old or decorative it looks.',
-          'If you leave a club, return the patch unless your bylaws say otherwise.',
+        heading: 'Questions about patches and photographs',
+        paragraphs: [
+          'Ask the organizer about the dress policy if you ride with another group. A benefit patch sold at registration may commemorate the day. A membership patch identifies a relationship with a club. Before using a design, find out who issues it, who can wear it and whether it must be returned.',
+          'Ask before handling someone’s vest or taking a photograph. A public event can still have a private meeting area. If you are unsure where guests belong, the check-in desk is a better source than a patch or a photograph online.',
         ],
       },
       {
@@ -268,7 +292,10 @@ const standardGuides: Guide[] = [
       {
         heading: 'Escorts and memorial rides',
         paragraphs: [
-          'Veteran clubs frequently escort funerals and welcome-home ceremonies. If you join one as a guest, follow the ride briefing exactly, keep your engine quiet near the service, and remove your helmet and stand when flags pass or taps is played. Flag lines are organized by the hosting club. Ask where they want you before you take a flag.',
+          'For a memorial, verify that the family has invited the organization and that the mission organizer has a role for guests. Follow the family’s wishes about photographs and attendance. Check where to report and who will coordinate the flag line or escort.',
+        ],
+        references: [
+          { title: 'Patriot Guard Riders mission statement', url: 'https://patriotguard.org/about-us/' },
         ],
       },
       {
@@ -280,7 +307,10 @@ const standardGuides: Guide[] = [
       {
         heading: 'The short version',
         paragraphs: [
-          'Ride your own bike, keep your hands to yourself, wear nothing you did not earn, ask before you photograph, and do what the road captain says. Riders who follow those five rules are welcome at nearly every club event in the country.',
+          'Before departure, ask what to do if you miss a turn or get separated at a light. Follow the agreed regrouping plan. The Motorcycle Safety Foundation advises riders to stay within their skills and obey the law even when the group gets ahead. Skip a ride if the pace or plan feels unsafe.',
+        ],
+        references: [
+          { title: 'Motorcycle Safety Foundation group riding guidance', url: 'https://msf-usa.org/documents/library/group-riding/' },
         ],
       },
     ],
@@ -293,9 +323,10 @@ const standardGuides: Guide[] = [
     description:
       'The internal mechanics of a motorcycle club: officer roles, chapters and national boards, meetings, voting, dues, and the bylaws that hold it together.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
     sources: [
+      { title: 'Sand Dollar Motorcycle Club constitution and bylaws', url: 'https://www.sanddollarmc.com/constitution-bylaws' },
       { title: 'AMA: Start a Motorcycle Club and bylaw templates', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/start-a-motorcycle-club/' },
       { title: 'IRS: Tax-exempt social clubs', url: 'https://www.irs.gov/charities-non-profits/other-non-profits/social-clubs' },
       { title: 'IRS: Charitable contributions and benefits received', url: 'https://www.irs.gov/taxtopics/tc506' },
@@ -303,20 +334,20 @@ const standardGuides: Guide[] = [
     sections: [
       {
         paragraphs: [
-          'From the outside a motorcycle club looks like a group of friends who ride together. From the inside it runs more like a small nonprofit with a uniform. Understanding that structure helps you judge a club before you join it, and it explains why clubs behave the way they do toward prospects, visitors, and each other.',
+          'Who decides whether you can lead a ride, vote on a dues increase or be reimbursed for an event expense? Take one decision you might face and trace it through the club’s rules. Sand Dollar Motorcycle Club publishes its constitution and bylaws together, so a prospective member can follow the process before joining.',
         ],
       },
       {
         heading: 'The officer slate',
         paragraphs: [
           'Officer titles and authority come from the organization\'s bylaws. Common roles include a president, secretary, treasurer, and a ride leader or road captain, but a small riding group may use a simpler structure. Ask who handles membership, money, safety planning, and complaints rather than inferring authority from a title. The AMA publishes constitution and bylaws templates that show how a club can document its own responsibilities.',
-          'Larger clubs add an enforcer, a tail gunner, a chaplain, a historian, and committee chairs for events and charity work. Riding clubs and brand chapters use the same titles with lighter responsibilities, and dealer-sponsored chapters often have a dealer liaison who sits with the officers.',
+          'For example, Sand Dollar gives its president, vice president, secretary, treasurer and road captain seats on its executive board. The bylaws require AMA membership to hold office. A person who qualifies to vote may have one more step to take before running for office.',
         ],
       },
       {
         heading: 'Chapters, mother chapters, and national boards',
         paragraphs: [
-          'A single-location club is one chapter that answers to itself. Multi-chapter clubs add a layer. The founding chapter, often called the mother chapter, or a national board of elected officers sets the bylaws, approves new chapters, controls the patch, and settles disputes between chapters. Local chapters keep their own treasury and elect their own officers but cannot change the colors, the name, or the territory on the bottom rocker without national approval. When you talk to a chapter, ask whether it is independent or part of a national club. The answer changes who makes decisions about you.',
+          'If a local contact mentions a national office or a founding chapter, ask which decisions belong to each. Start with a specific problem. If you move after paying dues, can you transfer membership, keep your number or apply a credit to a new chapter? Ask for both the national policy and the local fee schedule.',
         ],
       },
       {
@@ -328,13 +359,15 @@ const standardGuides: Guide[] = [
       {
         heading: 'Voting and bylaws',
         paragraphs: [
-          'Bylaws describe how a club makes decisions, including membership, dues, officer terms, voting, discipline, and dissolution. There is no universal voting threshold or prospecting period for every motorcycle organization. Ask which decisions require a member vote, how a quorum is counted, and what information an applicant may review. A written process helps people understand their obligations before a disagreement arises.',
+          'Start with the denominator. Sand Dollar’s constitution calls for a written amendment, four weeks of notice and approval from two-thirds of all active members in good standing. Honorary membership uses two-thirds of those present at the meeting.',
+          'Imagine 30 active members in good standing, with 18 of them present and eligible to vote and no one else in attendance. An honorary membership could pass with 12 votes. A constitutional amendment needs 20, so even 18 yes votes in the room fall short. Check the quorum rule and any provision for absentee voting separately.',
         ],
       },
       {
         heading: 'Where the money goes',
         paragraphs: [
-          'Ask what dues fund and how spending is approved. Possible costs include insurance, event expenses, a meeting venue, communications, and charitable activity. A transparent budget, retained receipts, and regular financial reporting help members understand those choices. State nonprofit incorporation and federal tax exemption are separate matters. A social club may qualify under section 501(c)(7), which does not by itself make payments to the club deductible charitable gifts.',
+          'Suppose you buy supplies for a club picnic. Who approves the expense and who reimburses you? Sand Dollar requires its board to approve bills before payment. The bylaws call for numbered cash receipts, two officers on checks and a monthly written statement for members. Check the spending limit before committing your own money.',
+          'Dues, event registration and a gift to a charity can go to three different recipients. The IRS has distinct rules for social clubs and charitable contributions. Ask for an itemized receipt and check the recipient before treating any payment as a donation.',
         ],
       },
       {
@@ -353,73 +386,60 @@ const standardGuides: Guide[] = [
   },
   {
     slug: 'mc-vs-riding-club',
-    title: 'MC vs. Riding Club: Which One Fits You',
+    title: 'Motorcycle Club or Riding Club? Compare Two Real Schedules',
     shortTitle: 'MC vs. Riding Club',
-    description:
-      'A side-by-side comparison of traditional motorcycle clubs and riding clubs on commitment, cost, patches, politics, family involvement, and how easy it is to leave.',
+    description: 'Compare visiting, dues and time commitments at San Francisco Motorcycle Club and South Florida Riders Club, then apply the same test to two local clubs.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
-    sources: [
-      { title: 'AMA: Start a Motorcycle Club and bylaw templates', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/start-a-motorcycle-club/' },
-      { title: 'Harley-Davidson: H.O.G. membership benefits and requirements', url: 'https://www.harley-davidson.com/us/en/content/hog/membership-benefits.html' },
-      { title: 'CVMA: Mission and membership categories', url: 'https://www.combatvet.us/' },
-    ],
     sections: [
       {
         paragraphs: [
-          'The labels MC and riding club can suggest different traditions, but they do not establish a fixed price, time commitment, or membership process. Compare the actual organizations you are considering. Written rules, a current calendar, and clear answers from the local group are more useful than assuming that every club in a category behaves alike.',
+          'What if you can ride on Sundays but work every Thursday night? The answer changes depending on whether you want to visit or to join. San Francisco Motorcycle Club and South Florida Riders Club both welcome guests on rides. A look at their calendars reveals very different commitments after the first ride.',
         ],
+        references: [{ title: 'Open both clubs in the comparison worksheet', url: '/compare?club=sfmc-san-francisco-ca&club=south-florida-riders-club-boynton-beach-fl' }],
       },
       {
-        heading: 'Commitment',
+        heading: 'The first two visits',
         paragraphs: [
-          'A club may require attendance at meetings, rides, or events, while another group may organize activities with voluntary participation. The MC or RC label does not establish those requirements or the consequences of an absence. Ask the local organization for its current calendar, attendance rules, applicant responsibilities, and procedure for taking time away. National membership and local chapter participation can involve different commitments.',
+          'In San Francisco, a visitor can attend the Thursday business meeting at 8:30 p.m. or join a ride. SFMC schedules two official rides a month from March through October and informal rides throughout the year. Coming on a ride gives a Thursday shift worker a way to meet members.',
+          'In Delray Beach, South Florida Riders Club permits two rides before joining. A summer breakfast run can be 50 to 125 miles round trip. Cooler-season outings can reach 250 to 400 miles. Riders need a motorcycle endorsement, a roadworthy motorcycle and a helmet.',
+          'Read the departure instructions before following a pin. The Sunday map can show lunch, miles from the Wawa where the group meets. Ask about pace too. The organizer describes highway speeds above the posted limit. Obey speed limits and ask about a slower group or meeting at the destination. Agree on a regrouping point before starting.',
+        ],
+        references: [
+          { title: 'San Francisco Motorcycle Club FAQ', url: 'https://www.sf-mc.org/faq' },
+          { title: 'South Florida Riders Club ride policy', url: 'https://www.meetup.com/south-florida-riders-club/' },
+          { title: 'MSF guidance on safe regrouping', url: 'https://msf-usa.org/documents/library/group-riding/' },
         ],
       },
       {
-        heading: 'Getting in',
+        heading: 'Can I meet the attendance rule?',
         paragraphs: [
-          'An MC may use sponsorship and prospecting; another organization may use an application and eligibility review. Ownership or payment does not guarantee admission. Harley-Davidson publishes motorcycle-owner and passenger arrangements for H.O.G., while CVMA distinguishes combat-service, non-combat-service, and spouse membership categories. Check the specific category and local chapter rules rather than assuming that every owners group or rider association follows one process.',
+          'SFMC requires two member recommendations, a partly refundable application fee, a three-month prospect period and a vote. During that period, applicants must attend and help at 66% of the meetings and 66% of the rides. Count the two sets separately.',
+          'Imagine 12 meetings and six rides during that period. Eight meetings and four rides would each clear 66%. Six meetings and all six rides would give the same total of 12 appearances, but only half the meetings. Ask the club how it counts cancellations, informal rides and a winter application.',
+          'South Florida Riders Club describes its Sunday rides as optional. A rider with a changing work schedule could use the two guest dates to try a short run and a long one before deciding.',
         ],
       },
       {
-        heading: 'The patch',
+        heading: 'What does a year cost?',
         paragraphs: [
-          'Ask whether the organization uses insignia, who owns or licenses it, when an applicant may wear it, and what must be returned on resignation. Patch layouts and traditions vary. CVMA explicitly describes itself as an association with a one-piece back patch and no territorial claim. Appearance alone does not establish an organization\'s membership process, conduct, or property rules.',
+          'South Florida lists $40 for a calendar year, with no proration or refund. Before paying late in the year, ask which renewal date applies. SFMC describes an application fee without quoting its amount in the FAQ. Leave that cost blank until you have an answer.',
+          'Consider a 300-mile round trip on a bike averaging 40 miles per gallon. At a hypothetical $4 a gallon, that is 7.5 gallons or $30 per visit. In the worksheet, enter $30 under “Entry and travel per visit”. Four visits and $40 dues total $160. Add travel to the departure point, meals and any passenger charges to your estimate.',
         ],
+        references: [{ title: 'Estimate costs for both clubs', url: '/compare?club=sfmc-san-francisco-ca&club=south-florida-riders-club-boynton-beach-fl' }],
       },
       {
-        heading: 'Club politics',
-        paragraphs: [
-          'Some groups cooperate with regional councils, associations, event organizers, or other clubs. Ask whether that involvement creates attendance, volunteering, or conduct requirements for members. Do not infer a territorial arrangement or an obligation to another club from a name or patch. Use the specific organization\'s published rules and public contact for clarification.',
-        ],
-      },
-      {
-        heading: 'Cost',
-        paragraphs: [
-          'Compare the actual national and local dues, required purchases, event fees, and travel expectations. A club with a meeting venue may have different costs from a group that meets only for rides, but neither label guarantees a higher or lower total. Ask what the fees cover and whether they can change during the membership year.',
-        ],
-      },
-      {
-        heading: 'Family',
-        paragraphs: [
-          'Confirm whether partners, passengers, and children can join particular rides, meetings, or social events, and whether a separate membership category applies. H.O.G. and CVMA publish different arrangements for passengers or spouses. A family-oriented description is not an invitation to every activity. Ask about each event and compare the travel and time commitments with family responsibilities.',
-        ],
-      },
-      {
-        heading: 'Leaving',
-        paragraphs: [
-          'Read the actual resignation, renewal, outstanding-dues, and club-property rules before joining. Nonrenewal may not settle every obligation, and neither the MC nor RC label establishes a single exit process. Ask how to give notice, end any recurring payment, return borrowed property, and confirm that the organization has recorded the resignation. Keep a copy of the relevant terms.',
-        ],
-      },
-      {
-        heading: 'A simple test',
+        heading: 'Run the same comparison close to home',
         list: [
-          'You want brotherhood, structure, and a patch you earned, and you have the time: look at MCs.',
-          'You want to ride with people on weekends and keep your schedule your own: look at RCs and brand groups.',
-          'You want a cause first and riding second: look at veteran, charity, and ministry clubs, which exist in both forms.',
-          'You are new to motorcycling: start with an RC or brand chapter. You can always prospect for an MC later with experience and references.',
+          'Mark the dates you can actually attend on the next three months of your calendar.',
+          'Ask which meetings, rides and volunteer shifts count toward membership and who records them.',
+          'Write down what is due before the first ride, what renews each year and what is refundable.',
+          'If you plan to bring a passenger, ask about guest limits and whether your passenger needs a separate registration.',
+          'Ask what happens to a deposit, patch or other club property if you withdraw.',
+        ],
+        references: [
+          { title: 'Find guest road rides by state', url: '/search?guest=road' },
+          { title: 'How prospecting works', url: '/guides/prospecting-for-a-motorcycle-club' },
         ],
       },
     ],
@@ -431,16 +451,19 @@ const standardGuides: Guide[] = [
     description:
       'The stages of joining a traditional motorcycle club, what prospects are asked to do, what they are not allowed to do, and how the final vote works.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
     sources: [
+      { title: 'Sand Dollar membership process', url: 'https://www.sanddollarmc.com/constitution-bylaws' },
+      { title: 'San Francisco MC prospect period', url: 'https://www.sf-mc.org/faq' },
+      { title: 'Blue Knights membership process', url: 'https://bki.blueknights.org/about.php' },
       { title: 'AMA: Start a Motorcycle Club and bylaw templates', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/start-a-motorcycle-club/' },
       { title: 'CVMA: Mission and membership categories', url: 'https://www.combatvet.us/' },
     ],
     sections: [
       {
         paragraphs: [
-          'Prospecting is the probationary period between being a friend of a motorcycle club and being a member of it. It exists so the club can learn whether you are reliable, honest, and compatible, and so you can learn whether the club is what you want. Every club runs it differently, but the stages and the expectations are consistent enough to describe.',
+          'Does this club even have a prospect period? The Blue Knights law enforcement motorcycle club explicitly says it has none. San Francisco Motorcycle Club and Sand Dollar Motorcycle Club both have a trial period, with different starting points and obligations. Look for the rule that starts the clock before counting your first visit.',
         ],
       },
       {
@@ -452,7 +475,8 @@ const standardGuides: Guide[] = [
       {
         heading: 'Stage two: sponsorship',
         paragraphs: [
-          'Some traditional clubs require an existing member to sponsor an applicant. Ask the specific club whether sponsorship applies, what the sponsor is responsible for, and whom an applicant can approach with concerns. Do not assume a sponsor can guarantee admission, shorten a fixed waiting period, or override the membership rules.',
+          'Sand Dollar requires one recommendation from a member in good standing. Payment of dues starts one month of probation. The road captain checks the motorcycle and the applicant must demonstrate group riding skills. If your bike is in the shop, ask when that check can happen before you pay.',
+          'San Francisco MC requires two member recommendations and an application fee. Prospects spend three months attending and helping at a minimum of 66% of meetings and 66% of rides. The club then votes. A riding partner who can recommend you may be able to introduce you to a second member before you apply.',
         ],
       },
       {
@@ -481,7 +505,7 @@ const standardGuides: Guide[] = [
       {
         heading: 'Keeping your life intact',
         paragraphs: [
-          'Prospecting strains jobs and relationships. Be honest with your sponsor about work shifts and family obligations before you start, and be honest with your family about what the next year will look like. A good club will work around a legitimate schedule conflict. A club that treats your job or your family as a sign of disloyalty is giving you useful information.',
+          'Block off your next twelve weeks. Mark work shifts, care commitments and dates when your motorcycle will be unavailable. Show the sponsor the conflicts and ask whether you can start later. Clarify what happens to your application fee, dues and status if you need to withdraw halfway through.',
         ],
       },
       {
@@ -499,9 +523,10 @@ const standardGuides: Guide[] = [
     description:
       'The practical steps to found a club: deciding what kind, writing bylaws, choosing a name and patch without stepping on an existing club, incorporating, insurance, and growing membership.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
     sources: [
+      { title: 'USPTO guidance on searching for similar trademarks', url: 'https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks' },
       { title: 'AMA: Start a Motorcycle Club and bylaw templates', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/start-a-motorcycle-club/' },
       { title: 'AMA: Charter types and event insurance access', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/which-charter-is-right-for-me/' },
       { title: 'IRS: Tax Exempt Organization Search', url: 'https://www.irs.gov/charities-non-profits/tax-exempt-organization-search' },
@@ -510,43 +535,46 @@ const standardGuides: Guide[] = [
     sections: [
       {
         paragraphs: [
-          'Riders start clubs for good reasons: there is no club nearby that fits, the local clubs are closed to new members, or a group of friends has ridden together long enough that a name and a patch feel natural. The steps below are the ones that keep a new club out of trouble with the law, the bank, and the established clubs in your area.',
+          'Imagine six friends want a regular breakfast ride and one public benefit ride next year. They can settle the breakfast schedule in an afternoon. The benefit ride raises more questions. Who can sign for the venue, account for the entry fees and check event insurance? Use the first few meetings to decide which commitments you can actually take on.',
         ],
       },
       {
         heading: 'Decide what you are building',
         paragraphs: [
-          'The first decision is whether you are forming a riding club, a traditional MC, a veteran or charity organization, or a brand chapter. Each has a different expected structure, patch convention, and level of protocol with other clubs. A riding club with a one-piece patch is the simplest to start and the least likely to create friction. A new three-piece-patch MC in an area with established clubs requires introductions and, in many regions, acceptance by a local council or confederation of clubs before it flies colors. Decide this before you design anything.',
+          'Write a one-sentence invitation with the purpose, frequency and intended participants. Then test it against the riders you know. Can a passenger vote? May someone on another make of motorcycle attend? Do you have a qualified volunteer for each role? A local ride and an event run under a national organization may require different arrangements.',
         ],
       },
       {
         heading: 'Write the bylaws first',
         paragraphs: [
-          'Bylaws come before patches. Cover membership eligibility, the process for admitting members, dues and what they fund, officer positions and terms, meeting schedule and quorum, voting thresholds, discipline, how a member leaves, and what happens to club property and money if the club dissolves. Keep them short enough that every member will read them. Many state nonprofit associations and the American Motorcyclist Association publish sample bylaws for chartered clubs.',
+          'Try a practice vote before adopting bylaws. With six members, what happens if only four attend, two support a proposal, one opposes and one abstains? Decide how to count the quorum, abstentions, ties and any conflict of interest. The AMA publishes sample governing documents you can adapt.',
+          'Record eligibility, admissions, dues, officer duties and terms, removal and appeals, how to amend the rules and who takes custody of money and property if the group stops meeting. Give every member a copy.',
         ],
       },
       {
         heading: 'Name and patch clearance',
         paragraphs: [
-          'Search this directory, state business registries, and social media for your proposed name before you commit. Then check the patch. Do not use a bottom rocker with a state or city name unless you have done the introductions that custom requires in your region, and do not borrow colors, symbols, or layouts from existing clubs. Many areas have a confederation of clubs, often called a COC or a council, whose meetings are the right place to introduce a new club and avoid an avoidable conflict. Dealership-sponsored chapters and brand groups follow the manufacturer\'s rules instead.',
+          'Search for similar names, abbreviations and designs before commissioning artwork. The US Patent and Trademark Office recommends checking pending and registered federal marks, state records and existing use in the marketplace. A free web address tells you little about those other uses. Get advice from a trademark attorney if there is a possible conflict.',
+          'A local council may explain its own customs. Ask directly if you want to participate. For a manufacturer or national affiliation, obtain the organization’s written naming and logo rules before placing an order.',
         ],
       },
       {
         heading: 'Make it legal',
         paragraphs: [
-          'Consider the appropriate legal structure with a qualified adviser and the relevant state agency. The AMA recommends considering both the benefits and disadvantages of incorporation; it is not a universal guarantee against personal liability. State nonprofit status, federal tax exemption, banking requirements, and charitable fundraising rules are separate questions. Do not promise donors a deduction simply because the group is incorporated or tax-exempt. Check the receiving organization\'s eligibility and the nature of the payment.',
+          'Discuss formation, state registration and who can sign agreements with a qualified local adviser. Check the bank’s account and signatory requirements. Nonprofit incorporation, federal tax status and permission to solicit donations are separate questions. Check what your recipient qualifies to receive before making any promise about deductions.',
         ],
       },
       {
         heading: 'Insurance',
         paragraphs: [
-          'Discuss planned rides and events with an insurer before advertising them. The activities, participants, venues, exclusions, and required certificates matter. AMA-chartered sanctioning organizers have access to event liability insurance options, while non-sanctioning charters have different limits. A charter, waiver, or nonprofit registration does not mean that every activity is covered. Obtain and read the actual policy and any venue requirements.',
+          'If the group wants an AMA charter, compare the options before budgeting. AMA lists a minimum of five AMA members and a $50 annual fee for a non-sanctioning charter. With six AMA members, the group could meet that number but could not sanction an event with that charter.',
+          'For an eligible service club seeking to sanction events, AMA lists at least ten AMA members, a legal entity, governing documents, two letters of recommendation and a $100 annual fee. A charter can give access to insurance options. Ask an insurer to confirm the specific date, route, participants, venue, exclusions and any required certificates in writing before advertising.',
         ],
       },
       {
         heading: 'Dues, officers, and the first year',
         paragraphs: [
-          'Set dues at a level that covers insurance, a website, patches at cost, and a small reserve. Elect officers from the founding group, hold meetings on a fixed schedule, and ride together before you recruit. A club that has run a season of rides and one well-organized event has something to show a prospective member. A club that recruits first and figures out the rest later usually does not survive its first disagreement.',
+          'Price each plan before collecting money. If six riders split $300 of shared costs, dues of $50 each cover the budget with nothing left over. With one withdrawal, the remaining five would need $60 each or a $50 cut in spending. Decide in advance who approves a change and how members can inspect the accounts.',
         ],
       },
       {
@@ -564,24 +592,29 @@ const standardGuides: Guide[] = [
     description:
       'The major American motorcycle rallies month by month, what each one is like, how clubs participate, and how to plan a first rally trip.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
     sources: [
-      { title: 'Daytona Bike Week: Official calendar', url: 'https://officialbikeweek.com/' },
-      { title: 'Laconia Motorcycle Week: Official schedule', url: 'https://laconiamcweek.com/' },
-      { title: 'Sturgis Motorcycle Rally: Official rally information and rides', url: 'https://sturgismotorcyclerally.com/' },
-      { title: 'Lone Star Rally: Official dates and event information', url: 'https://lonestarrally.com/' },
+      { title: 'South Dakota 511 road conditions for Sturgis', url: 'https://www.sd511.org/' },
     ],
     sections: [
       {
         paragraphs: [
-          'Rallies can help riders meet organizations, explore unfamiliar roads, and attend public events. This seasonal overview is a starting point for planning rather than a current event calendar. Dates, venues, admission rules, and individual activities can change. Use the linked organizers\' schedules and confirm accommodation and cancellation terms before booking.',
+          'For 2027, the four events below range from four to ten calendar days. Work backward from the specific ride or gathering you want to attend. A rally date tells you when the wider event runs. The sign-in window, ride departure and campsite checkout may fall on different days.',
+          'For example, staying through the last day of Daytona Bike Week after arriving on opening day means nine nights if you leave on March 14. Arriving the night before and leaving the morning after adds two more nights. A day pass or concert ticket may cover just one venue.',
         ],
       },
       {
-        heading: 'March: Daytona Bike Week, Florida',
+        heading: 'March 5–14, 2027 · Daytona Bike Week, Florida',
         paragraphs: [
-          'Daytona Bike Week publishes an official event calendar and travel information for visitors to the Daytona Beach area. The calendar can help distinguish the main festival from independently organized rides and activities. Confirm the edition, venue, tickets, and admission conditions for each event rather than treating the festival name as one itinerary. Plan rest days and local riding around the conditions and distances involved.',
+          'The rally spans March 5 through 14. If you plan to camp at Daytona 200 Motorcycle Club, check the year on its Bike Week page. The 2026 instructions tell campers to bring their own tent, while the general camping page advertises tent rentals. Ask the camping coordinator which options apply for 2027, when check-in opens and what a reservation includes before leaving a tent at home.',
+        ],
+        references: [
+          { title: 'Official Bike Week calendar', url: 'https://officialbikeweek.com/' },
+          { title: 'Camping coordinator', url: 'https://www.daytona200mc.com/contact-us.html' },
+          { title: 'Club campground and rentals', url: 'https://www.daytona200mc.com/daytona-beach-camping.html' },
+          { title: 'Daytona 200’s earlier Bike Week instructions', url: 'https://www.daytona200mc.com/bikeweek.html' },
+          { title: 'Daytona 200 Motorcycle Club and camping information', url: '/clubs/daytona-200-motorcycle-club-deland-fl' },
         ],
       },
       {
@@ -591,15 +624,21 @@ const standardGuides: Guide[] = [
         ],
       },
       {
-        heading: 'June: Laconia and regional touring events',
+        heading: 'June 12–20, 2027 · Laconia Motorcycle Week',
         paragraphs: [
-          'Laconia Motorcycle Week is based in New Hampshire and publishes its event schedule and rally history on its official site. Its location gives visitors access to the Lakes Region and White Mountains. Other touring rallies and regional gatherings have separate organizers and calendars. Confirm the current edition of any event rather than assuming that a previous year\'s dates or venue will be repeated.',
+          'The New Hampshire rally covers two weekends. If you can attend only one, compare each day’s host and departure town before choosing lodging. A Saturday morning ride may require a Friday arrival. Ask whether the host takes advance registrations for guests.',
+        ],
+        references: [
+          { title: 'Laconia Motorcycle Week dates', url: 'https://laconiamcweek.com/' },
         ],
       },
       {
-        heading: 'August: Sturgis',
+        heading: 'August 6–15, 2027 · Sturgis Motorcycle Rally',
         paragraphs: [
-          'Sturgis takes place in South Dakota and combines scheduled events with riding around the Black Hills. The organizer publishes mapped rides and links to an event schedule. Distances between venues, traffic, weather, and accommodation can affect a trip as much as the rally itself. Choose a route and daily mileage that fit the riders involved, and confirm the current schedule instead of relying on a fixed annual date.',
+          'The Sturgis Area Chamber lists August 6 through 15 for the South Dakota rally. Separate a group day in the Black Hills from any fixed-time event in town. Set a place and time to meet if part of the group returns early. Check the ride organizer’s cancellation channel before leaving.',
+        ],
+        references: [
+          { title: 'Sturgis Area Chamber rally dates', url: 'https://sturgisareachamber.com/visit-sturgis/sturgis-motorcycle-rally-resources/' },
         ],
       },
       {
@@ -609,9 +648,13 @@ const standardGuides: Guide[] = [
         ],
       },
       {
-        heading: 'November: Lone Star Rally',
+        heading: 'November 4–7, 2027 · Lone Star Rally',
         paragraphs: [
-          'The Lone Star Rally is held in Galveston, Texas. Its official site publishes the current dates, entertainment, maps, accommodation information, and event schedule. Check which activities need a ticket or pass and which streets or parking areas are affected. An autumn date does not guarantee comfortable riding weather, so plan for the conditions along the whole route.',
+          'Visit Galveston lists a four-day Texas rally. The Strand and Pier 21 are distinct destinations. Pick the exact meeting spot before sharing a route. Match the year on parking and access passes to the date on your booking. Old passes may still appear alongside new dates.',
+        ],
+        references: [
+          { title: 'Visit Galveston dates and venues', url: 'https://www.visitgalveston.com/events/annual-events/lone-star-rally/' },
+          { title: 'Lone Star Rally organizer', url: 'https://lonestarrally.com/' },
         ],
       },
       {
@@ -623,11 +666,10 @@ const standardGuides: Guide[] = [
       {
         heading: 'Planning a first rally',
         list: [
-          'Book lodging or camping the day registration opens, and expect to pay rally rates.',
-          'Service the bike before you leave. Rally-week shops are overwhelmed.',
-          'Ride the famous roads early in the morning, before the traffic and the heat.',
-          'Carry rain gear even in the desert. August storms in the Black Hills are routine.',
-          'Keep the etiquette rules in mind around clubs. Rallies are where most patch mistakes happen.',
+          'Put the campsite check-in deadline, the host’s sign-in window and the ride departure on one timeline. Confirm which times are local if you cross a time zone.',
+          'Ask whether the rally pass covers the ride, parking and overnight access. Record each cancellation deadline before paying.',
+          'Identify the last fuel stop before the venue and one meeting point away from the entrance in case the group gets separated.',
+          'Check road conditions, ride-day weather and the motorcycle before you set out. Take a backup route and leave a margin for stops.',
         ],
       },
     ],
@@ -639,9 +681,10 @@ const standardGuides: Guide[] = [
     description:
       'How well-run clubs keep a pack safe: the briefing, the roles, staggered formation, following distance, intersections, passing, fuel stops, and what to do when something goes wrong.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 5,
     sources: [
+      { title: 'MSF T-CLOCS pre-ride inspection checklist', url: 'https://msf-usa.org/documents/library/t-clocs-pre-ride-inspection-checklist/' },
       { title: 'Motorcycle Safety Foundation: Guide to Group Riding', url: 'https://msf-usa.org/documents/library/group-riding/' },
     ],
     sections: [
@@ -675,7 +718,8 @@ const standardGuides: Guide[] = [
       {
         heading: 'Communication and a backup plan',
         paragraphs: [
-          'An intercom can support a group that chooses to use one, but the ride plan must still work for riders without a headset and when a connection fails. Review hand signals, the route, and regrouping points together. If comparing intercoms, check compatibility with the helmets and systems already used in your group, then learn the controls before departure. A voice instruction does not make a maneuver safe or override a rider\'s own judgment.',
+          'Before leaving, have each rider point out the next stop on a saved map. If two groups leave ten minutes apart, put a first-aid kit and tools in each group. MSF recommends each rider carry a phone. A single phone on the lead bike is of little use to a rider at the back with a flat tire.',
+          'Check the bikes together using the MSF T-CLOCS checklist. If riders use headsets, try the connection at a standstill and agree on hand signals for anyone without audio. Pull off somewhere safe to adjust the equipment or consult the route.',
         ],
       },
       {
@@ -725,277 +769,263 @@ const standardGuides: Guide[] = [
 
   {
     slug: 'veteran-motorcycle-clubs',
-    title: 'Veteran Motorcycle Clubs: Who They Are and How to Join',
+    title: 'Veteran Motorcycle Clubs and Volunteer Rides',
     shortTitle: 'Veteran Clubs',
-    description:
-      'The major veteran and military motorcycle organizations, their eligibility rules, what they do, and how to find a chapter near you.',
+    description: 'Compare CVMA membership, American Legion Riders eligibility and Patriot Guard volunteering. Decide who to contact and when documents are needed.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
-    sources: [
-      { title: 'CVMA: Mission and membership categories', url: 'https://www.combatvet.us/' },
-      { title: 'American Legion Riders: Official program information', url: 'https://www.legion.org/get-involved/community-programs/american-legion-riders' },
-    ],
     sections: [
       {
         paragraphs: [
-          'Veteran motorcycle organizations offer different combinations of riding, service, advocacy, and community. Some restrict a membership category to documented military or combat service; others have supporter or family categories. This guide introduces examples, not a guarantee of eligibility or a recommendation of every chapter. Use the organization\'s current rules and local contact to confirm a fit.',
+          'A veteran looking for regular rides, a spouse who wants to help at events and a neighbor who wants to stand a flag line can start in different places. Before gathering documents, decide whether you want chapter membership or a volunteer assignment. An invitation to a memorial has its own rules.',
         ],
       },
       {
-        heading: 'Combat Veterans Motorcycle Association',
+        heading: 'Which CVMA membership fits?',
         paragraphs: [
-          'CVMA describes itself as an association of veterans who ride motorcycles and support veterans, care facilities, and related organizations. Its national site identifies full membership for verified combat veterans, supporter membership for veterans with non-combat service, and auxiliary membership for spouses of full and supporter members. CVMA explicitly states that its back patch is one piece, that it does not claim territory, and that it is not an MC. Read its current application requirements before contacting a chapter.',
+          'The Combat Veterans Motorcycle Association supports veterans and care facilities. Its national membership categories distinguish verified combat service from other military service. Full membership is for combat veterans. Supporter membership is for people with noncombat military service who are committed to helping veterans. Auxiliary membership is for spouses of full or supporter members.',
+          'The national interest form puts you in touch with a state representative. It starts a conversation. Before submitting an application, ask which membership category and vehicle requirements apply. Someone without military service who wants to help can ask about volunteer assignments or a public fundraiser.',
+        ],
+        references: [
+          { title: 'CVMA membership categories', url: 'https://www.combatvet.us/' },
+          { title: 'Contact a CVMA state representative', url: 'https://www.combatvet.us/become-a-member' },
+          { title: 'Find a CVMA chapter by state', url: '/chapters/cvma' },
         ],
       },
       {
-        heading: 'American Legion Riders and VFW Riders',
+        heading: 'What a first month can look like in Fayetteville',
         paragraphs: [
-          'American Legion Riders and VFW Riders are distinct programs associated with their respective veteran organizations. Their membership and local participation requirements should be checked separately. The Legacy Run is an American Legion Riders event; it should not be attributed to VFW Riders. A local post can explain eligibility, guest participation, motorcycle requirements, and the activities of its rider program.',
+          'North Carolina Chapter 15-1 starts with a motorcycle inspection and a mentor. It encourages applicants to attend three or more chapter events, including two meetings, before applying. If the only date you can make is a fundraiser, ask for the next two meeting dates before planning your application.',
+          'Wait for the chapter to review the paperwork before paying. The chapter separates inspection, application, fees, patch ordering and induction. It asks for different documents from riders and auxiliary applicants. Its instructions tell applicants to obscure Social Security and Department of Defense identification numbers. Check the current instructions for your chapter and confirm the submission method with its secretary.',
+        ],
+        references: [
+          { title: 'Chapter 15-1 application sequence', url: 'https://www.cvma15-1.net/portal.php' },
+          { title: 'Compare other first visits in North Carolina', url: '/guides/north-carolina-motorcycle-clubs-first-visit' },
         ],
       },
       {
-        heading: 'Service-specific MCs',
+        heading: 'Already part of the American Legion family?',
         paragraphs: [
-          'Leathernecks MC and similar clubs serve Marines and Navy corpsmen who served with them. Other clubs restrict membership to a single branch, a single conflict, or a single career field. These are traditional MCs with prospecting, bylaws, and earned patches. Eligibility is verified from service records, and the culture closely resembles the units members came from.',
+          'American Legion Riders requires good standing in The American Legion, American Legion Auxiliary or Sons of The American Legion. Members must be registered motorcycle owners or the registered owner’s spouse under the program’s rules. Operators also need the appropriate license and insurance.',
+          'A passenger who is a spouse should check both requirements. Ask the post which membership it can verify, what it needs for the motorcycle and whether the next event has a passenger registration form.',
         ],
+        references: [{ title: 'American Legion Riders eligibility', url: 'https://www.legion.org/get-involved/community-programs/american-legion-riders' }],
       },
       {
-        heading: 'Rolling Thunder and the Patriot Guard Riders',
+        heading: 'Can I help without a motorcycle?',
         paragraphs: [
-          'Rolling Thunder chapters advocate for accountability for prisoners of war and the missing in action and organize the Memorial Day presence in Washington and in state capitals. Membership is open to anyone who supports the mission, veteran or not. The Patriot Guard Riders are not a club at all but a volunteer network that attends funerals at the invitation of the family to stand flag lines and shield mourners from protesters. Anyone can ride with them. Many club members do.',
+          'Patriot Guard Riders welcomes volunteers without a motorcycle or military service. It charges no dues. Its members attend funeral services when a family invites the organization. Look for a mission briefing and check with the ride captain about a flag line or other assignment. Respect the family’s wishes, including privacy and attendance limits.',
         ],
+        references: [{ title: 'Patriot Guard Riders mission and volunteering', url: 'https://patriotguard.org/about-us/' }],
       },
       {
-        heading: 'Law enforcement and first responder clubs',
+        heading: 'A first message that keeps records private',
         paragraphs: [
-          'The Blue Knights accept active and retired law enforcement officers. The Red Knights accept firefighters. Related clubs exist for emergency medical personnel and corrections. Many veterans who went into public safety after service belong to both a veteran club and one of these.',
+          '“I live near [town] and want to [join the chapter / volunteer at an event]. Is there a public meeting I can attend? Which membership category or volunteer role should I ask about, and who handles the next step?”',
+          'Leave service records, license images and identification numbers out of that message. Verify the chapter through the national organization. This directory cannot approve membership or accept records on a club’s behalf.',
         ],
-      },
-      {
-        heading: 'What veteran clubs do',
-        list: [
-          'Escort funerals, dignified transfers, and welcome-home ceremonies.',
-          'Raise money for veteran service organizations, hospitals, and individual veterans in crisis.',
-          'Visit hospitalized veterans and nursing homes.',
-          'Support families of the fallen and deployed service members.',
-          'Ride together, which for many members is the point.',
-        ],
-      },
-      {
-        heading: 'Finding a chapter',
-        paragraphs: [
-          'Use the state pages in this directory and filter by eye for veteran clubs, which are labeled by category. Check the national organization\'s chapter locator to confirm the chapter is current. Veterans service offices, VFW and Legion posts, and base morale and recreation offices usually know which chapters are active. Chapters near large installations tend to be the biggest and the most active.',
-        ],
-      },
-      {
-        heading: 'Before you join',
-        paragraphs: [
-          'Bring your discharge paperwork to the first meeting; every veteran club will ask for it. Ask whether supporter or auxiliary membership exists for family. Ask how often the chapter rides and how often it escorts, because escort duty is time-consuming and emotionally heavy. For many members it is also the most meaningful thing they do on a motorcycle.',
-        ],
+        references: [{ title: 'How to verify a chapter contact', url: '/guides/how-to-verify-a-motorcycle-club' }],
       },
     ],
   },
   {
     slug: 'womens-motorcycle-clubs',
-    title: "Women's Motorcycle Clubs: Options, Eligibility, and How to Connect",
-    shortTitle: "Women's Clubs",
-    description:
-      'National women\'s riding organizations, women-only MCs, mixed clubs with strong women\'s membership, and how to find the right fit as a woman who rides.',
+    title: 'Women’s Motorcycle Clubs for Riders and Passengers',
+    shortTitle: 'Women’s Clubs',
+    description: 'Compare motorcycle ownership, passenger eligibility and family participation in Motor Maids and Women On Wheels. Check which local events accept guests.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
-    sources: [
-      { title: 'Motor Maids: History and membership principle', url: 'https://www.motormaidsinc.org/about/' },
-      { title: 'Women On Wheels: About the organization and its members', url: 'https://womenonwheels.org/about/' },
-    ],
     sections: [
       {
         paragraphs: [
-          'Women have ridden in organized clubs since the 1940s, and the number of women-led clubs in this directory keeps growing. The choices range from century-old national organizations to small local riding groups and women-only MCs with full prospecting. This guide lays out the options and what each expects.',
+          'If you share a motorcycle with someone in your household, ride as a passenger or own a scooter, start with the membership language. Two national organizations answer those questions differently. The local calendar adds another distinction between who can join and who can attend a particular event.',
         ],
       },
       {
-        heading: 'National organizations',
+        heading: 'I ride a family member’s motorcycle',
         paragraphs: [
-          'Motor Maids traces its founding to 1940 and its AMA charter to 1941. Its published membership principle covers women who legally own and operate their own motorcycle or one belonging to a family member. Women On Wheels, founded in 1982, welcomes riders and passengers across experience levels and motorcycle or scooter types, and offers support membership for families. These are distinct organizations with their own current rules; use the official membership information rather than assuming all women\'s groups share one model.',
+          'Motor Maids started in 1940 with 51 charter members. Its application is more specific than the short history on its About page. It asks for a valid license with a motorcycle endorsement and allows a woman to ride her own motorcycle or one owned by an immediate family member.',
+          'A shared address alone leaves a question unanswered. Before sending money, ask the membership secretary whether your relationship to the bike’s owner qualifies. The first year costs $60 by mailed check or $62.75 by online card payment, including the processing fee.',
+          'Ask which district covers your area and whether a guest can attend a gathering before applying. If you always travel as a passenger, the next organization offers a different option.',
+        ],
+        references: [
+          { title: 'Motor Maids history', url: 'https://www.motormaidsinc.org/about/' },
+          { title: 'Application and first-year fees', url: 'https://www.motormaidsinc.org/join-today/' },
         ],
       },
       {
-        heading: 'Women-only motorcycle clubs',
+        heading: 'I ride pillion or use a scooter',
         paragraphs: [
-          'Women-only MCs run the same way other traditional clubs do, with hang-around and prospect periods, elected officers, bylaws, and earned patches. Some wear three-piece patches and participate in the local council of clubs. Membership usually requires owning and riding your own motorcycle. These clubs offer the brotherhood structure of an MC without the gender dynamics of a mixed club, and several have decades of history.',
+          'Women On Wheels began in 1982. It explicitly welcomes women who ride as passengers, people new to motorcycling, and riders on scooters as well as motorcycles. Its family options include support membership for partners and membership for children.',
+          'At current US rates, $70 buys either one annual membership with a printed magazine or a $45 membership with an online magazine plus a $25 support membership for a spouse or partner. A child under 16 can join for $10. Confirm separately which activities your guests can attend.',
+          'For a scooter outing, ask about freeway segments and the longest stretch between fuel stops. For two people on a motorcycle, ask whether to register twice or list the passenger on the rider’s entry.',
+        ],
+        references: [
+          { title: 'Women On Wheels membership options', url: 'https://womenonwheels.org/about/' },
+          { title: 'Women On Wheels annual dues and family rates', url: 'https://womenonwheels.org/join-today/' },
+          { title: 'Current chapter locator', url: 'https://womenonwheels.org/chapters/' },
+          { title: 'Browse Women On Wheels chapter listings', url: '/chapters/wow' },
         ],
       },
       {
-        heading: 'Mixed clubs and brand chapters',
+        heading: 'My riding partner wants to come, too',
         paragraphs: [
-          'Most riding clubs, brand chapters, veteran clubs, and ministries admit women as full members and many are led by women. The Harley Owners Group runs a Ladies of Harley program inside its chapters. A woman who wants to ride with a mixed group should ask the same questions any prospect asks, plus one more: how many women are full members, as opposed to associate members or passengers, and do they hold office.',
+          'Warrior Angel Riders in Tacoma describes its riding community as a group for women. Its 2026 Washington challenge was open to all genders and affiliations. Riders visited destinations on their own schedules from March 20 through September 30. That edition has ended.',
+          'A self-guided challenge can work well for two people on different schedules. If you want riding partners, ask whether anyone is organizing a group departure. If you want to enter together, check the rules for this year’s event before paying either entry fee.',
+        ],
+        references: [
+          { title: 'Warrior Angel Riders in Tacoma', url: '/clubs/warrior-angel-riders-renton-wa' },
+          { title: '2026 challenge rules and dates', url: 'https://www.warchallengeride.com/' },
         ],
       },
       {
-        heading: 'Local riding groups',
-        paragraphs: [
-          'Informal women\'s riding groups organized on social media are common in larger cities and are often the easiest entry point for a new rider. They tend to run skills days, group rides at a relaxed pace, and gear swaps. Many women ride with one of these groups for a season and then move to a chartered club with more structure.',
-        ],
-      },
-      {
-        heading: 'What a first ride looks like',
-        paragraphs: [
-          'Ask whether a particular ride is open to guests and whether riders or passengers need to register beforehand. Confirm the route, distance, pace, stops, equipment expectations, and who to contact if plans change. A guest ride should be a chance to assess the group, not a reason to accept an unexplained commitment. Follow the briefing and ride within your own ability regardless of the group\'s name or membership model.',
-        ],
-      },
-      {
-        heading: 'Why women-led clubs matter',
-        paragraphs: [
-          'A women-led group can offer a setting to ask questions, compare equipment, and find riding companions or mentors. The useful test is what a specific group actually provides: a manageable first ride, clear communication, appropriate training referrals, and respect for each rider\'s experience. Ask about those opportunities rather than assuming a particular kind of support is guaranteed by the group\'s name.',
-        ],
-      },
-      {
-        heading: 'Eligibility questions to ask',
+        heading: 'What would make the first outing work?',
         list: [
-          'Do I need to ride my own motorcycle, or are passengers eligible?',
-          'Is there a minimum engine size or a brand requirement?',
-          'Are men allowed as associate members, supporters, or guests at events?',
-          'What is the time commitment, and is there a prospecting period?',
-          'Does the club participate in the local council of clubs, and what does that involve?',
+          'For a first group ride, ask who briefs new riders, where the group regroups and whether you can finish at the lunch stop.',
+          'For a meeting, ask whether it is a business session, a guest social or both. Get the arrival time for visitors.',
+          'For a longer trip, ask about deposits and room sharing before committing to the whole weekend.',
+          'For a family outing, check passenger registration and age restrictions with the host of that specific event.',
         ],
-      },
-      {
-        heading: 'Finding clubs near you',
-        paragraphs: [
-          'The state and city pages on this site label women\'s clubs by category. National organizations publish chapter locators. Women\'s riding events, skills clinics, and the women\'s sections of the big rallies are where the local clubs show up in person, and an independent motorcycle shop in your area will usually know which women\'s groups are active.',
+        references: [
+          { title: 'Find clubs with public meeting or social information', url: '/search?guest=meeting' },
+          { title: 'Check a guest ride invitation', url: '/guides/can-i-ride-as-a-guest' },
         ],
       },
     ],
   },
   {
     slug: 'charity-rides-and-poker-runs',
-    title: 'Charity Rides and Poker Runs: How They Work and How Clubs Run Them',
-    shortTitle: 'Charity Rides and Poker Runs',
-    description:
-      'How a poker run is scored, what to expect as a rider, how clubs organize and insure events, and how to tell a well-run fundraiser from a bad one.',
+    title: 'Charity Rides and Poker Runs: Before You Register',
+    shortTitle: 'Charity Rides',
+    description: 'Read a benefit flyer, check what reaches the beneficiary, plan who can ride and compare state restrictions on poker runs.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 3,
-    sources: [
-      { title: 'AMA: Charter types and event insurance access', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/which-charter-is-right-for-me/' },
-      { title: 'IRS: Charitable contributions and benefits received', url: 'https://www.irs.gov/taxtopics/tc506' },
-      { title: 'IRS: Tax Exempt Organization Search', url: 'https://www.irs.gov/charities-non-profits/tax-exempt-organization-search' },
-    ],
     sections: [
       {
         paragraphs: [
-          'Charity rides are the public face of most clubs in this directory, and the poker run is the most common format. If you want to meet a club, ride in its charity event. If you want to understand a club, look at how it runs one.',
+          'Imagine a flyer that says “$25 per bike, food at noon, proceeds to the rescue squad.” A rider with a passenger has three questions before leaving home. Does the fee cover two people? Does the group leave before lunch? How much of that $25 reaches the rescue squad?',
+          'Start with the host’s dated announcement. Write down the event contact and the beneficiary as separate entries. If the club is collecting money for another organization, look for the same event on that organization’s calendar or confirm it with the beneficiary.',
         ],
       },
       {
-        heading: 'How a poker run works',
+        heading: 'Build a timeline from the flyer',
         paragraphs: [
-          'Riders pay an entry fee and receive a scorecard. The route includes five stops, usually bars, dealerships, or sponsor businesses, spaced twenty to forty minutes apart. At each stop the rider draws a playing card, which is recorded on the card or stamped by a volunteer. At the final stop the hands are scored like poker, and the best hand wins a cash prize or a share of the pot, with a smaller prize for the worst hand. Riders can buy extra cards at the end to improve a hand, which raises more money. The riding is not timed and is not a race.',
+          'Registration, the briefing, departure and the last return time are different deadlines. A ride with a fixed group start may turn away a late arrival. A self-guided ride may let you start over a longer window, with an earlier-than-expected cutoff at the last stop.',
+          'For example, a 10 a.m. departure and 1 p.m. return give you three hours. Subtract two 20-minute stops and 15 minutes to refuel. That leaves two hours and five minutes for riding, detours and any delays. Ask about a shorter route if the plan looks tight. Never try to recover lost time by speeding.',
         ],
-      },
-      {
-        heading: 'What a rider should expect',
-        paragraphs: [
-          'Registration opens in the morning at the first stop, with a window of an hour or two so groups can leave at their own pace. Entry fees typically run twenty to thirty dollars per rider and less per passenger, and often include a meal and a pin or patch. Expect a safety briefing, a map or a route card, and a final stop with food, raffles, music, and the drawing. Ride your own pace between stops. Groups form informally, and the sweep from the host club usually runs the route last to pick up stragglers.',
-        ],
-      },
-      {
-        heading: 'Other formats',
-        paragraphs: [
-          'Dice runs replace cards with dice rolls at each stop. Scavenger runs send riders to find and photograph locations. Memorial rides and escorted rides follow a single route as one large group, often with police escort, and end at a ceremony. Bike shows, bike blessings at the start of the season, toy runs before the holidays, and benefit parties round out most clubs\' calendars.',
-        ],
-      },
-      {
-        heading: 'How clubs organize one',
-        paragraphs: [
-          'A good poker run takes two to three months to plan. The club chooses a beneficiary, lines up five stops willing to host and often to sponsor, recruits business sponsors for prizes and printing, secures general liability insurance and a certificate for each venue, sets registration and scoring volunteers, promotes the event through social media, shops, and other clubs, and designs the route for safety rather than for scenery. On the day, volunteers staff each stop, the treasurer handles cash with two people present, and the club announces the total raised and presents it to the beneficiary publicly.',
-        ],
-      },
-      {
-        heading: 'Insurance and the law',
-        paragraphs: [
-          'Before organizing an event, check insurance, venue requirements, permits, and any applicable rules for prizes, raffles, or games of chance with the relevant agencies and qualified advisers. A waiver does not establish that a ride is insured or remove every possible liability. Federal tax-exempt status alone does not make an entry fee deductible. The IRS says only qualified organizations can receive deductible charitable contributions, and any benefit received can limit the deductible amount. Verify the beneficiary and the payment rather than promising a deduction.',
-        ],
-      },
-      {
-        heading: 'Signs of a well-run event',
         list: [
-          'A named beneficiary and a public announcement of the amount raised.',
-          'Waivers, insurance, and a safety briefing.',
-          'Stops spaced for safe riding, with the last stop reachable before dark.',
-          'Volunteers who know the route and the scoring rules.',
-          'No pressure to drink at the stops. Many clubs now favor coffee shops and dealerships over bars for daytime stops.',
+          'Confirm passenger charges, minimum age, waivers and whether food is included.',
+          'Ask whether there is a group briefing, a marked route or a downloadable route sheet. Check the longest distance without fuel.',
+          'Save a phone number for cancellations or a breakdown. Ask how to check out if you leave early.',
+          'Check where a non-riding friend can help, whether the finish is open to the public and who can accept a separate donation.',
+        ],
+        references: [
+          { title: 'Plan a group ride and an early exit', url: '/guides/group-riding-safety' },
+        ],
+      },
+      {
+        heading: 'Why the state matters for poker runs',
+        paragraphs: [
+          'A poker run can use a hand of cards accumulated at stops to determine who receives a prize. The charitable purpose alone tells you very little about whether that activity is allowed.',
+          'Wisconsin’s Department of Administration lists traditional poker runs as illegal gambling. Washington has a specific rule for a licensed raffle operator using a poker run as an alternative drawing format. That rule applies within Washington’s licensing system. It gives no general permission to run a fundraiser across state lines.',
+          'Before advertising or collecting money, ask the appropriate state regulator about the exact format, eligibility and licensing. For an unresolved question, pause the prize activity. Riders can ask whether there is a separate ride or a way to support the beneficiary directly.',
+        ],
+        references: [
+          { title: 'Wisconsin Department of Administration raffle questions', url: 'https://doa.wi.gov/Pages/LicensesHearings/Common-Questions-Regarding-Raffles.aspx' },
+          { title: 'Washington rule on alternative drawing formats', url: 'https://app.leg.wa.gov/wac/default.aspx?cite=230-11-055' },
+        ],
+      },
+      {
+        heading: 'Follow the money from entry to handoff',
+        paragraphs: [
+          'If 40 bikes each pay $25, the club collects $1,000. With $275 spent from that pool on the venue, food and supplies, $725 remains. That works out to $18.13 per bike after rounding. A sponsor covering those expenses separately would change the result. Ask whether the flyer promises a fixed amount per entry, gross receipts or what remains after costs.',
+          'A useful follow-up from the host gives the amount collected, costs, transfer date and beneficiary acknowledgment. Ask for an itemized receipt if part of the payment buys lunch or a shirt. IRS Publication 526 excludes raffle tickets and payments to play games of chance from charitable deductions. Check separate gifts against the recipient’s status and current IRS guidance.',
+        ],
+        references: [
+          { title: 'IRS Publication 526 on charitable contributions', url: 'https://www.irs.gov/publications/p526' },
+          { title: 'IRS Tax Exempt Organization Search', url: 'https://www.irs.gov/charities-non-profits/tax-exempt-organization-search' },
+        ],
+      },
+      {
+        heading: 'A question to send the organizer',
+        paragraphs: [
+          '“Two of us would like to come on one motorcycle. Is the fee per bike or per person, what time do we need to be at the start, and can we attend lunch if the ride is canceled? We’d also like the link for a direct gift to the rescue squad.”',
         ],
       },
     ],
   },
   {
     slug: 'best-motorcycle-roads-in-the-us',
-    title: 'Great American Motorcycle Roads, Region by Region',
-    shortTitle: 'Great Motorcycle Roads',
-    description:
-      'The roads clubs plan their seasons around, grouped by region, with what makes each one worth the trip and when to ride it.',
+    title: 'Planning a Motorcycle Route on Four Scenic US Roads',
+    shortTitle: 'Scenic Roads',
+    description: 'Check Blue Ridge Parkway mileposts, Glacier motor access, two Texas River Roads and Arizona’s Oak Creek detour before a club ride.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 4,
-    sources: [
-      { title: 'National Park Service: Blue Ridge Parkway planning and closures', url: 'https://www.nps.gov/blri/planyourvisit/basicinfo.htm' },
-      { title: 'National Park Service: Going-to-the-Sun Road seasonal access', url: 'https://www.nps.gov/glac/planyourvisit/gtsrinfo.htm' },
-    ],
     sections: [
       {
         paragraphs: [
-          'This regional list offers starting points for planning a club ride, from mountain passes to river roads. It is not a live road-condition report or a ranking based on measured club use. Check the responsible park or transportation agency for closures, weather, access restrictions, fuel availability, and the route\'s suitability for the riders involved. A familiar scenic road can still be closed or hazardous on the day of a trip.',
+          'A road name in a group text can leave a lot undecided. Which entrance? Is the whole road open to motor vehicles? Do the start and finish have fuel? These four route checks catch different planning mistakes. Use the linked road reports again on departure day.',
         ],
       },
       {
-        heading: 'Southeast',
+        heading: 'Blue Ridge Parkway, North Carolina · Check the entire milepost range',
         paragraphs: [
-          'The Tail of the Dragon, Cherohala Skyway, Foothills Parkway, Blue Ridge Parkway, and Skyline Drive are starting points for a mountain-road itinerary. The National Park Service describes the Blue Ridge Parkway as a 469-mile route between Shenandoah and Great Smoky Mountains national parks. Weather, maintenance, and other closures can interrupt a through trip. Check the current road status and posted limits, and choose sections and daily distances that fit the riders involved.',
+          'Suppose a ride joins the Parkway at NC 16, milepost 261.2, and exits at US 321, milepost 291.8. The Parkway portion measures 30.6 miles in one direction, or 61.2 miles if you return the same way. Your total also includes the approach, fuel detours and the trip home.',
+          'Read each row of the National Park Service closure table overlapping 261.2 through 291.8. A gate near one end can make both meeting points reachable by other roads while cutting the planned ride in two. Write down a fallback route before starting. There are no gas stations on the Parkway itself.',
+          'The park recommends single file for motorcycles on these winding roads. Choose legal pullouts large enough for the group and give each rider the milepost of the next stop.',
+        ],
+        references: [
+          { title: 'Parkway access points and fuel planning', url: 'https://www.nps.gov/blri/planyourvisit/auto-touring.htm' },
+          { title: 'NPS closures by milepost', url: 'https://www.nps.gov/blri/planyourvisit/roadclosures.htm' },
+          { title: 'Parkway motorcycle guidance', url: 'https://www.nps.gov/blri/planyourvisit/motorcycle-safety.htm' },
         ],
       },
       {
-        heading: 'Northeast',
+        heading: 'Going-to-the-Sun Road, Montana · Check which vehicles can pass',
         paragraphs: [
-          'The Kancamagus Highway through New Hampshire\'s White Mountains, Vermont\'s Route 100 and the gap roads that cross it, the Mohawk Trail in Massachusetts, and Route 97 along the Delaware River in New York are the classic New England and Mid-Atlantic rides. The Catskills and Adirondacks add hundreds of miles of two-lane. Pennsylvania\'s Route 6 and the Laurel Highlands, West Virginia\'s US 33 and Highland Scenic Highway, and Virginia\'s Back of the Dragon on VA 16 are the choices south of New York. Foliage season, late September into October, is the time to go.',
+          'Glacier National Park distinguishes access for hikers and bicyclists from motor vehicle access. A hiker or cyclist reaching a landmark in a recent photo tells you little about how far a motorcycle can travel. Check both entrances and the entire route before committing to lodging on the other side.',
+          'The park estimates roughly two hours to travel the full 50 miles without stopping. If you return the same way, budget roughly four hours of riding before overlooks, lunch, entrance queues or traffic. A group leaving at 10 a.m. and aiming to finish by 3 p.m. has about an hour for all those extras. Check the park’s current entry arrangements and agree on a turnaround time.',
+        ],
+        references: [
+          { title: 'Glacier road access and closures', url: 'https://www.nps.gov/glac/planyourvisit/directions.htm' },
+          { title: 'Going-to-the-Sun distance and travel time', url: 'https://www.nps.gov/glac/planyourvisit/gtsrinfo.htm' },
         ],
       },
       {
-        heading: 'Midwest',
+        heading: 'Big Bend, Texas · Two different River Roads',
         paragraphs: [
-          'The Midwest hides its curves in river valleys and glacial leftovers. The Driftless Area where Wisconsin, Minnesota, Iowa, and Illinois meet has the best of them, along with the Great River Road on both banks of the Mississippi. Ohio\'s Hocking Hills and Triple Nickel, Indiana\'s Brown County, Michigan\'s Tunnel of Trees and the Keweenaw, Missouri\'s Ozark highways, and Arkansas\'s Pig Trail and Push Mountain Road are the destinations. Kansas\'s Flint Hills Scenic Byway and Nebraska\'s Sandhills Journey on NE 2 are long, empty, and better than their reputations.',
+          'For a ride along the Rio Grande in Big Bend Ranch State Park, send the highway number FM 170 and the state park map. Check that everyone’s device draws the same road.',
+          'Big Bend National Park has its own 51-mile River Road. The National Park Service describes desert washes, rough surfaces and a high-clearance four-wheel-drive vehicle requirement. Leave that road off the motorcycle itinerary. If a route download includes it, correct the route and send a new copy to every rider.',
+        ],
+        references: [
+          { title: 'Texas Parks and Wildlife map showing FM 170', url: 'https://tpwd.texas.gov/state-parks/big-bend-ranch/map' },
+          { title: 'National park River Road vehicle limits', url: 'https://www.nps.gov/bibe/planyourvisit/river-road.htm' },
         ],
       },
       {
-        heading: 'Mountain West',
+        heading: 'Oak Creek Canyon, Arizona · Confirm the through route',
         paragraphs: [
-          'The Beartooth Highway, Chief Joseph Scenic Byway, Going-to-the-Sun Road, Colorado\'s mountain passes, Utah\'s UT 12 and UT 128, Lolo Pass, and the Black Hills offer very different riding conditions. Do not apply one opening season to all of them. Glacier National Park notes that lower Going-to-the-Sun Road sections can remain open year-round while the alpine opening depends on snowfall and plowing, with no fixed date. Check each road before departure and have a route that avoids a closed pass.',
+          'In a December 22, 2026 update, Arizona DOT reported a flood closure on SR 89A from Pine Flat Campground to Oak Creek Vista. It directed Sedona–Flagstaff traffic to SR 179 and Interstate 17, with repairs expected to extend through much of 2027. Check AZ511 for changes before heading out.',
+          'The detour uses an interstate. If a rider planned a trip without freeway segments, revisit the destination before the group leaves. A repair estimate is no guarantee of a reopening date.',
         ],
-      },
-      {
-        heading: 'Southwest',
-        paragraphs: [
-          'Arizona\'s 89A from Prescott through Jerome and Oak Creek Canyon, the Coronado Trail on US 191, and Mount Lemmon above Tucson ride year-round at one elevation or another. New Mexico\'s Enchanted Circle and Turquoise Trail, Nevada\'s US 50 and the Red Rock loop, and the Texas Hill Country\'s Twisted Sisters on Ranch Roads 335, 336, and 337 are the other staples. Big Bend\'s River Road on FM 170 is remote enough to require fuel planning.',
-        ],
-      },
-      {
-        heading: 'West Coast and Pacific Northwest',
-        paragraphs: [
-          'California\'s coastal highways, Angeles Crest Highway, and Sierra passes offer different conditions from Oregon\'s Columbia River roads or Washington\'s North Cascades routes. A scenic name does not establish that a road is open, free of construction, or suitable for a particular motorcycle. Coastal fog, storms, wildfire impacts, and seasonal pass closures can all change an itinerary. Consult the responsible transportation agency before setting out.',
-        ],
-      },
-      {
-        heading: 'Alaska and Hawaii',
-        paragraphs: [
-          'Alaska\'s Seward Highway along Turnagain Arm and the long runs on the Glenn and Parks Highways are paved and spectacular in a four-month season. Hawaii\'s Road to Hana on Maui and the Saddle Road and volcano roads on the Big Island are the island rides worth renting a bike for.',
+        references: [
+          { title: 'ADOT flood repair and alternate route bulletin', url: 'https://azdot.gov/news/reconstruction-damaged-sections-sr-89a-set-begin-january' },
+          { title: 'AZ511 current restrictions', url: 'https://az511.gov/' },
         ],
       },
       {
         heading: 'Riding them with a club',
         paragraphs: [
-          'Discuss experience levels, fuel range, likely weather, and alternatives before selecting a scenic route. Use smaller subgroups when that makes communication and safe spacing easier, and agree on regrouping points. Each rider must be able to choose a safe pace and decline a maneuver. Check current road conditions independently rather than assuming that a club\'s past ride report still applies.',
+          'Put the ride date, entrance, exit, fuel plan, meeting time, turnaround time and alternate route on one page. Ask a second rider to open the route on their own phone and read the road numbers back to you. Fix a mismatch before distributing the link.',
+          'At the briefing, confirm who has the shortest fuel range, how to leave the ride early and where to regroup. Check each rider’s gear for the temperatures and weather expected at elevation as well as at the departure point.',
+        ],
+        references: [
+          { title: 'Use the pre-ride briefing checklist', url: '/guides/group-riding-safety' },
+          { title: 'Find clubs with public guest road rides', url: '/search?guest=road' },
         ],
       },
     ],
@@ -1007,9 +1037,11 @@ const standardGuides: Guide[] = [
     description:
       'Plain definitions of the words used in and around motorcycle clubs, from cut and colors to church, run, sweep, nomad, and COC.',
     published: '2026-10-15',
-    updated: '2026-11-01',
+    updated: '2026-12-29',
     readingMinutes: 4,
     sources: [
+      { title: 'How Blue Knights handles membership', url: 'https://bki.blueknights.org/about.php' },
+      { title: 'Women On Wheels support membership', url: 'https://womenonwheels.org/join-today/' },
       { title: 'AMA: Start a Motorcycle Club and bylaw templates', url: 'https://americanmotorcyclist.com/organizers/charter-your-organization-getting-started/start-a-motorcycle-club/' },
       { title: 'CVMA: Mission and membership categories', url: 'https://www.combatvet.us/' },
       { title: 'Motorcycle Safety Foundation: Guide to Group Riding', url: 'https://msf-usa.org/documents/library/group-riding/' },
@@ -1023,12 +1055,12 @@ const standardGuides: Guide[] = [
       {
         heading: 'People and membership',
         list: [
-          'Member, full patch, or patch holder: a rider who has completed prospecting and been voted in, entitled to wear the full colors.',
+          'A member has been admitted under a club’s own rules. Some groups use full patch or patch holder for members entitled to wear the complete insignia.',
           'Prospect, probate, or probationary: a rider in the probationary period before the vote.',
           'Hang-around: a rider invited to attend open events before prospecting.',
           'Sponsor: the full member who vouches for a prospect and guides them through the process.',
-          'Support or supporter: a non-member who backs a club, often wearing a support patch or shirt.',
-          'Associate or auxiliary member: a non-riding or partial member, common in riding clubs, veteran clubs, and brand chapters.',
+          'Supporter can be a formal membership. CVMA specifies noncombat military service for this category. Women On Wheels offers a support membership for a spouse or partner.',
+          'An auxiliary or associate is a membership category with its own privileges. CVMA includes spouses of full or supporter members in its auxiliary. Ask separately about riding and voting.',
           'Nomad: a member not attached to a specific chapter, usually by seniority or role.',
           'Independent: a rider who belongs to no club. Not an insult.',
           'Citizen: a non-rider, in the usage of some traditional clubs.',
@@ -1052,10 +1084,10 @@ const standardGuides: Guide[] = [
           'Patch: any sewn insignia; "the patch" means the club\'s main emblem.',
           'Rocker: a curved patch above or below the center patch carrying the club name or territory.',
           'Three-piece patch: top rocker, center patch, bottom rocker. One-piece and two-piece patches are the alternatives.',
-          'MC cube: the small square patch reading MC that identifies a traditional club.',
+          'An MC tab or cube carries the initials for motorcycle club. The organization can explain its own insignia.',
           'Side rocker or tab: a small patch denoting office, chapter, years, or honors.',
           'Memorial patch: worn for a deceased member.',
-          'Support patch: worn by non-members in support of a club.',
+          'A support patch expresses support. It tells you little about voting rights or eligibility for rides.',
           '1% or 1%er: a diamond symbol used by some clubs as part of an outlaw-club identity. It does not by itself establish conduct, legal status, or whether visitors are welcome.',
           'Property patch: a patch some traditional clubs issue to partners of members. Many clubs do not use it.',
         ],
@@ -1063,8 +1095,8 @@ const standardGuides: Guide[] = [
       {
         heading: 'Organizations',
         list: [
-          'MC: motorcycle club, a traditional club with prospecting and earned colors.',
-          'RC: riding club, open-membership and oriented toward rides rather than brotherhood structure.',
+          'MC stands for motorcycle club. Check the admission process because some clubs, including Blue Knights, have no prospect period.',
+          'RC stands for riding club. A guest ride may have a limit or a registration requirement.',
           'MM: motorcycle ministry, a faith-based club.',
           'LEMC: law enforcement motorcycle club.',
           'Mother chapter: the founding or governing chapter of a multi-chapter club.',
@@ -1080,12 +1112,12 @@ const standardGuides: Guide[] = [
         list: [
           'Church: the regular members\' meeting of a traditional MC.',
           'Run: an organized ride, especially a multi-day one. A mandatory run is one all members must attend.',
-          'Poker run: a charity ride scored by playing cards drawn at stops.',
+          'A poker run uses cards drawn along a route to determine a result. State rules can restrict or prohibit this format.',
           'Pack: the group riding in formation.',
-          'Staggered: the standard pack formation, alternating left and right thirds of the lane.',
+          'In a staggered formation riders alternate lane positions. Curves, poor visibility and other conditions may call for single file.',
           'Blessing of the bikes: a season-opening event, usually in spring, often at a church.',
           'Toy run: a holiday charity ride collecting toys for children.',
-          'Bike night: a weekly public gathering at a bar, restaurant, or dealership.',
+          'A bike night is a gathering of motorcyclists. Check whether the venue welcomes visitors and whether a ride is part of the schedule.',
           'Rally: a large multi-day event drawing riders from many clubs.',
           'Flag line: a row of riders holding flags at a funeral or ceremony.',
         ],
@@ -1189,7 +1221,7 @@ const standardGuides: Guide[] = [
     shortTitle: 'Can I ride as a guest?',
     description: 'Read a club calendar, distinguish a social invitation from permission to ride, and send a useful first message. Check a breakfast ride, a race waiver and access to private trails.',
     published: '2026-12-12',
-    updated: '2026-12-12',
+    updated: '2026-12-29',
     readingMinutes: 4,
     sections: [
       {
@@ -1237,18 +1269,18 @@ const standardGuides: Guide[] = [
       {
         heading: 'If the club ran a race there, can I ride the course later?',
         paragraphs: [
-          'A saved route can lead to a locked gate. Green Marble’s Three Springs Enduro used private trails with permission for race day only. Meteor’s Sandy Lane course connected private sections by state forest roads. Permission for the private sections lasted only through the event weekend.',
-          'Before following an old track, ask the organizer which stretches, if any, are open for recreation on your date. Check the land manager’s current map and closures. Leave a section out if you cannot establish permission to ride it.',
+          'On Oregon’s John’s Peak, the Motorcycle Riders Association distinguishes two staging areas. Pair A Dice is day use only. At Lily Prairie, OHV users can camp on a first-come basis. The site has no water. A friend sharing a track from one of those sites may have different overnight plans from yours.',
+          'Check the trail map and the association’s notices together. The road beyond the green gate below the radar tower leads onto private property. Stay out even if your GPS draws a loop there. Review seasonal fire restrictions, required equipment, tags and closures for your date before unloading.',
         ],
         references: [
-          { title: 'Green Marble’s Three Springs access notice', url: 'https://ecea.org/events/2026/26-en-gmer' },
-          { title: 'Meteor’s Sandy Lane rider instructions (PDF)', url: 'https://ecea.org/attachments/events/2026-sandylane-confirmation.pdf' },
+          { title: 'MRA staging areas and trail map', url: 'https://motorcycleridersassociation.org/mra-property' },
+          { title: 'MRA private roads, camping and fire restrictions', url: 'https://motorcycleridersassociation.org/notices' },
         ],
       },
       {
         heading: 'Read the entry rules again, even at a familiar venue',
         paragraphs: [
-          'At Springfield Motorcycle Club, a rider comparing two 2026 trials would have needed two different checklists. June’s championship round required both AMA and New England Trials Association membership, with a day pass available for the latter. The November memorial trial required neither membership. Everyone entering the property still had to sign a waiver.',
+          'At Springfield Motorcycle Club, a rider comparing two 2026 trials would have needed two different checklists. June’s championship round required both AMA and New England Trials Association membership, with a day pass available for the latter. The November memorial trial required neither membership. Everyone entering the property still had to sign a waiver. Youth riders also needed a separate AMA waiver signed by both parents or a legal guardian, plus a guardian escort throughout the event.',
           'Tell the organizer whether you plan to ride, help at a section or watch. Ask what each person in your party needs to bring. A rider’s registration may leave a spectator’s paperwork unresolved.',
         ],
         references: [
@@ -1274,11 +1306,12 @@ const bayAreaGuide: Guide = {
   title: 'Motorcycle Clubs in the San Francisco Bay Area',
   shortTitle: 'Bay Area Club Guide',
   description: 'Compare published riding activities, membership requirements and visiting arrangements for selected Bay Area motorcycle clubs, with official sources.',
-  published: '2026-11-01', updated: '2026-11-02', readingMinutes: 3,
+  published: '2026-11-01', updated: '2026-12-29', readingMinutes: 3,
   sources: [
     { title: 'San Francisco Motorcycle Club: Membership and visiting FAQ', url: 'https://www.sf-mc.org/faq' },
     { title: 'Oakland Motorcycle Club: About the club', url: 'https://oaklandmc.org/about' },
     { title: 'Oakland Motorcycle Club: Schedule a visit', url: 'https://oaklandmc.org/schedule-a-visit' },
+    { title: 'San Jose Dons meeting and dinner ride schedule', url: 'https://www.sanjosedonsmc.com/' },
     { title: 'San Jose Dons: Membership and guest FAQ', url: 'https://www.sanjosedonsmc.com/about-1' },
     { title: 'Ghostriders MC: Club and meeting information', url: 'https://www.ghostridersmc.net/' },
     { title: 'Ghostriders MC: Membership', url: 'https://www.ghostridersmc.net/membership' },
@@ -1291,11 +1324,18 @@ const bayAreaGuide: Guide = {
   ],
   sections: [
     { paragraphs: [
-      'Finding a Bay Area motorcycle club starts with the riding you want and the commitment you can make. The reviewed selection below includes street-oriented clubs, dirt-bike and enduro groups, and a charitable motorcycle club. Compare what each organization actually publishes, then use its official contact or membership page to clarify the gaps. This is a selected local comparison, not a complete list of Bay Area clubs or an endorsement.',
+      'A rider free on Wednesday nights can meet three very different groups in the Bay Area. The week of the month determines whether that evening involves a clubhouse visit, an enduro discussion over pizza or a dinner ride. A Thursday shift can rule out some meetings without ruling out the club’s weekend rides.',
     ] },
-    { heading: 'Start with the riding you want', paragraphs: [
-      'San Francisco Motorcycle Club publishes club rides and describes a membership that spans motorcycle brands. San Jose Dons describes itself as primarily a street-riding club and requires a freeway-worthy motorcycle for membership. Oakland Motorcycle Club describes members riding street, adventure, dual-sport and dirt motorcycles, as well as scooters. Those published interests help you narrow the field before asking about pace, ride length and the current calendar.',
-      'Ghostriders MC identifies as a San Jose dirt-bike riding and racing club. Timekeepers MC describes a Bay Area enduro club whose members enjoy riding dirt. Both publish a meeting venue in Campbell. That meeting address is useful for making contact; it does not mean their riding is confined to Campbell or that the venue is a private clubhouse.',
+    { heading: 'One Campbell venue, two clubs', paragraphs: [
+      'Two off-road groups list Mountain Mike’s Pizza at 301 E. Hamilton Avenue in Campbell. Ghostriders MC explicitly invites visitors to stop by at 6:30 p.m. on the third Thursday. Timekeepers MC meets at 7:30 p.m. on the second Wednesday. Members often arrive at 7 for conversation. Ask Timekeepers about joining that discussion as a guest.',
+      'A saved restaurant pin will work for either meeting. Put the name of the club and the weekday in your calendar too. If you want a dirt ride, ask which event welcomes newcomers and what a first-time entrant needs to bring.',
+    ], references: [
+      { title: 'Compare Ghostriders and Timekeepers side by side', url: '/compare?club=ghostriders-mc-san-jose-ca&club=timekeepers-motorcycle-club-san-jose-ca' },
+    ] },
+    { heading: 'Plan a Wednesday visit', paragraphs: [
+      'Oakland Motorcycle Club opens its doors at 7 p.m. on Wednesdays. The meeting starts at 8. Use its signup calendar to choose a date and spend the first hour asking members about street, adventure and dirt rides.',
+      'At San Jose Dons, business starts at 7:30 p.m. on the first and third Wednesdays. On the last Wednesday of the month the group leaves for dinner at 6:30 p.m. Showing up at the meeting time then would put you an hour behind the ride. Confirm the departure and take the bike you plan to use on a freeway.',
+      'If Thursday works better, San Francisco Motorcycle Club holds its business meeting at 8:30 p.m. A rider who works every Thursday can join an outing first. Ask about attendance before applying, since the club counts meetings and rides separately.',
     ] },
     { heading: 'Compare membership commitments before applying', paragraphs: [
       'San Francisco Motorcycle Club and San Jose Dons publish sponsorship and prospecting steps. The Dons FAQ also names a motorcycle license, insurance and AMA membership among its requirements. Ghostriders describes meeting attendance and working its annual race as part of full membership. These are different commitments, so ask which current rules apply to you rather than treating a club name or patch as an application checklist.',
@@ -1322,11 +1362,13 @@ const floridaGuide: Guide = {
   title: 'Florida Motorcycle Clubs: Where to Take a First Ride',
   shortTitle: 'A First Club Ride in Florida',
   description: 'Compare six Florida clubs by guest access, ride length, bike requirements and meeting place. Find a first ride you can actually attend.',
-  published: '2026-11-14', updated: '2026-11-14', readingMinutes: 2,
+  published: '2026-11-14', updated: '2026-12-29', readingMinutes: 2,
   sources: [
     { title: 'South Florida Riders Club ride lengths, guest rules and departures', url: 'https://www.meetup.com/south-florida-riders-club/' },
     { title: 'Sand Dollar Motorcycle Club ride policy and calendar', url: 'https://www.sanddollarmc.com/rides-events' },
     { title: 'Sand Dollar membership and motorcycle requirements', url: 'https://www.sanddollarmc.com/about' },
+    { title: 'MSF guidelines for group rides', url: 'https://msf-usa.org/documents/library/group-riding/' },
+    { title: 'Sand Dollar dues, sponsorship and riding check', url: 'https://www.sanddollarmc.com/constitution-bylaws' },
     { title: 'Daytona 200 meetings, guest rides and socials', url: 'https://www.daytona200mc.com/meetings-and-events.html' },
     { title: 'Central Florida Cruisers clubhouse and meetings', url: 'https://www.centralfloridacruisers.org/' },
     { title: 'Ronin Riding Club motorcycle requirements', url: 'https://www.roninridingclub.org/faqs' },
@@ -1337,7 +1379,12 @@ const floridaGuide: Guide = {
     { paragraphs: ['A Sunday breakfast run in Delray Beach, a potluck in Daytona Beach and a trail-work day near Cocoa each introduce you to a different side of riding in Florida. Pick a starting point by how far you want to ride, whether you want to meet people before riding and what motorcycle you have. The six clubs below publish enough information to plan that first contact.'] },
     { heading: 'Two clubs let you try two rides', paragraphs: [
       'At South Florida Riders Club, the season changes the time commitment. Its May through September breakfast rides run about 50 to 125 miles round trip. From October through April the club describes full-day outings of roughly 250 to 400 miles. The organizer gives a Delray Beach starting point and holds a briefing before departure. Check the distance on the particular ride before offering to bring a passenger.',
-      'On the Panhandle, Sand Dollar Motorcycle Club opens most rides to guests and asks them to join for a third outing. It accepts highway-capable motorcycles with two or three wheels. South Florida Riders Club likewise lets you try two rides, but its organizer calls for a distance-capable road bike and a motorcycle-endorsed license. Sand Dollar posts cancellations on its calendar. Look up the ride you plan to attend before leaving home.',
+      'Sand Dollar in Fort Walton Beach describes day rides of 80 to 180 miles. Most rides are open to guests, with a limit of two visits before joining. Both groups require helmets and a motorcycle endorsement. Sand Dollar also requires riders to keep up at highway speeds and prohibits alcohol until the ride ends. The club aims for six hours’ notice of a weather cancellation. Check again before leaving.',
+      'A South Florida map pin can mark the lunch stop. The usual meeting point is the Wawa at Atlantic Avenue and US 441 in Delray Beach. The general briefing time is 8:20 a.m., but the January 3 and 10, 2027 listings show 8:15. Confirm both the time and the starting location in the event text.',
+          'Check pace before you RSVP. South Florida’s organizer describes highway speeds above the posted limit. Keep within the law and your own ability. Ask whether there is a slower group or a way to meet at lunch. The MSF advises agreeing on a regrouping plan so no one feels pressed to catch up.',
+          'Joining near year-end? South Florida charges $40 per calendar year with no refund or partial-year rate. Sand Dollar charges $35 a year plus a separate initial insignia fee. Its bylaws allow a new applicant to pay $3 per month on a prorated basis. Ask what is due today and when the next full payment comes due.',
+    ], references: [
+      { title: 'Compare these two guest policies', url: '/compare?club=sand-dollar-mc-inc-fort-walton-beach-fl&club=south-florida-riders-club-boynton-beach-fl' },
     ] },
     { heading: 'Meet the group before committing to a day on the road', paragraphs: [
       'Daytona 200 welcomes prospective members at its business meeting and first-Friday socials. The monthly meeting usually leads into a dinner ride, so you can ask about the route in person. Central Florida Cruisers meets at its Umatilla clubhouse on State Road 19, north of Eustis. Its regular second-Sunday meeting has holiday exceptions. Contact the club before making a special trip.',
@@ -1355,12 +1402,13 @@ const northCarolinaGuide: Guide = {
   title: 'North Carolina Motorcycle Clubs: Five Ways to Make a First Visit',
   shortTitle: 'A First Club Visit in North Carolina',
   description: 'Find a meeting open to guests, a trials mentor, a motocross practice contact or a local veterans chapter. Compare the first step for five North Carolina clubs.',
-  published: '2026-11-14', updated: '2026-11-14', readingMinutes: 2,
+  published: '2026-11-14', updated: '2026-12-29', readingMinutes: 2,
   sources: [
-    { title: 'Charlotte Concerned Bikers Association meetings and membership', url: 'https://charlottecba.org/about-the-cba/' },
+    { title: 'Charlotte Concerned Bikers Association meetings and membership', url: 'https://charlottecba.com/about/' },
+    { title: 'Charlotte chapter event calendar', url: 'https://charlottecba.com/events/' },
     { title: 'Carolina Virginia Observed Trials Club mentor program', url: 'https://www.cvotc.com/new-page-1' },
     { title: 'Carolina Virginia Observed Trials Club competition information', url: 'https://www.cvotc.com/the-club' },
-    { title: 'Elizabeth City Motocross Club guest privileges and work commitments', url: 'https://ecmx.com/membership.html' },
+    { title: 'Elizabeth City Motocross Club guest privileges and work commitments', url: 'https://ecmx.com/membership' },
     { title: 'Fayetteville Combat Veterans Motorcycle Association application process', url: 'https://www.cvma15-1.net/portal.php' },
     { title: 'Fayetteville chapter membership categories', url: 'https://www.cvma15-1.net/' },
     { title: 'Iron Order Asheville chapter inquiry form', url: 'https://www.iomcasheville.com/contact' },
@@ -1368,7 +1416,7 @@ const northCarolinaGuide: Guide = {
   sections: [
     { paragraphs: ['The right first step depends on what you want to do. You can attend a motorcycle-rights meeting without owning a bike, request a mentor for your first observed trial, or apply to a member-run motocross track. A veterans association and a traditional motorcycle club offer different ways to make contact. These five organizations publish their own instructions.'] },
     { heading: 'Attend a meeting or contact the chapter', paragraphs: [
-      'The Charlotte chapter of the Concerned Bikers Association invites nonmembers to its business meeting. Its published venue is in Concord. Check the chapter’s meeting details before driving to Charlotte. Riders and non-riders can join, making this a practical first contact for someone interested in advocacy, motorcycle awareness or helping with an event.',
+      'The Charlotte chapter of the Concerned Bikers Association invites nonmembers to its business meeting. Its published venue is in Concord. The calendar shows a 7 p.m. meeting on the second Wednesday. Check the dated event listing before traveling, since the officers page gives conflicting weekdays. Riders and non-riders can join, making this a practical first contact for someone interested in advocacy, motorcycle awareness or helping with an event.',
       'In Asheville, Iron Order’s Freak City Crew identifies as a traditional motorcycle club and provides a contact form routed to a local member. If you want an introduction, ask the charter which upcoming occasion is open to visitors. Its public inquiry form gives you a way to ask without assuming a meeting or clubhouse is open.',
     ] },
     { heading: 'Choose between a mentored trial and a motocross track', paragraphs: [
@@ -1382,7 +1430,7 @@ const northCarolinaGuide: Guide = {
 };
 
 const regionalGuides = [bayAreaGuide, floridaGuide, northCarolinaGuide];
-for (const guide of regionalGuides) {
+for (const guide of [...standardGuides, ...regionalGuides]) {
   guide.readingMinutes = Math.max(1, Math.ceil(guideWordCount(guide) / 200));
 }
 

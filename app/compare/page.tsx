@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import VisitBudget, { PrintPlan } from '@/components/VisitBudget';
 import { getIndexableClubs, getStateByCode } from '@/lib/data';
-import { ACTIVITY_LABELS, contactLabel, type PublicComparisonRow } from '@/lib/market-discovery';
+import { VISIT_LABELS, ACTIVITY_LABELS, contactLabel, type PublicComparisonRow } from '@/lib/market-discovery';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 import { capitalizeCity, getStateName } from '@/lib/utils';
 
@@ -29,7 +29,7 @@ function PlanColumn({ row }: { row: PublicComparisonRow }) {
       <dl className="mt-4 space-y-4 text-sm leading-relaxed">
         {questions.map(([key, label, prompt]) => (
           <div key={key}>
-            <dt className="font-bold">{label}</dt>
+            <dt className="font-bold">{label}{key === 'guestParticipation' && facts.guestScope && <> · {VISIT_LABELS[facts.guestScope]}</>}</dt>
             <dd>{facts[key] ?? <span className="text-amber-900">Unconfirmed. Ask “{prompt}”</span>}
               {row.sources[key]?.map(source => (
                 <a className="block break-words py-1 text-xs underline text-gray-600" href={source.url} key={source.url + source.checkedAt}

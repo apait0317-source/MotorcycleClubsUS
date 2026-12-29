@@ -12,7 +12,7 @@ export interface ChapterOrg {
   short: string;
   /** Index the hub only when it carries more than names and cities. */
   index: boolean;
-  /** Organization site, only when every chapter row points to it. */
+  /** National directory or the organization’s own page. */
   website?: string;
   /** Plain-English paragraphs shown above the chapter list. */
   about: string[];
@@ -25,9 +25,10 @@ export const CHAPTER_ORGS: ChapterOrg[] = [
     name: 'Combat Veterans Motorcycle Association',
     short: 'CVMA',
     index: true,
+    website: 'https://www.combatvet.us/chapters',
     about: [
-      'The Combat Veterans Motorcycle Association (CVMA) is a veterans motorcycle organization. Its chapter listings describe it as a 501(c)(19) charity that supports those who defended the country.',
-      'Each entry below is a chapter in its own city. Use the chapter\'s own website or Facebook page, where it has one, to confirm meeting details and membership rules before you visit.',
+      'Use the chapter number to distinguish nearby groups in the Combat Veterans Motorcycle Association. A number stays useful when the listed city changes. For example, 31-1 is listed in Rocky Hill, Connecticut, and 38-1 in Glassboro, New Jersey.',
+      'These are roster cities. Ask the chapter where it meets and whether visitors need to make arrangements. Membership, a public meeting and permission to join a ride can have different requirements.',
     ],
   },
   {

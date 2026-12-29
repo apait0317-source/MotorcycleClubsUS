@@ -5,30 +5,24 @@
       "name": "Bandidos Motorcycle Club",
       "short": "Bandidos MC",
       "about": [
-        "Bandidos Motorcycle Club began in March 1966, according to the club's published history.",
-        "The club uses red and gold colors, which its history links to founder Don Chambers' service in the U.S. Marine Corps.",
-        "The club's history records its first chapter outside the United States in Sydney, Australia, in August 1983."
+        "We couldn't confirm a current U.S. chapter list for Bandidos MC. Its worldwide site offers a USA option, but the linked U.S. site was unavailable when we checked on December 29, 2026.",
+        "The European club history traces the organization to Texas in March 1966. It mentions Houston, Corpus Christi, Galveston and San Antonio in its account of early recruitment. Of those four cities, it specifically names a Corpus Christi chapter in an account from the mid-1980s."
       ],
       "sources": [
         {
           "url": "https://bandidosmc.com/",
-          "checkedAt": "2026-11-01",
-          "notes": "Public worldwide homepage advertises USA region but scraped page and HTML expose no destination links or US chapter roster."
+          "checkedAt": "2026-12-29",
+          "notes": "The rendered worldwide page offers a USA region without listing individual U.S. chapters. Its USA link leads to https://www.bandidosmcunitedstates.com/, which refused a connection during this review. No claim about club activity follows from that failure."
         },
         {
-          "url": "https://www.bandidosmc.eu/about/history",
-          "checkedAt": "2026-11-01",
-          "notes": "Official European organization history: 'In March of 1966, The Bandidos Motorcycleclub was born'; red and gold chosen because US Marine Corps colors; first overseas chapter chartered August 1983 in Sydney."
-        },
-        {
-          "url": "https://bandidosmc.com/assets/index-DXlyQZ7C.js",
-          "checkedAt": "2026-11-01",
-          "notes": "Public homepage application script has USA region object with link https://www.bandidosmcunitedstates.com. Destination inaccessible: Firecrawl HTTPS tunnel errors, HTTP all-engines failure; direct curl CONNECT tunnel 403. No indexed site results."
+          "url": "https://www.bandidosmc.eu/about/history/",
+          "checkedAt": "2026-12-29",
+          "notes": "The European history dates the club to Texas in March 1966. Its early years describe recruitment in four Texas cities. Its account of expansion into France identifies a Corpus Christi chapter in the mid-1980s. No current U.S. roster is provided."
         }
       ],
       "coverageNotes": [
-        "A current, retrievable U.S. city-level chapter directory was not established during this review. Historical news reports and unrelated Maps results were not used to create current listings.",
-        "City-level chapter coverage is pending. This does not mean the organization has no chapters."
+        "Those Texas references describe the club's early years. They leave open which chapters operate today and whether the same names are still in use.",
+        "If you send a correction, please include a public page from the U.S. organization or local chapter that gives the chapter name, city and state."
       ],
       "chapters": [],
       "website": "https://bandidosmc.com/"
@@ -38,24 +32,24 @@
       "name": "Hells Angels Motorcycle Club",
       "short": "Hells Angels",
       "about": [
-        "The Hells Angels trace their founding to March 17, 1948, in California's Fontana and San Bernardino area.",
-        "The club calls its local groups charters and publishes an international directory, including a dedicated United States roster."
+        "Hells Angels MC calls its local groups charters. Its U.S. roster lists 108 names across 28 states. We matched 60 of those names to cities or towns in 21 states. Seven more states have entries that give no clear city.",
+        "Two California charters appear under nicknames. The club traces its start to Berdoo in the San Bernardino area in 1948. Its San Francisco charter, Frisco, dates to 1954."
       ],
       "sources": [
         {
           "url": "https://www.hells-angels.com/usa/",
-          "checkedAt": "2026-11-01",
-          "notes": "Official live USA roster; names paired with state-specific patch image paths and charter URLs. Publicly listed does not establish a public clubhouse."
+          "checkedAt": "2026-12-29",
+          "notes": "Counted 108 distinct named U.S. charters with state associations across 28 states using paired state labels and charter links. Sixty names could be matched to a city or town in 21 states. Seven additional states have state-only coverage."
         },
         {
-          "url": "https://hells-angels.com/",
-          "checkedAt": "2026-11-01",
-          "notes": "Official history states March 17th 1948 founding in Fontana/San Bernardino and identifies Berdoo with San Bernardino."
+          "url": "https://www.hells-angels.com/history",
+          "checkedAt": "2026-12-29",
+          "notes": "The national history gives the March 1948 Fontana and San Bernardino origin, identifies Berdoo with San Bernardino and refers to a San Francisco chapter."
         }
       ],
       "coverageNotes": [
-        "This directory includes charters whose published names and state associations identify a city or town. County, regional and nomadic charters are omitted when a city could not be established.",
-        "A charter's listed city is not a confirmed clubhouse address or an invitation to visit. Source review dates do not establish current activity."
+        "The roster also includes counties, regions and charters named Nomads. For example, the Virginia entries read Beachside and Nomads Virginia. Neither gives a city.",
+        "Charter years come from the club's own pages. The entries for Trenton, Rock Hill and Spartanburg explain where the names and dates disagree."
       ],
       "chapters": [
         {
@@ -89,7 +83,31 @@
           "state": "ak",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Fairbanks” with Alaska patch and charter page https://www.hells-angels.com/alaska-charters/hamc-fairbanks/.",
-          "website": "https://www.hells-angels.com/alaska-charters/hamc-fairbanks/"
+          "website": "https://www.hells-angels.com/alaska-charters/hamc-fairbanks/",
+          "description": "Fairbanks and Anchorage both date their Alaska charters to 1982.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/alaska-charters/hamc-fairbanks/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Fairbanks and gives 1982 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/alaska-charters/hamc-anchorage/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Anchorage and gives 1982 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "cave-creek-cave-creek-az",
@@ -99,16 +117,16 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Cave Creek” with Arizona patch and charter page https://www.hells-angels.com/arizona-charters/hamc-cave-creek/.",
           "website": "https://www.hells-angels.com/arizona-charters/hamc-cave-creek/",
-          "description": "The Hells Angels USA charter directory lists HAMC Cave Creek in Arizona. The Arizona Confederation of Motorcycle Clubs listed an August 2026 open house under the Cave Creek name.",
+          "description": "The Cave Creek charter dates to 1997. The Arizona Confederation of Motorcycle Clubs listed an August 2026 open house under the Cave Creek name.",
           "descriptionEvidence": [
             {
-              "url": "https://www.hells-angels.com/usa/",
-              "checkedAt": "2026-11-02",
+              "url": "https://www.hells-angels.com/arizona-charters/hamc-cave-creek/",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Official USA roster identifies HAMC Cave Creek in Arizona."
+                "The charter page identifies Cave Creek and gives 1997 as its establishment year."
               ]
             },
             {
@@ -122,7 +140,7 @@
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "mesa-mesa-az",
@@ -132,16 +150,16 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Mesa” with Arizona patch and charter page https://www.hells-angels.com/arizona-charters/hamc-mesa/.",
           "website": "https://www.hells-angels.com/arizona-charters/hamc-mesa/",
-          "description": "The Hells Angels USA charter directory lists HAMC Mesa in Arizona. The Arizona Confederation of Motorcycle Clubs listed an October 2026 Halloween event under the Mesa name and advertised a toy run in Mesa for December 6, 2026.",
+          "description": "The Mesa charter dates to 1997. The Arizona Confederation of Motorcycle Clubs listed an October 2026 Halloween event under the Mesa name and advertised a toy run in Mesa for December 6, 2026.",
           "descriptionEvidence": [
             {
-              "url": "https://www.hells-angels.com/usa/",
-              "checkedAt": "2026-11-02",
+              "url": "https://www.hells-angels.com/arizona-charters/hamc-mesa/",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Official USA roster identifies HAMC Mesa in Arizona."
+                "The charter page identifies Mesa and gives 1997 as its establishment year."
               ]
             },
             {
@@ -165,7 +183,7 @@
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "phoenix-phoenix-az",
@@ -175,16 +193,16 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Phoenix” with Arizona patch and charter page https://www.hells-angels.com/arizona-charters/hamc-phoenix/.",
           "website": "https://www.hells-angels.com/arizona-charters/hamc-phoenix/",
-          "description": "The Hells Angels USA charter directory lists HAMC Phoenix in Arizona. The Arizona Confederation of Motorcycle Clubs listed an October 2026 run under the Phoenix name.",
+          "description": "The Phoenix charter dates to 1997. The Arizona Confederation of Motorcycle Clubs listed an October 2026 run under the Phoenix name.",
           "descriptionEvidence": [
             {
-              "url": "https://www.hells-angels.com/usa/",
-              "checkedAt": "2026-11-02",
+              "url": "https://www.hells-angels.com/arizona-charters/hamc-phoenix/",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Official USA roster identifies HAMC Phoenix in Arizona."
+                "The charter page identifies Phoenix and gives 1997 as its establishment year."
               ]
             },
             {
@@ -198,7 +216,7 @@
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "tucson-tucson-az",
@@ -208,16 +226,16 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Tucson” with Arizona patch and charter page https://www.hells-angels.com/arizona-charters/hamc-tucson/.",
           "website": "https://www.hells-angels.com/arizona-charters/hamc-tucson/",
-          "description": "The Hells Angels USA charter directory lists HAMC Tucson in Arizona. The Arizona Confederation of Motorcycle Clubs listed an October 2026 Halloween event under the Tucson name.",
+          "description": "The Tucson charter dates to 1997. The Arizona Confederation of Motorcycle Clubs listed an October 2026 Halloween event under the Tucson name.",
           "descriptionEvidence": [
             {
-              "url": "https://www.hells-angels.com/usa/",
-              "checkedAt": "2026-11-02",
+              "url": "https://www.hells-angels.com/arizona-charters/hamc-tucson/",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Official USA roster identifies HAMC Tucson in Arizona."
+                "The charter page identifies Tucson and gives 1997 as its establishment year."
               ]
             },
             {
@@ -231,7 +249,7 @@
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "bakersfield-bakersfield-ca",
@@ -240,7 +258,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Bakersfield” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-bakersfield/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-bakersfield/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-bakersfield/",
+          "description": "The Bakersfield charter dates to 2013.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-bakersfield/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Bakersfield and gives 2013 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "daly-city-daly-city-ca",
@@ -249,7 +281,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Daly City” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-daly-city/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-daly-city/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-daly-city/",
+          "description": "The Daly City charter dates to 1966.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-daly-city/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Daly City and gives 1966 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "fresno-fresno-ca",
@@ -258,7 +304,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Fresno” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-fresno/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-fresno/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-fresno/",
+          "description": "The Fresno charter dates to 2000.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-fresno/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Fresno and gives 2000 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "monterey-monterey-ca",
@@ -267,7 +327,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Monterey” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-monterey/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-monterey/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-monterey/",
+          "description": "The Monterey charter dates to 1981.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-monterey/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Monterey and gives 1981 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "oakland-oakland-ca",
@@ -276,7 +350,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Oakland” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-oakland/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-oakland/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-oakland/",
+          "description": "The Oakland charter dates to 1957.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-oakland/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Oakland and gives 1957 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "richmond-richmond-ca",
@@ -285,7 +373,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Richmond” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-richmond/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-richmond/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-richmond/",
+          "description": "The Richmond charter dates to 1962.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-richmond/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Richmond and gives 1962 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "sacramento-sacramento-ca",
@@ -294,7 +396,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Sacramento” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-sacramento/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-sacramento/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-sacramento/",
+          "description": "The Sacramento charter dates to 1973.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-sacramento/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Sacramento and gives 1973 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "berdoo-san-bernardino-ca",
@@ -303,7 +419,64 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Berdoo” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-berdoo/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-berdoo/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-berdoo/",
+          "description": "The club dates its first charter to March 17, 1948, in the Fontana and San Bernardino area. Its history uses Berdoo for San Bernardino.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-berdoo/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Berdoo and gives 1948 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/history",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The opening history paragraph gives the founding date and associates Berdoo with San Bernardino."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
+        },
+        {
+          "id": "frisco-san-francisco-ca",
+          "name": "Frisco",
+          "city": "San Francisco",
+          "state": "ca",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA directory pairs HAMC Frisco with California. The official charter page links to friscohellsangels.com, whose anniversary text explicitly identifies the San Francisco charter at https://friscohellsangels.com/products/70th-anniversary-hat. The club's own history also refers to the San Francisco chapter. The commercial page serves as corroboration only.",
+          "website": "https://www.hells-angels.com/california-charters/hamc-frisco/",
+          "description": "The club dates Frisco to 1954. Its history also uses the name San Francisco for the chapter.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-frisco/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Frisco and gives 1954 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/history",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The club history refers to a San Francisco chapter and includes a Frisco caption. The charter's linked anniversary text confirms the city, as recorded in the location evidence."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "san-jose-san-jose-ca",
@@ -312,7 +485,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC San Jose” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-san-jose/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-san-jose/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-san-jose/",
+          "description": "The San Jose charter dates to 1969.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-san-jose/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies San Jose and gives 1969 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "santa-cruz-santa-cruz-ca",
@@ -321,7 +508,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Santa Cruz” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-santa-cruz/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-santa-cruz/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-santa-cruz/",
+          "description": "The Santa Cruz charter dates to 2002.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-santa-cruz/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Santa Cruz and gives 2002 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "stockton-stockton-ca",
@@ -330,7 +531,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Stockton” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-stockton/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-stockton/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-stockton/",
+          "description": "The Stockton charter dates to 2019.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-stockton/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Stockton and gives 2019 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "vallejo-vallejo-ca",
@@ -339,7 +554,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Vallejo” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-vallejo/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-vallejo/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-vallejo/",
+          "description": "The Vallejo charter dates to 1984.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-vallejo/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Vallejo and gives 1984 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "ventura-ventura-ca",
@@ -348,7 +577,21 @@
           "state": "ca",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Ventura” with California patch and charter page https://www.hells-angels.com/california-charters/hamc-ventura/.",
-          "website": "https://www.hells-angels.com/california-charters/hamc-ventura/"
+          "website": "https://www.hells-angels.com/california-charters/hamc-ventura/",
+          "description": "The Ventura charter dates to 1978.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/california-charters/hamc-ventura/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Ventura and gives 1978 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "denver-denver-co",
@@ -357,7 +600,21 @@
           "state": "co",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Denver” with Colorado patch and charter page https://www.hells-angels.com/colorado-charters/hamc-denver/.",
-          "website": "https://www.hells-angels.com/colorado-charters/hamc-denver/"
+          "website": "https://www.hells-angels.com/colorado-charters/hamc-denver/",
+          "description": "The Denver charter dates to 2002.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/colorado-charters/hamc-denver/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Denver and gives 2002 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "longmont-longmont-co",
@@ -367,41 +624,30 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Longmont” with Colorado patch and charter page https://www.hells-angels.com/colorado-charters/hamc-longmont/.",
           "website": "https://www.hells-angels.com/colorado-charters/hamc-longmont/",
-          "description": "Hells Angels lists its Longmont, Colorado charter as established in 2020. Known as LOCO 81, the charter was profiled by Inside Longmont in 2025. The feature described its midsummer benefit bike show, toy drives and collections of supplies for the Longmont Humane Society. The charter’s support site provides additional public information.",
+          "description": "The Longmont charter dates to 2020. A 2025 Inside Longmont profile describes its benefit bike show, toy drives and collections for the Longmont Humane Society.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/colorado-charters/hamc-longmont/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Official charter page identifies Longmont, Colorado, and states establishment in 2020."
+                "The charter page identifies Longmont and gives 2020 as its establishment year."
               ]
             },
             {
               "url": "https://insidelongmont.com/longmont-hells-angels-are-riding-with-purpose/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "2025 local feature uses LOCO 81 for the Longmont charter.",
-                "Describes historical benefit bike shows, toy drives and supplies for Longmont Humane Society; future events are not counted as completed."
-              ]
-            },
-            {
-              "url": "https://www.loco81.com/",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Linked support store self-identifies with Longmont Hells Angels and uses LOCO 81."
+                "The article identifies Longmont and describes the benefit bike show, toy drives and supplies collected for the Longmont Humane Society."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "bridgeport-bridgeport-ct",
@@ -410,7 +656,21 @@
           "state": "ct",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Bridgeport” with Connecticut patch and charter page https://www.hells-angels.com/connecticut-charters/hamc-bridgeport/.",
-          "website": "https://www.hells-angels.com/connecticut-charters/hamc-bridgeport/"
+          "website": "https://www.hells-angels.com/connecticut-charters/hamc-bridgeport/",
+          "description": "The Bridgeport charter dates to 1975.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/connecticut-charters/hamc-bridgeport/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Bridgeport and gives 1975 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "hartford-hartford-ct",
@@ -419,7 +679,31 @@
           "state": "ct",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Hartford” with Connecticut patch and charter page https://www.hells-angels.com/connecticut-charters/hamc-hartford/.",
-          "website": "https://www.hells-angels.com/connecticut-charters/hamc-hartford/"
+          "website": "https://www.hells-angels.com/connecticut-charters/hamc-hartford/",
+          "description": "Hartford formed in 2002. The other Connecticut city on this list, Bridgeport, dates to 1975.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/connecticut-charters/hamc-hartford/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Hartford and gives 2002 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/connecticut-charters/hamc-bridgeport/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Bridgeport and gives 1975 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "chicago-chicago-il",
@@ -428,7 +712,21 @@
           "state": "il",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Chicago” with Illinois patch and charter page https://www.hells-angels.com/illinois-charters/hamc-chicago/.",
-          "website": "https://www.hells-angels.com/illinois-charters/hamc-chicago/"
+          "website": "https://www.hells-angels.com/illinois-charters/hamc-chicago/",
+          "description": "The Chicago charter dates to 1994.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/illinois-charters/hamc-chicago/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Chicago and gives 1994 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "east-st-louis-east-st-louis-il",
@@ -437,7 +735,21 @@
           "state": "il",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC East St Louis” with Illinois patch and charter page https://www.hells-angels.com/illinois-charters/hamc-east-st-louis/.",
-          "website": "https://www.hells-angels.com/illinois-charters/hamc-east-st-louis/"
+          "website": "https://www.hells-angels.com/illinois-charters/hamc-east-st-louis/",
+          "description": "The East St. Louis charter dates to 2016.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/illinois-charters/hamc-east-st-louis/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies East St Louis and gives 2016 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "rockford-rockford-il",
@@ -446,7 +758,31 @@
           "state": "il",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Rockford” with Illinois patch and charter page https://www.hells-angels.com/illinois-charters/hamc-rockford/.",
-          "website": "https://www.hells-angels.com/illinois-charters/hamc-rockford/"
+          "website": "https://www.hells-angels.com/illinois-charters/hamc-rockford/",
+          "description": "Rockford and Chicago both list 1994 as their charter year.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/illinois-charters/hamc-rockford/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Rockford and gives 1994 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/illinois-charters/hamc-chicago/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Chicago and gives 1994 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "indianapolis-indianapolis-in",
@@ -456,20 +792,30 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Indianapolis” with Indiana patch and charter page https://www.hells-angels.com/indiana-charters/hamc-indianapolis/.",
           "website": "https://www.hells-angels.com/indiana-charters/hamc-indianapolis/",
-          "description": "The Hells Angels USA directory lists the Indianapolis charter in Indiana.",
+          "description": "Indianapolis dates its charter to 2019, 25 years after South Bend.",
           "descriptionEvidence": [
             {
-              "url": "https://www.hells-angels.com/usa/",
-              "checkedAt": "2026-11-02",
+              "url": "https://www.hells-angels.com/indiana-charters/hamc-indianapolis/",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Lists HAMC Indianapolis under an Indiana patch."
+                "The charter page identifies Indianapolis and gives 2019 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/indiana-charters/hamc-south-bend/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies South Bend and gives 1994 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "south-bend-south-bend-in",
@@ -479,20 +825,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC South Bend” with Indiana patch and charter page https://www.hells-angels.com/indiana-charters/hamc-south-bend/.",
           "website": "https://www.hells-angels.com/indiana-charters/hamc-south-bend/",
-          "description": "The Hells Angels USA directory lists the South Bend charter in Indiana.",
+          "description": "The South Bend charter dates to 1994.",
           "descriptionEvidence": [
             {
-              "url": "https://www.hells-angels.com/usa/",
-              "checkedAt": "2026-11-02",
+              "url": "https://www.hells-angels.com/indiana-charters/hamc-south-bend/",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Lists HAMC South Bend under an Indiana patch."
+                "The charter page identifies South Bend and gives 1994 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "fulton-fulton-ky",
@@ -502,20 +848,30 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Fulton” with Kentucky patch and charter page https://www.hells-angels.com/kentucky-charters/hamc-fulton/.",
           "website": "https://www.hells-angels.com/kentucky-charters/hamc-fulton/",
-          "description": "Hells Angels lists a Fulton charter in Kentucky.",
+          "description": "The Fulton charter dates to 1985. The Kentucky roster also includes Nomads Kentucky and Ky Lake without a specific city.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/kentucky-charters/hamc-fulton/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Identifies HAMC Fulton under Kentucky charters and says established in 1985."
+                "The charter page identifies Fulton and gives 1985 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/usa/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The roster pairs Nomads Kentucky and Ky Lake with Kentucky."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "lowell-lowell-ma",
@@ -525,20 +881,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Lowell” with Massachusetts patch and charter page https://www.hells-angels.com/massachusetts/hamc-lowell/.",
           "website": "https://www.hells-angels.com/massachusetts/hamc-lowell/",
-          "description": "The Hells Angels Lowell charter is in Massachusetts.",
+          "description": "The Lowell charter dates to 1966.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/massachusetts/hamc-lowell/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names the Massachusetts charter and states establishment in 1966."
+                "The charter page identifies Lowell and gives 1966 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "salem-salem-ma",
@@ -548,20 +904,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Salem” with Massachusetts patch and charter page https://www.hells-angels.com/massachusetts/hamc-salem/.",
           "website": "https://www.hells-angels.com/massachusetts/hamc-salem/",
-          "description": "Hells Angels lists a Salem charter in Massachusetts and states that it was established in 1969.",
+          "description": "The Salem charter dates to 1969.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/massachusetts/hamc-salem/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names Salem in Massachusetts and states establishment in 1969."
+                "The charter page identifies Salem and gives 1969 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "springfield-springfield-ma",
@@ -570,7 +926,21 @@
           "state": "ma",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Springfield” with Massachusetts patch and charter page https://www.hells-angels.com/massachusetts/hamc-springfield/.",
-          "website": "https://www.hells-angels.com/massachusetts/hamc-springfield/"
+          "website": "https://www.hells-angels.com/massachusetts/hamc-springfield/",
+          "description": "The Springfield charter dates to 2015.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/massachusetts/hamc-springfield/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Springfield and gives 2015 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "worcester-worcester-ma",
@@ -580,20 +950,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Worcester” with Massachusetts patch and charter page https://www.hells-angels.com/massachusetts/hamc-worcester/.",
           "website": "https://www.hells-angels.com/massachusetts/hamc-worcester/",
-          "description": "The Hells Angels Worcester charter in Massachusetts is listed by the organization as established in 2002.",
+          "description": "The Worcester charter dates to 2002.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/massachusetts/hamc-worcester/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names Worcester in Massachusetts and states establishment in 2002."
+                "The charter page identifies Worcester and gives 2002 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "canaan-canaan-me",
@@ -602,7 +972,21 @@
           "state": "me",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Canaan” with Maine patch and charter page https://www.hells-angels.com/maine-charters/hamc-canaan/.",
-          "website": "https://www.hells-angels.com/maine-charters/hamc-canaan/"
+          "website": "https://www.hells-angels.com/maine-charters/hamc-canaan/",
+          "description": "The Canaan charter dates to 1997.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/maine-charters/hamc-canaan/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Canaan and gives 1997 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "minneapolis-minneapolis-mn",
@@ -611,7 +995,31 @@
           "state": "mn",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Minneapolis” with Minnesota patch and charter page https://www.hells-angels.com/minnesota-charters/hamc-minneapolis/.",
-          "website": "https://www.hells-angels.com/minnesota-charters/hamc-minneapolis/"
+          "website": "https://www.hells-angels.com/minnesota-charters/hamc-minneapolis/",
+          "description": "The Minneapolis charter dates to 1982. The Minnesota roster also includes Iron Range and St Croix Valley without a specific city.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/minnesota-charters/hamc-minneapolis/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Minneapolis and gives 1982 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/usa/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The roster pairs Iron Range and St Croix Valley with Minnesota."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "durham-durham-nc",
@@ -621,20 +1029,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Durham” with North Carolina patch and charter page https://www.hells-angels.com/north-carolina-charters/hamc-durham/.",
           "website": "https://www.hells-angels.com/north-carolina-charters/hamc-durham/",
-          "description": "The Hells Angels’ Durham charter is listed in North Carolina. The charter’s official page says it was established in 1973.",
+          "description": "The Durham charter dates to 1973.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/north-carolina-charters/hamc-durham/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names HAMC Durham under North Carolina and states established in 1973."
+                "The charter page identifies Durham and gives 1973 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "fayetteville-fayetteville-nc",
@@ -644,20 +1052,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Fayetteville” with North Carolina patch and charter page https://www.hells-angels.com/north-carolina-charters/hamc-fayetteville/.",
           "website": "https://www.hells-angels.com/north-carolina-charters/hamc-fayetteville/",
-          "description": "The Hells Angels’ Fayetteville charter is listed in North Carolina. Its official charter page says it was established in 2003.",
+          "description": "The Fayetteville charter dates to 2003.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/north-carolina-charters/hamc-fayetteville/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names Fayetteville under North Carolina and states charter established in 2003."
+                "The charter page identifies Fayetteville and gives 2003 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "greensboro-greensboro-nc",
@@ -667,20 +1075,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Greensboro” with North Carolina patch and charter page https://www.hells-angels.com/north-carolina-charters/hamc-greensboro/.",
           "website": "https://www.hells-angels.com/north-carolina-charters/hamc-greensboro/",
-          "description": "The Hells Angels’ Greensboro charter is listed in North Carolina. Its official charter page says it was established in 2025.",
+          "description": "The Greensboro charter dates to 2025.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/north-carolina-charters/hamc-greensboro/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names HAMC Greensboro under North Carolina and states established in 2025."
+                "The charter page identifies Greensboro and gives 2025 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "wilmington-wilmington-nc",
@@ -690,20 +1098,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Wilmington” with North Carolina patch and charter page https://www.hells-angels.com/north-carolina-charters/hamc-wilmington/.",
           "website": "https://www.hells-angels.com/north-carolina-charters/hamc-wilmington/",
-          "description": "The Hells Angels’ Wilmington charter is listed in North Carolina. Its official charter page says it was established in 2019.",
+          "description": "The Wilmington charter dates to 2019.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/north-carolina-charters/hamc-wilmington/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Identifies Wilmington under North Carolina and states established in 2019."
+                "The charter page identifies Wilmington and gives 2019 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "winston-salem-winston-salem-nc",
@@ -713,20 +1121,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Winston Salem” with North Carolina patch and charter page https://www.hells-angels.com/north-carolina-charters/hamc-winston-salem/.",
           "website": "https://www.hells-angels.com/north-carolina-charters/hamc-winston-salem/",
-          "description": "The Hells Angels’ Winston-Salem charter is listed in North Carolina. Its official charter page says it was established in 1979.",
+          "description": "The Winston-Salem charter dates to 1979.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/north-carolina-charters/hamc-winston-salem/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names Winston Salem under North Carolina and states established in 1979."
+                "The charter page identifies Winston Salem and gives 1979 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "omaha-omaha-ne",
@@ -735,7 +1143,21 @@
           "state": "ne",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Omaha” with Nebraska patch and charter page https://www.hells-angels.com/nebraska-charters/hamc-omaha/.",
-          "website": "https://www.hells-angels.com/nebraska-charters/hamc-omaha/"
+          "website": "https://www.hells-angels.com/nebraska-charters/hamc-omaha/",
+          "description": "The Omaha charter dates to 1966.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/nebraska-charters/hamc-omaha/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Omaha and gives 1966 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "manchester-manchester-nh",
@@ -744,7 +1166,31 @@
           "state": "nh",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Manchester” with New Hampshire patch and charter page https://www.hells-angels.com/new-hampshire-charters/hamc-manchester/.",
-          "website": "https://www.hells-angels.com/new-hampshire-charters/hamc-manchester/"
+          "website": "https://www.hells-angels.com/new-hampshire-charters/hamc-manchester/",
+          "description": "The Manchester charter dates to 2000. The New Hampshire roster also includes Nomads New Hampshire without a specific city.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/new-hampshire-charters/hamc-manchester/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Manchester and gives 2000 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/usa/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The roster pairs Nomads New Hampshire with New Hampshire."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "newark-newark-nj",
@@ -754,20 +1200,20 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Newark” with New Jersey patch and charter page https://www.hells-angels.com/new-jersey-charters/hamc-newark/.",
           "website": "https://www.hells-angels.com/new-jersey-charters/hamc-newark/",
-          "description": "The Hells Angels’ Newark charter is listed in New Jersey. Its official charter page says it was established in 2006.",
+          "description": "The Newark charter dates to 2006.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/new-jersey-charters/hamc-newark/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Names Newark under New Jersey and states established in 2006."
+                "The charter page identifies Newark and gives 2006 as its establishment year."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "trenton-trenton-nj",
@@ -777,20 +1223,30 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Trenton” with New Jersey patch and charter page https://www.hells-angels.com/new-jersey-charters/hamc-trenton/.",
           "website": "https://www.hells-angels.com/new-jersey-charters/hamc-trenton/",
-          "description": "The Hells Angels list a Trenton charter in New Jersey.",
+          "description": "The page heading identifies Trenton, but its 2020 date refers to Nomads New Jersey. We couldn't verify a founding year for Trenton.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/new-jersey-charters/hamc-trenton/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Heading names HAMC Trenton and New Jersey, but the establishment sentence instead names HAMC Nomads New Jersey and 2020; year cannot safely be assigned to Trenton."
+                "The title and heading identify Trenton. The only establishment sentence names Nomads New Jersey, a separate entry in the U.S. roster."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/usa/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "Trenton and Nomads New Jersey have separate entries."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "las-vegas-las-vegas-nv",
@@ -799,7 +1255,31 @@
           "state": "nv",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Las Vegas” with Nevada patch and charter page https://www.hells-angels.com/nevada-charters/hamc-las-vegas/.",
-          "website": "https://www.hells-angels.com/nevada-charters/hamc-las-vegas/"
+          "website": "https://www.hells-angels.com/nevada-charters/hamc-las-vegas/",
+          "description": "The Las Vegas charter dates to 2003. The Nevada roster also includes Nomads Nevada without a specific city.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/nevada-charters/hamc-las-vegas/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Las Vegas and gives 2003 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/usa/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The roster pairs Nomads Nevada with Nevada."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "new-york-city-new-york-city-ny",
@@ -808,7 +1288,21 @@
           "state": "ny",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC New York City” with New York patch and charter page https://www.hells-angels.com/new-york-charters/hamc-new-york-city/.",
-          "website": "https://www.hells-angels.com/new-york-charters/hamc-new-york-city/"
+          "website": "https://www.hells-angels.com/new-york-charters/hamc-new-york-city/",
+          "description": "The New York City charter dates to 1969.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/new-york-charters/hamc-new-york-city/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies New York City and gives 1969 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "rochester-rochester-ny",
@@ -817,7 +1311,31 @@
           "state": "ny",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Rochester” with New York patch and charter page https://www.hells-angels.com/new-york-charters/hamc-rochester/.",
-          "website": "https://www.hells-angels.com/new-york-charters/hamc-rochester/"
+          "website": "https://www.hells-angels.com/new-york-charters/hamc-rochester/",
+          "description": "Rochester and New York City both date their charters to 1969.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/new-york-charters/hamc-rochester/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Rochester and gives 1969 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/new-york-charters/hamc-new-york-city/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies New York City and gives 1969 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "troy-troy-ny",
@@ -826,7 +1344,21 @@
           "state": "ny",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Troy” with New York patch and charter page https://www.hells-angels.com/new-york-charters/hamc-troy/.",
-          "website": "https://www.hells-angels.com/new-york-charters/hamc-troy/"
+          "website": "https://www.hells-angels.com/new-york-charters/hamc-troy/",
+          "description": "The Troy charter dates to 2010.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/new-york-charters/hamc-troy/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Troy and gives 2010 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "wallkill-wallkill-ny",
@@ -835,7 +1367,21 @@
           "state": "ny",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Wallkill” with New York patch and charter page https://www.hells-angels.com/new-york-charters/hamc-wallkill/.",
-          "website": "https://www.hells-angels.com/new-york-charters/hamc-wallkill/"
+          "website": "https://www.hells-angels.com/new-york-charters/hamc-wallkill/",
+          "description": "The Wallkill charter dates to 2011.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/new-york-charters/hamc-wallkill/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Wallkill and gives 2011 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "akron-akron-oh",
@@ -844,7 +1390,31 @@
           "state": "oh",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Akron” with Ohio patch and charter page https://www.hells-angels.com/ohio-charters/hamc-akron/.",
-          "website": "https://www.hells-angels.com/ohio-charters/hamc-akron/"
+          "website": "https://www.hells-angels.com/ohio-charters/hamc-akron/",
+          "description": "Akron dates its charter to 2014. Cleveland's charter dates to 1966.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/ohio-charters/hamc-akron/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Akron and gives 2014 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/ohio-charters/hamc-cleveland/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Cleveland and gives 1966 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "cleveland-cleveland-oh",
@@ -853,7 +1423,21 @@
           "state": "oh",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Cleveland” with Ohio patch and charter page https://www.hells-angels.com/ohio-charters/hamc-cleveland/.",
-          "website": "https://www.hells-angels.com/ohio-charters/hamc-cleveland/"
+          "website": "https://www.hells-angels.com/ohio-charters/hamc-cleveland/",
+          "description": "The Cleveland charter dates to 1966.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/ohio-charters/hamc-cleveland/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Cleveland and gives 1966 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "providence-providence-ri",
@@ -862,7 +1446,21 @@
           "state": "ri",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Providence” with Rhode Island patch and charter page https://www.hells-angels.com/rhode-island-charters/hamc-providence/.",
-          "website": "https://www.hells-angels.com/rhode-island-charters/hamc-providence/"
+          "website": "https://www.hells-angels.com/rhode-island-charters/hamc-providence/",
+          "description": "The Providence charter dates to 1992.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/rhode-island-charters/hamc-providence/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Providence and gives 1992 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "charleston-charleston-sc",
@@ -871,7 +1469,31 @@
           "state": "sc",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Charleston” with South Carolina patch and charter page https://www.hells-angels.com/hamc-charleston/.",
-          "website": "https://www.hells-angels.com/hamc-charleston/"
+          "website": "https://www.hells-angels.com/hamc-charleston/",
+          "description": "The Charleston charter dates to 1976. The South Carolina roster also includes Horry County and Laurens County without a specific city.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/hamc-charleston/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Charleston and gives 1976 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/usa/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The roster pairs Horry County and Laurens County with South Carolina."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "florence-florence-sc",
@@ -880,7 +1502,21 @@
           "state": "sc",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Florence” with South Carolina patch and charter page https://www.hells-angels.com/hamc-florence/.",
-          "website": "https://www.hells-angels.com/hamc-florence/"
+          "website": "https://www.hells-angels.com/hamc-florence/",
+          "description": "The Florence charter dates to 2019.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/hamc-florence/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Florence and gives 2019 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "greenville-greenville-sc",
@@ -889,7 +1525,21 @@
           "state": "sc",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Greenville” with South Carolina patch and charter page https://www.hells-angels.com/hamc-greenville/.",
-          "website": "https://www.hells-angels.com/hamc-greenville/"
+          "website": "https://www.hells-angels.com/hamc-greenville/",
+          "description": "The Greenville charter dates to 2003.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/hamc-greenville/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Greenville and gives 2003 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "myrtle-beach-myrtle-beach-sc",
@@ -898,7 +1548,21 @@
           "state": "sc",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Myrtle Beach” with South Carolina patch and charter page https://www.hells-angels.com/hamc-myrtle-beach/.",
-          "website": "https://www.hells-angels.com/hamc-myrtle-beach/"
+          "website": "https://www.hells-angels.com/hamc-myrtle-beach/",
+          "description": "The Myrtle Beach charter dates to 2004.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/hamc-myrtle-beach/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Myrtle Beach and gives 2004 as its establishment year."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "rock-hill-rock-hill-sc",
@@ -907,7 +1571,31 @@
           "state": "sc",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Rock Hill” with South Carolina patch and charter page https://www.hells-angels.com/hamc-rock-hill/.",
-          "website": "https://www.hells-angels.com/hamc-rock-hill/"
+          "website": "https://www.hells-angels.com/hamc-rock-hill/",
+          "description": "The U.S. roster and page heading both identify Rock Hill. The date on that page belongs to a sentence about Spartanburg, so Rock Hill's founding year is unclear.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/hamc-rock-hill/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The page title says Rock Hill but the establishment sentence names Spartanburg."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/usa/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "Rock Hill and Spartanburg have separate entries in South Carolina."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "spartanburg-spartanburg-sc",
@@ -916,7 +1604,31 @@
           "state": "sc",
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Spartanburg” with South Carolina patch and charter page https://www.hells-angels.com/hamc-spartanburg/.",
-          "website": "https://www.hells-angels.com/hamc-spartanburg/"
+          "website": "https://www.hells-angels.com/hamc-spartanburg/",
+          "description": "Spartanburg's own page gives 2010. A second reference on the Rock Hill page gives 2012 for Spartanburg, so the club's published dates disagree.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.hells-angels.com/hamc-spartanburg/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The charter page identifies Spartanburg and gives 2010 as its establishment year."
+              ]
+            },
+            {
+              "url": "https://www.hells-angels.com/hamc-rock-hill/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The Rock Hill page attributes 2012 to Spartanburg, conflicting with Spartanburg's own page."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "seattle-seattle-wa",
@@ -926,57 +1638,94 @@
           "sourceUrl": "https://www.hells-angels.com/usa/",
           "evidence": "Official USA roster lists “HAMC Seattle” with Washington patch and charter page https://www.hells-angels.com/washington-charters/hamc-seattle/.",
           "website": "https://www.hells-angels.com/washington-charters/hamc-seattle/",
-          "description": "Hells Angels lists its Seattle, Washington charter as established in 2016. The charter's public calendar advertised a 2025 Winter Bash collecting toys for Stephanie's Lifeline Hope and a 2026 tenth-anniversary event.",
+          "description": "Seattle's charter dates to 2016. Its calendar advertised a toy collection in November 2025 and a tenth anniversary event in October 2026.",
           "descriptionEvidence": [
             {
               "url": "https://www.hells-angels.com/washington-charters/hamc-seattle/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Official parent charter page identifies Seattle, Washington and establishment in 2016."
+                "The charter page identifies Seattle and gives 2016 as its establishment year."
               ]
             },
             {
               "url": "https://www.hellsangelsseattle.com/events",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Charter calendar advertises a 2025 toy-collection Winter Bash and a 2026 tenth-anniversary event; attendance and completion are not independently verified."
+                "The public events archive lists a November 2025 winter toy collection and an October 2026 tenth anniversary event."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         }
       ],
-      "website": "https://www.hells-angels.com/"
+      "website": "https://www.hells-angels.com/",
+      "stateCoverage": [
+        {
+          "state": "hi",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA roster associates Hawaii and Nomads Hawaii with Hawaii. The charter names establish a state association only."
+        },
+        {
+          "state": "id",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA roster associates Nomads Idaho with Idaho. The charter names establish a state association only."
+        },
+        {
+          "state": "md",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA roster associates Nomads Maryland with Maryland. The charter names establish a state association only."
+        },
+        {
+          "state": "mi",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA roster associates Nomads Michigan with Michigan. The charter names establish a state association only."
+        },
+        {
+          "state": "nd",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA roster associates Nomads North Dakota with North Dakota. The charter names establish a state association only."
+        },
+        {
+          "state": "va",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA roster associates Beachside and Nomads Virginia with Virginia. The charter names establish a state association only."
+        },
+        {
+          "state": "wy",
+          "sourceUrl": "https://www.hells-angels.com/usa/",
+          "evidence": "The USA roster associates Nomads Wyoming with Wyoming. The charter names establish a state association only."
+        }
+      ]
     },
     {
       "slug": "mongols-mc",
       "name": "Mongols Motorcycle Club",
       "short": "Mongols MC",
       "about": [
-        "The Mongols Motorcycle Club was founded on December 5, 1969, in Montebello, California.",
-        "The club's history identifies the first group as the So Cal Chapter and describes later expansion across the United States and abroad."
+        "The Mongols MC directory names 28 U.S. states, including California, Texas and Florida. It gives each state a single entry without listing cities or the number of local chapters.",
+        "The club's history gives more detail about California. It dates the original So Cal chapter to December 5, 1969, in Montebello. It also describes early chapters in Los Angeles, San Diego, Bakersfield and Long Beach, along with two named for valleys."
       ],
       "sources": [
         {
-          "url": "https://mongolnation.com/about-us/",
-          "checkedAt": "2026-11-01",
-          "notes": "Official history gives founding date, Montebello origin and early city chapters."
+          "url": "https://mongolnation.com/chapters/",
+          "checkedAt": "2026-12-29",
+          "notes": "The United States section lists 28 states. The worldwide section repeats USA as one country. No U.S. cities or chapter counts appear in the state list."
         },
         {
-          "url": "https://mongolnation.com/chapters/",
-          "checkedAt": "2026-11-01",
-          "notes": "Official current public roster lists 28 states, not city chapter names."
+          "url": "https://mongolnation.com/about-us/",
+          "checkedAt": "2026-12-29",
+          "notes": "The club gives a December 5, 1969 start in Montebello with the So Cal chapter. Its description of the first five years names four cities and two valleys, including the historical labels Dago, S.G.V. and S.F.V."
         }
       ],
       "coverageNotes": [
-        "The official directory lists U.S. states rather than cities. No state has been converted to a capital city, and founding locations have not been treated as current chapters.",
-        "City-level chapter coverage is pending. This does not mean the organization has no chapters."
+        "Looking for Dago, SGV or SFV? The club uses those names for San Diego, the San Gabriel Valley and the San Fernando Valley in its early history. Its California entry lists no individual chapters.",
+        "The state links below show where the club reports chapters. The history alone cannot establish whether any of the early local groups still uses the same name or operates in the same place."
       ],
       "chapters": [],
       "website": "https://mongolnation.com/",
@@ -1128,25 +1877,40 @@
       "name": "Outlaws Motorcycle Club",
       "short": "Outlaws MC",
       "about": [
-        "The Outlaws Motorcycle Club traces its beginnings to McCook, Illinois, in 1935.",
-        "The club's history records the formation of the American Outlaws Association in 1965 and its first chapter outside the United States in Canada in 1977.",
-        "Its official worldwide directory organizes United States chapters by state alongside chapters in other countries."
+        "The U.S. section of the Outlaws MC worldwide roster has 141 entries under 24 states. We matched 116 chapter names to 113 cities and towns. Atlanta, Chicago and Detroit each have two named entries.",
+        "The club traces its start to McCook, Illinois, in 1935 and its move to Chicago to 1950. Its history describes a split into three Chicago groups in 1995. Today's roster names Chicago Northside and Chicago Southside."
       ],
       "sources": [
         {
-          "url": "http://www.outlawsmcworld.com/history.htm",
-          "checkedAt": "2026-11-01",
-          "notes": "Official history: McCook establishment in 1935; AOA formed January 1, 1965; first chapter outside USA in Canada, 1977."
+          "url": "http://www.outlawsmcworld.com/chapter.htm",
+          "checkedAt": "2026-12-29",
+          "notes": "Reviewed all 141 U.S. entries under 24 state headings. Matched 116 distinct chapter names to 113 cities or towns in 22 states. New Hampshire and Virginia repeat only their state names. The roster provided no clear publication date in this review."
         },
         {
-          "url": "http://www.outlawsmcworld.com/chapter.htm",
-          "checkedAt": "2026-11-01",
-          "notes": "Official worldwide roster; footer Last Update October-19-2026. All included rows directly listed under USA and state. City labels are chapter associations, not verified clubhouse municipalities. No street addresses provided."
+          "url": "http://www.outlawsmcworld.com/history.htm",
+          "checkedAt": "2026-12-29",
+          "notes": "Club history records the 1935 McCook origin, 1950 move to Chicago, Milwaukee in 1964 and the 1995 Chicago split into three named groups."
+        },
+        {
+          "url": "http://www.outlawsmcworld.com/news.htm",
+          "checkedAt": "2026-12-29",
+          "notes": "Dated public chapter announcements since 2006. Prospective announcements and historical names alone do not establish current status or cities."
+        },
+        {
+          "url": "http://www.outlawsmcworld.com/news1.htm",
+          "checkedAt": "2026-12-29",
+          "notes": "Archived chapter announcements for 2003–2005. The Treasure Coast announcement is dated November 2005 and does not supply a city."
+        },
+        {
+          "url": "https://outlawsmcnorway.no/chapters/",
+          "checkedAt": "2026-12-29",
+          "notes": "The club's Norway directory uses different status labels for some U.S. entries, including Lenoir and Lima. The worldwide directory supplies the displayed U.S. names."
         }
       ],
       "coverageNotes": [
-        "These are city-associated chapters listed in the club's worldwide roster, which displayed an October 19, 2026 update date when reviewed. Regional, ambiguous and prospective entries are omitted.",
-        "Distinct named chapters within the same city remain separate. A chapter name identifies its listed area, not a verified clubhouse address."
+        "New Hampshire and Virginia appear under their state names alone. The club announced a Manassas chapter in August 2006, but the current Virginia entry gives no city.",
+        "The list leaves out prospective chapters, broad areas such as Tampa Bay and names we couldn't match confidently to a city. In North Carolina, the roster spells two entries Ashboro and Ashville. We left both unresolved.",
+        "An announcement in the club's archives can explain an older name. For example, the club announced Florida's Treasure Coast chapter in November 2005, but that name is absent from the worldwide roster."
       ],
       "chapters": [
         {
@@ -1177,7 +1941,41 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Alabama: \"Dothan\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-dothan-dothan-al"
+          "existingClubSlug": "outlaws-mc-dothan-dothan-al",
+          "description": "The Alabama announcements list Dothan as prospective in August 2005 and introduce it as a chapter in March 2006.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Dothan under Alabama without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "August 2005 announcement identifies Dothan as a new prospective chapter."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "March 2006 announcement identifies Dothan as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "huntsville-huntsville-al",
@@ -1206,7 +2004,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Arkansas: \"Fayetteville\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-fayetteville-fayetteville-ar"
+          "existingClubSlug": "outlaws-mc-fayetteville-fayetteville-ar",
+          "description": "The club's November 2003 announcement places this Fayetteville chapter in Arkansas.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Fayetteville under Arkansas without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "November 2003 announcement identifies Fayetteville as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "ft-smith-fort-smith-ar",
@@ -1215,7 +2037,31 @@
           "state": "ar",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Arkansas: \"Ft. Smith\". City normalized from published label to Fort Smith.",
-          "website": "http://www.outlawsmcworld.com/"
+          "website": "http://www.outlawsmcworld.com/",
+          "description": "The club uses the abbreviation Ft. Smith in both its Arkansas roster and its August 2008 chapter announcement.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Ft. Smith under Arkansas without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "August 2008 announcement identifies Ft. Smith as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "waterbury-waterbury-ct",
@@ -1254,7 +2100,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Florida: \"Lakeland\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-lakeland-lakeland-fl"
+          "existingClubSlug": "outlaws-mc-lakeland-lakeland-fl",
+          "description": "The club announced a new chapter in Lakeland, Florida, in July 2022.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Lakeland under Florida without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "July 2022 announcement identifies Lakeland, Florida as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "miami-miami-fl",
@@ -1303,7 +2173,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Florida: \"Pensacola\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-pensacola-pensacola-fl"
+          "existingClubSlug": "outlaws-mc-pensacola-pensacola-fl",
+          "description": "The Florida announcement from August 2007 includes both Pensacola and West Coast. Only Pensacola names a city.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Pensacola under Florida without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "August 2007 announcement identifies Pensacola as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "st-augustine-st-augustine-fl",
@@ -1323,7 +2217,21 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Florida: \"St. Pete\". City normalized from published label to St. Petersburg.",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-st-pete-st-petersburg-fl"
+          "existingClubSlug": "outlaws-mc-st-pete-st-petersburg-fl",
+          "description": "The Florida section uses St. Pete for St. Petersburg. Tampa Bay appears separately as a regional entry.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists St. Pete under Florida without a prospective designation."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "west-palm-beach-west-palm-beach-fl",
@@ -1362,7 +2270,21 @@
           "state": "ga",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Georgia: \"East Atlanta\". City normalized from published label to Atlanta.",
-          "website": "http://www.outlawsmcworld.com/"
+          "website": "http://www.outlawsmcworld.com/",
+          "description": "The club lists Atlanta and East Atlanta separately under Georgia. Both appear under Atlanta in the city count.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists East Atlanta under Georgia without a prospective designation."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "buford-buford-ga",
@@ -1371,7 +2293,31 @@
           "state": "ga",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Georgia: \"Buford\".",
-          "website": "http://www.outlawsmcworld.com/"
+          "website": "http://www.outlawsmcworld.com/",
+          "description": "The December 2020 announcement called Buford prospective. The worldwide directory now lists Buford without that label.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Buford under Georgia without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "December 2020 announcement identifies Buford, Georgia as a new prospective chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "macon-macon-ga",
@@ -1381,7 +2327,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Georgia: \"Macon\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-macon-macon-ga"
+          "existingClubSlug": "outlaws-mc-macon-macon-ga",
+          "description": "Macon appears in the club's April 2003 chapter announcements for Georgia.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Macon under Georgia without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "April 2003 announcement identifies Macon as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "savannah-savannah-ga",
@@ -1401,7 +2371,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Georgia: \"Waycross\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-waycross-waycross-ga"
+          "existingClubSlug": "outlaws-mc-waycross-waycross-ga",
+          "description": "The February 2021 notice introduced Waycross as prospective. That qualifier is absent from the Georgia roster today.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Waycross under Georgia without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "February 2021 announcement identifies Waycross, Georgia as a new prospective chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "alton-alton-il",
@@ -1411,7 +2405,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Illinois: \"Alton\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-alton-alton-il"
+          "existingClubSlug": "outlaws-mc-alton-alton-il",
+          "description": "The club announced Alton under Illinois in August 2003.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Alton under Illinois without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "August 2003 announcement identifies Alton as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "centralia-centralia-il",
@@ -1439,7 +2457,31 @@
           "state": "il",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Illinois: \"Chicago Southside\". City normalized from published label to Chicago.",
-          "website": "http://www.outlawsmcworld.com/"
+          "website": "http://www.outlawsmcworld.com/",
+          "description": "The club's 1995 account identifies Southside as its mother chapter. It also names Westside, which is absent from the current Illinois roster.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Chicago Southside under Illinois without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/history.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The 1995 entry distinguishes the Southside mother chapter, Westside and Northside."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "decatur-decatur-il",
@@ -1488,7 +2530,32 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Illinois: \"Kankakee\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-kankakee-kankakee-il"
+          "existingClubSlug": "outlaws-mc-kankakee-kankakee-il",
+          "description": "The Illinois notices identify Kankakee as prospective in February 2006 and announce it as a new chapter that August.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Kankakee under Illinois without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "February 2006 announcement identifies Kankakee as a new prospective chapter.",
+                "August 2006 announcement identifies Kankakee as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "peoria-peoria-il",
@@ -1529,20 +2596,30 @@
           "evidence": "Official worldwide chapter directory, USA section, Indiana: \"Anderson\".",
           "website": "http://www.outlawsmcworld.com/",
           "existingClubSlug": "outlaws-mc-anderson-anderson-in",
-          "description": "The Outlaws MC worldwide directory lists Anderson among its Indiana chapters.",
+          "description": "The January 2020 chapter announcement specifies Anderson, Indiana.",
           "descriptionEvidence": [
             {
               "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "USA Indiana section lists Anderson; footer gives the roster update date."
+                "The USA roster lists Anderson under Indiana without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "January 2020 announcement identifies Anderson, Indiana as a new chapter."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "angola-angola-in",
@@ -1551,21 +2628,7 @@
           "state": "in",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Indiana: \"Angola\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide directory lists Angola among its Indiana chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Indiana section lists Angola; footer gives the roster update date."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "ft-wayne-fort-wayne-in",
@@ -1574,21 +2637,7 @@
           "state": "in",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Indiana: \"Ft. Wayne\". City normalized from published label to Fort Wayne.",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide directory lists Ft. Wayne among its Indiana chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Indiana section lists Ft. Wayne; footer gives the roster update date."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "gary-gary-in",
@@ -1598,21 +2647,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Indiana: \"Gary\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-gary-gary-in",
-          "description": "The Outlaws MC worldwide directory lists Gary among its Indiana chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Indiana section lists Gary; footer gives the roster update date."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-gary-gary-in"
         },
         {
           "id": "indianapolis-indianapolis-in",
@@ -1622,21 +2657,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Indiana: \"Indianapolis\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-indianapolis-indianapolis-in",
-          "description": "The Outlaws MC worldwide directory lists Indianapolis among its Indiana chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Indiana section lists Indianapolis; footer shows October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-indianapolis-indianapolis-in"
         },
         {
           "id": "kokomo-kokomo-in",
@@ -1645,21 +2666,7 @@
           "state": "in",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Indiana: \"Kokomo\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide directory lists Kokomo among its Indiana chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Indiana section lists Kokomo; footer shows October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "marion-marion-in",
@@ -1668,21 +2675,7 @@
           "state": "in",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Indiana: \"Marion\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide directory lists Marion among its Indiana chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Indiana section lists Marion; footer shows October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "bowling-green-bowling-green-ky",
@@ -1691,21 +2684,7 @@
           "state": "ky",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Kentucky: \"Bowling Green\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide chapter directory lists Bowling Green among its Kentucky chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "The Kentucky section lists Bowling Green; footer says last updated October 19, 2026."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "louisville-louisville-ky",
@@ -1715,21 +2694,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Kentucky: \"Louisville\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-louisville-louisville-ky",
-          "description": "The Outlaws MC worldwide directory lists Louisville among its Kentucky chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Kentucky section lists Louisville; footer records October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-louisville-louisville-ky"
         },
         {
           "id": "boston-boston-ma",
@@ -1739,21 +2704,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Massachusetts: \"Boston\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-boston-boston-ma",
-          "description": "The Outlaws Motorcycle Club’s worldwide chapter directory lists Boston, Massachusetts.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Boston under Massachusetts; the roster itself gives no activity date."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-boston-boston-ma"
         },
         {
           "id": "brockton-brockton-ma",
@@ -1762,21 +2713,7 @@
           "state": "ma",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Massachusetts: \"Brockton\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "Outlaws Motorcycle Club lists a Brockton chapter in Massachusetts. Federal reporting also identified Brockton and East Bridgewater chapters in 2020.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Brockton under Massachusetts; the roster itself gives no activity date."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "framingham-framingham-ma",
@@ -1787,20 +2724,30 @@
           "evidence": "Official worldwide chapter directory, USA section, Massachusetts: \"Framingham\".",
           "website": "http://www.outlawsmcworld.com/",
           "existingClubSlug": "outlaws-mc-framingham-framingham-ma",
-          "description": "The Outlaws Motorcycle Club’s worldwide chapter roster lists Framingham, Massachusetts.",
+          "description": "The club announced Framingham as a Massachusetts chapter in January 2019.",
           "descriptionEvidence": [
             {
               "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Lists Framingham under Massachusetts; the roster itself gives no activity date."
+                "The USA roster lists Framingham under Massachusetts without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "January 2019 announcement identifies Framingham, Massachusetts as a new chapter."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "middleboro-middleboro-ma",
@@ -1810,21 +2757,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Massachusetts: \"Middleboro\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-middleboro-middleboro-ma",
-          "description": "The Outlaws Motorcycle Club’s worldwide chapter roster lists Middleboro, Massachusetts.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Middleboro under Massachusetts; the roster itself gives no activity date."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-middleboro-middleboro-ma"
         },
         {
           "id": "newport-newport-me",
@@ -1852,21 +2785,7 @@
           "state": "mi",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Michigan: \"Battle Creek\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide chapter directory lists Battle Creek among its Michigan chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Michigan section lists Battle Creek; footer records October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "bay-city-bay-city-mi",
@@ -1876,21 +2795,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Michigan: \"Bay City\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-bay-city-bay-city-mi",
-          "description": "The Outlaws MC worldwide chapter directory lists Bay City among its Michigan chapters. Local reporting also identified a Bay City chapter in 2025.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Michigan section lists Bay City; footer records October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-bay-city-bay-city-mi"
         },
         {
           "id": "big-rapids-big-rapids-mi",
@@ -1899,21 +2804,7 @@
           "state": "mi",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Michigan: \"Big Rapids\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide chapter directory lists Big Rapids among its Michigan chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "USA Michigan section lists Big Rapids; footer records October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "detroit-eastside-detroit-mi",
@@ -1922,21 +2813,7 @@
           "state": "mi",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Michigan: \"Detroit Eastside\". City normalized from published label to Detroit.",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide directory lists Detroit Eastside among its Michigan chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Michigan section lists Detroit Eastside; footer records October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "detroit-westside-detroit-mi",
@@ -1946,20 +2823,20 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Michigan: \"Detroit Westside\". City normalized from published label to Detroit.",
           "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide directory lists Detroit Westside among its Michigan chapters.",
+          "description": "The Michigan roster gives Detroit Eastside and Detroit Westside their own entries. The two names count toward one city.",
           "descriptionEvidence": [
             {
               "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Michigan section lists Detroit Westside; footer records October 19, 2026 update."
+                "The USA roster lists Detroit Westside under Michigan without a prospective designation."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "muskegon-muskegon-mi",
@@ -1968,21 +2845,7 @@
           "state": "mi",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Michigan: \"Muskegon\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide directory lists Muskegon among its Michigan chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Michigan section lists Muskegon; footer records October 19, 2026 update."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "joplin-joplin-mo",
@@ -1992,7 +2855,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Missouri: \"Joplin\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-joplin-joplin-mo"
+          "existingClubSlug": "outlaws-mc-joplin-joplin-mo",
+          "description": "Joplin appears in the February 2011 announcement for Missouri.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Joplin under Missouri without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "February 2011 announcement identifies Joplin-Missouri as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "albemarle-albemarle-nc",
@@ -2001,21 +2888,7 @@
           "state": "nc",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Albemarle\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide chapter directory lists Albemarle, North Carolina.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Albemarle in North Carolina."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "charlotte-charlotte-nc",
@@ -2025,31 +2898,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Charlotte\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-charlotte-charlotte-nc",
-          "description": "The Outlaws MC worldwide chapter directory lists a Charlotte, North Carolina, chapter. Local reporting also named Charlotte among the club’s North Carolina chapters in 2010.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Charlotte under North Carolina, distinct from Charlotte County, Florida."
-              ]
-            },
-            {
-              "url": "https://www.wsoctv.com/news/local-atf-raids-part-of-sweeping-investigation-int/223072552/",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Names an Outlaws Charlotte chapter in 2010; no individual details or allegations reproduced."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-charlotte-charlotte-nc"
         },
         {
           "id": "concord-concord-nc",
@@ -2059,21 +2908,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Concord\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-concord-concord-nc",
-          "description": "The Outlaws MC worldwide chapter directory lists a Concord, North Carolina, chapter.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Concord under North Carolina; supplies no chapter-specific activities."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-concord-concord-nc"
         },
         {
           "id": "hickory-hickory-nc",
@@ -2083,31 +2918,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Hickory\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-hickory-hickory-nc",
-          "description": "The Outlaws MC worldwide directory lists a Hickory, North Carolina, chapter. A 2010 local report also identified Hickory among the club’s North Carolina chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Hickory under North Carolina."
-              ]
-            },
-            {
-              "url": "https://www.wsoctv.com/news/local-atf-raids-part-of-sweeping-investigation-int/223072552/",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Names Hickory among North Carolina chapters in 2010; personal details and allegations excluded."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-hickory-hickory-nc"
         },
         {
           "id": "kings-mountain-kings-mountain-nc",
@@ -2116,21 +2927,7 @@
           "state": "nc",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Kings Mountain\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide chapter directory lists Kings Mountain, North Carolina.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Kings Mountain in North Carolina."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "lenoir-lenoir-nc",
@@ -2141,30 +2938,30 @@
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Lenoir\".",
           "website": "http://www.outlawsmcworld.com/",
           "existingClubSlug": "outlaws-mc-lenoir-lenoir-nc",
-          "description": "The Outlaws MC worldwide directory lists a Lenoir, North Carolina, chapter. A separate Outlaws chapter directory lists Lenoir as prospective.",
+          "description": "The worldwide roster lists Lenoir without a qualifier. The club's Norway directory labels Lenoir prospective. The two sources leave its status uncertain.",
           "descriptionEvidence": [
             {
               "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Lists Lenoir under North Carolina without a prospective label."
+                "The USA roster lists Lenoir under North Carolina without a prospective designation."
               ]
             },
             {
               "url": "https://outlawsmcnorway.no/chapters/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Lists Lenoir as prospective; the relative currency of the two rosters is uncertain."
+                "The U.S. section under North Carolina labels Lenoir prospective."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "lexington-lexington-nc",
@@ -2174,31 +2971,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Lexington\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-lexington-lexington-nc",
-          "description": "The Outlaws MC worldwide chapter directory lists a Lexington, North Carolina, chapter. A local 2010 report also identified Lexington among the club’s North Carolina chapters.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Lexington in North Carolina, distinct from the Bluegrass/Lexington area in Kentucky."
-              ]
-            },
-            {
-              "url": "https://www.wsoctv.com/news/local-atf-raids-part-of-sweeping-investigation-int/223072552/",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Names the Lexington North Carolina chapter in 2010; no member or legal allegations reproduced."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-lexington-lexington-nc"
         },
         {
           "id": "monroe-monroe-nc",
@@ -2208,21 +2981,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Monroe\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-monroe-monroe-nc",
-          "description": "The Outlaws MC worldwide chapter directory lists a Monroe, North Carolina, chapter.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Monroe under North Carolina without specific local event information."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-monroe-monroe-nc"
         },
         {
           "id": "shelby-shelby-nc",
@@ -2232,21 +2991,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Shelby\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-shelby-shelby-nc",
-          "description": "The Outlaws MC worldwide chapter directory lists a Shelby, North Carolina, chapter.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Shelby under North Carolina."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-shelby-shelby-nc"
         },
         {
           "id": "statesville-statesville-nc",
@@ -2256,21 +3001,7 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Statesville\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-statesville-statesville-nc",
-          "description": "The Outlaws MC worldwide chapter directory lists a Statesville, North Carolina, chapter.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Statesville under North Carolina."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "existingClubSlug": "outlaws-mc-statesville-statesville-nc"
         },
         {
           "id": "waxhaw-waxhaw-nc",
@@ -2279,21 +3010,7 @@
           "state": "nc",
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, North Carolina: \"Waxhaw\".",
-          "website": "http://www.outlawsmcworld.com/",
-          "description": "The Outlaws MC worldwide chapter directory lists Waxhaw, North Carolina.",
-          "descriptionEvidence": [
-            {
-              "url": "http://www.outlawsmcworld.com/chapter.htm",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Lists Waxhaw in North Carolina."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "http://www.outlawsmcworld.com/"
         },
         {
           "id": "buffalo-buffalo-ny",
@@ -2313,7 +3030,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, New York: \"Niagara Falls\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-niagara-falls-niagara-falls-ny"
+          "existingClubSlug": "outlaws-mc-niagara-falls-niagara-falls-ny",
+          "description": "The club announced Niagara Falls in its U.S. section in January 2013. The worldwide roster places it in New York.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Niagara Falls under New York without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "January 2013 announcement identifies Niagara Falls as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "silver-creek-silver-creek-ny",
@@ -2392,7 +3133,41 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Ohio: \"Lima\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-lima-lima-oh"
+          "existingClubSlug": "outlaws-mc-lima-lima-oh",
+          "description": "The June 2021 notice describes Lima, Ohio, as prospective. The Norway directory still uses that label, while the worldwide roster omits it.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Lima under Ohio without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "June 2021 announcement identifies Lima, Ohio as a new prospective chapter."
+              ]
+            },
+            {
+              "url": "https://outlawsmcnorway.no/chapters/",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The Norway site's Ohio list marks Lima prospective."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "middletown-middletown-oh",
@@ -2442,7 +3217,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Ohio: \"Youngstown\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-youngstown-youngstown-oh"
+          "existingClubSlug": "outlaws-mc-youngstown-youngstown-oh",
+          "description": "The August 2021 U.S. announcement identifies Youngstown as a new Ohio chapter.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Youngstown under Ohio without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "August 2021 announcement identifies Youngstown (Ohio) as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "ardmore-ardmore-ok",
@@ -2452,7 +3251,32 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Oklahoma: \"Ardmore\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-ardmore-ardmore-ok"
+          "existingClubSlug": "outlaws-mc-ardmore-ardmore-ok",
+          "description": "Ardmore and Tulsa both appear in the club's October 2008 Oklahoma announcements.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Ardmore under Oklahoma without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "October 2008 announcement identifies Ardmore as a new chapter.",
+                "October 2008 announcement identifies Tulsa as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "lawton-lawton-ok",
@@ -2492,7 +3316,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Pennsylvania: \"Erie\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-erie-erie-pa"
+          "existingClubSlug": "outlaws-mc-erie-erie-pa",
+          "description": "The U.S. news archive names Erie in December 2018. The roster places the chapter under Pennsylvania.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Erie under Pennsylvania without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "December 2018 announcement identifies Erie as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "farrell-farrell-pa",
@@ -2512,7 +3360,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Pennsylvania: \"Johnstown\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-johnstown-johnstown-pa"
+          "existingClubSlug": "outlaws-mc-johnstown-johnstown-pa",
+          "description": "The club's Pennsylvania announcements include Johnstown in August 2003.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Johnstown under Pennsylvania without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "August 2003 announcement identifies Johnstown as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "new-castle-new-castle-pa",
@@ -2522,7 +3394,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Pennsylvania: \"New Castle\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-new-castle-new-castle-pa"
+          "existingClubSlug": "outlaws-mc-new-castle-new-castle-pa",
+          "description": "The June 2016 announcement specifies New Castle, Pennsylvania.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists New Castle under Pennsylvania without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "June 2016 announcement identifies New Castle - Pennsylvania as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "philadelphia-philadelphia-pa",
@@ -2532,7 +3428,41 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Pennsylvania: \"Philadelphia\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-philadelphia-philadelphia-pa"
+          "existingClubSlug": "outlaws-mc-philadelphia-philadelphia-pa",
+          "description": "The club listed Philadelphia as prospective in November 2005. Its May 2006 notice announced the Pennsylvania chapter.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Philadelphia under Pennsylvania without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "November 2005 announcement identifies Philadelphia PA as a new prospective chapter."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "May 2006 announcement identifies Philadelphia PA as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "scranton-scranton-pa",
@@ -2581,7 +3511,32 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Tennessee: \"Clarksville\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-clarksville-clarksville-tn"
+          "existingClubSlug": "outlaws-mc-clarksville-clarksville-tn",
+          "description": "The Tennessee notices move from a prospective listing in May 2004 to a chapter announcement in November 2004.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Clarksville under Tennessee without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "May 2004 announcement identifies Clarksville as a new prospective chapter.",
+                "November 2004 announcement identifies Clarksville as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "cookeville-cookeville-tn",
@@ -2600,7 +3555,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Tennessee: \"Jackson\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-jackson-jackson-tn"
+          "existingClubSlug": "outlaws-mc-jackson-jackson-tn",
+          "description": "The club's January 2006 announcement specifies Jackson, Tennessee.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Jackson under Tennessee without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "January 2006 announcement identifies Jackson / Tennessee as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "knoxville-knoxville-tn",
@@ -2660,7 +3639,32 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Wisconsin: \"Eau Claire\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-eau-claire-eau-claire-wi"
+          "existingClubSlug": "outlaws-mc-eau-claire-eau-claire-wi",
+          "description": "The Wisconsin archive first labels Eau Claire prospective in September 2003. A March 2004 notice names it as a new chapter.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Eau Claire under Wisconsin without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "September 2003 announcement identifies Eau Claire as a new prospective chapter.",
+                "March 2004 announcement identifies Eau Claire as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "fon-du-lac-fond-du-lac-wi",
@@ -2708,7 +3712,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Wisconsin: \"Madison\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-madison-madison-wi"
+          "existingClubSlug": "outlaws-mc-madison-madison-wi",
+          "description": "The club announced a Madison chapter in its April 2003 Wisconsin notices.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Madison under Wisconsin without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news1.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "April 2003 announcement identifies Madison as a new chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "milwaukee-milwaukee-wi",
@@ -2718,7 +3746,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Wisconsin: \"Milwaukee\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-milwaukee-milwaukee-wi"
+          "existingClubSlug": "outlaws-mc-milwaukee-milwaukee-wi",
+          "description": "The club traces Milwaukee's place in its history to July 1964, when a local riding group joined the Outlaws.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Milwaukee under Wisconsin without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/history.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The 1964 history entry records the joining of a Milwaukee club on July 4."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "oshkosh-oshkosh-wi",
@@ -2728,7 +3780,31 @@
           "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
           "evidence": "Official worldwide chapter directory, USA section, Wisconsin: \"Oshkosh\".",
           "website": "http://www.outlawsmcworld.com/",
-          "existingClubSlug": "outlaws-mc-oshkosh-oshkosh-wi"
+          "existingClubSlug": "outlaws-mc-oshkosh-oshkosh-wi",
+          "description": "The Wisconsin entry for Oshkosh appears without a qualifier today. The November 2022 announcement had described it as prospective.",
+          "descriptionEvidence": [
+            {
+              "url": "http://www.outlawsmcworld.com/chapter.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The USA roster lists Oshkosh under Wisconsin without a prospective designation."
+              ]
+            },
+            {
+              "url": "http://www.outlawsmcworld.com/news.htm",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "November 2022 announcement identifies Oshkosh, WI as a new prospective chapter."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "wausau-wausau-wi",
@@ -2741,14 +3817,26 @@
           "existingClubSlug": "outlaws-mc-wausau-wausau-wi"
         }
       ],
-      "website": "http://www.outlawsmcworld.com/"
+      "website": "http://www.outlawsmcworld.com/",
+      "stateCoverage": [
+        {
+          "state": "nh",
+          "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
+          "evidence": "The worldwide roster repeats New Hampshire under its own state heading. The entry provides no city name."
+        },
+        {
+          "state": "va",
+          "sourceUrl": "http://www.outlawsmcworld.com/chapter.htm",
+          "evidence": "The worldwide roster repeats Virginia under its own state heading. The entry provides no city name."
+        }
+      ]
     },
     {
       "slug": "pagans-mc",
       "name": "Pagan's Motorcycle Club",
       "short": "Pagan’s MC",
       "about": [
-        "Pagan's Motorcycle Club has been documented as an organization with local chapters across multiple U.S. states. The source cited here is a historical 2021 report, not a current chapter roster."
+        "We couldn't verify a current public chapter list published by Pagan's Motorcycle Club. The source below describes the organization in June 2021. It cannot establish which local groups operate today."
       ],
       "sources": [
         {
@@ -2758,8 +3846,8 @@
         }
       ],
       "coverageNotes": [
-        "A current official city-level chapter roster was not established during this review. Historical reports identify chapters but do not establish their current locations or activity.",
-        "City-level chapter coverage is pending. This does not mean the organization has no chapters."
+        "The older report uses both city and county names in New Jersey. A county can include several towns, and the report gives no current roster for any of them.",
+        "For a correction, a public club page identifying the local chapter and its city and state would help. Please leave personal details and street addresses out of the submission."
       ],
       "chapters": []
     },
@@ -2768,19 +3856,19 @@
       "name": "Sons of Silence Motorcycle Club",
       "short": "Sons of Silence",
       "about": [
-        "Sons of Silence was founded in Niwot, Colorado, in 1966.",
-        "The club's official history dates its first chapter outside Colorado to Iowa in 1968 and its first international chapter to Munich in 1998."
+        "Sons of Silence MC names 16 states in the U.S. chapter list on its About Us page. The club gives no city breakdown for those states.",
+        "The same page puts the club's start in Niwot, Colorado, in 1966. It dates the first chapter outside Colorado to Iowa in 1968 and the first chapter outside the United States to Munich in 1998."
       ],
       "sources": [
         {
           "url": "https://www.sonsofsilence.com/biography",
-          "checkedAt": "2026-11-01",
-          "notes": "Official history: 'The Sons of Silence Motorcycle Club was founded in Niwot, Colorado in 1966'; current list specifies states, not cities."
+          "checkedAt": "2026-12-29",
+          "notes": "The About Us page separately describes the Niwot origin in 1966, the Iowa chapter in 1968 and the Munich chapter in 1998. Its present-tense U.S. list contains 16 state names and omits Iowa."
         }
       ],
       "coverageNotes": [
-        "The official site lists states, without a current city-level chapter roster. Historical city lists and inaccessible social pages were not treated as current verification.",
-        "City-level chapter coverage is pending. A public Maps listing combining two clubs could not be resolved confidently and is omitted."
+        "Why is Iowa missing below? The club names Iowa in its timeline but leaves it out of the list of states where it says it has chapters today. We can't tell from that omission whether an Iowa chapter still operates.",
+        "Colorado appears in the state list. Niwot is the founding location, and the club's history does not establish a current Niwot chapter."
       ],
       "chapters": [],
       "website": "https://www.sonsofsilence.com/",
@@ -2873,8 +3961,8 @@
       "short": "Vagos MC",
       "index": false,
       "about": [
-        "Vagos Motorcycle Club traces its beginnings to San Bernardino, California, in the early 1960s.",
-        "Its published charter map identifies chapters across the western United States and in several other states."
+        "The Vagos site traces the club's beginnings to San Bernardino, California, in the early 1960s. The locations below come from an undated charter list and should be read as historical references.",
+        "Some entries pair a regional name with a specific community. The source pairs San Gabriel Valley with Azusa and Lake County with Lakeport. We kept a community only where the original label supplied it."
       ],
       "sources": [
         {
@@ -2884,14 +3972,13 @@
         },
         {
           "url": "https://www.vagosmc.com/",
-          "checkedAt": "2026-11-01",
-          "notes": "Club history paragraph supplies origin. Homepage contains unrelated pharmaceutical spam, indicating possible compromise; retain roster with caution and disclosed freshness limitation."
+          "checkedAt": "2026-12-29",
+          "notes": "The homepage repeats the early 1960s San Bernardino origin and still contains unrelated pharmaceutical content. Keep the entire domain withheld and the hub excluded from the index. The earlier city review date stays on the separate charter source."
         }
       ],
       "coverageNotes": [
-        "These locations are reported by the club's published charter map. The roster has no update date and the site displays a 2016–2017 footer; current chapter activity has not been independently confirmed.",
-        "The source homepage contains unrelated spam, raising concerns about site maintenance or compromise. Treat these as source-listed locations requiring confirmation, not a current membership or clubhouse directory.",
-        "Regional and ambiguous map labels are omitted. No street addresses or precise locations have been inferred from map markers."
+        "The site still displays a 2016–2017 copyright notice. That notice gives no reliable date for the chapter list, and we couldn't confirm which entries are current.",
+        "The homepage also contains unrelated advertising for medicines. We've withheld links to that domain while the problem persists."
       ],
       "chapters": [
         {
@@ -3001,8 +4088,8 @@
         },
         {
           "id": "el-dorado-placer-empire-el-dorado-ca",
-          "name": "El dorado Placer Empire",
-          "city": "El dorado",
+          "name": "El Dorado Placer Empire",
+          "city": "El Dorado",
           "state": "ca",
           "sourceUrl": "https://www.vagosmc.com/about-us/charters",
           "evidence": "Official charter map marker title is “El dorado Placer Empire - El dorado, CA”. Source-reported locality; current activity not independently confirmed.",
@@ -3356,35 +4443,25 @@
       "name": "Warlocks Motorcycle Club (Florida)",
       "short": "Warlocks MC (Florida)",
       "about": [
-        "The Florida Warlocks trace their origins to thirteen sailors aboard USS Shangri-La in February 1967.",
-        "The club uses a Phoenix Firebird emblem, and its official history identifies the Orlando Mother Chapter as its original chapter."
+        "This directory covers the Warlocks club that uses the Phoenix Firebird emblem and calls Orlando its mother chapter. Its history traces the idea for the club to sailors aboard USS Shangri-La in February 1967.",
+        "The club's directory sometimes pairs a regional chapter name with a city. North Florida appears with Tallahassee, and CSRA appears with Augusta, Georgia. The city list uses those explicit pairings."
       ],
       "sources": [
         {
           "url": "https://www.wffw.club/history",
-          "checkedAt": "2026-11-01",
-          "notes": "Official history gives February 1967, USS Shangri-La, Phoenix Firebird and Orlando Mother Chapter."
+          "checkedAt": "2026-12-29",
+          "notes": "The club describes its start aboard USS Shangri-La in February 1967, the Phoenix Firebird emblem and its original chapter on the outskirts of Orlando."
         },
         {
           "url": "https://www.wffw.club/chapters",
           "checkedAt": "2026-11-01",
-          "notes": "Current official chapter page embeds 'Chapters Worldwide' Google My Maps, mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc."
-        },
-        {
-          "url": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc",
-          "checkedAt": "2026-11-01",
-          "notes": "Public embedded map says published March 16, 2024. Current official directory association verified; individual chapters not independently contacted."
-        },
-        {
-          "url": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
-          "checkedAt": "2026-11-01",
-          "notes": "Public map's downloadable KML was retrieved with Firecrawl, exposing chapter names and explicit city/state descriptions. Raw extracted text saved separately."
+          "notes": "The club's chapter page embeds the same public directory checked in November. The underlying directory was published March 16, 2024. On December 29, 2026 the embed identifier was rechecked without treating that as a new review of individual locations."
         }
       ],
       "coverageNotes": [
-        "This directory covers the Florida-origin Phoenix Firebird Warlocks, a separate organization from the Pennsylvania/Delaware Valley Harpy Warlocks.",
-        "Locations come from the public Google map embedded in the club's official chapter directory. The map reports a March 16, 2024 publication date; its continued presence was checked, but individual chapter activity was not independently confirmed.",
-        "County and regional labels, international entries and a conflicting Rock Hill state label are omitted. Map markers are not treated as verified clubhouse addresses."
+        "These listings cover the Florida-origin organization only. Other clubs also use the Warlocks name.",
+        "The embedded directory carries a March 16, 2024 publication date. We checked the city labels in November 2026 and confirmed in December that the club still embeds the same directory. We couldn't verify individual chapters' current activity.",
+        "We left out entries with only a county or region and an entry for Rock Hill with conflicting state information."
       ],
       "chapters": [
         {
@@ -3392,248 +4469,199 @@
           "name": "East Hartford",
           "city": "East Hartford",
           "state": "ct",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'East Hartford', description 'East Hartford, Connecticut'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "clearwater-clearwater-fl",
           "name": "Clearwater",
           "city": "Clearwater",
           "state": "fl",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Clearwater', description 'Clearwater, FL'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "melbourne-melbourne-fl",
           "name": "Melbourne",
           "city": "Melbourne",
           "state": "fl",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Melbourne', description 'Melbourne, Florida'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "orlando-orlando-fl",
           "name": "Orlando",
           "city": "Orlando",
           "state": "fl",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Orlando', description 'Orlando, Florida'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
           "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "description": "The club's history places its first chapter on the outskirts of Orlando and calls it the Orlando Mother Chapter.",
+          "descriptionEvidence": [
+            {
+              "url": "https://www.wffw.club/history",
+              "checkedAt": "2026-12-29",
+              "fields": [
+                "description"
+              ],
+              "factNotes": [
+                "The history identifies the first local chapter and its Orlando Mother Chapter name."
+              ]
+            }
+          ],
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "sebring-sebring-fl",
           "name": "Sebring",
           "city": "Sebring",
           "state": "fl",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Sebring', description 'Sebring, Florida'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "north-florida-tallahassee-fl",
           "name": "North Florida",
           "city": "Tallahassee",
           "state": "fl",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'North Florida', description 'Tallahassee, Florida'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "csra-augusta-ga",
           "name": "CSRA",
           "city": "Augusta",
           "state": "ga",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'CSRA', description 'Augusta, Georgia'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "cartersville-cartersville-ga",
           "name": "Cartersville",
           "city": "Cartersville",
           "state": "ga",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Cartersville', description 'Cartersville, Georgia'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "elkhart-elkhart-in",
           "name": "Elkhart",
           "city": "Elkhart",
           "state": "in",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Elkhart', description 'Elkhart, Indiana'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc",
-          "description": "The Florida-origin Warlocks MC’s official chapters page embeds a worldwide map that lists Elkhart, Indiana.",
-          "descriptionEvidence": [
-            {
-              "url": "https://www.wffw.club/chapters",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Embeds the Chapters Worldwide Google map with the KML map identifier."
-              ]
-            },
-            {
-              "url": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "A Chapters placemark names Elkhart, Indiana; a marker is not a verified clubhouse address or proof of current activity."
-              ]
-            }
-          ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "hibbing-hibbing-mn",
           "name": "Hibbing",
           "city": "Hibbing",
           "state": "mn",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Hibbing', description 'Hibbing, Minnesota'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "lake-george-lake-george-mn",
           "name": "Lake George",
           "city": "Lake George",
           "state": "mn",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Lake George', description 'Lake George, Minnesota'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "carey-carey-oh",
           "name": "Carey",
           "city": "Carey",
           "state": "oh",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Carey', description 'Carey, Ohio'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "lebanon-lebanon-oh",
           "name": "Lebanon",
           "city": "Lebanon",
           "state": "oh",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Lebanon', description 'Lebanon, Ohio'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "columbia-columbia-sc",
           "name": "Columbia",
           "city": "Columbia",
           "state": "sc",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Columbia', description 'Columbia, South Carolina'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "florence-florence-sc",
           "name": "Florence",
           "city": "Florence",
           "state": "sc",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Florence', description 'Florence, South Carolina'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "sumter-sumter-sc",
           "name": "Sumter",
           "city": "Sumter",
           "state": "sc",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Sumter', description 'Sumter, South Carolina'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "fredericksburg-fredericksburg-va",
           "name": "Fredericksburg",
           "city": "Fredericksburg",
           "state": "va",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Fredericksburg', description 'Fredericksburg, Virginia'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
           "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc",
-          "description": "The Florida-origin Warlocks Motorcycle Club’s chapter map identifies a Fredericksburg, Virginia chapter. In 2024, a local radio station announced a holiday toy drive by the Fredericksburg and Blue Ridge chapters to assist local families. The chapter is shown separately from Blue Ridge on the club’s map.",
+          "description": "A local radio station announced a 2024 holiday drive by the Fredericksburg and Blue Ridge chapters to help two families.",
           "descriptionEvidence": [
             {
-              "url": "https://www.wffw.club/chapters",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Official Florida-origin Warlocks chapter page embeds the club chapter map."
-              ]
-            },
-            {
-              "url": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
-              "checkedAt": "2026-11-02",
-              "fields": [
-                "description"
-              ],
-              "factNotes": [
-                "Embedded map identifies Fredericksburg, Virginia separately from Blue Ridge."
-              ]
-            },
-            {
               "url": "https://3wv.com/events/warlocks-mc-toy-drive/",
-              "checkedAt": "2026-11-02",
+              "checkedAt": "2026-12-29",
               "fields": [
                 "description"
               ],
               "factNotes": [
-                "Local radio event announcement names Fredericksburg and Blue Ridge chapters in a 2024 holiday toy drive; completion is not established."
+                "The 2024 event notice identifies Fredericksburg and Blue Ridge and describes holiday support for two families."
               ]
             }
           ],
-          "descriptionVerifiedAt": "2026-11-02"
+          "descriptionVerifiedAt": "2026-12-29"
         },
         {
           "id": "winchester-winchester-va",
           "name": "Winchester",
           "city": "Winchester",
           "state": "va",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Winchester', description 'Winchester, Virginia'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         },
         {
           "id": "martinsburg-martinsburg-wv",
           "name": "Martinsburg",
           "city": "Martinsburg",
           "state": "wv",
-          "sourceUrl": "https://www.google.com/maps/d/kml?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc&forcekml=1",
+          "sourceUrl": "https://www.wffw.club/chapters",
           "evidence": "Official website embeds the public chapter map. KML entry name 'Martinsburg', description 'Martinsburg, West Virginia'. Map published March 16, 2024; still embedded on official directory checked 2026-11-01.",
-          "website": "https://www.wffw.club/chapters",
-          "mapsUrl": "https://www.google.com/maps/d/viewer?mid=1Fm5Ihyoij5qCI5sfmD-1StnEBBc"
+          "website": "https://www.wffw.club/chapters"
         }
       ],
       "website": "https://www.wffw.club/"

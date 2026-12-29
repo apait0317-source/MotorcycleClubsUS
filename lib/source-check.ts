@@ -76,9 +76,38 @@ import type { ClubAlias } from './club-aliases';
 export function collectReviewedSourceUrls(enrichments: readonly ClubEnrichment[], aliases: readonly ClubAlias[]): string[] {
   return [...new Set([...enrichments.flatMap(entry => [
     ...entry.evidence.map(source => source.url),
-    entry.changes.website, entry.changes.discovery?.contactUrl, entry.changes.discovery?.calendarUrl,
+    entry.changes.website, entry.changes.discovery?.contactUrl, entry.changes.discovery?.eventContactUrl, entry.changes.discovery?.calendarUrl,
   ].filter((value): value is string => Boolean(value))),
     ...aliases.flatMap(alias => alias.sources.map(source => source.url))])].sort();
+}
+
+// Cover the public source lists as well as the more granular citations.
+// Same-site guide links are checked by the internal route audit instead.
+export function collectPublicationSources(
+  guides: readonly import('./guides').Guide[],
+  organizations: readonly import('./verified-chapters').VerifiedChapterOrg[],
+  directoryLinks: readonly (string | undefined)[],
+): string[] {
+  const links = [
+    ...guides.flatMap(guide => [
+      ...(guide.sources ?? []).map(source => source.url),
+      ...guide.sections.flatMap(section => (section.references ?? []).map(source => source.url)),
+    ]),
+    ...organizations.flatMap(org => [
+      org.website, ...org.sources.map(source => source.url),
+      ...org.chapters.flatMap(chapter => [
+        chapter.website, chapter.sourceUrl, chapter.mapsUrl,
+        ...(chapter.descriptionEvidence ?? []).map(source => source.url),
+      ]),
+      ...(org.stateCoverage ?? []).map(entry => entry.sourceUrl),
+    ]),
+    ...directoryLinks,
+  ];
+  return [...new Set(links.filter((link): link is string => {
+    if (!link) return false;
+    const url = URL.parse(link);
+    return !!url && ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password;
+  }))].sort();
 }
 
 // Each organization gets a single queue, even when URLs mix HTTP, HTTPS and www.

@@ -2,7 +2,12 @@ export const CLUB_KINDS = ['traditional-mc', 'riding-club', 'brand-owners', 'off
 export const RIDING_ACTIVITIES = ['road-social', 'touring', 'adventure-dual-sport', 'trail-offroad', 'racing'] as const;
 export type ClubKind = typeof CLUB_KINDS[number];
 export type RidingActivity = typeof RIDING_ACTIVITIES[number];
+// The main topic of a guest note. A reviewed entry rule or past notice
+// does not, on its own, grant permission to join a ride.
+export const GUEST_SCOPES = ['road', 'trail', 'meeting', 'event', 'invitation', 'limited', 'dated', 'past'] as const;
+export type GuestScope = typeof GUEST_SCOPES[number];
 export interface ClubDiscovery {
+  guestScope?: GuestScope;
   kind?: ClubKind;
   activities?: RidingActivity[];
   membershipEligibility?: string;
