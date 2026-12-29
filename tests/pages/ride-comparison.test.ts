@@ -53,6 +53,7 @@ test('local comparisons gate both auto and fixed ads independently of indexing',
       [await StatePage({ params: Promise.resolve({ code: 'az' }) }), 1],
     ] as const) {
       const $ = load(renderToStaticMarkup(page));
+      assert.equal($('[data-local-ads]').attr('data-local-ads'), expected ? 'eligible' : 'off');
       assert.equal($('script[src*="adsbygoogle.js"]').length, expected);
       assert.equal($('ins.adsbygoogle').length, expected);
     }

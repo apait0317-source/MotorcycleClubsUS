@@ -74,7 +74,7 @@ export default async function CityPage({ params }: PageProps) {
   const showAds = indexable && Boolean(choice) && comparisonRows.filter(row => hasGuestInformation(row.facts)).length >= 2;
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div data-local-ads={showAds ? "eligible" : "off"} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       {showAds && <AdSenseLoader />}
       <Breadcrumbs
         items={[

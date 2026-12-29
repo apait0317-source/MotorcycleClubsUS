@@ -54,6 +54,9 @@ const CONTENT_PATHS = [/^\/$/, /^\/guides\//, /^\/state\//, /^\/city\//];
 
 /** Rules for the sitemap sample. A club summary alone is insufficient for a placement. */
 export function adScriptRule(pathname, html = '') {
+  if (/^\/(state|city)\//.test(pathname) && /<div\b[^>]*\bdata-local-ads=["']off["']/i.test(html)) {
+    return 'forbidden';
+  }
   if (pathname.startsWith('/clubs/')) {
     const eligible = /<section\b[^>]*\bdata-visitor-details=["']published["']/i.test(html);
     const unit = /<ins\b[^>]*\bclass=["'][^"']*\badsbygoogle\b/i.test(html);

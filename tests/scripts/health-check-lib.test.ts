@@ -104,3 +104,11 @@ test('the sample still includes the fixed pages when the sitemap is empty', () =
   const paths = pickSample([], 'https://x.test', 20).map((u) => new URL(u).pathname);
   assert.ok(paths.includes('/contact') && paths.includes('/states'));
 });
+
+test('local pages with an explicit editorial hold must stay ad-free', () => {
+  for (const path of ['/state/tx', '/city/az/phoenix']) {
+    assert.equal(adScriptRule(path, '<div data-local-ads="off">'), 'forbidden');
+    assert.equal(adScriptRule(path, '<div data-local-ads="eligible">'), 'required');
+  }
+  assert.equal(adScriptRule('/', '<div data-local-ads="off">'), 'required');
+});
