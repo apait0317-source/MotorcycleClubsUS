@@ -78,8 +78,11 @@ test('club, city, and state pages show ads only when the page is indexable', () 
   const city = read(join(APP, 'city/[state]/[city]/page.tsx'));
   const state = read(join(APP, 'state/[code]/page.tsx'));
   assert.match(club, /\{showAds && <AdSenseLoader \/>\}/);
-  assert.match(city, /\{indexable && <AdSenseLoader \/>\}/);
-  assert.match(state, /\{indexable && <AdSenseLoader \/>\}/);
+  for (const page of [city, state]) {
+    assert.match(page, /const showAds = indexable &&/);
+    assert.match(page, /\{showAds && <AdSenseLoader \/>\}/);
+    assert.match(page, /\{showAds && <AdSlot /);
+  }
   for (const [name, src] of [['club', club], ['city', city], ['state', state]] as const) {
     const slots = src.match(/<AdSlot\b[^>]*>/g) || [];
     assert.ok(slots.length > 0, `${name} page has no AdSlot`);

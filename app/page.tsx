@@ -1,3 +1,5 @@
+import ActivityCoverage from '@/components/ActivityCoverage';
+import { toPublicComparisonRow } from '@/lib/market-projection';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -80,6 +82,8 @@ export default function HomePage() {
           <SponsorPlacement sponsor={QUARTERLY_SPONSOR} />
         </div>
       </section>
+
+      <ActivityCoverage rows={reviewed.map(toPublicComparisonRow).filter(row => row !== undefined)} />
 
       <section aria-labelledby="clubs-heading" className="bg-paper pb-12 md:pb-16">
         <div className="site-container">

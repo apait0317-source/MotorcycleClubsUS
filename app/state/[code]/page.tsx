@@ -83,10 +83,12 @@ export default async function StatePage({ params }: PageProps) {
   const chapterOrgs = getVerifiedChapterOrgsForState(code);
   // Sparse reviewed coverage carries no ads.
   const indexable = isIndexableState(state);
+  // Only monetize a local comparison with editorial context and two visitor options.
+  const showAds = indexable && intro.some(item => item.profile) && guestCount >= 2;
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-      {indexable && <AdSenseLoader />}
+      {showAds && <AdSenseLoader />}
       <Breadcrumbs items={[{ label: 'States', href: '/states' }, { label: state.name }]} />
 
       <SchemaMarkup
@@ -233,7 +235,7 @@ export default async function StatePage({ params }: PageProps) {
           </Link>
         </section>
       )}
-      {indexable && <AdSlot placement="inline" className="mt-16 mb-10" />}
+      {showAds && <AdSlot placement="inline" className="mt-16 mb-10" />}
     </div>
   );
 }

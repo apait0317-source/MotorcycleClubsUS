@@ -42,10 +42,10 @@ Data tooling is quarterly and evidence-led; see the procedure below. Discovery s
 
 1. Fixed units render only through `components/AdSlot.tsx`. Two placements exist: `inline` and `sidebar`. Each reserves a minimum height. The sidebar reserves 280px on phones and 600px from the `lg` breakpoint up.
 2. In production, `AdSlot` renders nothing until both `NEXT_PUBLIC_ADSENSE_ID` and the placement slot ID exist. Keep that. Never ship an empty ad box.
-3. Google forbids ads on pages without publisher content. Source: [Google Publisher Policies](https://support.google.com/publisherpolicies/answer/11112688). So the AdSense loader is **not** in the root layout, which also wraps the 404 page. Each content page renders `<AdSenseLoader />` itself (React hoists it into `<head>`). Content pages are home, `/states`, `/cities`, `/guides`, guide pages, and state, city, and club pages.
+3. Google forbids ads on pages without publisher content. Source: [Google Publisher Policies](https://support.google.com/publisherpolicies/answer/11112688). So the AdSense loader is **not** in the root layout, which also wraps the 404 page. Each content page renders `<AdSenseLoader />` itself (React hoists it into `<head>`). Eligible pages include home, individual guides and qualifying state, city and club pages.
 4. `/404`, `/about`, `/contact`, `/submit`, `/search`, the legal pages, and the chapter hubs (`/chapters/[org]`) never render `AdSenseLoader` or `AdSlot`. A page with an `AdSlot` must also render `AdSenseLoader`. `tests/pages/ad-placement.test.ts` enforces both.
-5. Thin pages carry no ads. State pages render the loader and the in-content units only when the page is indexable (`indexable && ...`). Club and city pages exist only when they are indexable. In-feed units appear only between cards, and a non-indexable page has too few cards to reach one.
-6. Home, `/states`, `/cities`, and `/guides` carry the loader but no fixed units. Auto ads cover them.
+5. State and city pages gate both loader and inline unit with `showAds`. Require indexability, local editorial context (a linked state introduction or a supported city comparison) and at least two profiles with guest or event information and a contact. This is a directory editorial choice. Google does not specify this count.
+6. Home carries the loader without fixed units. The navigation indexes `/states`, `/cities` and `/guides` are ad-free.
 7. Do not add click bait, "ad" lookalike affiliate blocks, or any copy that asks visitors to click ads.
 8. `app/ads.txt/route.ts` serves `/ads.txt`. The health check asserts it. Do not remove it.
 

@@ -1,3 +1,4 @@
+import RideMatch from '@/components/RideMatch';
 import ClubDiscoveryFacts from '@/components/ClubDiscoveryFacts';
 import { toPublicComparisonRow } from '@/lib/market-projection';
 import { getMarketClubs, markets } from '@/lib/markets';
@@ -413,6 +414,7 @@ export default async function ClubPage({ params }: PageProps) {
             )}
           </div>
 
+          {comparisonRow && !needsHelp && <RideMatch current={comparisonRow} />}
           {relatedClubs.length > 0 && (
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Related clubs in {club.stateName}</h2>
