@@ -28,6 +28,31 @@ export function isOrganizationQuery(query: string) {
   return organizationNames.has(rosterTerm(query));
 }
 
+// Only pair an organization with a city its own reviewed roster supports.
+// A state reference, a nearby chapter, or a legacy import is insufficient.
+type ChapterPlace = { slug: string; city: string; state: string };
+const chapterPlaces = new Map<string, ChapterPlace[]>();
+for (const org of registry.organizations) {
+  const short = organizationName(org.short);
+  const aliases = new Set([short, normalize(org.name), normalize(org.short)]);
+  if (org.name.endsWith(' Motorcycle Club')) aliases.add(short + ' mc');
+  for (const { state, city } of org.chapters) {
+    const place = normalize(city);
+    for (const name of aliases) {
+      for (const key of [name + ' ' + place, place + ' ' + name]) {
+        const rows = chapterPlaces.get(key) ?? [];
+        rows.push({ slug: org.slug, city, state });
+        chapterPlaces.set(key, rows);
+      }
+    }
+  }
+}
+
+export function chapterPlacesFor(query: string) {
+  const key = normalize(query).replace(/ (?:chapters? )?(?:in|near) /, ' ').replace(/ chapters?$/, '');
+  return chapterPlaces.get(key) ?? [];
+}
+
 // An imported name can lead to coverage at a broader level. The imported
 // city never establishes a new chapter, meeting place or profile.
 export function directoryLookups(clubs: Club[]) {
@@ -132,6 +157,7 @@ export function directoryLookups(clubs: Club[]) {
     // a local profile or turning a state mention into a city match.
     const term = rosterTerm(query);
     if (query && !term) return matches;
+    const places = chapterPlacesFor(query);
     // These legacy directories also expose state anchors, although their
     // individual entries are not standalone profiles in the city registry.
     for (const org of CHAPTER_ORGS) {
@@ -156,12 +182,20 @@ export function directoryLookups(clubs: Club[]) {
         if (named) matches = matches.filter(match => match.href !== base);
         continue;
       }
-      const codes = named ? [state] : [...new Set(local.filter(chapter =>
-        cityKey(chapter.city) === cityKey(query) || normalize(chapter.name) === term).map(chapter => chapter.state))];
+      // Preserve a complete name like "Atlanta Motorcycle Club". Treating
+      // "Atlanta" alone as the query would associate unrelated chapters.
+      const cities = places.filter(place => place.slug === org.slug && (!state || place.state === state));
+      const codes = named ? [state] : [...new Set([
+        ...cities.map(place => place.state),
+        ...local.filter(chapter => cityKey(chapter.city) === cityKey(query)
+          || normalize(chapter.name) === normalize(query)).map(chapter => chapter.state),
+      ])];
       for (const code of codes) {
         const href = base + (code ? '#state-' + code : '');
         if (!matches.some(match => match.href === href)) {
-          matches.push({ label: org.name + (code ? ' · ' + code.toUpperCase() : ''), href });
+          const city = cities.find(place => place.state === code)?.city;
+          const location = (city ? city + ', ' : '') + code.toUpperCase();
+          matches.push({ label: org.name + (code ? ' · ' + location : ''), href });
         }
       }
     }

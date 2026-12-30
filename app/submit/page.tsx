@@ -29,8 +29,8 @@ export default function SubmitPage() {
           Submit a Motorcycle Club
         </h1>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          Know a club that&apos;s not listed? Help us grow our directory by submitting
-          motorcycle clubs in your area. All submissions are reviewed before being added.
+          Share the club’s name, city and an official website or event notice. Include how a visitor can
+          reach the organizer. Leave out private home addresses and personal phone numbers.
         </p>
       </div>
 
@@ -48,9 +48,9 @@ export default function SubmitPage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
           </div>
-          <h3 className="font-semibold text-gray-900 mb-2">Quick Review</h3>
+          <h3 className="font-semibold text-gray-900 mb-2">Source review</h3>
           <p className="text-gray-600 text-sm">
-            Every submission is checked against the club&apos;s own website before it is added.
+            We look for public evidence of the group’s activities and contact details. A submission does not guarantee a listing.
           </p>
         </div>
         <div className="text-center p-6">

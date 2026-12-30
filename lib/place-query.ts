@@ -1,6 +1,6 @@
 import { cityKey } from './public-clubs';
-import { getAllStates, getMotorcycleClubs } from './data';
-import { isOrganizationQuery, lookupCity } from './directory-lookups';
+import { getAllStates, getIndexableClubs, getMotorcycleClubs } from './data';
+import { chapterPlacesFor, isOrganizationQuery, lookupCity } from './directory-lookups';
 import { getVerifiedChapterOrgs } from './verified-chapters';
 
 // Split before matching names so a comma and a state never become part of
@@ -9,6 +9,7 @@ import { getVerifiedChapterOrgs } from './verified-chapters';
 const states = getAllStates();
 const stateNames = new Map(states.flatMap(state =>
   [[state.code, state], [state.name.toLowerCase(), state]] as const));
+const profileNames = new Set(getIndexableClubs().map(club => club.State + '/' + club.name.toLowerCase()));
 const cityKeys = new Set([
   ...getMotorcycleClubs().filter(club => lookupCity(club)).map(club => club.State + '/' + cityKey(lookupCity(club))),
   ...getVerifiedChapterOrgs().flatMap(org => org.chapters.map(chapter => chapter.state + '/' + cityKey(chapter.city))),
@@ -21,12 +22,21 @@ export function placeQuery(
   const raw = input.trim().replace(/\s+/g, ' ');
   // A request for nearby groups needs a place from the rider, never an
   // inferred location. Keep literal club names such as Atlanta Motorcycle Club.
-  if (/^(?:(?:motorcycle )?clubs? )?near me$/i.test(raw)) {
+  if (/^(?:(?:(?:motorcycle|mc) )?clubs? |mcs? )?near me$/i.test(raw)) {
     return { query: '', code: selected, nearby: !selected };
   }
-  if (/^(?:list of )?(?:us |u\.s\. )?(?:motorcycle|mc) clubs(?: map| by state)?$/i.test(raw)) {
+  const nearbyName = raw.replace(/ near me$/i, '');
+  if (nearbyName !== raw) {
+    const place = splitPlace(nearbyName, selected, areaMatch);
+    return { ...place, nearby: !place.code };
+  }
+  if (/^(?:list of )?(?:us |u\.s\. )?(?:motorcycle|mc) clubs(?: map| by state| in (?:the )?(?:us|usa|united states))?$/i.test(raw)) {
     return { query: '', code: selected, browse: / map$/i.test(raw) ? 'map' : 'list' };
   }
+  const mapPlace = raw.match(/^(.+) (?:motorcycle|mc) clubs map$/i)?.[1]
+    ?? raw.match(/^(?:motorcycle|mc) clubs map (?:in )?(.+)$/i)?.[1]
+    ?? raw.match(/^(?:motorcycle|mc) clubs (?:in|near) (.+) map$/i)?.[1];
+  if (mapPlace) return { ...splitPlace(mapPlace, selected, areaMatch), browse: 'map' };
   const statePhrase = raw.replace(/ (?:motorcycle|mc) clubs$/i, '');
   // Allow “Chicago IL motorcycle clubs” without trimming an actual club name.
   if (raw !== statePhrase) {
@@ -65,7 +75,16 @@ function splitPlace(term: string, selected: string, areaMatch: (place: string, s
   if (comma > 0) {
     const suffix = stateNames.get(lower.slice(comma + 1).trim());
     if (suffix) return location(suffix, term.slice(0, comma).trim());
-  } else {
+  }
+  // Club names may themselves contain commas. Require an exact local name
+  // or a supported roster pairing before stripping an unpunctuated suffix.
+  for (const [name, state] of stateNames) {
+    if (!lower.endsWith(' ' + name)) continue;
+    const local = term.slice(0, -name.length - 1);
+    if (profileNames.has(state.code + '/' + local.toLowerCase())
+      || chapterPlacesFor(local).some(place => place.state === state.code)) return location(state, local);
+  }
+  if (comma <= 0) {
     const beforeChapter = term.replace(/ chapters?$/i, '');
     for (const [name, state] of stateNames) {
       if (lower.startsWith(name + ' ') && isOrganizationQuery(term.slice(name.length + 1))) {

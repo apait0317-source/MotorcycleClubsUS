@@ -1,18 +1,22 @@
 'use client';
 
 import FormDeliveryError from '@/components/FormDeliveryError';
+import PrivateForm from '@/components/PrivateForm';
 import { Suspense, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import PublicListingReport from '@/components/PublicListingReport';
 import { correctionPrefill } from '@/lib/contact';
 
-function ContactForm() {
+function CorrectionForm() {
   const params = useSearchParams();
-  const club = params.get('club');
-  const slug = params.get('slug');
-  const prefill = club && slug ? correctionPrefill(club, slug) : null;
+  const club = params?.get('club');
+  const slug = params?.get('slug');
+  const prefill = club && slug ? correctionPrefill(club, slug) : undefined;
+  return <ContactForm key={slug} prefill={prefill} />;
+}
 
+function ContactForm({ prefill }: { prefill?: ReturnType<typeof correctionPrefill> }) {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
   const [error, setError] = useState('');
 
@@ -62,7 +66,7 @@ function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6">
+    <PrivateForm onSubmit={handleSubmit}>
       {/* Honeypot: hidden from people, filled by bots. */}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
 
@@ -128,7 +132,7 @@ function ContactForm() {
       >
         {status === 'loading' ? 'Sending...' : 'Send Message'}
       </button>
-    </form>
+    </PrivateForm>
   );
 }
 
@@ -137,15 +141,17 @@ export default function ContactPage() {
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <h1 className="text-4xl font-bold text-gray-900 mb-4">Contact Us</h1>
       <p className="text-xl text-gray-600 mb-8">
-        Report a correction publicly or use the email form for a private removal request, question, or feedback.
+        Contact the directory about a listing, a private removal request or a question. For ride invitations
+        and membership, use the organizer’s contact link on the club profile.
       </p>
 
       <PublicListingReport />
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
         <div>
-          <Suspense fallback={<div className="h-96 bg-gray-50 rounded-xl animate-pulse" />}>
-            <ContactForm />
+          <h2 className="mb-4 text-xl font-semibold text-gray-900">Email the directory privately</h2>
+          <Suspense fallback={<ContactForm />}>
+            <CorrectionForm />
           </Suspense>
         </div>
 

@@ -337,3 +337,61 @@ test('organization searches distinguish a state listing from a national backgrou
   assert.equal(hit.directories.length, 0);
   assert.ok(hit.alternatives.some(row => row.href === '/chapters/bandidos-mc' && row.label.includes('National information only')));
 });
+
+test('near me never defaults to Maine and local map wording preserves the state', async () => {
+  for (const q of ['MC clubs near me', 'MCs near me', 'motorcycle club near me', 'motorcycle clubs near me']) {
+    const near = await search({ q });
+    assert.equal(near.nearby, true, q);
+    assert.equal(near.state, undefined);
+    assert.equal(near.total, 0);
+    const wisconsin = await search({ q, state: 'wi', guest: 'road' });
+    assert.equal(wisconsin.error, '', q);
+    assert.ok(wisconsin.clubs.length && wisconsin.clubs.every(c => c.State === 'wi' && c.guestScope === 'road'));
+  }
+  const national = await search({ q: 'Outlaws near me' });
+  assert.equal(national.nearby, true);
+  assert.ok(national.directories.some(r => r.href === '/chapters/outlaws-mc'));
+  const local = await search({ q: 'Outlaws near me', state: 'fl' });
+  assert.ok(local.directories.some(r => r.href === '/chapters/outlaws-mc#state-fl'));
+  for (const q of ['FL motorcycle clubs map', 'motorcycle clubs map Florida', 'motorcycle clubs in Florida map']) {
+    const result = await search({ q });
+    assert.equal(result.browse, 'map', q);
+    assert.equal(result.state?.code, 'fl', q);
+    assert.ok(result.total > 0 && result.clubs.every(c => c.State === 'fl'), q);
+  }
+  assert.equal((await search({ q: 'Motorcycle clubs in the US' })).browse, 'list');
+  assert.equal((await search({ q: 'Motorcycle clubs in ME' })).state?.code, 'me');
+});
+
+test('a chapter query can combine an organization with a sourced city in either order', async () => {
+  for (const org of getVerifiedChapterOrgs()) {
+    const entries = org.chapters.filter(c => c.city);
+    if (!entries.length) continue;
+    const entry = entries.at(-1)!;
+    for (const q of [org.short + ' ' + entry.city, entry.city + ' ' + org.short,
+      org.name + ' in ' + entry.city + ', ' + entry.state, org.short + ' ' + entry.city + ' ' + entry.state]) {
+      const result = await search({ q });
+      assert.ok(result.directories.some(r => r.href === '/chapters/' + org.slug + '#state-' + entry.state), q);
+    }
+  }
+  for (const q of ['Outlaws MC Miami', 'Miami Outlaws', 'Outlaws chapters in Miami, FL']) {
+    const match = await search({ q });
+    assert.deepEqual(match.directories.map(r => r.href), ['/chapters/outlaws-mc#state-fl'], q);
+  }
+  assert.equal((await search({ q: 'Outlaws MC Miami', state: 'wi' })).directories.length, 0);
+  assert.equal((await search({ q: 'Outlaws MC Miami', guest: 'road' })).directories.length, 0);
+  assert.equal((await search({ q: 'Outlaws MC Dalton GA' })).directories.length, 0);
+  assert.equal((await search({ q: 'Bandidos MC Miami, FL' })).directories.length, 0);
+});
+
+test('full club names and postal codes do not imply other organizations in that city', async () => {
+  for (const [name, state] of [['Atlanta Motorcycle Club', 'ga'], ['Madison Motorcycle Club', 'wi'],
+    ['Daytona 200 Motorcycle Club', 'fl'], ['Razorback Riders', 'ar']]) {
+    for (const q of [name, name + ' ' + state.toUpperCase(), name + ', ' + state]) {
+      const result = await search({ q });
+      assert.ok(result.clubs.some(club => club.State === state && club.name === name), q);
+      assert.equal(result.directories.some(d => d.href.startsWith('/chapters/')), false, q);
+    }
+  }
+  assert.equal((await search({ q: 'Miami Motorcycle Club' })).directories.length, 0);
+});

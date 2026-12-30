@@ -99,14 +99,14 @@ export default function SearchResults({ clubs, entries, directories, alternative
         </nav>
       )}
       {state && query && !error && !locationInQuery && <p className="mb-2 text-sm text-gray-700">The state filter uses the club’s listed location. Search all states to include organizers based across a state line.</p>}
-      {nearby && !error && (guest || activity) && (
+      {nearby && !error && (guest || activity || query) && (
         <p className="mb-3 max-w-xl rounded border-l-4 border-amber-700 bg-amber-50 p-3">
           <strong>Showing nationwide results.</strong> To find nearby clubs, enter a city or choose a state.
           We don’t use your device location.
         </p>
       )}
       <p className="mb-3 break-words">
-        {error ? error : nearby && !guest && !activity ? (
+        {error ? error : nearby && !guest && !activity && !query ? (
           <>To find nearby clubs, enter a city or choose a state. We don’t use your device location.</>
         ) : !total && directories.length ? (
           <>See the chapter and regional matches below{query ? ' for “' + query + '”' : ''}.</>
