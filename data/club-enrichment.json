@@ -24431,23 +24431,86 @@
     "expectedName": "Arrowhead Enduro Club",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://www.arrowheadenduroclub.org/"
+      "description": "Arrowhead Enduro Club maintains two singletrack areas near Two Harbors, Minnesota. Riders can reach Alger Grade and London Crossing by dirt bike along roughly six miles of the Wild Country ATV trail between them. The two areas can have different opening dates because only Alger Grade depends on access from the ATV trail.",
+      "website": "https://www.arrowheadenduroclub.org/",
+      "location": {
+        "city": "Two Harbors",
+        "state": "mn"
+      },
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "trail-offroad"
+        ],
+        "ridingArea": "Alger Grade and London Crossing are in Lake County near Two Harbors. Expect riders in both directions.",
+        "bikeRequirements": "The club calls for a valid trail sticker and a spark arrestor. Check the Minnesota rules linked in its FAQ.",
+        "guestParticipation": "New to the trails? Email the club to ask if someone can show you around. Confirm a time and trailhead before traveling.",
+        "guestScope": "trail",
+        "contactUrl": "https://www.arrowheadenduroclub.org/contact",
+        "contactGuidance": "Ask which trail is open and whether a volunteer is available to ride with you."
+      }
     },
     "evidence": [
       {
         "url": "https://www.arrowheadenduroclub.org/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-31",
         "fields": [
           "website",
-          "listingStatus"
+          "listingStatus",
+          "location",
+          "discovery.kind",
+          "discovery.activities",
+          "description"
         ],
         "factNotes": [
-          "Describes dirt-bike riding and management of Alger Grade and London trails near Two Harbors."
+          "The club identifies itself as a dirt bike group.",
+          "It manages the Alger Grade and London systems.",
+          "Both systems are near Two Harbors in Minnesota."
+        ]
+      },
+      {
+        "url": "https://www.arrowheadenduroclub.org/about",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Both networks are in Lake County.",
+          "The club identifies London Crossing as the second singletrack area.",
+          "Roughly six miles of Wild Country ATV trail separate the networks and allow dirt bikes."
+        ]
+      },
+      {
+        "url": "https://www.arrowheadenduroclub.org/faqs",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation",
+          "discovery.guestScope",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "London can be open when Alger Grade is closed.",
+          "Traffic can go both ways and the FAQ requires a sticker and spark arrestor.",
+          "Riders can email to ask if someone is available to show them the trails."
+        ]
+      },
+      {
+        "url": "https://www.arrowheadenduroclub.org/contact",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.contactUrl"
+        ],
+        "factNotes": [
+          "The club publishes its shared email and invites messages."
         ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "Two Harbors is the nearby town. Avoid implying a scheduled tour or reporting live trail conditions."
   },
   {
     "recordNamespace": "clubs.json",
@@ -30556,23 +30619,106 @@
     "expectedName": "Buckeye Beemers",
     "listingStatus": "confirmed-club",
     "changes": {
-      "website": "https://www.buckeyebeemers.com/"
+      "description": "Buckeye Beemers welcomes riders of any make to a BMW club in central Ohio. The group meets for Sunday breakfast and plans a club ride each month. Riders make their own way to the restaurant. Visitors can meet members at the third Tuesday business meeting before committing to a ride.",
+      "website": "https://www.buckeyebeemers.com/",
+      "location": {
+        "city": "Columbus",
+        "state": "oh"
+      },
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "road-social"
+        ],
+        "ridingArea": "The AMA lists Columbus. The club rotates its meeting locations around central Ohio.",
+        "bikeRequirements": "You can ride a BMW or another make.",
+        "membershipEligibility": "Riders can apply through an officer or at Motohio. Spouses and children can join as nonvoting associates.",
+        "guestParticipation": "Guests are welcome at the business meeting on the third Tuesday of the month. Ask the activities director for the time and place. Members receive the monthly ride details separately by email.",
+        "guestScope": "meeting",
+        "contactUrl": "https://www.buckeyebeemers.com/contact",
+        "contactGuidance": "Use the Activities email for the next meeting. Ask separately about joining a ride.",
+        "calendarUrl": "https://www.buckeyebeemers.com/calendars"
+      }
     },
     "evidence": [
       {
         "url": "https://www.buckeyebeemers.com/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-31",
         "fields": [
           "website",
-          "listingStatus"
+          "listingStatus",
+          "discovery.kind",
+          "discovery.bikeRequirements"
         ],
         "factNotes": [
-          "Describes a central Ohio social BMW group welcoming other makes."
+          "The central Ohio BMW club explicitly includes riders of other makes."
+        ]
+      },
+      {
+        "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch/Charter/Details/ccc12f28-0007-c157-7f53-0b404320c2d6",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "location",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The AMA charter lists Columbus, Ohio and on-highway recreation. The officer email matches the club contact page."
+        ]
+      },
+      {
+        "url": "https://www.buckeyebeemers.com/about",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The club rides on Ohio roads and accepts different brands.",
+          "Members meet for breakfast on Sundays.",
+          "The group schedules monthly rides and meets at different central Ohio locations."
+        ]
+      },
+      {
+        "url": "https://www.buckeyebeemers.com/calendars",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.guestParticipation",
+          "discovery.guestScope",
+          "discovery.calendarUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "Nonmembers can attend the third Tuesday meeting as guests.",
+          "The activities director supplies the time and location.",
+          "Riders travel to the restaurant independently and members receive monthly ride details by email."
+        ]
+      },
+      {
+        "url": "https://www.buckeyebeemers.com/join",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Officers and Motohio provide applications. Spouses and children qualify for nonvoting associate membership."
+        ]
+      },
+      {
+        "url": "https://www.buckeyebeemers.com/contact",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The club lists a separate email for Activities."
         ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "Use the club’s own contact page. Columbus identifies the charter city. A meeting invitation does not guarantee a place on a ride."
   },
   {
     "recordNamespace": "clubs.json",
@@ -32923,23 +33069,88 @@
     "expectedName": "Willamette Valley HOG",
     "listingStatus": "confirmed-club",
     "changes": {
-      "name": "Willamette Valley H.O.G. Chapter #4409"
+      "name": "Willamette Valley H.O.G. Chapter #4409",
+      "description": "Willamette Valley H.O.G. holds its general meeting in Eugene on the third Saturday of the month. Officers take questions at the meeting, and the chapter lists a separate ride afterward. The chapter requires a separate signed paper form for each applicant, even when the applicant pays dues online.",
+      "website": "https://willamettevalleyhog.com/",
+      "location": {
+        "city": "Eugene",
+        "state": "or"
+      },
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "touring"
+        ],
+        "ridingArea": "The chapter meets at Willamette Valley Harley-Davidson in Eugene. Confirm the street number before you travel because the home and contact pages disagree.",
+        "membershipEligibility": "Each member or associate must sign a separate paper form and give the original to a chapter officer or the dealership.",
+        "guestParticipation": "The chapter invites visitors with questions to the 10 a.m. meeting on the third Saturday. Ask whether you can join the ride listed for 11 a.m.",
+        "guestScope": "meeting",
+        "contactUrl": "https://willamettevalleyhog.com/contact/",
+        "contactGuidance": "Use the membership email for directions and guest questions. The text alert service is for members.",
+        "calendarUrl": "https://willamettevalleyhog.com/activities/"
+      }
     },
     "evidence": [
       {
         "url": "https://willamettevalleyhog.com/",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-31",
         "fields": [
           "name",
-          "listingStatus"
+          "website",
+          "listingStatus",
+          "location",
+          "discovery.kind",
+          "discovery.ridingArea"
         ],
         "factNotes": [
-          "Identifies chapter 4409 and its Eugene sponsor."
+          "The chapter identifies itself as Willamette Valley HOG #4409, Eugene, Oregon. The meeting block shows 6441 College View Road."
+        ]
+      },
+      {
+        "url": "https://willamettevalleyhog.com/contact/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.ridingArea",
+          "discovery.guestParticipation",
+          "discovery.guestScope",
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The contact page invites people with questions to meet officers.",
+          "The meeting starts at 10 a.m. on the third Saturday in Eugene.",
+          "A ride follows at 11 a.m. The contact page gives 86441 College View Road.",
+          "The membership email is public and the text service is for members."
+        ]
+      },
+      {
+        "url": "https://willamettevalleyhog.com/membership/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Every member and associate needs a separate handwritten signature.",
+          "Applicants deliver the original to an officer or the dealership.",
+          "The chapter accepts card payment online."
+        ]
+      },
+      {
+        "url": "https://willamettevalleyhog.com/activities/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.activities",
+          "discovery.calendarUrl"
+        ],
+        "factNotes": [
+          "The activities page describes touring and provides a chapter event calendar."
         ]
       }
     ],
-    "verifiedAt": "2026-11-02",
-    "reviewNote": "Nationwide handoff reviewed against exact raw identity and current approved overlays. Only defensible ready fields accepted; unresolved activity and other fields remain unverified."
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "Use the city only. The chapter gives two street numbers and the meeting invitation does not specify guest ride access."
   },
   {
     "recordNamespace": "clubs.json",
@@ -49610,5 +49821,460 @@
       }
     ],
     "reviewNote": "The source and the original address agree on North Platte. Remove the unsupported national charter designation. Do not treat the report as a current meeting invitation."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaarizonatrailrider_mjrcua8r",
+    "expectedSlug": "arizona-trail-riders-cave-creek-az",
+    "expectedState": "az",
+    "expectedName": "Arizona Trail Riders",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Arizona Trail Riders is a Phoenix dirt bike club. Members ride singletrack and jeep roads, race and organize dual-sport events. The club also runs camping trips with rides. It asks members to help promote public fundraisers and encourages riders to speak up about access to off-highway routes.",
+      "website": "https://arizonatrailriders.org/",
+      "location": {
+        "city": "Phoenix",
+        "state": "az"
+      },
+      "discovery": {
+        "kind": "offroad-racing",
+        "activities": [
+          "trail-offroad",
+          "adventure-dual-sport",
+          "racing"
+        ],
+        "ridingArea": "The club meets in Phoenix. Its November 2026 Howlin’ at the Moon dual-sport event was advertised for Payson.",
+        "membershipEligibility": "Full members can vote and join club rides. Associate membership covers non-riding events and carries no vote.",
+        "guestParticipation": "The club describes an annual public fundraiser. Ask which event accepts public entries and what the route requires. Check access to member rides separately.",
+        "guestScope": "event",
+        "contactUrl": "https://arizonatrailriders.org/contact-2/",
+        "contactGuidance": "Use the membership contact to ask about a full membership or the next public event."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://arizonatrailriders.org/about-2/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "listingStatus",
+          "description",
+          "location",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.guestParticipation",
+          "discovery.guestScope"
+        ],
+        "factNotes": [
+          "The family off-highway club identifies Phoenix as its base.",
+          "Its interests include singletrack, jeep roads, racing and dual sport.",
+          "The club describes camping rides and at least one public fundraising event a year.",
+          "Members help promote events and are encouraged to participate in land-use decisions."
+        ]
+      },
+      {
+        "url": "https://arizonatrailriders.org/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "website",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The home page lists a Phoenix meeting and the November 2026 Howlin’ at the Moon event in Payson."
+        ]
+      },
+      {
+        "url": "https://arizonatrailriders.org/join-atr-2/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "Voting and club rides require full membership. Associates can attend non-riding events."
+        ]
+      },
+      {
+        "url": "https://arizonatrailriders.org/contact-2/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The organization provides a membership email and an officer list."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "The club explicitly identifies Phoenix as its base. Keep the Cave Creek import slug for old links and treat Payson as an event location."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJtarqO_0MlVQRtZFStwcoUcg",
+    "expectedSlug": "sunset-chapter-1815-portland-or",
+    "expectedState": "or",
+    "expectedName": "Sunset Chapter #1815",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "name": "Sunset H.O.G. Chapter #5746",
+      "description": "Sunset H.O.G. brings Harley-Davidson riders together for group outings and overnight trips. The chapter usually meets at the Beaverton Elks Lodge on the second Tuesday. Doors open at 6 p.m. for conversation and the meeting starts at 7. The chapter calendar lists venue changes.",
+      "website": "https://www.sunsethog.com/",
+      "location": {
+        "city": "Beaverton",
+        "state": "or"
+      },
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "road-social",
+          "touring"
+        ],
+        "ridingArea": "The regular meeting is in Beaverton. Steelhead Harley-Davidson in Tigard sponsors the chapter.",
+        "membershipEligibility": "Current national H.O.G. members can join the local chapter.",
+        "guestParticipation": "Sunset invites guests to a chapter meeting or ride. Check whether your chosen ride is open or closed and ask a road captain what you need to bring.",
+        "guestScope": "road",
+        "contactUrl": "https://www.sunsethog.com/team",
+        "contactGuidance": "The chapter lists road captains and a membership officer. Check the event listing for the meeting point.",
+        "calendarUrl": "https://www.sunsethog.com/calendar"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://www.sunsethog.com/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "website",
+          "listingStatus",
+          "name",
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The chapter site identifies Sunset as Harley Owners Group #5746 in Tigard."
+        ]
+      },
+      {
+        "url": "https://www.sunsethog.com/about",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "location",
+          "discovery.activities",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The club arranges group rides and overnight trips.",
+          "The usual meeting site is the Beaverton Elks Lodge on the second Tuesday.",
+          "Social time starts at 6 p.m. and business starts at 7 p.m. The chapter asks visitors to check the calendar."
+        ]
+      },
+      {
+        "url": "https://www.sunsethog.com/join",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "name",
+          "discovery.membershipEligibility",
+          "discovery.guestParticipation",
+          "discovery.guestScope",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "Sunset #5746 names Steelhead Harley-Davidson in Tigard as sponsor. It invites guests to meetings and rides and welcomes current national HOG members to join."
+        ]
+      },
+      {
+        "url": "https://www.sunsethog.com/team",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "location",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The officer roster lists road captains and the membership officer. The Beaverton meeting venue differs from the sponsor at 10770 SW Cascade Avenue in Tigard."
+        ]
+      },
+      {
+        "url": "https://www.sunsethog.com/calendar",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.calendarUrl",
+          "discovery.guestParticipation",
+          "discovery.guestScope",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The calendar distinguishes open and closed rides and lists a December chapter meeting at the sponsor."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "The imported website and exact Tigard sponsor address match Sunset. Use the number the chapter publishes and its regular meeting city. Preserve the old URL without claiming any renumbering history."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJE1oaoT1VzawRrlkZicvbWXQ",
+    "expectedSlug": "sovereign-souls-motorcycle-club-houston-tx",
+    "expectedState": "tx",
+    "expectedName": "Sovereign Souls Motorcycle Club",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "description": "Sovereign Souls Motorcycle Club is an independent three-piece patch club based in Houston. An open run gives visitors a chance to meet members before deciding whether to pursue membership. A voting member must sponsor a prospect, and the club sets no fixed end date for that stage.",
+      "website": "https://sovereignsouls.club/",
+      "location": {
+        "city": "Houston",
+        "state": "tx"
+      },
+      "discovery": {
+        "kind": "traditional-mc",
+        "activities": [
+          "road-social"
+        ],
+        "ridingArea": "Members live across greater Houston and elsewhere in Texas. Ask the club for the starting point of an open run.",
+        "membershipEligibility": "Applicants must be men aged 21 or older with a valid motorcycle license, a lawful source of income and a sponsor who is a voting member in good standing.",
+        "bikeRequirements": "Visitors can ride a two-wheeler that can keep pace. For membership the club lists a Harley-Davidson or similar bike of at least 883 cc, or a custom. Ask how your motorcycle qualifies.",
+        "guestParticipation": "Meet members at a function or run the club marks open. Ask ahead about riding with the group.",
+        "guestScope": "road",
+        "contactUrl": "https://sovereignsouls.club/contact-the-ssmc/",
+        "contactGuidance": "Send a ride inquiry through the club form. Mention the motorcycle you plan to bring."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://sovereignsouls.club/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "listingStatus",
+          "description",
+          "website",
+          "location",
+          "discovery.kind",
+          "discovery.activities",
+          "discovery.membershipEligibility",
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation",
+          "discovery.guestScope"
+        ],
+        "factNotes": [
+          "The independent three-piece patch club identifies Houston as its base.",
+          "It welcomes introductions at open functions and runs.",
+          "Prospecting requires a sponsor and has no fixed duration.",
+          "Membership is for men 21 or older and requires a license, lawful income and sponsorship by a voting member in good standing. The page lists bike types and displacement."
+        ]
+      },
+      {
+        "url": "https://sovereignsouls.club/faq/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.bikeRequirements",
+          "discovery.guestParticipation",
+          "discovery.guestScope"
+        ],
+        "factNotes": [
+          "The FAQ separates a two-wheeler able to keep up on a ride from the ownership requirement for members."
+        ]
+      },
+      {
+        "url": "https://sovereignsouls.club/contact-the-ssmc/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The public form invites ride inquiries and describes members around greater Houston and across Texas."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "Describe only the club’s stated requirements. Distinguish permission for open runs from an application or a guarantee of membership."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ama_amaabateofanchoragei_mjrcua8q",
+    "expectedSlug": "abate-of-anchorage-inc-anchorage-ak",
+    "expectedState": "ak",
+    "expectedName": "ABATE of Anchorage, Inc.",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "name": "ABATE of Anchorage",
+      "description": "ABATE of Anchorage combines motorcycle safety education with advocacy for riders. Its local officer directory has separate contacts for training, legislative issues and organized runs. The posted registration notice covers 2026. The education coordinator handles questions about later course dates.",
+      "website": "https://abateofalaska.com/about/anchorage/",
+      "location": {
+        "city": "Anchorage",
+        "state": "ak"
+      },
+      "discovery": {
+        "kind": "advocacy",
+        "ridingArea": "ABATE offers motorcycle safety training in Anchorage. Confirm the course location with the rider education coordinator.",
+        "membershipEligibility": "ABATE of Alaska offers a membership application online and a printable version by mail. Ask the Anchorage membership officer how to affiliate locally.",
+        "contactUrl": "https://abateofalaska.com/about/anchorage/leadership/",
+        "contactGuidance": "Choose Rider Education for courses, Membership for joining or the Run Coordinator for questions about a ride."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://abateofalaska.com/about/anchorage/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "name",
+          "listingStatus",
+          "website",
+          "description",
+          "location",
+          "discovery.ridingArea"
+        ],
+        "factNotes": [
+          "The state site identifies its Anchorage organization.",
+          "The Anchorage group has offered safety classes since 1991.",
+          "The posted registration notice names the 2026 rider education season."
+        ]
+      },
+      {
+        "url": "https://abateofalaska.com/about/anchorage/leadership/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.contactUrl",
+          "discovery.contactGuidance",
+          "discovery.membershipEligibility",
+          "discovery.kind"
+        ],
+        "factNotes": [
+          "The Anchorage officer page has a Legislative Affairs role.",
+          "Rider Education and Membership have distinct contacts.",
+          "The Run Coordinator has a separate chapter email."
+        ]
+      },
+      {
+        "url": "https://abateofalaska.com/membership/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.kind",
+          "discovery.ridingArea",
+          "description"
+        ],
+        "factNotes": [
+          "The state organization advocates for motorcyclists.",
+          "It teaches motorcycle safety courses in Anchorage.",
+          "Courses address new and experienced riders."
+        ]
+      },
+      {
+        "url": "https://abateofalaska.com/join/",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.membershipEligibility"
+        ],
+        "factNotes": [
+          "The state membership page offers an online application and a printable application by mail."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "Keep the local chapter distinct from the statewide organization. A training program is not an invitation to a group ride."
+  },
+  {
+    "recordNamespace": "clubs.json",
+    "placeId": "ChIJZd00LqudBIgRZJmjIJcuIF4",
+    "expectedSlug": "sheboygan-hog-chapter-sheboygan-wi",
+    "expectedState": "wi",
+    "expectedName": "Sheboygan H.O.G. Chapter",
+    "listingStatus": "confirmed-club",
+    "changes": {
+      "category": "Motorcycle club",
+      "description": "The Sheboygan H.O.G. Chapter began in spring 1989 and received recognition from Harley-Davidson in April 1990. Its meeting page lists a second Saturday gathering in Sheboygan Falls. The chapter treats rides as closed events unless it specifies otherwise. Each member can bring one guest to a closed event.",
+      "website": "https://sheboyganhog.wixsite.com/sheboyganhog",
+      "location": {
+        "city": "Sheboygan Falls",
+        "state": "wi"
+      },
+      "discovery": {
+        "kind": "brand-owners",
+        "activities": [
+          "road-social"
+        ],
+        "ridingArea": "The chapter lists Odyssey Fun Center in Sheboygan Falls for meetings. Confirm ride departure points separately.",
+        "membershipEligibility": "The chapter asks prospective members to print the enrollment form and release and bring them to a meeting. Ask about national membership before applying.",
+        "guestParticipation": "The meeting page invites visitors on the second Saturday at 4:30 p.m. Confirm the date first. Events default to closed, with one guest per chapter member, unless the listing says otherwise.",
+        "guestScope": "meeting",
+        "contactUrl": "https://sheboyganhog.wixsite.com/sheboyganhog/contact-us",
+        "contactGuidance": "Email the chapter webmaster to confirm the meeting and ask whether a member must host you for a particular ride."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://sheboyganhog.wixsite.com/sheboyganhog",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "website",
+          "listingStatus",
+          "category",
+          "discovery.kind",
+          "discovery.activities"
+        ],
+        "factNotes": [
+          "The chapter identifies itself as a Harley Owners Group motorcycle organization in Wisconsin. It describes chapter rides, meetings and occasional guests."
+        ]
+      },
+      {
+        "url": "https://sheboyganhog.wixsite.com/sheboyganhog/history",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "listingStatus",
+          "category"
+        ],
+        "factNotes": [
+          "The chapter history names the local Sheboygan group.",
+          "Members formed it in spring 1989.",
+          "Harley-Davidson recognized it in April 1990."
+        ]
+      },
+      {
+        "url": "https://sheboyganhog.wixsite.com/sheboyganhog/meetings",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "location",
+          "discovery.ridingArea",
+          "discovery.membershipEligibility",
+          "discovery.guestParticipation",
+          "discovery.guestScope"
+        ],
+        "factNotes": [
+          "The chapter invites visitors to a meeting on the second Saturday at 4:30 p.m.",
+          "It lists Odyssey Fun Center in Sheboygan Falls, Wisconsin.",
+          "Applicants bring a printed enrollment and release. The page links to national membership information."
+        ]
+      },
+      {
+        "url": "https://sheboyganhog.wixsite.com/sheboyganhog/rides",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "description",
+          "discovery.guestParticipation",
+          "discovery.guestScope"
+        ],
+        "factNotes": [
+          "The default classification for an event is closed.",
+          "Chapter members can each bring one guest to a closed event.",
+          "Member events and open events carry different rules."
+        ]
+      },
+      {
+        "url": "https://sheboyganhog.wixsite.com/sheboyganhog/contact-us",
+        "checkedAt": "2026-12-31",
+        "fields": [
+          "discovery.contactUrl",
+          "discovery.contactGuidance"
+        ],
+        "factNotes": [
+          "The chapter directs inquiries to the webmaster and publishes its own email address."
+        ]
+      }
+    ],
+    "verifiedAt": "2026-12-31",
+    "reviewNote": "The original website belongs to a riding chapter. Correct the imported venue category on this record only. Use the meeting city and retain the original URL. Do not infer a current dealership sponsor or link the old calendar as a schedule."
   }
 ]

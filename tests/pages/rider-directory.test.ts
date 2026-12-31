@@ -56,7 +56,7 @@ test('Oregon first visits link directly to sourced profiles, calendar and joinin
   const hub = load(renderToStaticMarkup(await StatePage({ params: Promise.resolve({ code: 'or' }) })));
   const clubs = getListableClubsByState('or');
   const visits = hub('section').filter((_, section) => hub(section).find('h2').first().text() === 'Choose a first visit');
-  assert.equal(visits.find('article').length, 4);
+  assert.equal(visits.find('article').length, 6);
   for (const club of clubs.filter(c => c.discovery?.contactUrl)) {
     const $ = load(renderToStaticMarkup(await ClubPage({ params: Promise.resolve({ slug: club.slug }) })));
     const facts = $('[data-visitor-details]');

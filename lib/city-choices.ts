@@ -10,6 +10,22 @@ interface Choice {
 }
 
 export const cityChoices: Record<string, Choice> = {
+  'ak/anchorage': {
+    heading: 'Are you looking for training or a chapter event?',
+    advice: 'For a riding class, ask the ABATE of Anchorage education coordinator about the next course. The registration notice covers 2026. To meet Second to None, check for a new invitation from the Anchorage chapter before traveling. Its August anniversary party has passed.',
+    requires: [
+      ['abate-of-anchorage-inc-anchorage-ak', 'ridingArea', 'contactGuidance'],
+      ['stnmc-anchorage-ak', 'guestParticipation', 'guestScope'],
+    ],
+  },
+  'tx/houston': {
+    heading: 'Can you bring your bike on a first ride?',
+    advice: 'Breakaways accepts several makes but excludes trikes. If you plan to bring something other than a cruiser or bagger, check with the club first. Sovereign Souls allows two-wheelers that can keep pace on a ride and has separate bike requirements for membership. Ask each club for an open run and its starting point.',
+    requires: [
+      ['breakaways-riding-club-cypress-tx', 'bikeRequirements', 'guestParticipation'],
+      ['sovereign-souls-motorcycle-club-houston-tx', 'bikeRequirements', 'guestParticipation'],
+    ],
+  },
   'ne/omaha': {
     heading: 'Can you join on short notice?',
     advice: 'For a Wednesday dinner with Heartland Wings, send a head count by 5 p.m. In summer the ride leaves at 6. For a DHD Omaha ride, allow time to contact the Head Road Captain and arrange a host. Check the event type before asking for a waiver.',
@@ -60,8 +76,12 @@ export const cityChoices: Record<string, Choice> = {
   },
   'az/phoenix': {
     heading: 'How often can you get to a meeting?',
-    advice: 'Fast’R expects monthly attendance. Ask for the next two dates and compare both with your work schedule. Eternal Kings describes the brotherhood it wants to build but gives less detail on attendance. Ask for a typical month before choosing between them.',
-    requires: [['fastr-mc-phoenix-az', 'membershipEligibility'], ['eternal-kings-motorcycle-society-phoenix-az', 'membershipEligibility']],
+    advice: 'Fast’R expects monthly attendance. Ask for the next two dates and compare both with your work schedule. Ask Eternal Kings what a typical month involves. For a dirt bike outing with Arizona Trail Riders, check membership first. Only full membership includes club rides.',
+    requires: [
+      ['fastr-mc-phoenix-az', 'membershipEligibility'],
+      ['eternal-kings-motorcycle-society-phoenix-az', 'membershipEligibility'],
+      ['arizona-trail-riders-cave-creek-az', 'activities', 'membershipEligibility'],
+    ],
   },
   'az/tucson': {
     heading: 'A Sunday social or a trail meeting?',

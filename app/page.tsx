@@ -11,11 +11,15 @@ import SponsorPlacement from '@/components/SponsorPlacement';
 import HomeHero from '@/components/home/HomeHero';
 import HomeClubList from '@/components/home/HomeClubList';
 import { toPublicClub } from '@/lib/club-projection';
-import { getAllStates, getIndexableStates, getIndexableClubs, getSiteStats, getListableClubsByState, getStateSummary } from '@/lib/data';
+import { getAllStates, getIndexableStates, getIndexableClubs, getSiteStats, getListableClubsByState, getStateSummary, getIndexableCities, getListableClubsByCity } from '@/lib/data';
+import { capitalizeCity } from '@/lib/utils';
 import { guides } from '@/lib/guides';
 import { QUARTERLY_SPONSOR, isValidSponsor } from '@/lib/sponsors';
 
-export const metadata: Metadata = { alternates: { canonical: '/' } };
+export const metadata: Metadata = {
+  title: { absolute: 'List of Motorcycle Clubs by State and City in the U.S.' },
+  alternates: { canonical: '/' },
+};
 
 const guideImages: Record<string, string> = {
   'how-to-join-a-motorcycle-club': '/images/home/guide-joining.webp',
@@ -36,6 +40,11 @@ export default function HomePage() {
   const quickLinks = getIndexableStates().filter(state =>
     ['ar', 'ca', 'fl', 'ga', 'il', 'ma', 'mi', 'nj', 'oh', 'pa', 'tx', 'wa', 'wi'].includes(state.code)
     && !gridStates.some(card => card.code === state.code));
+  // Keep these comparisons accessible without a search or a turn of the carousel.
+  const cityExamples = getIndexableCities()
+    .filter(city => ['az/phoenix', 'ma/boston', 'tx/houston'].includes(`${city.state}/${city.slug}`))
+    .map(city => ({ ...city, clubs: getListableClubsByCity(city.state, city.slug) }))
+    .sort((a, b) => a.name.localeCompare(b.name));
   const stats = getSiteStats();
   const reviewed = getIndexableClubs();
   const reviewedLocations = new Set(reviewed.map(club => club.State + '/' + club.citySlug)).size;
@@ -77,8 +86,8 @@ export default function HomePage() {
           <div>
             <span className="section-marker" aria-hidden="true" />
             <div className="flex flex-wrap items-end justify-between gap-4">
-              <h2 id="states-heading" className="home-heading">Find your state.</h2>
-              <Link href="/cities" className="home-link">Browse by city <span aria-hidden="true">→</span></Link>
+              <h2 id="states-heading" className="home-heading">Motorcycle clubs by state</h2>
+              <Link href="/states" className="home-link">Browse all states <span aria-hidden="true">→</span></Link>
             </div>
             <ul className={`mt-7 grid gap-x-8 sm:grid-cols-2 ${hasSponsor ? 'xl:grid-cols-3' : 'lg:grid-cols-3'}`}>
               {gridStates.map((state) => (
@@ -99,7 +108,27 @@ export default function HomePage() {
                 ))}
               </nav>
             )}
-            <Link href="/states" className="home-link mt-5">All states and basic coverage <span aria-hidden="true">→</span></Link>
+            <div className="mt-10 flex flex-wrap items-end justify-between gap-4">
+              <h2 className="home-heading">Compare clubs by city</h2>
+              <Link href="/cities" className="home-link">Browse all city comparisons <span aria-hidden="true">→</span></Link>
+            </div>
+            <ul className="mt-6 grid gap-6 md:grid-cols-3">
+              {cityExamples.map(city => (
+                <li key={city.state + city.slug} className="border-t border-gray-300 pt-3">
+                  <h3>
+                    <Link href={`/city/${city.state}/${city.slug}`} className="group flex items-center justify-between gap-3 py-2">
+                      <span className="font-display text-2xl font-bold group-hover:underline underline-offset-4">{capitalizeCity(city.name)}, {city.state.toUpperCase()} motorcycle clubs</span>
+                      <span className="shrink-0 text-2xl text-brand-ink" aria-hidden="true">↗</span>
+                    </Link>
+                  </h3>
+                  {city.clubs.slice(0, 3).map(club => (
+                    <Link key={club.slug} href={`/clubs/${club.slug}`} className="block py-2 text-amber-800 underline underline-offset-4">
+                      {club.name}
+                    </Link>
+                  ))}
+                </li>
+              ))}
+            </ul>
           </div>
           <SponsorPlacement sponsor={QUARTERLY_SPONSOR} />
         </div>

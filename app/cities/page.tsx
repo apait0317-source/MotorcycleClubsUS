@@ -49,7 +49,7 @@ export default function CitiesPage() {
                 href={`/state/${state.code}`}
                 className="text-sm text-gray-500 hover:text-gray-700 transition"
               >
-                View {state.clubCount} reviewed profiles in the state →
+                View {state.clubCount} reviewed profiles in {state.name} →
               </Link>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">

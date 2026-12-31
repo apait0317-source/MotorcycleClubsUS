@@ -91,6 +91,23 @@ test('confirmed status cannot bypass category or chapter rules', () => {
   assert.equal(isMotorcycleClub({ ...enriched, main_category: 'Bar' }), false);
   assert.equal(isListableClub({ ...enriched, place_id: 'cvma_test' }), false);
 });
+test('a venue category correction requires an exact, documented club review', () => {
+  const slug = 'sheboygan-hog-chapter-sheboygan-wi';
+  const raw = rawClubs.find(row => row.slug === slug)! as Club;
+  const review = getIndexableClubs().find(row => row.slug === slug)!.editorial!;
+  const [corrected] = applyApprovedEnrichments([raw], [review]);
+  assert.equal(raw.main_category, 'Adventure sports center');
+  assert.equal(isMotorcycleClub(raw), false);
+  assert.equal(corrected.main_category, 'Motorcycle club');
+  assert.equal(isListableClub(corrected), true);
+  const missingCategory = review.evidence.map(e => ({ ...e, fields: e.fields.filter(f => f !== 'category') }));
+  for (const invalid of [
+    { ...review, evidence: missingCategory },
+    { ...review, changes: { ...review.changes, category: 'Bar' } },
+    { ...review, changes: { ...review.changes, description: undefined } },
+    { ...review, expectedSlug: undefined },
+  ]) assert.ok(validateEnrichments([raw], [invalid]).length);
+});
 test('nonempty JSON-shaped approved data crosses the validated integration boundary', () => {
   // Mutable object literals, like imported JSON, infer string rather than literal unions.
   const jsonEntries = [{

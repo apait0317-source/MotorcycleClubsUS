@@ -4,8 +4,9 @@ import { applyReviewedLocation, isReviewedCity } from './club-geography';
 import { getStateName } from './utils';
 
 const discoveryFields = ['kind', 'activities', 'membershipEligibility', 'bikeRequirements', 'guestParticipation', 'guestScope', 'contactUrl', 'eventContactUrl', 'contactGuidance', 'calendarUrl', 'ridingArea'];
-const fields = ['description', 'website', 'phone', 'listingStatus', 'name', 'location', ...discoveryFields.map(field => `discovery.${field}`)];
-const changeFields = ['description', 'website', 'phone', 'name', 'location', 'discovery'];
+const coreFields = ['description', 'website', 'phone', 'name', 'category', 'location'];
+const fields = [...coreFields, 'listingStatus', ...discoveryFields.map(field => `discovery.${field}`)];
+const changeFields = [...coreFields, 'discovery'];
 const object = (v: unknown): v is Record<string, unknown> => v !== null && typeof v === 'object' && !Array.isArray(v);
 const text = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0;
 function validUrl(v: unknown): boolean {
@@ -66,6 +67,12 @@ export function validateEnrichments(records: Club[], entries: unknown): string[]
       // required below for removals just as it is for replacements.
       if (field === 'website') {
         if (changed !== '' && !validUrl(changed)) fail('website must be an HTTP(S) URL without credentials, or an explicit empty string');
+      } else if (field === 'category') {
+        // An imported venue label can only be corrected for an exact record
+        // with its own sourced club description and category evidence.
+        if (changed !== 'Motorcycle club' || !text(value.expectedSlug) || !text(changes.description)) {
+          fail('category correction requires Motorcycle club, exact identity guards and a reviewed description');
+        }
       } else if (field === 'location') {
         if (!object(changed)) { fail('location must be an object'); continue; }
         if (Object.keys(changed).some(key => !['city', 'state', 'address'].includes(key))) fail('unsupported location field');
@@ -119,8 +126,9 @@ export function applyApprovedEnrichments(records: Club[], entries: unknown): Clu
     // Discovery fields from an unreviewed import are never approved facts.
     delete result.discovery;
     if (entry) {
-      const { location, discovery, ...changes } = structuredClone(entry.changes);
+      const { location, discovery, category, ...changes } = structuredClone(entry.changes);
       Object.assign(result, changes, { editorial: structuredClone(entry) });
+      if (category) result.main_category = category;
       if (location) result = applyReviewedLocation(result, location);
       if (discovery) result.discovery = discovery;
     }

@@ -86,7 +86,7 @@ export default function ClubComparison({ rows, marketId, heading }: { rows: Publ
                       <p>{row.facts.guestParticipation ?? 'Guest access is unconfirmed. Ask before attending.'}</p>
                       {row.facts.contactGuidance && <p className="mt-2">{row.facts.contactGuidance}</p>}
                       <div className="flex flex-wrap gap-x-4 gap-y-2 mt-3">
-                        <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-medium text-amber-700 hover:underline">Full profile</TrackedClubLink>
+                        <TrackedClubLink href={row.profileHref} interaction={{ name: 'club_profile_open', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} className="font-medium text-amber-700 hover:underline">Full profile<span className="sr-only"> for {row.name}</span></TrackedClubLink>
                         {row.facts.calendarUrl && <a className="font-medium text-amber-800 underline" href={row.facts.calendarUrl}>Calendar ↗</a>}
                         {row.facts.eventContactUrl && <a className="font-medium text-amber-800 underline" href={row.facts.eventContactUrl}>Event contact ↗</a>}
                         {row.facts.contactUrl && <TrackedClubLink href={row.facts.contactUrl} interaction={{ name: 'club_official_contact', clubId: row.id, surface: 'comparison', marketId: trackingMarket }} target="_blank" rel="noopener noreferrer" className="font-medium text-amber-700 hover:underline">{contactLabel(row.facts.contactUrl)} ↗</TrackedClubLink>}

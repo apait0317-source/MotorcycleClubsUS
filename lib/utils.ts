@@ -45,6 +45,6 @@ export function truncateText(text: string, maxLength: number): string {
 export const SITE_NAME = 'US Motorcycle Clubs';
 export const SITE_TAGLINE = 'Find Motorcycle Clubs Near You';
 export const SITE_DESCRIPTION =
-  'Directory of motorcycle clubs, riding clubs, and veteran MCs across the United States. Browse by state or city, find contact details, and learn how to join.';
+  'Find motorcycle clubs and riding groups by state and city across the U.S. Compare guest ride rules, membership requirements and official club contacts.';
 // Canonical origin. Override with NEXT_PUBLIC_SITE_URL if the primary domain changes.
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.usmotorcycleclubs.com').replace(/\/$/, '');

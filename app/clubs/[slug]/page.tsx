@@ -45,6 +45,14 @@ function profileContact(club: Club) {
 // public discussion. Keep the existing placement hold until a separate review.
 const pendingPlacementReview = new Set([
   // Keep newly published profiles separate from placement approval.
+  'abate-of-anchorage-inc-anchorage-ak',
+  'arizona-trail-riders-cave-creek-az',
+  'arrowhead-enduro-club-two-harbors-mn',
+  'buckeye-beemers-columbus-oh',
+  'willamette-valley-hog-eugene-or',
+  'sunset-chapter-1815-portland-or',
+  'sovereign-souls-motorcycle-club-houston-tx',
+  'sheboygan-hog-chapter-sheboygan-wi',
   'north-alabama-trail-riders-assn-madison-al',
   'southeastern-trials-riders-association-chattanooga-tn',
   'oklahoma-trail-riders-broken-arrow-ok',
@@ -382,7 +390,7 @@ export default async function ClubPage({ params }: PageProps) {
                 </p>
                 <p>
                   Reviewed: {['organization identity', 'listing classification',
-                    ...(['description', 'website', 'phone', 'name', 'location'] as const).filter((field) =>
+                    ...(['description', 'website', 'phone', 'name', 'category', 'location'] as const).filter((field) =>
                       Object.hasOwn(club.editorial!.changes, field)),
                   ].join(', ')}
                 </p>
@@ -507,7 +515,7 @@ export default async function ClubPage({ params }: PageProps) {
                     <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
-                    More clubs in {cityName}
+                    Compare motorcycle clubs in {cityName}
                   </Link>
                 </li>
               )}
@@ -516,7 +524,7 @@ export default async function ClubPage({ params }: PageProps) {
                   <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
-                  All clubs in {club.stateName}
+                  Browse motorcycle clubs in {club.stateName}
                 </Link>
               </li>
               <li>

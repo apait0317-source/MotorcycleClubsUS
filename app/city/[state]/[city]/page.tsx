@@ -27,11 +27,13 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { state, city: citySlug } = await params;
-  const city = getCityBySlug(state, citySlug);
+  const city = getCityBySlug(state, citySlug.toLowerCase());
   if (!city) return { title: 'City Not Found' };
 
   // A 308 has no standalone city document. Only its destination declares a canonical.
-  if (cityRoute(city).kind === 'redirect') return { robots: { index: false, follow: true } };
+  if (cityRoute(city).kind === 'redirect' || state !== city.state || citySlug !== city.slug) {
+    return { robots: { index: false, follow: true } };
+  }
 
   const cityName = capitalizeCity(city.name);
   const count = getCityClubCount(city);
@@ -50,12 +52,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function CityPage({ params }: PageProps) {
   const { state: stateCode, city: citySlug } = await params;
-  const city = getCityBySlug(stateCode, citySlug);
+  const city = getCityBySlug(stateCode, citySlug.toLowerCase());
   const state = getStateByCode(stateCode);
   if (!city || !state) notFound();
   // A city without enough reviewed profiles repeats part of its state page.
   const route = cityRoute(city);
   if (route.kind === 'redirect') permanentRedirect(route.href);
+  if (stateCode !== city.state || citySlug !== city.slug) permanentRedirect(`/city/${city.state}/${city.slug}`);
 
   const clubs = getListableClubsByCity(state.code, citySlug);
   const chapters = getClubsByCity(stateCode, citySlug)
@@ -103,7 +106,7 @@ export default async function CityPage({ params }: PageProps) {
           {clubs.length ? <>{clubs.length} source-reviewed {clubs.length === 1 ? 'profile' : 'profiles'}</> : <>No reviewed profiles in {cityName} yet</>}
         </p>
         <div className="flex flex-wrap gap-x-6 text-amber-800 underline">
-          <Link className="py-3" href={`/state/${state.code}`}>Browse all of {state.name}</Link>
+          <Link className="py-3" href={`/state/${state.code}`}>Browse motorcycle clubs in {state.name}</Link>
           <Link className="py-3" href={`/search?state=${state.code}`}>Search {state.name} by name</Link>
         </div>
       </div>
@@ -156,8 +159,8 @@ export default async function CityPage({ params }: PageProps) {
                     href={`/city/${c.state}/${c.slug}`}
                     className="bg-white rounded-lg p-3 border border-gray-200 hover:border-gray-300 hover:shadow-md transition text-center"
                   >
-                    <span className="font-medium text-gray-900 text-sm">{capitalizeCity(c.name)}</span>
-                    <span className="block text-xs text-gray-500 mt-1">{c.clubCount} clubs</span>
+                    <span className="font-medium text-gray-900 text-sm">{capitalizeCity(c.name)} clubs</span>
+                    <span className="block text-xs text-gray-500 mt-1">{c.clubCount} reviewed profiles</span>
                   </Link>
                 ))}
               </div>

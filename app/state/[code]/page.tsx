@@ -12,7 +12,7 @@ import { toPublicComparisonRow } from '@/lib/market-projection';
 import { toPublicClub } from '@/lib/club-projection';
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ClubCard from '@/components/ClubCard';
 import SchemaMarkup from '@/components/SchemaMarkup';
@@ -37,14 +37,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { code } = await params;
   const state = getStateByCode(code);
   if (!state) return { title: 'State Not Found' };
+  if (code !== state.code) return { robots: { index: false, follow: true } };
 
   const count = getListableClubsByState(state.code).length;
+  const indexable = isIndexableState(state);
   return {
     title: stateTitle(state.name, count),
-    description: `Browse motorcycle club listings in ${state.name}. Check coverage, club sources and guest arrangements before you visit.`,
+    description: indexable
+      ? `Compare ${count} reviewed motorcycle club profiles in ${state.name}. Check riding areas, guest policies and membership details with links to club sources.`
+      : `Browse motorcycle club listings in ${state.name} and check local coverage before you visit.`,
     alternates: { canonical: `/state/${state.code}` },
     // Sparse reviewed coverage remains usable without index or ad eligibility.
-    ...(isIndexableState(state) ? {} : { robots: { index: false, follow: true } }),
+    ...(indexable ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `Motorcycle Clubs in ${state.name}`,
       description: `Check directory coverage in ${state.name}. ${count} source-reviewed ${count === 1 ? "profile" : "profiles"}.`,
@@ -57,6 +61,7 @@ export default async function StatePage({ params }: PageProps) {
   const { code } = await params;
   const state = getStateByCode(code);
   if (!state) notFound();
+  if (code !== state.code) permanentRedirect(`/state/${state.code}`);
 
   const clubs = sortForDisplay(getListableClubsByState(code));
   const chapters = getClubsByState(code).filter(club => isMotorcycleClub(club) && isChapterListing(club))
@@ -193,7 +198,7 @@ export default async function StatePage({ params }: PageProps) {
 
       {cities.length > 0 && (
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">Cities in {state.name}</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Compare motorcycle clubs by city in {state.name}</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
             {cities.map((city) => (
               <Link
@@ -201,7 +206,7 @@ export default async function StatePage({ params }: PageProps) {
                 href={`/city/${city.state}/${city.slug}`}
                 className="bg-white rounded-lg p-3 border border-gray-200 hover:border-gray-300 hover:shadow-md transition text-center"
               >
-                <span className="font-medium text-gray-900 text-sm">{capitalizeCity(city.name)}</span>
+                <span className="font-medium text-gray-900 text-sm">{capitalizeCity(city.name)} clubs</span>
                 <span className="block text-xs text-gray-500 mt-1">{city.clubCount} reviewed profiles</span>
               </Link>
             ))}

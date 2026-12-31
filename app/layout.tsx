@@ -44,10 +44,9 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: ["motorcycle clubs", "MC", "riding clubs", "veteran motorcycle clubs", "motorcycle clubs near me", "USA"],
+  // Next resolves ./ against the route and fills in its title and description.
   openGraph: {
-    title: SITE_NAME,
-    description: SITE_DESCRIPTION,
-    url: SITE_URL,
+    url: "./",
     siteName: SITE_NAME,
     locale: "en_US",
     type: "website",
@@ -55,8 +54,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE_NAME,
-    description: SITE_DESCRIPTION,
     images: ["/og-image.png"],
   },
   icons: {

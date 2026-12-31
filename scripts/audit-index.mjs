@@ -20,6 +20,8 @@ for (const value of parseSitemapUrls(read('sitemap.xml.body'))) {
 
 const routes = new Map();
 const edges = new Map();
+const pageTitles = new Map();
+const pageDescriptions = new Map();
 const counts = {};
 for (const file of readdirSync(root, { recursive: true }).filter(name => name.endsWith('.html'))) {
   const path = file === 'index.html' ? '/' : '/' + file.slice(0, -5).replaceAll('\\', '/');
@@ -50,6 +52,19 @@ for (const file of readdirSync(root, { recursive: true }).filter(name => name.en
   const canonical = $('link[rel="canonical"]');
   const expected = new URL(path, origin).href;
   if (canonical.length !== 1 || URL.parse(canonical.attr('href'))?.href !== expected) problems.add('Missing or inconsistent canonical on ' + path);
+  if (!noindex) {
+    const socialUrl = $('meta[property="og:url"]').attr('content');
+    if (socialUrl && URL.parse(socialUrl)?.href !== expected) problems.add('Open Graph URL differs from canonical on ' + path);
+    for (const [label, value, seen] of [
+      ['title', $('head title').text(), pageTitles],
+      ['description', $('head meta[name="description"]').attr('content'), pageDescriptions],
+    ]) {
+      const key = value?.trim().replace(/\s+/g, ' ');
+      if (!key) problems.add('Missing ' + label + ' on ' + path);
+      else if (seen.has(key)) problems.add('Duplicate ' + label + ' on ' + seen.get(key) + ' and ' + path);
+      else seen.set(key, path);
+    }
+  }
   routes.set(path, { kind: noindex ? 'noindex' : 'eligible' });
   if (noindex) counts[group + ' noindex'] = (counts[group + ' noindex'] || 0) + 1;
   if (sitemap.has(path) === noindex) problems.add('Robots and sitemap disagree on ' + path);

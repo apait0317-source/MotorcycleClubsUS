@@ -54,7 +54,7 @@ export function freshnessQueue(clubs: Club[], today: Date) {
     for (const source of club.editorial!.evidence) {
       if (!canOfferLink(source.url)) continue;
       for (const field of source.fields) {
-        if (field !== 'description' && field !== 'location' && field !== 'website' && field !== 'phone') continue;
+        if (field !== 'description' && field !== 'location' && field !== 'website' && field !== 'phone' && field !== 'category') continue;
         const value = club.editorial!.changes[field];
         if (value) fields.push({ field, url: source.url, checkedAt: source.checkedAt, value: String(value) });
       }

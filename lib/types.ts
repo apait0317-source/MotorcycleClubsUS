@@ -20,7 +20,7 @@ export interface ClubDiscovery {
   calendarUrl?: string;
   ridingArea?: string;
 }
-export type EnrichmentField = 'description' | 'website' | 'phone' | 'listingStatus' | 'name' | 'location' | `discovery.${keyof ClubDiscovery}`;
+export type EnrichmentField = 'description' | 'website' | 'phone' | 'listingStatus' | 'name' | 'category' | 'location' | `discovery.${keyof ClubDiscovery}`;
 
 export interface ClubEvidence {
   url: string;
@@ -38,7 +38,7 @@ export interface ClubEnrichment {
   expectedState?: string;
   listingStatus: 'confirmed-club' | 'excluded';
   // An evidenced empty website removes an unrelated former contact domain.
-  changes: { description?: string; website?: string; phone?: string; name?: string;
+  changes: { description?: string; website?: string; phone?: string; name?: string; category?: 'Motorcycle club';
     location?: { city: string; state: string; address?: string }; discovery?: ClubDiscovery };
   evidence: ClubEvidence[];
   verifiedAt: string;
